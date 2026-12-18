@@ -4,10 +4,11 @@ A self-hosted, open-source study platform for IT certifications. You run it on y
 yourself, your household or a small team. Certifications come as **packs** of declarative data. CompTIA
 Network+ (N10-009) is the first.
 
-> **Project status: early (v0.1.0, unreleased).** Accounts, onboarding, the dashboard, objective tracking,
-> study logging, administration and the pack system work and are tested. **There is no study content
-> yet**: no lessons, practice questions or flashcards. The Network+ objective titles still need checking
-> against CompTIA's official document. See [ROADMAP.md](ROADMAP.md) for exactly what exists.
+> **Project status: early (v0.1.0, unreleased).** Accounts, onboarding, study tracking, lessons, practice,
+> progress, notifications, administration and the pack system work and are tested. The Network+ pack has 25
+> lessons and 150 questions that were **drafted by AI and are labelled so; no person has reviewed them
+> yet**. Objective titles are verified against CompTIA's official list. There are no flashcards or timed
+> mock exams yet. See [ROADMAP.md](ROADMAP.md) for exactly what exists.
 
 CertForge is independent and not affiliated with or endorsed by CompTIA or any certification vendor.
 
@@ -17,11 +18,16 @@ CertForge is independent and not affiliated with or endorsed by CompTIA or any c
 - Onboarding that orders objectives for beginners or experienced learners
 - A dashboard with exam countdown, daily goal, streak, activity chart, domain progress and an honest
   readiness estimate (shown as "insufficient evidence" until there is real practice data)
-- Per-objective progress and study-time logging, per user and isolated between users
+- Lessons, curated free videos and practice questions (practice sets and quick practice) for every
+  Network+ objective
+- Automatic study tracking: active minutes on lessons and practice count on their own, plus manual logging
+  for study done elsewhere; everything is per user and isolated between users
+- Reminders (daily, weekly summary, exam countdown) in an in-app inbox and, if you choose, by browser push,
+  email, ntfy, Discord, Slack, Telegram, Gotify or webhook
 - Administration: users, registration, invites, certification packs, health and audit log
 - A dark design built for long study sessions, a phone layout with a bottom bar, keyboard and screen-reader support
-- No telemetry. The only outbound request is the pack catalog, and only when an administrator opens
-  "Add a certification" (can be turned off)
+- No telemetry. Outbound requests happen only for the pack catalog (when an administrator opens
+  "Add a certification"; can be turned off) and for notification channels a user sets up themselves
 
 ## Run it
 

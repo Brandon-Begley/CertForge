@@ -3,7 +3,7 @@
 What exists today and what doesn't. ✅ means implemented **and** exercised by tests or a real run. ⚠️ means
 written but not yet run in its real environment. ☐ means not started.
 
-Last updated: 2026-12-17 (v0.1.0, unreleased).
+Last updated: 2026-12-18 (v0.1.0, unreleased).
 
 ## Phase 0: Foundations ✅
 
@@ -11,12 +11,12 @@ Last updated: 2026-12-17 (v0.1.0, unreleased).
 - ✅ Database schema and migrations (Prisma 7, PostgreSQL 18)
 - ✅ Certification pack format v1: Zod schemas, generated JSON Schema, validator, installer, spec
 - ✅ Readiness model v1: pure function, 11 unit tests, documented
-- ✅ Notification provider interface (design document only; nothing sends)
+- ✅ Notification provider interface (implemented in Phase 4, see below)
 - ✅ Design system: tokens, contrast-checked palette, components
 - ✅ Testing strategy: Vitest unit and integration tests with embedded PostgreSQL; Playwright E2E against
   the production build
-- ☐ **Owner decisions pending:** licensing ([ADR-0006](docs/adr/0006-licensing.md)); public name and
-  repository
+- ✅ Code licence AGPL-3.0-only; repository public on GitHub (2026-12-18)
+- ☐ **Owner decision pending:** content licence ([ADR-0006](docs/adr/0006-licensing.md))
 
 ## Phase 1: Usable core ✅ (with the caveats below)
 
@@ -26,12 +26,13 @@ Last updated: 2026-12-17 (v0.1.0, unreleased).
 - ✅ Onboarding: certification, experience level, prior certifications (tap to select, or "None yet"),
   exam date, schedule, timezone,
   reminder preferences (stored only)
-- ✅ Responsive app shell: collapsible sidebar, mobile bottom bar, light/dark/system themes
+- ✅ Responsive app shell: collapsible sidebar, mobile bottom bar, dark design (2026-12-18 redesign)
 - ✅ Dashboard: exam countdown, today's minutes against the goal, streak, objectives completed, 14-day
   activity chart with table view, readiness (honestly "insufficient evidence"), domain progress, next
   objective
 - ✅ Learn: objective list by domain, per-objective status (not started, in progress, completed),
-  manual study-time logging
+  manual study-time logging, and automatic tracking of active minutes on lessons and practice (plus a
+  video's length when it is ticked as watched)
 - ✅ Certifications: browse packs, enrol, switch the active certification, set the exam date
 - ✅ Settings: profile, schedule, reminder preferences, password change, theme
 - ✅ Administration: health overview, users (create, role, suspend, reset password), registration and
@@ -42,11 +43,10 @@ Last updated: 2026-12-17 (v0.1.0, unreleased).
 - ⚠️ Docker images and `docker-compose.yml`: built and smoke-tested on **amd64** in a Proxmox LXC
   (migrations, setup gate, health, worker pack sync, restart). arm64 not built; the migrate image is
   large (2.5 GB) and should be slimmed
-- ⚠️ GitHub Actions CI: written, never run (the repository isn't published)
-- ⚠️ **Network+ N10-009 pack:** exam facts and domain weights verified against CompTIA's certification
-  page (2026-12-17). **All 25 objective titles are unverified**, written from memory and needing a check
-  against the official objectives PDF. **The pack has no study content yet:** no lessons, questions,
-  flashcards or resources.
+- ⚠️ GitHub Actions CI: written; the repository is now public, so it runs on push (see the Actions tab)
+- ✅ **Network+ N10-009 pack:** exam facts and domain weights verified against CompTIA's certification
+  page (2026-12-17); all 25 objective titles verified word for word against the official N10-009 exam
+  objectives (V9, document version 6.0) on 2026-12-18.
 
 ## Phase 2: Study content and practice ☐
 
@@ -68,11 +68,16 @@ Last updated: 2026-12-17 (v0.1.0, unreleased).
 - ☐ Readiness from real evidence, with snapshots and trend chart
 - ☐ Personal study plan from exam date, weights and weak areas
 
-## Phase 4: Notifications ☐
+## Phase 4: Notifications ✅ (with the caveats below)
 
-- ☐ Providers per `docs/notification-providers.md` (Web Push first, then email, Discord, ntfy, …)
-- ☐ SSRF-safe outbound HTTP, encrypted credentials, delivery log, test sends
-- ☐ PWA: installable, offline shell
+- ✅ In-app inbox with a bell; daily reminder, weekly summary and exam countdown at the learner's local time
+- ✅ Providers: Web Push, email (admin SMTP), ntfy, Discord, Slack, Telegram, Gotify, signed webhook
+- ✅ SSRF-safe outbound HTTP (private ranges refused unless an admin allows the host), encrypted
+  credentials, delivery log, test sends, admin delivery stats
+- ⚠️ Web Push and SMTP delivery are unit-tested with fakes and the webhook path is tested end to end
+  against a local receiver; real push services and a real SMTP server have not been exercised by tests
+- ☐ Teams, Matrix; quiet hours
+- ◐ PWA: installable (manifest, icons, service worker for push); ☐ offline shell
 
 ## Phase 5: Labs and interactive practice ☐
 

@@ -10,6 +10,7 @@ import {
   Library,
   ListChecks,
   LogOut,
+  Bell,
   Search,
   Settings,
   Shield,
@@ -66,6 +67,8 @@ function titleFor(pathname: string) {
     ["/progress", "Progress"],
     ["/search", "Search"],
     ["/certifications", "Certifications"],
+    ["/settings/notifications", "Notifications"],
+    ["/notifications", "Notifications"],
     ["/settings", "Settings"],
     ["/admin", "Admin"],
   ];
@@ -92,12 +95,15 @@ export function AppShell({
   instanceName,
   enrollments,
   initialCollapsed,
+  unread,
   children,
 }: {
   user: ShellUser;
   instanceName: string;
   enrollments: Enrollment[];
   initialCollapsed: boolean;
+  /** Unread notifications in the inbox. */
+  unread: number;
   children: ReactNode;
 }) {
   const pathname = usePathname();
@@ -183,14 +189,14 @@ export function AppShell({
             <input id="cf-search" name="q" placeholder="Search objectives, lessons, resources" className="min-w-0 flex-1 bg-transparent text-[14px] outline-none placeholder:text-text-3" />
           </form>
           <CertSwitcher enrollments={enrollments} />
+          <NotificationBell unread={unread} />
           <Link href="/settings" aria-label="Profile and settings" className="flex size-10 shrink-0 items-center justify-center rounded-full bg-violet text-[14px] font-semibold text-white">
             {initial}
           </Link>
         </header>
 
-        {/* Phone top bar on inner pages (Home has its own greeting header). */}
-        {pathname !== "/dashboard" ? (
-          <header className="sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-border bg-bg/90 px-4 backdrop-blur lg:hidden">
+        {/* Phone top bar. */}
+        <header className="sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-border bg-bg/90 px-4 backdrop-blur lg:hidden">
             <Link href="/dashboard" aria-label="CertForge home">
               <BrandMark className="size-7" />
             </Link>
@@ -198,8 +204,8 @@ export function AppShell({
             <Link href="/search" aria-label="Search" className="ml-auto flex size-11 items-center justify-center rounded-full text-text-2 hover:bg-surface">
               <Search className="size-5" />
             </Link>
+            <NotificationBell unread={unread} />
           </header>
-        ) : null}
 
         <main id="main" className="cfx-main-pad mx-auto w-full max-w-[1480px] flex-1 px-4 pt-5 sm:px-6 lg:px-8 lg:pt-8">
           {children}
@@ -234,6 +240,7 @@ export function AppShell({
           <ul className="-mx-2 flex flex-col">
             {[
               { href: "/settings", label: "Settings", icon: Settings },
+              { href: "/settings/notifications", label: "Notification settings", icon: Bell },
               { href: "/certifications", label: "Certifications", icon: Award },
               { href: "/learn?tab=resources", label: "Resources", icon: Library },
               ...(isAdmin ? [{ href: "/admin", label: "Admin", icon: Shield }] : []),
@@ -303,6 +310,20 @@ function SignOutButton({ rail }: { rail?: boolean }) {
       <LogOut className="size-5" aria-hidden="true" />
       {rail ? <span className="sr-only">Sign out</span> : "Sign out"}
     </button>
+  );
+}
+
+function NotificationBell({ unread }: { unread: number }) {
+  const label = unread > 0 ? `Notifications, ${unread} unread` : "Notifications";
+  return (
+    <Link href="/notifications" aria-label={label} title={label} className="relative flex size-11 shrink-0 items-center justify-center rounded-full text-text-2 hover:bg-surface hover:text-text lg:size-10">
+      <Bell className="size-5" />
+      {unread > 0 ? (
+        <span aria-hidden className="absolute top-1 right-1 flex min-w-[18px] items-center justify-center rounded-full bg-danger px-1 text-[11px] leading-[18px] font-semibold text-white">
+          {unread > 9 ? "9+" : unread}
+        </span>
+      ) : null}
+    </Link>
   );
 }
 

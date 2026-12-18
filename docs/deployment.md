@@ -98,6 +98,20 @@ or its users is sent.
   point `CERTFORGE_CATALOG_URL` at its `index.json`. Archives must be on the same server as the index;
   redirects are not followed.
 
+## Notifications
+
+Nothing needs configuring for the in-app inbox, ntfy.sh, Discord, Slack, Telegram or webhooks. Learners add
+their own channels under Settings → Notifications; the worker sends reminders.
+
+- **Browser push** needs HTTPS (a reverse proxy or Tailscale Serve). On iPhone/iPad, learners first add
+  CertForge to the Home Screen. Push keys are generated automatically and stored encrypted.
+- **Email** needs an SMTP server: Admin → Notifications. The password is encrypted with the instance key.
+- **Self-hosted ntfy, Gotify or Home Assistant on your LAN or tailnet:** CertForge refuses private addresses
+  by default (so a learner can't use a webhook to probe your network). Allow specific hosts under
+  Admin → Notifications → Network rules.
+- Back up the encryption key (`data/secrets/encryption.key` in the `appdata` volume, or
+  `CERTFORGE_ENCRYPTION_KEY`): without it, saved channels and SMTP settings can't be decrypted.
+
 ## Proxmox notes
 
 - **VM:** any Debian or Ubuntu VM with Docker works.

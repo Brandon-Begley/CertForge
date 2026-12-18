@@ -38,7 +38,7 @@ export function ProfileForm({ name, username, email }: { name: string; username:
 
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
-export function StudyPrefsForm({ timezone, studyDays, dailyStudyMinutes, experienceLevel }: { timezone: string; studyDays: number[]; dailyStudyMinutes: number | null; experienceLevel: string | null }) {
+export function StudyPrefsForm({ timezone, studyDays, dailyStudyMinutes, experienceLevel, autoTrackStudy }: { timezone: string; studyDays: number[]; dailyStudyMinutes: number | null; experienceLevel: string | null; autoTrackStudy: boolean }) {
   const [state, action] = useActionState(updateStudyPrefs, null);
   const zones = useMemo(() => (typeof Intl.supportedValuesOf === "function" ? Intl.supportedValuesOf("timeZone") : [timezone]), [timezone]);
   return (
@@ -79,13 +79,20 @@ export function StudyPrefsForm({ timezone, studyDays, dailyStudyMinutes, experie
           {DAYS.map((d, i) => (
             <label key={d} className="cursor-pointer">
               <input type="checkbox" name="studyDays" value={i} defaultChecked={studyDays.includes(i)} className="peer sr-only" />
-              <span className="inline-flex h-8 w-11 items-center justify-center rounded-md border text-sm text-text-2 peer-checked:border-accent peer-checked:bg-accent-soft peer-checked:text-accent peer-focus-visible:outline-2 peer-focus-visible:outline-[var(--focus)]">
+              <span className="inline-flex h-11 min-w-12 items-center justify-center rounded-full border border-border-strong px-3 text-sm text-text-2 peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-[var(--focus)]">
                 {d}
               </span>
             </label>
           ))}
         </div>
       </div>
+      <label className="flex min-h-11 items-start gap-3 text-sm">
+        <Checkbox name="autoTrackStudy" defaultChecked={autoTrackStudy} className="mt-0.5" />
+        <span>
+          <span className="font-medium">Track study time automatically</span>
+          <span className="block text-text-2">Counts minutes you spend actively on lessons and practice, and adds a video&apos;s length when you mark it watched. Only you see it.</span>
+        </span>
+      </label>
       <div>
         <SubmitButton size="sm">Save preferences</SubmitButton>
       </div>

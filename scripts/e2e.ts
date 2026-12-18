@@ -49,6 +49,21 @@ const catalogServer = createServer((req, res) => {
 await new Promise<void>((r) => catalogServer.listen(0, "127.0.0.1", () => r()));
 const catalogPort = (catalogServer.address() as { port: number }).port;
 
+// A fake webhook receiver: notification tests send here, never to a real service.
+// POST stores the request; GET /received returns everything stored so far.
+const received: Array<{ path: string; headers: Record<string, unknown>; body: string }> = [];
+const hookServer = createServer((req, res) => {
+  if (req.method === "GET" && req.url === "/received") return void res.writeHead(200, { "content-type": "application/json" }).end(JSON.stringify(received));
+  let body = "";
+  req.on("data", (c) => (body += c));
+  req.on("end", () => {
+    received.push({ path: req.url ?? "/", headers: req.headers, body });
+    res.writeHead(204).end();
+  });
+});
+await new Promise<void>((r) => hookServer.listen(0, "127.0.0.1", () => r()));
+const hookPort = (hookServer.address() as { port: number }).port;
+
 const env = {
   ...process.env,
   NODE_ENV: "production",
@@ -60,6 +75,7 @@ const env = {
   CERTFORGE_PACKS_DIR: packsDir,
   CERTFORGE_CATALOG_URL: `http://127.0.0.1:${catalogPort}/index.json`,
   E2E_BASE_URL: "http://127.0.0.1:3100",
+  E2E_HOOK_URL: `http://127.0.0.1:${hookPort}`,
 };
 
 let server: ReturnType<typeof spawn> | null = null;
@@ -104,6 +120,7 @@ try {
     }
   }
   catalogServer.close();
+  hookServer.close();
   await pg.stop().catch(() => {});
   rmSync(work, { recursive: true, force: true, maxRetries: 5 });
 }

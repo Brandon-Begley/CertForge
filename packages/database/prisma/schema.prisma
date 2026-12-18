@@ -39,6 +39,8 @@ model User {
   invitesCreated       Invite[]             @relation("InviteCreatedBy")
   invitesUsed          Invite[]             @relation("InviteUsedBy")
   auditEntries         AuditLog[]
+  notifications        Notification[]
+  notificationChannels NotificationChannel[]
 
   @@map("user")
 }
@@ -165,8 +167,10 @@ model UserProfile {
   studyDays             Int[]            @default([])
   dailyStudyMinutes     Int?
   theme                 ThemePreference  @default(system)
-  /// Notification preferences captured at onboarding; channels are configured in Phase 4.
+  /// Reminder preferences: { dailyReminder, weeklySummary, examCountdown, reminderTime: "HH:MM" }.
   notificationPrefs     Json             @default("{}")
+  /// Count time spent on lessons and practice automatically.
+  autoTrackStudy        Boolean          @default(true)
   onboardingCompletedAt DateTime?
   activeEnrollmentId    String?          @unique
   activeEnrollment      Enrollment?      @relation("ActiveEnrollment", fields: [activeEnrollmentId], references: [id], onDelete: SetNull)
@@ -356,7 +360,11 @@ model StudyActivity {
   occurredAt    DateTime
   /// "manual" (logged by the learner) or "automatic" (recorded by the app).
   source        String            @default("manual")
+  /// Automatic rows only: one row per (user, local day, kind, objective) or per watched resource, so
+  /// heartbeats add to a row instead of creating thousands.
+  autoKey       String?           @unique
   createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @default(now()) @updatedAt
 
   @@index([userId, occurredAt])
   @@map("study_activity")
@@ -510,4 +518,68 @@ model QuestionAttempt {
   @@index([enrollmentId, answeredAt])
   @@index([enrollmentId, questionId])
   @@map("question_attempt")
+}
+
+/// In-app inbox entry (the bell). Every reminder is stored here; channels deliver copies.
+model Notification {
+  id         String                 @id @default(cuid())
+  userId     String
+  user       User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// daily_reminder | weekly_summary | exam_countdown | test
+  kind       String
+  title      String
+  body       String
+  href       String?
+  /// Prevents sending the same reminder twice, e.g. "daily:2026-12-18".
+  dedupeKey  String?
+  readAt     DateTime?
+  createdAt  DateTime               @default(now())
+  deliveries NotificationDelivery[]
+
+  @@unique([userId, dedupeKey])
+  @@index([userId, createdAt])
+  @@map("notification")
+}
+
+/// A user's delivery channel. Its configuration (webhook URL, token, push subscription, address) is
+/// encrypted at rest (ADR-0007) and never sent to the browser.
+model NotificationChannel {
+  id            String                 @id @default(cuid())
+  userId        String
+  user          User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// webpush | email | discord | slack | telegram | ntfy | gotify | webhook
+  kind          String
+  label         String
+  secret        String
+  /// Non-secret description safe to show, e.g. "ntfy.sh · topic …k3x9".
+  hint          String
+  enabled       Boolean                @default(true)
+  lastSuccessAt DateTime?
+  /// Last error, already redacted.
+  lastError     String?
+  createdAt     DateTime               @default(now())
+  updatedAt     DateTime               @updatedAt
+  deliveries    NotificationDelivery[]
+
+  @@index([userId])
+  @@map("notification_channel")
+}
+
+/// Delivery log: one row per (notification, channel). Holds no secrets.
+model NotificationDelivery {
+  id             String              @id @default(cuid())
+  notificationId String
+  notification   Notification        @relation(fields: [notificationId], references: [id], onDelete: Cascade)
+  channelId      String
+  channel        NotificationChannel @relation(fields: [channelId], references: [id], onDelete: Cascade)
+  /// pending | sent | failed
+  status         String              @default("pending")
+  attempts       Int                 @default(0)
+  error          String?
+  createdAt      DateTime            @default(now())
+  sentAt         DateTime?
+
+  @@unique([notificationId, channelId])
+  @@index([status, createdAt])
+  @@map("notification_delivery")
 }

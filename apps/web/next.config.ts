@@ -20,6 +20,7 @@ const config: NextConfig = {
     "@certforge/schemas",
     "@certforge/certification-engine",
     "@certforge/readiness-engine",
+    "@certforge/notifications",
   ],
   serverExternalPackages: ["pg", "@prisma/adapter-pg"],
   experimental: {

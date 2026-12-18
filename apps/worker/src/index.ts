@@ -1,16 +1,20 @@
 /**
  * CertForge background worker (ADR-0001, ADR-0004).
  *
- * Phase 1 jobs: heartbeat (health shown in Administration), bundled pack sync at startup, and daily
- * maintenance. Notification delivery, readiness snapshots and resource health checks are added in later
- * phases as further queues. Jobs live in PostgreSQL via pg-boss, so they survive restarts.
+ * Jobs: heartbeat (health shown in Administration), bundled pack sync at startup, daily maintenance,
+ * and notifications: every five minutes the scheduler creates the reminders that are due, and each
+ * delivery to a channel is its own job with retries. Jobs live in PostgreSQL via pg-boss, so they
+ * survive restarts.
  */
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
-import { createLogger } from "@certforge/core";
+import { join } from "node:path";
+import { createLogger, loadOrCreateKey, type EncryptionKey } from "@certforge/core";
 import { createPrismaClient, setSetting, syncBundledPacks } from "@certforge/database";
 import { config } from "dotenv";
+import { deliver } from "@certforge/notifications";
 import { PgBoss } from "pg-boss";
+import { scheduleReminders } from "./reminders";
 
 const rootEnv = resolve(import.meta.dirname, "../../../.env");
 if (!process.env.DATABASE_URL && existsSync(rootEnv)) config({ path: rootEnv, quiet: true });
@@ -22,6 +26,22 @@ if (!DATABASE_URL) {
   process.exit(1);
 }
 const PACKS_DIR = resolve(process.env.CERTFORGE_PACKS_DIR ?? "/app/certification-packs");
+// Relative paths (local development) are relative to the repository root, like the web app's.
+const DATA_DIR = resolve(import.meta.dirname, "../../..", process.env.CERTFORGE_DATA_DIR ?? "/data");
+const BASE_URL = process.env.CERTFORGE_URL ?? "http://localhost:3000";
+
+let cachedKey: EncryptionKey | null = null;
+function encryptionKey(): EncryptionKey {
+  if (cachedKey) return cachedKey;
+  const keyFile = join(DATA_DIR, "secrets", "encryption.key");
+  try {
+    cachedKey = loadOrCreateKey({ envValue: process.env.CERTFORGE_ENCRYPTION_KEY, keyFile });
+  } catch {
+    // The web app may have created the file at the same moment; read it.
+    cachedKey = loadOrCreateKey({ envValue: process.env.CERTFORGE_ENCRYPTION_KEY, keyFile });
+  }
+  return cachedKey;
+}
 
 const db = createPrismaClient(DATABASE_URL);
 const boss = new PgBoss({ connectionString: DATABASE_URL, schema: "pgboss" });
@@ -31,7 +51,24 @@ const QUEUES = {
   heartbeat: "system.heartbeat",
   maintenance: "system.maintenance",
   packSync: "packs.sync-bundled",
+  notifySchedule: "notify.schedule",
+  notifyDeliver: "notify.deliver",
 } as const;
+
+async function notifySchedule() {
+  const ids = await scheduleReminders(db, new Date());
+  for (const deliveryId of ids) await boss.send(QUEUES.notifyDeliver, { deliveryId }, { singletonKey: deliveryId });
+  if (ids.length) log.info("reminders queued", { deliveries: ids.length });
+}
+
+async function notifyDeliver(deliveryId: string) {
+  const outcome = await deliver(db, { key: encryptionKey(), baseUrl: BASE_URL }, deliveryId);
+  if (!outcome.ok) {
+    log.warn("notification delivery failed", { deliveryId, retryable: outcome.retryable, error: outcome.error });
+    // Throwing makes pg-boss retry with backoff; permanent failures are recorded and not retried.
+    if (outcome.retryable) throw new Error(outcome.error ?? "delivery failed");
+  }
+}
 
 async function heartbeat() {
   await setSetting(db, "worker_heartbeat", new Date().toISOString());
@@ -60,9 +97,14 @@ async function main() {
   await boss.work(QUEUES.heartbeat, async () => heartbeat());
   await boss.work(QUEUES.maintenance, async () => maintenance());
   await boss.work(QUEUES.packSync, async () => packSync());
+  await boss.work(QUEUES.notifySchedule, async () => notifySchedule());
+  await boss.work<{ deliveryId: string }>(QUEUES.notifyDeliver, async (jobs) => {
+    for (const job of jobs) await notifyDeliver(job.data.deliveryId);
+  });
 
   await boss.schedule(QUEUES.heartbeat, "* * * * *");
   await boss.schedule(QUEUES.maintenance, "17 3 * * *", null, { tz: "UTC" });
+  await boss.schedule(QUEUES.notifySchedule, "*/5 * * * *");
   // Install/update bundled packs on every start (singleton so parallel workers do not race).
   await boss.send(QUEUES.packSync, {}, { singletonKey: "startup" });
 

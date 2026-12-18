@@ -7,7 +7,8 @@ import { toggleLessonRead } from "@/app/(app)/study-actions";
 import { Button } from "@/components/ui/button";
 import { Notice } from "@/components/ui/notice";
 import { db } from "@/server/db";
-import { getActiveStudy } from "@/server/learner";
+import { StudyTracker } from "@/components/study-tracker";
+import { getActiveStudy, getTrackerState } from "@/server/learner";
 import { requireUser } from "@/server/session";
 
 export const dynamic = "force-dynamic";
@@ -27,7 +28,7 @@ async function load({ params }: Params) {
     include: { reads: { where: { enrollmentId: study.enrollment.id } } },
   });
   if (!lesson) notFound();
-  return { objective, lesson };
+  return { objective, lesson, study };
 }
 
 export async function generateMetadata(p: Params): Promise<Metadata> {
@@ -36,7 +37,8 @@ export async function generateMetadata(p: Params): Promise<Metadata> {
 }
 
 export default async function LessonPage(p: Params) {
-  const { objective, lesson } = await load(p);
+  const { objective, lesson, study } = await load(p);
+  const tracker = await getTrackerState(study);
   const read = lesson.reads[0];
   const html = renderMarkdown(lesson.markdown);
   const unreviewed = lesson.reviewStatus !== "reviewed";
@@ -52,8 +54,9 @@ export default async function LessonPage(p: Params) {
           {objective.key} {objective.title}
         </Link>
       </nav>
-      <p className="eyebrow mb-1">Lesson · about {lesson.estimatedMinutes} min</p>
-      <h1 className="font-serif text-3xl font-semibold tracking-tight md:text-4xl">{lesson.title}</h1>
+      <p className="mb-1 text-sm text-text-2">Lesson · about {lesson.estimatedMinutes} min</p>
+      <h1 className="text-2xl font-semibold tracking-tight md:text-3xl">{lesson.title}</h1>
+      <StudyTracker kind="reading" objectiveKey={objective.key} enabled={tracker.enabled} initialMinutes={tracker.minutesToday} className="mt-3" />
 
       {unreviewed ? (
         <Notice tone="warning" className="mt-4">

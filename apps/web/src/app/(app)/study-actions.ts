@@ -1,5 +1,6 @@
 "use server";
 import { revalidatePath } from "next/cache";
+import { localDateKey } from "@certforge/core";
 import { z } from "zod";
 import type { FormState } from "@/components/ui/form-message";
 import { db } from "@/server/db";
@@ -97,18 +98,38 @@ export async function toggleResourceDone(form: FormData): Promise<void> {
   const d = db();
   const resource = await d.packResource.findFirst({
     where: { id: resourceId, packRowId: study.pack.id, retiredAt: null },
-    select: { id: true, objectives: { select: { objectiveId: true } } },
+    select: { id: true, title: true, format: true, estimatedMinutes: true, objectives: { select: { objectiveId: true } } },
   });
   if (!resource) return;
   const enrollmentId = study.enrollment.id;
   await d.$transaction(async (tx) => {
     const existing = await tx.resourceProgress.findUnique({ where: { enrollmentId_resourceId: { enrollmentId, resourceId } } });
+    const autoKey = `res:${enrollmentId}:${resourceId}`;
     if (existing) {
       await tx.resourceProgress.delete({ where: { id: existing.id } });
+      // Un-ticking also takes back the watch time that ticking added.
+      await tx.studyActivity.deleteMany({ where: { userId: user.id, autoKey } });
       return;
     }
     await tx.resourceProgress.create({ data: { enrollmentId, resourceId } });
     const now = new Date();
+    if (study.profile.autoTrackStudy && resource.estimatedMinutes && resource.estimatedMinutes > 0) {
+      await tx.studyActivity.upsert({
+        where: { autoKey },
+        create: {
+          userId: user.id,
+          enrollmentId,
+          objectiveId: resource.objectives[0]?.objectiveId ?? null,
+          kind: resource.format === "video" ? "video" : "reading",
+          minutes: Math.min(resource.estimatedMinutes, 240),
+          note: resource.title,
+          occurredAt: now,
+          source: "automatic",
+          autoKey,
+        },
+        update: {},
+      });
+    }
     for (const { objectiveId } of resource.objectives) {
       const progress = await tx.objectiveProgress.findUnique({ where: { enrollmentId_objectiveId: { enrollmentId, objectiveId } } });
       if (!progress) await tx.objectiveProgress.create({ data: { enrollmentId, objectiveId, status: "in_progress", startedAt: now, lastActivityAt: now } });
@@ -153,4 +174,68 @@ export async function toggleLessonRead(form: FormData): Promise<void> {
     }
   });
   revalidatePath("/", "layout");
+}
+
+const heartbeatSchema = z.object({
+  kind: z.enum(["reading", "practice"]),
+  objectiveKey: z.string().max(20).nullable(),
+});
+
+export interface HeartbeatResult {
+  tracking: boolean;
+  minutesToday: number;
+}
+
+/**
+ * Automatic study tracking. The browser calls this once per minute of *active* time (page visible and
+ * the learner interacted within the last few minutes) on lessons and practice. Each call adds one minute
+ * to a single row per (local day, kind, objective). A per-user lock and a 50-second floor stop two open
+ * tabs from counting the same minute twice. Nothing is revalidated, so the page does not re-render.
+ */
+export async function studyHeartbeat(input: { kind: "reading" | "practice"; objectiveKey: string | null }): Promise<HeartbeatResult> {
+  const user = await requireUser();
+  const parsed = heartbeatSchema.safeParse(input);
+  const study = await getActiveStudy(user.id);
+  if (!parsed.success || !study) return { tracking: false, minutesToday: 0 };
+  const tz = study.profile.timezone;
+  const now = new Date();
+  const today = localDateKey(now, tz);
+  if (!study.profile.autoTrackStudy) return { tracking: false, minutesToday: await minutesOn(user.id, today, tz, now) };
+
+  const objective = parsed.data.objectiveKey ? study.domains.flatMap((d) => d.objectives).find((o) => o.key === parsed.data.objectiveKey) : undefined;
+  const objectiveId = objective?.id ?? null;
+  const enrollmentId = study.enrollment.id;
+  const autoKey = `auto:${user.id}:${today}:${parsed.data.kind}:${objectiveId ?? "-"}`;
+
+  await db().$transaction(async (tx) => {
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${"heartbeat:" + user.id}))`;
+    const last = await tx.studyActivity.findFirst({
+      where: { userId: user.id, source: "automatic", autoKey: { startsWith: `auto:${user.id}:` } },
+      orderBy: { updatedAt: "desc" },
+      select: { updatedAt: true },
+    });
+    if (last && now.getTime() - last.updatedAt.getTime() < 50_000) return;
+    await tx.studyActivity.upsert({
+      where: { autoKey },
+      create: { userId: user.id, enrollmentId, objectiveId, kind: parsed.data.kind, minutes: 1, occurredAt: now, source: "automatic", autoKey },
+      update: { minutes: { increment: 1 } },
+    });
+    if (objectiveId) {
+      await tx.objectiveProgress.upsert({
+        where: { enrollmentId_objectiveId: { enrollmentId, objectiveId } },
+        create: { enrollmentId, objectiveId, status: "in_progress", startedAt: now, lastActivityAt: now },
+        update: { lastActivityAt: now },
+      });
+      await tx.objectiveProgress.updateMany({ where: { enrollmentId, objectiveId, status: "not_started" }, data: { status: "in_progress", startedAt: now } });
+    }
+  });
+  return { tracking: true, minutesToday: await minutesOn(user.id, today, tz, now) };
+}
+
+async function minutesOn(userId: string, day: string, tz: string, now: Date): Promise<number> {
+  const rows = await db().studyActivity.findMany({
+    where: { userId, occurredAt: { gte: new Date(now.getTime() - 2 * 86_400_000) } },
+    select: { occurredAt: true, minutes: true },
+  });
+  return rows.filter((r) => localDateKey(r.occurredAt, tz) === day).reduce((s, r) => s + r.minutes, 0);
 }

@@ -3,7 +3,8 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { db } from "@/server/db";
-import { getActiveStudy } from "@/server/learner";
+import { StudyTracker } from "@/components/study-tracker";
+import { getActiveStudy, getTrackerState } from "@/server/learner";
 import { requireUser } from "@/server/session";
 import { PracticeSession } from "./practice-session";
 import { PracticeSet, type SetObjective } from "./practice-set";
@@ -25,7 +26,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
   const objectives: SetObjective[] = study.domains.flatMap((d) =>
     d.objectives.map((o) => ({ key: o.key, title: o.title, domainKey: d.key, domainTitle: d.title, questions: byId.get(o.id) ?? 0 })),
   );
-  const params = await searchParams;
+  const [params, tracker] = await Promise.all([searchParams, getTrackerState(study)]);
   const requested = params.objective ?? null;
   const initial = requested && objectives.some((o) => o.key === requested && o.questions > 0) ? requested : null;
   const quick = params.mode === "quick";
@@ -48,6 +49,9 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
           </Link>
         ))}
       </nav>
+      <div className="mx-auto -mt-3 flex w-full max-w-[760px] justify-center">
+        <StudyTracker kind="practice" objectiveKey={initial} enabled={tracker.enabled} initialMinutes={tracker.minutesToday} />
+      </div>
       {quick ? (
         <div className="mx-auto flex w-full max-w-[760px] flex-col gap-5">
           <div>

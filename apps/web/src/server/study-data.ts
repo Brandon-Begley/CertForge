@@ -164,7 +164,7 @@ export async function getHome(userId: string, now = new Date()): Promise<HomeDat
   const recent: RecentItem[] = dash.recentActivity.map((a) => ({
     at: a.occurredAt,
     title: a.objective ? `${a.objective.key} ${a.objective.title}` : "Study session",
-    detail: `${a.minutes} min · ${a.kind.replace("_", " ")}`,
+    detail: `${a.minutes} min · ${a.kind.replace("_", " ")}${a.source === "automatic" ? " · tracked automatically" : ""}`,
     kind: "study" as const,
   }));
   const practiceDays = new Map<string, { at: Date; answered: number; correct: number }>();

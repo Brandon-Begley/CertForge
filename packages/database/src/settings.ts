@@ -10,6 +10,30 @@ export const SETTINGS = {
   setup_token_hash: { schema: z.string().nullable(), default: null as string | null },
   /** ISO timestamp written by the worker every minute (health check). */
   worker_heartbeat: { schema: z.string().nullable(), default: null as string | null },
+  /** Outbound notification policy: allow http://, and hosts that may resolve to private addresses. */
+  notify_policy: {
+    schema: z.object({ allowHttp: z.boolean(), privateHosts: z.array(z.string().max(253)).max(50) }),
+    default: { allowHttp: false, privateHosts: [] as string[] },
+  },
+  /** Instance SMTP server for the email channel. `passwordEnc` is encrypted (ADR-0007). */
+  smtp: {
+    schema: z
+      .object({
+        host: z.string().min(1).max(253),
+        port: z.number().int().min(1).max(65535),
+        secure: z.boolean(),
+        user: z.string().max(200).nullable(),
+        passwordEnc: z.string().nullable(),
+        from: z.string().min(3).max(254),
+      })
+      .nullable(),
+    default: null as null | { host: string; port: number; secure: boolean; user: string | null; passwordEnc: string | null; from: string },
+  },
+  /** Web Push VAPID key pair; the private key is encrypted (ADR-0007). */
+  vapid: {
+    schema: z.object({ publicKey: z.string(), privateKeyEnc: z.string() }).nullable(),
+    default: null as null | { publicKey: string; privateKeyEnc: string },
+  },
 } as const;
 
 export type SettingKey = keyof typeof SETTINGS;

@@ -8,7 +8,7 @@ import type { SessionUser } from "./session";
 
 /** Everything the app shell needs: instance name, the user's certifications and the sidebar state. */
 export async function shellProps(user: SessionUser) {
-  const [instanceName, jar, profile, enrollments] = await Promise.all([
+  const [instanceName, jar, profile, enrollments, unread] = await Promise.all([
     getSetting(db(), "instance_name"),
     cookies(),
     getProfile(user.id),
@@ -17,11 +17,13 @@ export async function shellProps(user: SessionUser) {
       orderBy: { startedAt: "asc" },
       select: { id: true, packRowId: true, pack: { select: { name: true, examCode: true } } },
     }),
+    db().notification.count({ where: { userId: user.id, readAt: null } }),
   ]);
   return {
     user: { name: user.name, username: user.username, role: user.role },
     instanceName: instanceName ?? "CertForge",
     initialCollapsed: jar.get("cf_sidebar")?.value === "collapsed",
+    unread,
     enrollments: enrollments.map(
       (e): Enrollment => ({ packRowId: e.packRowId, name: e.pack.name, examCode: e.pack.examCode, active: e.id === profile?.activeEnrollmentId }),
     ),

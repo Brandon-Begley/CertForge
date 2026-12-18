@@ -1,8 +1,25 @@
 # Notification providers (design)
 
-> **Status:** design only. Phase 1 stores each learner's reminder *preferences* (daily study reminder,
-> weekly summary, exam countdown) but **sends nothing**. Delivery is Phase 4 in ROADMAP.md. This document is
-> the contract that work will implement.
+> **Status:** implemented (2026-12-18) in `packages/notifications`, the worker (`apps/worker/src/reminders.ts`)
+> and Settings → Notifications. Providers: Web Push, email (SMTP), ntfy, Discord, Slack, Telegram, Gotify and a
+> generic signed webhook. Not yet: Microsoft Teams, Matrix, quiet hours, a dead-letter queue (failed
+> deliveries are recorded and retried three times, then left as failed).
+
+## How it works today
+
+- **Inbox first.** Every reminder is stored as a `notification` row (the bell). Each enabled channel gets a
+  `notification_delivery` row and a pg-boss job; the delivery log holds status, attempt count and a redacted
+  error, never secrets.
+- **Scheduling.** The worker runs `notify.schedule` every five minutes. Reminders go out at the learner's
+  chosen local time (or within three hours of it), deduplicated per user, kind and local day by a unique
+  `(userId, dedupeKey)`. Rules: `packages/notifications/src/schedule.ts` (unit-tested).
+- **Secrets.** Channel configs are AES-256-GCM encrypted JSON (ADR-0007), shown back only as a hint such as
+  "Discord webhook …abcd". The SMTP password and the VAPID private key are encrypted the same way.
+- **Web Push.** VAPID keys are generated on first use and stored encrypted. `public/sw.js` only shows
+  notifications and opens CertForge pages; it caches nothing. Subscriptions must point at a known browser
+  push service (FCM, Mozilla, Apple, Windows). The request is built with `web-push` and sent through the same
+  guarded transport as everything else. Expired subscriptions (404/410) switch the channel off.
+- **Test sends** happen immediately from the browser ("Send test") and also land in the inbox.
 
 ## Goals
 

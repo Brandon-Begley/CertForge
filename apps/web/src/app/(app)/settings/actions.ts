@@ -27,7 +27,7 @@ export async function updateStudyPrefs(_: FormState, form: FormData): Promise<Fo
   const v = parsed.data;
   await db().userProfile.update({
     where: { userId: user.id },
-    data: { timezone: v.timezone, studyDays: [...new Set(v.studyDays)].sort(), dailyStudyMinutes: v.dailyStudyMinutes, experienceLevel: v.experienceLevel },
+    data: { timezone: v.timezone, studyDays: [...new Set(v.studyDays)].sort(), dailyStudyMinutes: v.dailyStudyMinutes, experienceLevel: v.experienceLevel, autoTrackStudy: form.get("autoTrackStudy") === "on" },
   });
   revalidatePath("/", "layout");
   return { ok: true, message: "Study preferences saved." };

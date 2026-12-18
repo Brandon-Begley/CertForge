@@ -73,11 +73,12 @@ everything certification-specific lives in declarative, versioned certification 
 
 ## Design preferences (see `docs/design-system.md`)
 
-- Dense, functional, calm. A real tool used daily, not a marketing page.
-- Avoid: gradients, oversized cards, pill-shaped everything, decorative illustrations, excessive whitespace,
-  emoji in UI, generic "AI dashboard" looks.
-- One restrained accent colour, neutral surfaces, clear hierarchy, 4px spacing grid, 6px radius maximum.
-- Every screen needs loading, empty, error and success states. Keyboard accessible, WCAG AA contrast.
+- "Night study" (owner-approved redesign, 2026-12-18): near-black surfaces, royal blue for actions and
+  navigation, violet as the second accent, Roboto, Lucide icons, rounded-full buttons, 16px card radius.
+- Saturated colour only for actions, navigation, selection and meaningful content; gradients only on the
+  featured card, logo and domain thumbnails. No glassmorphism, neon or glow.
+- Every screen needs loading, empty, error and success states. Keyboard accessible, WCAG AA contrast
+  (measure it; the numbers are in docs/design-system.md), 44px touch targets.
 - Light and dark themes are first class.
 
 ## Workflow

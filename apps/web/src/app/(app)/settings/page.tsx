@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
 import { PageHeader, Panel, PanelBody, PanelHeader } from "@/components/ui/panel";
 import { getActiveStudy, getProfile } from "@/server/learner";
 import { requireUser } from "@/server/session";
@@ -11,7 +13,7 @@ export default async function SettingsPage() {
   const [profile, study] = await Promise.all([getProfile(user.id), getActiveStudy(user.id)]);
   return (
     <>
-      <PageHeader eyebrow="Settings" title="Your preferences" description="Profile, study schedule, exam date and password." />
+      <PageHeader eyebrow="Settings" title="Your preferences" description="Profile, study schedule, exam date, notifications and password." />
       <div className="grid max-w-3xl grid-cols-1 gap-4">
         <Panel>
           <PanelHeader title="Profile" />
@@ -27,10 +29,18 @@ export default async function SettingsPage() {
             </PanelBody>
           </Panel>
         ) : null}
-        <Panel>
+        <Panel id="study-preferences">
           <PanelHeader title="Study preferences" description="Used for streaks, daily goals and plan ordering." />
           <PanelBody>
-            <StudyPrefsForm timezone={profile?.timezone ?? "UTC"} studyDays={profile?.studyDays ?? []} dailyStudyMinutes={profile?.dailyStudyMinutes ?? null} experienceLevel={profile?.experienceLevel ?? null} />
+            <StudyPrefsForm timezone={profile?.timezone ?? "UTC"} studyDays={profile?.studyDays ?? []} dailyStudyMinutes={profile?.dailyStudyMinutes ?? null} experienceLevel={profile?.experienceLevel ?? null} autoTrackStudy={profile?.autoTrackStudy ?? true} />
+          </PanelBody>
+        </Panel>
+        <Panel>
+          <PanelHeader title="Notifications" description="Daily reminders, a weekly summary and exam countdowns, in the app, by browser push, email, ntfy, Discord, Slack, Telegram or webhook." />
+          <PanelBody>
+            <Button asChild variant="secondary">
+              <Link href="/settings/notifications">Notification settings</Link>
+            </Button>
           </PanelBody>
         </Panel>
         <Panel>

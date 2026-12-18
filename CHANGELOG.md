@@ -3,6 +3,20 @@
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning: [SemVer](https://semver.org/).
 
+## Unreleased: notifications and automatic study tracking
+
+- **Notifications.** A bell and inbox; daily study reminder, Sunday weekly summary and exam countdown at the
+  time you choose (Settings → Notifications). Deliver them to this browser (push, also as an installed app),
+  email, ntfy, Discord, Slack, Telegram, Gotify or a signed webhook, with a "Send test" button. Channel
+  settings are encrypted and never shown again. Webhooks can't reach private networks unless an admin allows
+  the host (Admin → Notifications, which also holds SMTP settings and delivery stats).
+- **Study tracking works on its own.** Active minutes on lessons and practice are counted automatically
+  (only while the tab is visible and you've interacted in the last five minutes), and ticking a video adds
+  its length. A pill on those pages shows today's total. Turn it off in Settings → Study preferences. Manual
+  logging stays for study done elsewhere.
+- **Network+ pack 0.3.2:** all 25 objective titles verified against CompTIA's official objectives.
+- Installable as an app (web manifest and icons).
+
 ## Unreleased: new design across the whole app
 
 - **New look everywhere** ("night study"): near-black surfaces, royal blue and violet, Roboto, Lucide icons, fully rounded buttons, segmented gauges and a study heatmap. Sign-in, setup, registration, onboarding, every learner page and the admin console use it. Design notes: `docs/design-system.md`.

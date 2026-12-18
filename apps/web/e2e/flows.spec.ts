@@ -165,6 +165,9 @@ test("study material: each objective links verified resources and tracks what yo
   await expect(page.getByRole("checkbox", { name: /Understanding the OSI Model/ })).toHaveAttribute("aria-checked", "true");
   // Watching material starts the objective (never completes it).
   await expect(page.getByRole("button", { name: "In progress" })).toHaveAttribute("aria-pressed", "true");
+  // Ticking a video adds its length to study time automatically (14 min for this one).
+  await expect(page.getByText("auto", { exact: true })).toBeVisible();
+  await expect(page.getByText("14 min logged on this objective")).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/objective-study-material.png`, fullPage: true });
 
   await page.goto("/learn?tab=curriculum");
@@ -183,6 +186,20 @@ test("lessons: an objective links its lesson, which is labelled AI-drafted and c
   await page.screenshot({ path: `${SHOTS}/lesson.png`, fullPage: true });
   await page.getByRole("button", { name: "Mark as read" }).click();
   await expect(page.getByRole("button", { name: "Read" })).toHaveAttribute("aria-pressed", "true");
+});
+
+test("study tracker: a minute spent on a lesson is counted automatically", async ({ page }) => {
+  test.setTimeout(120_000);
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/learn/1.1/lessons/lesson-1-1");
+  const pill = page.getByRole("status").filter({ hasText: "Tracking study time" });
+  await expect(pill).toBeVisible();
+  const before = Number((await pill.textContent())!.match(/(\d+) min today/)![1]);
+  await page.mouse.wheel(0, 400);
+  await expect(pill).toContainText(`${before + 1} min today`, { timeout: 80_000 });
+  // The minute shows up on the objective's study sessions as an automatic entry.
+  await page.goto("/learn/1.1");
+  await expect(page.getByText("reading", { exact: true })).toBeVisible();
 });
 
 test("practice: answer a question, get graded with an explanation, and it counts on the objective", async ({ page }) => {
@@ -450,6 +467,60 @@ test("signing out ends the session", async ({ browser }) => {
   await ctx.close();
 });
 
+test("notifications: reminders, a webhook channel with a test send, the inbox and the private-network guard", async ({ page }) => {
+  const HOOK = process.env.E2E_HOOK_URL!;
+  const SECRET = "0123456789abcdef-secret";
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/settings/notifications");
+  await page.getByLabel(/Daily study reminder/).check();
+  await page.getByLabel("Send at").selectOption("07:30");
+  await page.getByRole("button", { name: "Save reminders" }).click();
+  await expect(page.getByText("Reminder settings saved.")).toBeVisible();
+
+  // Learner-supplied URLs may not reach private networks or plain http by default.
+  const addHook = async (url: string, label = "") => {
+    await page.getByLabel("Type").selectOption("webhook");
+    await page.getByLabel("Name").fill(label);
+    await page.getByLabel("URL", { exact: true }).fill(url);
+    await page.getByLabel(/Signing secret/).fill(SECRET);
+    await page.getByRole("button", { name: "Add channel" }).click();
+  };
+  await addHook("https://10.1.2.3/hook");
+  await expect(page.getByText(/private network/).first()).toBeVisible();
+  await addHook(`${HOOK}/hook`);
+  await expect(page.getByText("Use an https:// URL.").first()).toBeVisible();
+
+  // The administrator allows the local test receiver.
+  await page.goto("/admin/notifications");
+  await page.getByLabel("Hosts allowed on private networks").fill("127.0.0.1");
+  await page.getByLabel(/Allow plain http/).check();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+
+  await page.goto("/settings/notifications");
+  await addHook(`${HOOK}/hook`, "Test hook");
+  await expect(page.getByText("Webhook added. Send a test to check it works.")).toBeVisible();
+  await expect(page.getByText(/127\.0\.0\.1:\d+ · signed/)).toBeVisible();
+  // Saved secrets never come back to the browser.
+  expect(await page.content()).not.toContain(SECRET);
+  await page.getByRole("button", { name: "Send test" }).click();
+  await expect(page.getByText("Test sent to Test hook.")).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/notification-settings.png`, fullPage: true });
+
+  const got = (await (await fetch(`${HOOK}/received`)).json()) as Array<{ path: string; headers: Record<string, string>; body: string }>;
+  expect(got).toHaveLength(1);
+  expect(JSON.parse(got[0]!.body)).toMatchObject({ event: "certforge.notification", kind: "test", title: "CertForge test notification" });
+  expect(got[0]!.headers["x-certforge-signature"]).toMatch(/^sha256=[0-9a-f]{64}$/);
+
+  // The test also lands in the inbox behind the bell.
+  await page.getByRole("link", { name: "Notifications, 1 unread" }).first().click();
+  await expect(page).toHaveURL(/\/notifications$/);
+  await expect(page.getByText("CertForge test notification")).toBeVisible();
+  await page.getByRole("button", { name: "Mark all read" }).click();
+  await expect(page.getByText("All caught up")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Notifications", exact: true }).first()).toBeVisible();
+});
+
 test("new design: home, study, practice set, progress and sign-in at desktop and phone sizes", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   const noSideScroll = async () => {
@@ -511,6 +582,9 @@ test("new design: home, study, practice set, progress and sign-in at desktop and
     ["/learn?tab=curriculum", "study"],
     ["/progress", "progress"],
     ["/settings", "settings"],
+    ["/settings/notifications", "notification-settings"],
+    ["/notifications", "inbox"],
+    ["/admin/notifications", "admin-notifications"],
     ["/admin/packs", "admin-packs"],
   ] as const) {
     await page.goto(path);

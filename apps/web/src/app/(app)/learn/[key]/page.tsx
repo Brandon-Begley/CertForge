@@ -184,7 +184,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
             <PanelHeader title="Study sessions" description={sessions.length ? `${formatMinutes(totalMinutes)} logged on this objective` : undefined} />
             {sessions.length === 0 ? (
               <PanelBody>
-                <EmptyState title="No sessions for this objective yet">Log time after studying it; the objective moves to In progress automatically.</EmptyState>
+                <EmptyState title="No sessions for this objective yet">Time spent on this objectiveLog time after studying it; the objective moves to In progress automatically.apos;s lesson and practice is recorded here automatically. You can also log study done elsewhere.</EmptyState>
               </PanelBody>
             ) : (
               <ul className="divide-y">
@@ -192,6 +192,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
                   <li key={s.id} className="flex items-center gap-3 px-4 py-2 text-sm">
                     <span className="tabular w-16 shrink-0">{formatMinutes(s.minutes)}</span>
                     <Badge>{s.kind.replace("_", " ")}</Badge>
+                    {s.source === "automatic" ? <Badge tone="accent">auto</Badge> : null}
                     <span className="min-w-0 flex-1 truncate text-text-2">{s.note}</span>
                     <time className="shrink-0 text-xs text-text-3" dateTime={s.occurredAt.toISOString()}>
                       {s.occurredAt.toLocaleDateString("en-US", { timeZone: study.profile.timezone, month: "short", day: "numeric" })}
@@ -216,7 +217,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
               {lessonRows.length ? <li>Read the lesson.</li> : null}
               <li>Watch the videos and tick each one off.</li>
               {questionRows.length ? <li>Practise until you get most questions right.</li> : null}
-              <li>Log the time you spent, so your streak stays accurate.</li>
+              <li>Time on lessons and practice counts automatically; log anything you study elsewhere (books, labs).</li>
               <li>When it feels solid, set your status to Completed.</li>
             </ol>
           </PanelBody>

@@ -196,3 +196,14 @@ async function packLearningPaths(packRowId: string): Promise<Array<{ id: string;
   const row = await db().certificationPack.findUnique({ where: { id: packRowId }, select: { learningPaths: true } });
   return (row?.learningPaths as Array<{ id: string; audience: string; objectiveIds: string[] }> | undefined) ?? [];
 }
+
+/** For the study tracker pill: whether automatic tracking is on, and minutes studied so far today. */
+export async function getTrackerState(study: ActiveStudy, now = new Date()): Promise<{ enabled: boolean; minutesToday: number }> {
+  const tz = study.profile.timezone;
+  const today = localDateKey(now, tz);
+  const rows = await db().studyActivity.findMany({
+    where: { userId: study.profile.userId, occurredAt: { gte: new Date(now.getTime() - 2 * 86_400_000) } },
+    select: { occurredAt: true, minutes: true },
+  });
+  return { enabled: study.profile.autoTrackStudy, minutesToday: rows.filter((r) => localDateKey(r.occurredAt, tz) === today).reduce((s, r) => s + r.minutes, 0) };
+}
