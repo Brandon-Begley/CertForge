@@ -23,7 +23,8 @@ contributors too. The short version is below.
 4. Schema change: `pnpm db:migrate --name <change>`, then `pnpm db:generate`, and commit the migration.
 5. Pack format change: run `pnpm packs:schemas` and update `docs/certification-pack-spec.md`.
 6. Sign off your commits (`git commit -s`). This is the Developer Certificate of Origin
-   (https://developercertificate.org). *Proposed; see `docs/licensing.md`.*
+   (https://developercertificate.org): it certifies you have the right to submit the work under the
+   project's licences. No separate contributor agreement is needed.
 
 ## Content contributions
 

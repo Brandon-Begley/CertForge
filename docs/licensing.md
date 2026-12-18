@@ -1,8 +1,8 @@
 # Licensing
 
-> **Decided by the project owner on 2026-12-18:** AGPL-3.0-only for the application code and CC BY-SA 4.0
-> for original pack content ([ADR-0006](adr/0006-licensing.md)). The open questions below remain. This is
-> not legal advice.
+> **Decided by the project owner on 2026-12-18** ([ADR-0006](adr/0006-licensing.md)): AGPL-3.0-only for
+> the application code, CC BY-SA 4.0 for original pack content, vendor objective titles quoted with
+> attribution, and DCO sign-off for contributions. This is not legal advice.
 
 ## Licences
 
@@ -15,15 +15,14 @@
 | Fonts (Geist, Geist Mono) | SIL OFL 1.1 | Via the `geist` npm package |
 | Font (Roboto) | SIL OFL 1.1 | Via `@fontsource-variable/roboto` |
 
-Contributions: a Developer Certificate of Origin sign-off (`git commit -s`) is proposed instead of a CLA.
+Contributions: a Developer Certificate of Origin sign-off (`git commit -s`), no CLA.
 
-## Open questions for the owner
+## Decisions on vendor material
 
-1. **Vendor objective titles.** CertForge stores objective numbers and short titles so study progress can
-   be tracked against them. CompTIA publishes its objectives as a free PDF with its own terms of use.
-   Please review those terms and decide whether short titles with attribution are acceptable, or whether
-   packs should paraphrase. The Network+ titles have been checked word for word against the official
-   objectives document, so they are exact quotations of short titles.
+1. **Objective titles.** Packs quote the vendor's objective numbers and short titles exactly, with
+   attribution, so progress can be tracked against them. Detailed sub-objective lists, prose and practice
+   items are never copied. (Owner decision, 2026-12-18.) The Network+ titles were checked word for word
+   against the official objectives document.
 2. **Trademarks.** "CompTIA" and "Network+" are trademarks of CompTIA. Packs carry a non-affiliation
    disclaimer, and the project name avoids vendor marks.
 

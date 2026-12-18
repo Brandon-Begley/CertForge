@@ -1,7 +1,8 @@
 # ADR-0006: Licensing — AGPL-3.0 code, separately licensed content
 
-Status: **Accepted (owner, 2026-12-18):** AGPL-3.0-only for code and CC BY-SA 4.0 for original pack
-content. Still open: how vendor objective titles are handled under CompTIA's terms, and DCO vs CLA.
+Status: **Accepted (owner, 2026-12-18):** AGPL-3.0-only for code; CC BY-SA 4.0 for original pack content;
+vendor objective titles quoted exactly, with attribution, for identification only; DCO sign-off for
+contributions (no CLA).
 
 ## Context
 CertForge is a network service. Certification content has different needs from code (attribution, reuse by
@@ -14,7 +15,7 @@ other study tools), and third-party material (vendor exam objectives, external r
   `manifest.json` and the pack's `LICENSE` file.
 - Vendor material: only facts needed to organize study (exam code, domain names and weights, objective
   numbers and titles) with attribution; no copying of the vendor's detailed objective sub-bullets, prose or
-  practice items. **This needs the owner's review against CompTIA's terms** — see `docs/licensing.md`.
+  practice items. Accepted by the owner; titles are quoted exactly and attributed in `attribution.json`.
 - External resources are linked with attribution, never redistributed.
 
 ## Alternatives
@@ -26,4 +27,4 @@ other study tools), and third-party material (vendor exam objectives, external r
 | Content CC BY 4.0 | Permissive content reuse, incl. in closed products. |
 | Content CC BY-NC-SA 4.0 | Blocks commercial reuse but is not OSI/"open" and complicates contributions. |
 
-A Developer Certificate of Origin (DCO sign-off) is proposed instead of a CLA.
+Contributions use a Developer Certificate of Origin sign-off (`git commit -s`) instead of a CLA (accepted).

@@ -5,7 +5,8 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
-- **Licensing decided:** original pack content is CC BY-SA 4.0 (code stays AGPL-3.0-only).
+- **Licensing decided:** original pack content is CC BY-SA 4.0 (code stays AGPL-3.0-only); vendor objective
+  titles are quoted exactly with attribution; contributors sign off commits (DCO), no CLA.
 - **Study plan** (sidebar, or "Week-by-week plan" on Home): every week up to your exam date, with objectives
   to learn (shared out by your study days), weak objectives to review, and mock exams mid-way and in the final
   week. It says whether your study time covers the work left. No exam date: the next four weeks at your pace.
