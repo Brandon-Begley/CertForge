@@ -3,6 +3,16 @@
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning: [SemVer](https://semver.org/).
 
+## Unreleased: redesign prototype
+
+- **Redesign preview at `/preview`** (signed-in only; the rest of the app keeps the current look until the design is approved). Dark "night study" look: royal blue and violet on near-black, Roboto (OFL), Lucide icons.
+  - Home with a layered "continue studying" card, today's plan (lesson, video, practice for the objective you are on), domain cards, recommended links, recent activity, and a side column with the readiness gauge, exam countdown, study heatmap, weakest domains and your schedule.
+  - Certification page with Overview, Curriculum (status per objective, including "needs review" below 60% practice mastery), Practice, Resources and Progress tabs.
+  - Practice sets: 5, 10 or 20 questions, answered in a full-screen view with a question navigator, flags and an elapsed-time clock, then graded together with a results page (score, by-domain results, explanations, what to study next). Uses the existing grading; skipped questions are not recorded.
+  - Progress page: readiness and course-completion gauges (labelled separately), how readiness is worked out, domain mastery, practice accuracy by day, study time per week, a six-month activity heatmap and weakest objectives.
+  - Search across objectives, lessons and resources; a desktop sidebar that collapses to icons; a blue bottom bar on phones.
+- Answer inputs moved to a shared component used by both practice pages.
+
 ## [Unreleased] – 0.1.0
 
 ### Added

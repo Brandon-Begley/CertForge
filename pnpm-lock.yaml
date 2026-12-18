@@ -251,6 +251,9 @@ importers:
       '@fontsource-variable/fraunces':
         specifier: 5.3.2
         version: 5.3.2
+      '@fontsource-variable/roboto':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@next/env':
         specifier: 16.5.3
         version: 16.5.3
@@ -754,6 +757,9 @@ packages:
 
   '@fontsource-variable/fraunces@5.3.2':
     resolution: {integrity: sha512-OGyiJOTaae2Wf6PO26LGuXTAgZTV11gb0vqs+F6xpmk5OkUvnCArlIT//2yV78XgYGvrgDPUJzC4Gq9jdso7DQ==}
+
+  '@fontsource-variable/roboto@5.3.1':
+    resolution: {integrity: sha512-EwmnbMFAw4WSkTuo6P2UFdOxW5EEN/A2dVMWy1w22/NXbH2yo0opHgaN95lbdKYoGsWBv11LbTesm8oX42DijQ==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -3575,6 +3581,8 @@ snapshots:
   '@floating-ui/utils@0.2.12': {}
 
   '@fontsource-variable/fraunces@5.3.2': {}
+
+  '@fontsource-variable/roboto@5.3.1': {}
 
   '@img/colour@1.1.0':
     optional: true

@@ -227,6 +227,7 @@ test("practice: ordering questions can be answered by dragging", async ({ page }
   // 5.1 has one ordering question among six; skip forward until it is served.
   await page.goto("/practice?objective=5.1");
   const handles = page.getByRole("button", { name: /^Drag "/ });
+  await expect(page.getByRole("button", { name: "Check answer" })).toBeVisible(); // first question loaded
   for (let i = 0; i < 6 && !(await handles.count()); i++) {
     const main = page.locator("main");
     if (await main.getByRole("radio").count()) await main.getByRole("radio").first().check();
@@ -446,4 +447,74 @@ test("signing out ends the session", async ({ browser }) => {
   await page.goto("/dashboard");
   await expect(page).toHaveURL(/\/sign-in$/);
   await ctx.close();
+});
+
+test("redesign preview: home, certification, practice set and progress at desktop and phone sizes", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  const noSideScroll = async () => {
+    const wide = await page.evaluate(() =>
+      [...document.querySelectorAll("body *")]
+        .filter((el) => el.getBoundingClientRect().right > window.innerWidth + 1 && !el.closest(".cfx-scroll"))
+        .slice(0, 5)
+        .map((el) => `${el.tagName}.${String(el.className).slice(0, 80)} right=${Math.round(el.getBoundingClientRect().right)}`),
+    );
+    expect(wide, `${page.url()} overflows: ${wide.join(" | ")}`).toEqual([]);
+  };
+
+  // Desktop, 1440 wide.
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("/preview/practice");
+  await page.getByLabel("Questions from").selectOption("");
+  await page.locator("label", { hasText: /^10 questions$/ }).click();
+  await page.getByRole("button", { name: "Start" }).click();
+  const set = page.getByRole("dialog", { name: "Practice set" });
+  await expect(set.getByText("Question 1")).toBeVisible();
+  for (let i = 0; i < 10; i++) {
+    const option = set.locator("fieldset label").nth(i % 2);
+    if (i !== 3 && (await option.count())) await option.click();
+    if (i === 2) await set.getByRole("button", { name: "Flag for review" }).click();
+    if (i === 4) await page.screenshot({ path: `${SHOTS}/preview-desktop-practice.png` });
+    if (i < 9) await set.getByRole("button", { name: "Next question" }).click();
+  }
+  await set.getByRole("button", { name: "Finish and check" }).click();
+  await page.getByRole("alertdialog").getByRole("button", { name: "Finish and check" }).click();
+  await expect(page.getByRole("button", { name: "Review incorrect answers" })).toBeVisible({ timeout: 30_000 });
+  await page.screenshot({ path: `${SHOTS}/preview-desktop-results.png`, fullPage: true });
+
+  await page.goto("/preview");
+  await expect(page.getByText("Today's study plan")).toBeVisible();
+  await expect(page.getByRole("img", { name: /Exam readiness/ })).toBeVisible();
+  await page.waitForTimeout(800); // gauge segments animate in
+  await page.screenshot({ path: `${SHOTS}/preview-desktop-home.png`, fullPage: true });
+  await page.goto("/preview/certification");
+  await page.waitForTimeout(800);
+  await page.screenshot({ path: `${SHOTS}/preview-desktop-certification.png`, fullPage: true });
+  await page.goto("/preview/certification?tab=curriculum");
+  await page.screenshot({ path: `${SHOTS}/preview-desktop-curriculum.png`, fullPage: true });
+  await page.goto("/preview/progress");
+  await expect(page.getByRole("img", { name: /Course completion/ })).toBeVisible();
+  await page.waitForTimeout(800);
+  await page.screenshot({ path: `${SHOTS}/preview-desktop-progress.png`, fullPage: true });
+  await page.goto("/preview/search?q=wireless");
+  await expect(page.getByRole("heading", { name: "Objectives" })).toBeVisible();
+
+  // Phone, 390 wide.
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const [path, name] of [
+    ["/preview", "home"],
+    ["/preview/certification?tab=curriculum", "certification"],
+    ["/preview/progress", "progress"],
+  ] as const) {
+    await page.goto(path);
+    await expect(page.locator("#cfx-main").getByRole("heading").first()).toBeVisible();
+    await page.waitForTimeout(800);
+    await noSideScroll();
+    await page.screenshot({ path: `${SHOTS}/preview-mobile-${name}.png`, fullPage: true });
+  }
+  await expect(page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Progress" })).toHaveAttribute("aria-current", "page");
+  await page.goto("/preview/practice?objective=1.1");
+  await page.getByRole("button", { name: "Start" }).click();
+  await expect(page.getByRole("dialog", { name: "Practice set" }).getByText("Question 1")).toBeVisible();
+  await noSideScroll();
+  await page.screenshot({ path: `${SHOTS}/preview-mobile-practice.png` });
 });

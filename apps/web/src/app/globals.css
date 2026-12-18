@@ -221,3 +221,121 @@
   background-image: linear-gradient(transparent 55%, var(--highlight) 55%, var(--highlight) 92%, transparent 92%);
   padding: 0 0.1em;
 }
+
+/* ------------------------------------------------------------------------------------------
+ * Redesign prototype ("night study" direction). Everything is scoped to .cfx so the current app
+ * keeps its look until the redesign is approved. Shared components keep working because they
+ * read the same variables. Palette: near-black surfaces, royal blue brand, violet accent.
+ * ------------------------------------------------------------------------------------------ */
+.cfx {
+  --bg: #0d0d10;
+  --bg-2: #121216;
+  --surface: #19191f;
+  --surface-2: #202129;
+  --surface-3: #2b2c35;
+  --border: #2b2c35;
+  --border-strong: #4a4b57;
+  --text: #f5f5f7;
+  --text-2: #a4a5b0;
+  --text-3: #8d8e9a;
+  /* Text-safe blue for links and outlines (6:1 on cards). Fills use --brand. */
+  --accent: #7ba4ff;
+  --accent-hover: #a2bfff;
+  --accent-soft: #16264d;
+  --accent-text: #0d0d10;
+  --brand: #2166f5;
+  --brand-bright: #3478ff;
+  --brand-deep: #103b97;
+  --brand-bar: #1d5bdb;
+  --violet: #713ae8;
+  --violet-text: #b195ff;
+  --highlight: #16264d;
+  --rule: #202129;
+  --margin: transparent;
+  --success: #32c985;
+  --success-soft: #10291e;
+  --warning: #f5b942;
+  --warning-soft: #2d2412;
+  --danger: #ef5350;
+  --danger-soft: #2f1517;
+  --danger-text: #ffffff;
+  --focus: #7ba4ff;
+  --chart-1: #3478ff;
+  --chart-2: #9b6bff;
+  --chart-3: #f5b942;
+  --chart-4: #32c985;
+  --chart-5: #ef5350;
+  --chart-muted: #2b2c35;
+  /* Activity heatmap, light to strong. */
+  --heat-0: #202129;
+  --heat-1: #173063;
+  --heat-2: #1d4cb0;
+  --heat-3: #2f6cf2;
+  --heat-4: #7ba4ff;
+  color-scheme: dark;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Roboto Variable", ui-sans-serif, system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+@theme inline {
+  --color-bg-2: var(--bg-2);
+  --color-brand: var(--brand);
+  --color-brand-bright: var(--brand-bright);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-bar: var(--brand-bar);
+  --color-violet: var(--violet);
+  --color-violet-text: var(--violet-text);
+}
+.cfx ::selection { background: #2a4ea8; }
+/* The prose styles use a serif in the notebook look; the prototype is all sans. */
+.cfx .font-serif, .cfx .prose-cf h1, .cfx .prose-cf h2, .cfx .prose-cf h3 { font-family: inherit; }
+
+/* Fully rounded primary action. */
+.cfx-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 0 22px; border-radius: 999px;
+  font-weight: 500; font-size: 15px; white-space: nowrap;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+.cfx-btn-primary { background: var(--brand); color: #fff; }
+.cfx-btn-primary:hover { background: var(--brand-bright); }
+.cfx-btn-light { background: #fff; color: #0f2c73; }
+.cfx-btn-light:hover { background: #e6eeff; }
+.cfx-btn-outline { border: 1px solid var(--border-strong); color: var(--text); }
+.cfx-btn-outline:hover { border-color: var(--accent); }
+.cfx-btn:disabled { opacity: 0.5; pointer-events: none; }
+.cfx-btn svg { width: 18px; height: 18px; flex: none; }
+
+.cfx-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+
+/* Featured card with two offset layers behind it, like a small stack of cards. */
+.cfx-stack { position: relative; margin-bottom: 18px; isolation: isolate; }
+.cfx-stack::before, .cfx-stack::after {
+  content: ""; position: absolute; left: 18px; right: 18px; bottom: -9px; height: 40px;
+  border-radius: 0 0 18px 18px; background: #173f9e; z-index: -1;
+}
+.cfx-stack::after { left: 36px; right: 36px; bottom: -18px; background: #102a66; z-index: -2; }
+.cfx-feature {
+  border-radius: 18px; color: #fff; overflow: hidden; position: relative;
+  background:
+    radial-gradient(120% 140% at 100% 0%, rgba(113, 58, 232, 0.45) 0%, transparent 55%),
+    linear-gradient(135deg, #2166f5 0%, #1747b8 55%, #103b97 100%);
+}
+
+/* Header glow behind the greeting. Subtle on purpose. */
+.cfx-glow { background: radial-gradient(60% 120% at 20% 0%, rgba(33, 102, 245, 0.16), transparent 70%); }
+
+/* Horizontal scrollers hide the scrollbar on touch screens but stay keyboard-scrollable. */
+.cfx-scroll { overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--surface-3) transparent; }
+.cfx-scroll > * { scroll-snap-align: start; }
+
+/* Segmented gauge segments rise in on first paint (disabled by the reduced-motion rule above). */
+@keyframes cfx-seg { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+.cfx-seg { transform-box: fill-box; transform-origin: center; animation: cfx-seg 260ms ease-out both; }
+
+/* Bottom navigation sits above the iPhone home indicator. */
+.cfx-bottom-nav { padding-bottom: env(safe-area-inset-bottom); }
+.cfx-main-pad { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+@media (min-width: 1024px) { .cfx-main-pad { padding-bottom: 48px; } }
