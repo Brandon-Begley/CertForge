@@ -279,6 +279,46 @@ test("practice: ordering questions can be answered by dragging", async ({ page }
   await expect(page.locator("main").getByRole("status").filter({ hasText: /^(Correct|Partly correct|Not quite)/ })).toBeVisible();
 });
 
+test("mock exam: timed, resumable after a reload, handed in when time runs out, and listed on Progress", async ({ page }) => {
+  test.setTimeout(120_000);
+  // A fake browser clock lets the test run out the 30 minutes; the server keeps real time.
+  await page.clock.install();
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/practice?mode=mock");
+  await expect(page.getByRole("heading", { name: "Take a mock exam" })).toBeVisible();
+  await expect(page.getByText("Short: 30 questions, 30 min")).toBeVisible();
+  await expect(page.getByText("Full length: 90 questions, 90 min")).toBeVisible();
+  await page.getByRole("button", { name: "Start the clock" }).click();
+  const exam = page.getByRole("dialog", { name: "Mock exam" });
+  await expect(exam.getByText("Question 1", { exact: false }).first()).toBeVisible();
+  await expect(exam.getByLabel(/^Time left (30:00|29:\d\d)$/)).toBeVisible();
+
+  // Leaving and coming back: the clock kept running and the exam can be resumed.
+  await page.reload();
+  await expect(page.getByText(/You have a mock exam in progress, (30:00|29:\d\d) left/)).toBeVisible();
+  await page.getByRole("button", { name: "Resume" }).click();
+  await expect(exam.getByText("Question 1", { exact: false }).first()).toBeVisible();
+  for (let i = 0; i < 3; i++) {
+    const option = exam.locator("fieldset label").first();
+    if (await option.count()) await option.click();
+    await exam.getByRole("button", { name: "Next question" }).click();
+  }
+
+  // Time runs out: the answers are handed in without asking.
+  await page.clock.fastForward("30:30");
+  await expect(page.getByRole("heading", { name: "Mock exam result" })).toBeVisible({ timeout: 60_000 });
+  await expect(page.getByText(/^Counted towards your readiness: \d+ of 30 questions were new to you\.$/)).toBeVisible();
+  await expect(page.getByText("Not answered, so it counted as wrong. Explanation").first()).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/app-desktop-mock-result.png`, fullPage: true });
+
+  // It is on Progress and feeds the readiness estimate.
+  await page.goto("/progress");
+  const row = page.getByRole("row").filter({ hasText: "Counted" });
+  await expect(row).toHaveCount(1);
+  await expect(row).toContainText(/\d+ of 30/);
+  await expect(page.getByText(/Recency-weighted average of your last 1 qualifying mock exam/)).toBeVisible();
+});
+
 test("admin creates an invitation", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/admin/registration");

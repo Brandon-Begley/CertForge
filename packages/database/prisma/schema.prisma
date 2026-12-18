@@ -307,6 +307,7 @@ model Enrollment {
   resourcesDone  ResourceProgress[]
   lessonsRead    LessonProgress[]
   attempts       QuestionAttempt[]
+  mockExams      MockExam[]
 
   @@unique([userId, packRowId])
   @@map("enrollment")
@@ -582,4 +583,31 @@ model NotificationDelivery {
   @@unique([notificationId, channelId])
   @@index([status, createdAt])
   @@map("notification_delivery")
+}
+
+/// A timed, domain-weighted mock exam. Questions are fixed when it starts; it counts towards readiness only
+/// when submitted in time (and, per the readiness model, only if most questions were new to the learner).
+model MockExam {
+  id            String     @id @default(cuid())
+  enrollmentId  String
+  enrollment    Enrollment @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  /// Served question ids, in order.
+  questionIds   String[]
+  questionCount Int
+  /// Questions the learner had never answered when the exam started.
+  unseenCount   Int
+  timeLimitSec  Int
+  startedAt     DateTime   @default(now())
+  deadlineAt    DateTime
+  submittedAt   DateTime?
+  /// 0–1 share of points; unanswered questions score 0.
+  score         Float?
+  answered      Int?
+  /// Submitted after the deadline (plus a short grace period): shown, but not counted for readiness.
+  late          Boolean    @default(false)
+  /// [{ key, title, points, count }]
+  domainScores  Json?
+
+  @@index([enrollmentId, submittedAt])
+  @@map("mock_exam")
 }

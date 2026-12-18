@@ -5,6 +5,12 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Timed mock exams** (Practice → Mock exam). Short (30 questions) or full length (as long as the real
+  exam), spread across domains by exam weight, questions you haven't seen first. The clock runs on the server:
+  leave and come back to resume; at zero your answers are handed in. Results show by-domain scores and every
+  explanation, including for questions left blank. An exam on time with at least half new questions counts
+  for 30% of the readiness estimate; Progress lists your recent mock exams and whether each counted.
+- Pack archives are now byte-identical in every timezone (CI's catalog check failed on a US-built zip).
 - **Notifications.** A bell and inbox; daily study reminder, Sunday weekly summary and exam countdown at the
   time you choose (Settings → Notifications). Deliver them to this browser (push, also as an installed app),
   email, ntfy, Discord, Slack, Telegram, Gotify or a signed webhook, with a "Send test" button. Channel

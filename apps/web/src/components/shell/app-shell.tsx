@@ -27,7 +27,7 @@ import { authClient } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
 
 /**
- * Only features that work are listed. Planned sections (mock exams, flashcards, notifications) are
+ * Only features that work are listed. Planned sections (flashcards) are
  * added as they ship; see ROADMAP.md.
  */
 interface Item {

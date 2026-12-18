@@ -5,7 +5,9 @@ import { Card, minutesLabel, Section } from "@/components/cfx/bits";
 import { AccuracyChart, WeeklyMinutesChart } from "@/components/cfx/charts";
 import { ProgressLine, SegmentedGauge } from "@/components/cfx/gauge";
 import { ActivityHeatmap } from "@/components/cfx/heatmap";
+import { db } from "@/server/db";
 import { getDashboard } from "@/server/learner";
+import { MIN_UNSEEN_SHARE } from "@/server/mock";
 import { getDailyActivity } from "@/server/study-data";
 import { requireUser } from "@/server/session";
 import { dayOfWeek } from "@certforge/core";
@@ -18,7 +20,16 @@ export default async function ProgressPage() {
   const dash = await getDashboard(user.id);
   if (!dash) redirect("/certifications");
   const { study, readiness } = dash;
-  const daily = await getDailyActivity(user.id, study.enrollment.id, study.profile.timezone, new Date(), 182);
+  const [daily, mocks] = await Promise.all([
+    getDailyActivity(user.id, study.enrollment.id, study.profile.timezone, new Date(), 182),
+    db().mockExam.findMany({
+      where: { enrollmentId: study.enrollment.id, submittedAt: { not: null } },
+      orderBy: { submittedAt: "desc" },
+      take: 10,
+      select: { id: true, submittedAt: true, score: true, questionCount: true, answered: true, unseenCount: true, late: true, timeLimitSec: true, startedAt: true },
+    }),
+  ]);
+  const dateFmt = new Intl.DateTimeFormat("en", { dateStyle: "medium", timeZone: study.profile.timezone });
 
   const answered = daily.reduce((s, d) => s + d.answered, 0);
   const correct = daily.reduce((s, d) => s + d.correct, 0);
@@ -52,7 +63,7 @@ export default async function ProgressPage() {
             label="Exam readiness"
             caption={readiness.status === "estimated" ? `${readiness.level.replace(/_/g, " ")} · ${readiness.confidence} confidence` : "Not enough evidence yet"}
           />
-          <p className="text-center text-[13px] text-text-2">How likely you are to pass, estimated from practice answers.</p>
+          <p className="text-center text-[13px] text-text-2">How likely you are to pass, estimated from practice answers and mock exams.</p>
         </Card>
         <Card className="flex flex-col items-center gap-2 pt-6">
           <SegmentedGauge value={completedShare} label="Course completion" caption={`${dash.learning.completed} of ${dash.learning.total} objectives done`} />
@@ -93,6 +104,53 @@ export default async function ProgressPage() {
               </ul>
             </div>
           ) : null}
+        </Card>
+      </Section>
+
+      <Section title="Mock exams">
+        <Card>
+          {mocks.length ? (
+            <div className="cfx-scroll">
+              <table className="w-full min-w-[520px] text-left text-[14px]">
+                <thead className="text-[13px] text-text-2">
+                  <tr>
+                    <th className="py-2 pr-3 font-medium">Date</th>
+                    <th className="py-2 pr-3 font-medium">Score</th>
+                    <th className="py-2 pr-3 font-medium">Answered</th>
+                    <th className="py-2 pr-3 font-medium">Time used</th>
+                    <th className="py-2 font-medium">Readiness</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {mocks.map((m) => {
+                    const counted = !m.late && m.questionCount > 0 && m.unseenCount / m.questionCount >= MIN_UNSEEN_SHARE;
+                    const used = Math.min(m.timeLimitSec, Math.round((m.submittedAt!.getTime() - m.startedAt.getTime()) / 1000));
+                    return (
+                      <tr key={m.id} className="border-t border-border">
+                        <td className="py-2.5 pr-3">{dateFmt.format(m.submittedAt!)}</td>
+                        <td className="py-2.5 pr-3 font-medium tabular">{Math.round((m.score ?? 0) * 100)}%</td>
+                        <td className="py-2.5 pr-3 tabular">
+                          {m.answered ?? 0} of {m.questionCount}
+                        </td>
+                        <td className="py-2.5 pr-3 tabular">
+                          {Math.round(used / 60)} of {Math.round(m.timeLimitSec / 60)} min
+                        </td>
+                        <td className="py-2.5 text-text-2">{m.late ? "Not counted: handed in late" : counted ? "Counted" : "Not counted: mostly repeat questions"}</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          ) : (
+            <p className="text-[14px] text-text-2">
+              No mock exams yet.{" "}
+              <Link href="/practice?mode=mock" className="text-accent">
+                Take a timed mock exam
+              </Link>{" "}
+              when you&apos;ve covered most objectives: it&apos;s 30% of the readiness estimate.
+            </p>
+          )}
         </Card>
       </Section>
 

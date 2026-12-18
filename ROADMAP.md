@@ -63,7 +63,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 
 ## Phase 3: Assessment and readiness ☐
 
-- ☐ Diagnostic and timed mock exams (domain-weighted selection, unseen-first)
+- ✅ Timed mock exams (domain-weighted selection, unseen-first, auto hand-in, resumable, feed readiness). A separate diagnostic exam is still ☐.
 - ☐ Flashcards with spaced repetition (FSRS)
 - ☐ Readiness from real evidence, with snapshots and trend chart
 - ☐ Personal study plan from exam date, weights and weak areas

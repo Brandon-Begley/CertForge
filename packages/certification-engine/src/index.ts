@@ -23,3 +23,4 @@ export function loadPack(
     throw e;
   }
 }
+export * from "./mock";

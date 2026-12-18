@@ -7,12 +7,13 @@ import { StudyTracker } from "@/components/study-tracker";
 import { getActiveStudy, getTrackerState } from "@/server/learner";
 import { requireUser } from "@/server/session";
 import { PracticeSession } from "./practice-session";
-import { PracticeSet, type SetObjective } from "./practice-set";
+import { PracticeSet, type MockOptions, type SetObjective } from "./practice-set";
+import { mockSizes } from "@/server/mock";
 
 export const metadata: Metadata = { title: "Practice" };
 export const dynamic = "force-dynamic";
 
-/** Two ways to practise: a set graded at the end (default), or one question at a time with instant feedback. */
+/** Three ways to practise: a set graded at the end (default), one question at a time with instant feedback, or a timed mock exam. */
 export default async function PracticePage({ searchParams }: { searchParams: Promise<{ objective?: string; mode?: string }> }) {
   const user = await requireUser();
   const study = await getActiveStudy(user.id);
@@ -30,14 +31,26 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
   const requested = params.objective ?? null;
   const initial = requested && objectives.some((o) => o.key === requested && o.questions > 0) ? requested : null;
   const quick = params.mode === "quick";
+  const isMock = params.mode === "mock";
+  let mock: MockOptions | undefined;
+  if (isMock) {
+    const poolSize = await db().packQuestion.count({ where: { packRowId: study.pack.id, retiredAt: null } });
+    const open = await db().mockExam.findFirst({
+      where: { enrollmentId: study.enrollment.id, submittedAt: null, deadlineAt: { gt: new Date() } },
+      orderBy: { startedAt: "desc" },
+      select: { deadlineAt: true },
+    });
+    mock = { sizes: mockSizes(study, poolSize), resumable: open ? Math.ceil((open.deadlineAt.getTime() - Date.now()) / 1000) : null };
+  }
   const keep = initial ? `objective=${encodeURIComponent(initial)}` : "";
 
   return (
     <div className="flex flex-col gap-6">
       <nav aria-label="Practice mode" className="mx-auto flex w-full max-w-[760px] gap-1 rounded-full bg-surface p-1">
         {[
-          { href: `/practice${keep ? `?${keep}` : ""}`, label: "Practice set", on: !quick },
+          { href: `/practice${keep ? `?${keep}` : ""}`, label: "Practice set", on: !quick && !isMock },
           { href: `/practice?mode=quick${keep ? `&${keep}` : ""}`, label: "Quick practice", on: quick },
+          { href: "/practice?mode=mock", label: "Mock exam", on: isMock },
         ].map((m) => (
           <Link
             key={m.label}
@@ -65,6 +78,8 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
           </div>
           <PracticeSession objectives={objectives.map(({ key, title, questions }) => ({ key, title, questions }))} initialObjective={initial} />
         </div>
+      ) : isMock ? (
+        <PracticeSet key="mock" objectives={objectives} initialObjective={null} certification={`${study.pack.name} ${study.pack.examCode}`} mock={mock} />
       ) : (
         <PracticeSet objectives={objectives} initialObjective={initial} certification={`${study.pack.name} ${study.pack.examCode}`} />
       )}

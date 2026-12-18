@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, Flag, LayoutGrid, ListChecks, RotateCcw, Timer, 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { nextQuestion, submitAnswer, type AnswerFeedback, type ServedQuestion } from "./actions";
+import { resumeMockExam, startMockExam, submitMockExam, type MockStart } from "./mock-actions";
 import { AnswerInput, emptyDraft, toResponse, type Draft } from "./answer-input";
 import { BadgeArt, CompassArt } from "@/components/cfx/art";
 import { ProgressLine } from "@/components/cfx/gauge";
@@ -21,6 +22,14 @@ interface Slot {
   draft: Draft;
   flagged: boolean;
   feedback: AnswerFeedback | null;
+  /** Mock exams: the answer and explanation for a question left blank. */
+  revealed?: Omit<AnswerFeedback, "correct" | "score"> | null;
+}
+
+export interface MockOptions {
+  sizes: Array<{ key: "short" | "full"; label: string; questions: number; minutes: number }>;
+  /** An exam still running (e.g. after a reload): seconds left. */
+  resumable: number | null;
 }
 
 type Phase = "setup" | "loading" | "running" | "submitting" | "results";
@@ -31,7 +40,7 @@ function clock(sec: number) {
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-export function PracticeSet({ objectives, initialObjective, certification }: { objectives: SetObjective[]; initialObjective: string | null; certification: string }) {
+export function PracticeSet({ objectives, initialObjective, certification, mock }: { objectives: SetObjective[]; initialObjective: string | null; certification: string; mock?: MockOptions }) {
   const [scope, setScope] = useState<string>(initialObjective ?? "");
   const [size, setSize] = useState(10);
   const [phase, setPhase] = useState<Phase>("setup");
@@ -44,6 +53,12 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
   const [confirmFinish, setConfirmFinish] = useState(false);
   const [reviewOnlyWrong, setReviewOnlyWrong] = useState(false);
   const headingRef = useRef<HTMLDivElement>(null);
+  const isMock = Boolean(mock);
+  const [mockSize, setMockSize] = useState<"short" | "full">(mock?.sizes[0]?.key ?? "short");
+  const [examId, setExamId] = useState<string | null>(null);
+  const [deadline, setDeadline] = useState(0);
+  const [mockOutcome, setMockOutcome] = useState<{ late: boolean; counted: boolean; unseenCount: number; questionCount: number } | null>(null);
+  const finishing = useRef(false);
 
   const domainOf = useMemo(() => new Map(objectives.map((o) => [o.key, o])), [objectives]);
   const available = objectives.filter((o) => o.questions > 0);
@@ -55,11 +70,43 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
     return () => clearInterval(t);
   }, [phase, startedAt]);
 
+  const remaining = isMock ? Math.max(0, Math.ceil((deadline - Date.now()) / 1000)) : 0;
+  // Time's up: hand the exam in automatically, as the real exam does.
+  useEffect(() => {
+    if (isMock && phase === "running" && deadline && elapsed >= 0 && Date.now() >= deadline) void finish();
+  }, [elapsed, phase, isMock, deadline]);
+
+  function loadExam(r: MockStart) {
+    setSlots(r.questions.map((q) => ({ q, draft: emptyDraft(q), flagged: false, feedback: null })));
+    setExamId(r.examId);
+    setDeadline(r.deadline);
+    setIndex(0);
+    setStartedAt(Date.now() - Math.max(0, r.timeLimitSec * 1000 - (r.deadline - Date.now())));
+    setElapsed(0);
+    setReviewOnlyWrong(false);
+    setMockOutcome(null);
+    finishing.current = false;
+    setPhase("running");
+  }
+
+  async function startMock(resume: boolean) {
+    setPhase("loading");
+    setError(null);
+    const r = resume ? await resumeMockExam() : await startMockExam({ size: mockSize });
+    if ("error" in r) {
+      setError(r.error);
+      setPhase("setup");
+      return;
+    }
+    loadExam(r);
+  }
+
   useEffect(() => {
     if (phase === "running") headingRef.current?.focus();
   }, [index, phase]);
 
   async function start() {
+    if (isMock) return startMock(false);
     setPhase("loading");
     setError(null);
     const got: Slot[] = [];
@@ -89,8 +136,24 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
   }
 
   async function finish() {
+    if (finishing.current) return;
+    finishing.current = true;
     setConfirmFinish(false);
     setPhase("submitting");
+    if (isMock && examId) {
+      const r = await submitMockExam({ examId, answers: slots.map((s) => ({ questionId: s.q.questionId, response: toResponse(s.draft, s.q) })) });
+      if ("error" in r) {
+        setError(r.error);
+        setPhase("results");
+        return;
+      }
+      setSlots(slots.map((s, i) => ({ ...s, feedback: r.feedback[i] ?? null, revealed: r.revealed[i] ?? null })));
+      setMockOutcome({ late: r.late, counted: r.counted, unseenCount: r.unseenCount, questionCount: r.questionCount });
+      setElapsed(Math.floor((Date.now() - startedAt) / 1000));
+      setPhase("results");
+      window.scrollTo({ top: 0 });
+      return;
+    }
     const out = [...slots];
     for (let i = 0; i < out.length; i++) {
       const s = out[i]!;
@@ -113,6 +176,60 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
   const answered = slots.filter((s) => toResponse(s.draft, s.q) !== null).length;
 
   // ---------- Setup ----------
+  if ((phase === "setup" || phase === "loading") && mock) {
+    const chosen = mock.sizes.find((o) => o.key === mockSize);
+    return (
+      <div className="mx-auto flex max-w-[760px] flex-col gap-6">
+        <div>
+          <p className="text-[14px] text-text-2">{certification}</p>
+          <h1 className="text-[24px] font-semibold tracking-tight lg:text-[30px]">Take a mock exam</h1>
+          <p className="mt-1 text-[15px] text-text-2">
+            Timed like the real exam, with questions spread across the domains by their exam weight. Questions you haven&apos;t seen come first. Results come at the end.
+          </p>
+        </div>
+        {mock.resumable ? (
+          <div className="cfx-card flex flex-wrap items-center gap-3 p-5">
+            <p className="flex-1 text-[15px]">
+              You have a mock exam in progress, {clock(mock.resumable)} left. Answers given before you left the page weren&apos;t saved.
+            </p>
+            <button type="button" onClick={() => startMock(true)} disabled={phase === "loading"} className="cfx-btn cfx-btn-primary">
+              Resume
+            </button>
+          </div>
+        ) : null}
+        <div className="cfx-card flex flex-col gap-5 p-5 sm:p-6">
+          {mock.sizes.length === 0 || mock.sizes[0]!.questions === 0 ? (
+            <p className="text-[15px] text-text-2">There are no questions for this certification yet.</p>
+          ) : (
+            <fieldset className="flex flex-col gap-2">
+              <legend className="mb-2 text-[14px] font-medium">Length</legend>
+              <div className="flex flex-wrap gap-2">
+                {mock.sizes.map((o) => (
+                  <label key={o.key} className={cn("flex min-h-11 cursor-pointer items-center rounded-full border px-5 text-[15px] transition-colors", mockSize === o.key ? "border-brand bg-brand text-white" : "border-border hover:border-accent")}>
+                    <input type="radio" name="mock-size" value={o.key} checked={mockSize === o.key} onChange={() => setMockSize(o.key)} className="sr-only" />
+                    {o.label}: {o.questions} questions, {o.minutes} min
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          )}
+          <ul className="flex list-disc flex-col gap-1 pl-5 text-[14px] text-text-2">
+            <li>The clock starts now and keeps running even if you close the page. Keep this page open: when the clock reaches zero, your answers are handed in automatically.</li>
+            <li>You can move between questions and flag them. Unanswered questions count as wrong.</li>
+            <li>It counts towards your readiness if you finish in time and at least half the questions were new to you.</li>
+          </ul>
+          {error ? <p role="alert" className="text-[14px] text-[#ff8a87]">{error}</p> : null}
+          <button type="button" onClick={start} disabled={phase === "loading" || !chosen || chosen.questions === 0} className="cfx-btn cfx-btn-primary self-start">
+            {phase === "loading" ? "Preparing your exam…" : "Start the clock"}
+            {phase === "loading" ? null : <Timer />}
+          </button>
+        </div>
+        <p className="text-[13px] text-text-3">
+          CompTIA reports a scaled score from 100 to 900. There&apos;s no public way to convert a percentage into that scale, so CertForge shows the share of points you earned.
+        </p>
+      </div>
+    );
+  }
   if (phase === "setup" || phase === "loading") {
     return (
       <div className="mx-auto flex max-w-[760px] flex-col gap-6">
@@ -186,7 +303,7 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
       <div className="mx-auto flex max-w-[960px] flex-col gap-6">
         <div className={cn("flex flex-col items-center gap-3 rounded-3xl px-6 py-8 text-center", strong ? "cfx-feature" : "cfx-card")}>
           {strong ? <BadgeArt className="size-24" /> : <CompassArt className="size-24" />}
-          <h1 className="text-[24px] font-semibold tracking-tight">{strong ? "Strong set" : pct >= 50 ? "Good progress" : "Now you know where to focus"}</h1>
+          <h1 className="text-[24px] font-semibold tracking-tight">{isMock ? "Mock exam result" : strong ? "Strong set" : pct >= 50 ? "Good progress" : "Now you know where to focus"}</h1>
           <p className={cn("text-[44px] leading-none font-semibold tabular", !strong && "text-text")}>{pct}%</p>
           <p className={cn("max-w-md text-[15px]", strong ? "text-white" : "text-text-2")}>
             {strong
@@ -209,6 +326,15 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
         </div>
 
         {error ? <p role="alert" className="text-[14px] text-[#ff8a87]">Some answers could not be saved: {error}</p> : null}
+        {mockOutcome ? (
+          <p role="status" className="cfx-card px-5 py-4 text-[14px] text-text-2">
+            {mockOutcome.late
+              ? "This exam was handed in after time ran out, so it isn't counted towards your readiness."
+              : mockOutcome.counted
+                ? `Counted towards your readiness: ${mockOutcome.unseenCount} of ${mockOutcome.questionCount} questions were new to you.`
+                : `Not counted towards readiness: only ${mockOutcome.unseenCount} of ${mockOutcome.questionCount} questions were new to you, so the score could reflect memory rather than understanding. Your answers still count as practice.`}
+          </p>
+        ) : null}
 
         <div className="grid gap-4 md:grid-cols-2">
           <div className="cfx-card flex flex-col gap-3 p-5">
@@ -253,8 +379,8 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
           <button type="button" onClick={() => setReviewOnlyWrong((v) => !v)} aria-pressed={reviewOnlyWrong} className="cfx-btn cfx-btn-outline">
             {reviewOnlyWrong ? "Show all answers" : "Review incorrect answers"}
           </button>
-          <button type="button" onClick={start} className="cfx-btn cfx-btn-primary">
-            <RotateCcw /> New set
+          <button type="button" onClick={isMock ? () => setPhase("setup") : start} className="cfx-btn cfx-btn-primary">
+            <RotateCcw /> {isMock ? "New mock exam" : "New set"}
           </button>
           <Link href="/dashboard" className="cfx-btn cfx-btn-outline">
             Back to home
@@ -281,6 +407,14 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
                     <div className="prose-cf text-[15px]" dangerouslySetInnerHTML={{ __html: s.feedback.explanationHtml }} />
                   </div>
                 </>
+              ) : s.revealed ? (
+                <>
+                  <AnswerInput question={s.q} draft={s.draft} setDraft={() => {}} feedback={{ ...s.revealed, correct: false, score: 0 }} />
+                  <div className="rounded-xl border-l-4 border-brand bg-surface-2 px-4 py-3">
+                    <p className="mb-1 text-[13px] font-medium text-text-2">Not answered, so it counted as wrong. Explanation</p>
+                    <div className="prose-cf text-[15px]" dangerouslySetInnerHTML={{ __html: s.revealed.explanationHtml }} />
+                  </div>
+                </>
               ) : (
                 <p className="text-[14px] text-text-2">Not answered, so not recorded. It will come up again in a later set.</p>
               )}
@@ -296,18 +430,29 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
   const last = index === slots.length - 1;
   const unanswered = slots.length - answered;
   return (
-    <div className="cfx fixed inset-0 z-50 flex flex-col bg-bg" role="dialog" aria-modal="true" aria-label="Practice set">
+    <div className="cfx fixed inset-0 z-50 flex flex-col bg-bg" role="dialog" aria-modal="true" aria-label={isMock ? "Mock exam" : "Practice set"}>
       <header className="flex items-center gap-3 border-b border-border px-4 py-3 sm:px-6">
-        <button type="button" onClick={() => setConfirmFinish(true)} className="flex size-11 items-center justify-center rounded-full text-text-2 hover:bg-surface hover:text-text" aria-label="Finish or leave this set">
+        <button type="button" onClick={() => setConfirmFinish(true)} className="flex size-11 items-center justify-center rounded-full text-text-2 hover:bg-surface hover:text-text" aria-label={isMock ? "Hand in or leave this exam" : "Finish or leave this set"}>
           <X className="size-5" />
         </button>
         <span className="text-[15px] font-medium tabular">
           Question {index + 1} <span className="text-text-2">of {slots.length}</span>
         </span>
-        <span className="ml-auto flex items-center gap-1.5 rounded-full bg-brand px-3 py-1 text-[13px] font-medium text-white tabular" aria-label={`Time taken ${clock(elapsed)}`}>
-          <Timer className="size-4" aria-hidden="true" />
-          {clock(elapsed)}
-        </span>
+        {isMock ? (
+          <span
+            className={cn("ml-auto flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] font-medium text-white tabular", remaining <= 300 ? "bg-danger" : "bg-brand")}
+            aria-label={`Time left ${clock(remaining)}`}
+            title="Time left"
+          >
+            <Timer className="size-4" aria-hidden="true" />
+            {clock(remaining)}
+          </span>
+        ) : (
+          <span className="ml-auto flex items-center gap-1.5 rounded-full bg-brand px-3 py-1 text-[13px] font-medium text-white tabular" aria-label={`Time taken ${clock(elapsed)}`}>
+            <Timer className="size-4" aria-hidden="true" />
+            {clock(elapsed)}
+          </span>
+        )}
         <button
           type="button"
           onClick={() => setShowNav((v) => !v)}
@@ -396,7 +541,7 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
           <span className="flex-1" />
           {last ? (
             <button type="button" onClick={() => (unanswered ? setConfirmFinish(true) : finish())} className="cfx-btn cfx-btn-primary min-w-40">
-              <ListChecks /> Finish and check
+              <ListChecks /> {isMock ? "Hand in" : "Finish and check"}
             </button>
           ) : (
             <button type="button" onClick={() => setIndex((i) => i + 1)} className="cfx-btn cfx-btn-primary min-w-40">
@@ -416,21 +561,23 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
             ) : (
               <>
                 <h3 id="fin-h" className="text-[18px] font-semibold">
-                  Finish this set?
+                  {isMock ? "Hand in this exam?" : "Finish this set?"}
                 </h3>
                 <p className="text-[15px] text-text-2">
-                  {unanswered ? `${unanswered} question${unanswered === 1 ? " is" : "s are"} not answered. Unanswered questions are skipped and not recorded.` : "All questions are answered."}
+                  {unanswered
+                    ? `${unanswered} question${unanswered === 1 ? " is" : "s are"} not answered. ${isMock ? "Unanswered questions count as wrong." : "Unanswered questions are skipped and not recorded."}`
+                    : "All questions are answered."}
                 </p>
                 <div className="flex flex-col gap-2 sm:flex-row-reverse">
                   <button type="button" onClick={finish} className="cfx-btn cfx-btn-primary">
-                    Finish and check
+                    {isMock ? "Hand in" : "Finish and check"}
                   </button>
                   <button type="button" onClick={() => setConfirmFinish(false)} className="cfx-btn cfx-btn-outline">
                     Keep going
                   </button>
                 </div>
                 <Link href="/dashboard" className="text-center text-[14px] text-accent">
-                  Leave without saving any answers
+                  {isMock ? "Leave without handing in (the clock keeps running)" : "Leave without saving any answers"}
                 </Link>
               </>
             )}
