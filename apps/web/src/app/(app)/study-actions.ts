@@ -1,0 +1,156 @@
+"use server";
+import { revalidatePath } from "next/cache";
+import { z } from "zod";
+import type { FormState } from "@/components/ui/form-message";
+import { db } from "@/server/db";
+import { getActiveStudy } from "@/server/learner";
+import { requireUser } from "@/server/session";
+
+const logSchema = z.object({
+  minutes: z.coerce.number().int().min(1, "At least 1 minute").max(720, "At most 12 hours per entry"),
+  kind: z.enum(["reading", "video", "practice", "flashcards", "lab", "mock_exam", "review", "other"]),
+  objectiveId: z.preprocess((v) => (v === "" || v == null ? null : v), z.string().nullable()),
+  /** Local date/time from <input type="datetime-local">, interpreted as UTC offset supplied by the client. */
+  occurredAt: z.preprocess((v) => (v === "" || v == null ? null : v), z.string().datetime({ offset: true }).nullable()),
+  note: z.string().trim().max(500).optional(),
+});
+
+export async function logStudyActivity(_: FormState, form: FormData): Promise<FormState> {
+  const user = await requireUser();
+  const parsed = logSchema.safeParse(Object.fromEntries(form));
+  if (!parsed.success) {
+    return { message: "Check the highlighted fields.", errors: Object.fromEntries(parsed.error.issues.map((i) => [String(i.path[0]), i.message])) };
+  }
+  const v = parsed.data;
+  const study = await getActiveStudy(user.id);
+  if (!study) return { message: "Choose a certification first." };
+
+  // The objective must belong to the learner's active certification.
+  let objectiveId: string | null = null;
+  if (v.objectiveId) {
+    const ok = study.domains.some((d) => d.objectives.some((o) => o.id === v.objectiveId));
+    if (!ok) return { message: "Unknown objective." };
+    objectiveId = v.objectiveId;
+  }
+  const occurredAt = v.occurredAt ? new Date(v.occurredAt) : new Date();
+  if (occurredAt.getTime() > Date.now() + 5 * 60_000) return { message: "Study time cannot be in the future.", errors: { occurredAt: "In the future" } };
+  if (occurredAt.getTime() < Date.now() - 365 * 86_400_000) return { message: "Entries older than a year are not accepted.", errors: { occurredAt: "Too old" } };
+
+  const d = db();
+  await d.$transaction(async (tx) => {
+    await tx.studyActivity.create({
+      data: { userId: user.id, enrollmentId: study.enrollment.id, objectiveId, kind: v.kind, minutes: v.minutes, note: v.note || null, occurredAt },
+    });
+    if (objectiveId) {
+      // Studying an objective marks it in progress (never completed, and never mastery).
+      const existing = await tx.objectiveProgress.findUnique({ where: { enrollmentId_objectiveId: { enrollmentId: study.enrollment.id, objectiveId } } });
+      if (!existing) {
+        await tx.objectiveProgress.create({ data: { enrollmentId: study.enrollment.id, objectiveId, status: "in_progress", startedAt: occurredAt, lastActivityAt: occurredAt } });
+      } else {
+        await tx.objectiveProgress.update({
+          where: { id: existing.id },
+          data: { lastActivityAt: occurredAt, ...(existing.status === "not_started" ? { status: "in_progress", startedAt: occurredAt } : {}) },
+        });
+      }
+    }
+  });
+  revalidatePath("/", "layout");
+  return { ok: true, message: `Logged ${v.minutes} minutes.` };
+}
+
+const statusSchema = z.object({ objectiveId: z.string().min(1), status: z.enum(["not_started", "in_progress", "completed"]) });
+
+export async function setObjectiveStatus(form: FormData): Promise<void> {
+  const user = await requireUser();
+  const parsed = statusSchema.safeParse(Object.fromEntries(form));
+  if (!parsed.success) return;
+  const { objectiveId, status } = parsed.data;
+  const study = await getActiveStudy(user.id);
+  if (!study || !study.domains.some((d) => d.objectives.some((o) => o.id === objectiveId))) return;
+  const now = new Date();
+  await db().objectiveProgress.upsert({
+    where: { enrollmentId_objectiveId: { enrollmentId: study.enrollment.id, objectiveId } },
+    create: { enrollmentId: study.enrollment.id, objectiveId, status, startedAt: status === "not_started" ? null : now, completedAt: status === "completed" ? now : null, lastActivityAt: now },
+    update: { status, completedAt: status === "completed" ? now : null, lastActivityAt: now, ...(status === "not_started" ? { startedAt: null } : {}) },
+  });
+  revalidatePath("/", "layout");
+}
+
+export async function deleteStudyActivity(form: FormData): Promise<void> {
+  const user = await requireUser();
+  const id = String(form.get("id") ?? "");
+  if (!id) return;
+  // deleteMany with userId guarantees users can only delete their own entries.
+  await db().studyActivity.deleteMany({ where: { id, userId: user.id } });
+  revalidatePath("/", "layout");
+}
+
+/**
+ * Mark an outside resource (video, article...) as watched/read, or unmark it. Watching something linked to
+ * an objective moves that objective to "in progress"; it never completes it and never counts as mastery.
+ */
+export async function toggleResourceDone(form: FormData): Promise<void> {
+  const user = await requireUser();
+  const resourceId = String(form.get("resourceId") ?? "");
+  const study = await getActiveStudy(user.id);
+  if (!study || !resourceId) return;
+  const d = db();
+  const resource = await d.packResource.findFirst({
+    where: { id: resourceId, packRowId: study.pack.id, retiredAt: null },
+    select: { id: true, objectives: { select: { objectiveId: true } } },
+  });
+  if (!resource) return;
+  const enrollmentId = study.enrollment.id;
+  await d.$transaction(async (tx) => {
+    const existing = await tx.resourceProgress.findUnique({ where: { enrollmentId_resourceId: { enrollmentId, resourceId } } });
+    if (existing) {
+      await tx.resourceProgress.delete({ where: { id: existing.id } });
+      return;
+    }
+    await tx.resourceProgress.create({ data: { enrollmentId, resourceId } });
+    const now = new Date();
+    for (const { objectiveId } of resource.objectives) {
+      const progress = await tx.objectiveProgress.findUnique({ where: { enrollmentId_objectiveId: { enrollmentId, objectiveId } } });
+      if (!progress) await tx.objectiveProgress.create({ data: { enrollmentId, objectiveId, status: "in_progress", startedAt: now, lastActivityAt: now } });
+      else await tx.objectiveProgress.update({ where: { id: progress.id }, data: { lastActivityAt: now, ...(progress.status === "not_started" ? { status: "in_progress", startedAt: now } : {}) } });
+    }
+  });
+  revalidatePath("/", "layout");
+}
+
+/** Toggle "read" on a lesson of the active certification. Reading starts the lesson's objectives. */
+export async function toggleLessonRead(form: FormData): Promise<void> {
+  const user = await requireUser();
+  const lessonId = z.string().min(1).max(40).safeParse(form.get("lessonId"));
+  if (!lessonId.success) return;
+  const study = await getActiveStudy(user.id);
+  if (!study) return;
+  const lesson = await db().packLesson.findFirst({
+    where: { id: lessonId.data, packRowId: study.pack.id, retiredAt: null },
+    select: { id: true, revision: true, objectives: { select: { objectiveId: true } } },
+  });
+  if (!lesson) return;
+  const enrollmentId = study.enrollment.id;
+  const now = new Date();
+  await db().$transaction(async (tx) => {
+    const existing = await tx.lessonProgress.findUnique({ where: { enrollmentId_lessonId: { enrollmentId, lessonId: lesson.id } } });
+    if (existing && existing.revision >= lesson.revision) {
+      await tx.lessonProgress.delete({ where: { id: existing.id } });
+      return;
+    }
+    await tx.lessonProgress.upsert({
+      where: { enrollmentId_lessonId: { enrollmentId, lessonId: lesson.id } },
+      create: { enrollmentId, lessonId: lesson.id, revision: lesson.revision },
+      update: { revision: lesson.revision, completedAt: now },
+    });
+    for (const { objectiveId } of lesson.objectives) {
+      await tx.objectiveProgress.upsert({
+        where: { enrollmentId_objectiveId: { enrollmentId, objectiveId } },
+        create: { enrollmentId, objectiveId, status: "in_progress", startedAt: now, lastActivityAt: now },
+        update: { lastActivityAt: now },
+      });
+      await tx.objectiveProgress.updateMany({ where: { enrollmentId, objectiveId, status: "not_started" }, data: { status: "in_progress", startedAt: now } });
+    }
+  });
+  revalidatePath("/", "layout");
+}

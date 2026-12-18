@@ -1,0 +1,21 @@
+# CompTIA Network+ (N10-009) pack
+
+Status: **draft content** (v0.3.1). Run `pnpm packs:validate` for the current coverage report.
+
+- Exam outline: 5 domains, 25 objectives, learning paths.
+- 88 links to Professor Messer's free N10-009 videos (linked, never copied; each checked on 2026-12-17).
+- 25 lessons (one per objective) and 150 practice questions (six per objective, all six question types).
+
+**How the lessons and questions were made.** They were drafted by an AI model (Claude) on 2026-12-18 from
+general networking knowledge, in original wording, without copying any book, course, CompTIA text or
+question bank. A second, independent AI pass checked every answer key; it found no wrong keys and six
+smaller problems, which were fixed. **No person has reviewed them yet.** Every item is therefore
+`origin: ai_generated` and `reviewStatus: draft`, the app says so on every lesson and question, and draft
+answers count at reduced weight in the readiness estimate. To review an item, check it against official
+documentation, edit it, then set `reviewStatus` to `reviewed` (and `origin` to `ai_assisted` if you
+changed it).
+
+- Exam facts verified against CompTIA's Network+ page on 2026-12-17.
+- Objective titles are **unverified** until checked against the official objectives PDF.
+- CompTIA has published draft Network+ V10 objectives; an N10-010 pack will be a separate pack row and
+  progress will not be merged across exam codes.

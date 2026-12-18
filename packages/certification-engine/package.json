@@ -1,0 +1,24 @@
+{
+  "name": "@certforge/certification-engine",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@certforge/core": "workspace:*",
+    "@certforge/schemas": "workspace:*",
+    "fflate": "^0.8.4",
+    "marked": "^18.4.2",
+    "sanitize-html": "^2.19.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/sanitize-html": "^2.16.2"
+  }
+}

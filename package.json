@@ -1,0 +1,44 @@
+{
+  "name": "certforge",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source, self-hosted certification learning platform",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @certforge/web dev",
+    "dev:worker": "pnpm --filter @certforge/worker dev",
+    "dev:db": "tsx scripts/dev-db.ts",
+    "build": "pnpm -r --filter ./packages/** run build && pnpm --filter @certforge/web build && pnpm --filter @certforge/worker build",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "pnpm -r run lint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "tsx scripts/e2e.ts",
+    "db:generate": "pnpm --filter @certforge/database generate",
+    "db:migrate": "pnpm --filter @certforge/database migrate:dev",
+    "db:deploy": "pnpm --filter @certforge/database migrate:deploy",
+    "packs:validate": "tsx scripts/validate-packs.ts",
+    "packs:hash": "tsx scripts/pack-hash.ts",
+    "packs:schemas": "tsx scripts/export-json-schemas.ts",
+    "admin:recover": "tsx scripts/admin-recover.ts"
+  },
+  "devDependencies": {
+    "@certforge/certification-engine": "workspace:*",
+    "@certforge/core": "workspace:*",
+    "@certforge/database": "workspace:*",
+    "@certforge/schemas": "workspace:*",
+    "@types/node": "^24.19.5",
+    "better-auth": "1.7.30",
+    "dotenv": "^18.0.10",
+    "embedded-postgres": "18.7.0-beta.19",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}

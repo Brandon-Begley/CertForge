@@ -1,0 +1,101 @@
+# Deploying CertForge
+
+> **Status:** the default `docker compose up -d --build` has been built and run once on **amd64**, in a
+> Debian 13 Proxmox LXC created with `deploy/proxmox/create-ct.sh` (Docker 29 / Compose v5, 2026-12-17).
+> Migrations, the setup gate, health check, worker pack sync and a restart all worked. **arm64 has not been
+> built yet**, and the full E2E suite has not been run against a Docker deployment. Please report problems.
+
+## Requirements
+
+- Docker Engine 24+ with Compose v2, on amd64 or arm64 (for example a Proxmox VM or LXC with nesting, a
+  Raspberry Pi 4/5 with a 64-bit OS, or a NAS that runs Docker).
+- About 1 GB RAM for web, worker and PostgreSQL combined, and 2 GB disk plus your data.
+- HTTPS in front of it (reverse proxy or Tailscale Serve) for anything beyond local testing. Secure
+  cookies, PWA install and Web Push all require HTTPS.
+
+## Quick start
+
+```bash
+git clone <your fork or the project repository> certforge && cd certforge
+cp .env.example .env
+# Fill in the three required values:
+#   CERTFORGE_URL=https://certforge.example.com
+#   BETTER_AUTH_SECRET=$(openssl rand -base64 32)
+#   POSTGRES_PASSWORD=$(openssl rand -hex 24)
+docker compose up -d --build
+```
+
+Open `CERTFORGE_URL` and create the administrator with a username and password (email is optional). The
+setup page works only while no administrator exists, and there is no default password. Because the first
+visitor becomes the administrator, finish setup before the instance is reachable by people you don't trust.
+If that isn't possible (for example it is on the internet from the start), set `CERTFORGE_SETUP_TOKEN` in
+`.env` (16+ characters) and the setup page will also ask for it.
+
+What runs:
+
+| Service | Role | Exposed |
+|---|---|---|
+| `db` | PostgreSQL 18 | Internal network only; **no host port** |
+| `migrate` | Applies database migrations, then exits | No |
+| `web` | Next.js server on port 3000 | `127.0.0.1:3000` by default (`CERTFORGE_BIND`, `CERTFORGE_PORT`) |
+| `worker` | Background jobs (heartbeat, pack sync, maintenance) | No |
+
+Volumes: `pgdata` (database) and `appdata` (`/data`: the generated encryption key and future uploads).
+
+## Reverse proxy
+
+The proxy must **set** the client IP header and not merely pass through what the client sent, because
+sign-in rate limiting relies on it.
+
+**Caddy** (sets X-Forwarded-For from the real client by default):
+
+```
+certforge.example.com {
+  reverse_proxy 127.0.0.1:3000
+}
+```
+
+**nginx:**
+
+```nginx
+location / {
+  proxy_pass http://127.0.0.1:3000;
+  proxy_set_header Host $host;
+  proxy_set_header X-Forwarded-For $remote_addr;   # set, don't append
+  proxy_set_header X-Forwarded-Proto $scheme;
+  client_max_body_size 30m;                         # pack uploads
+}
+```
+
+Behind Cloudflare (Tunnel or proxy), set `CERTFORGE_CLIENT_IP_HEADER=cf-connecting-ip`. If your proxy
+appends to X-Forwarded-For, list the proxy's address in `CERTFORGE_TRUSTED_PROXIES`.
+
+Don't publish port 3000 directly to the internet. Without a proxy a client can forge its IP header; a
+per-account sign-in limit (10 failures per 15 minutes) still applies, but the per-IP limit can be bypassed.
+
+## Tailscale
+
+For a private, tailnet-only instance, run `tailscale serve --bg --https=443 http://127.0.0.1:3000` on the
+host and set `CERTFORGE_URL=https://<machine>.<tailnet>.ts.net`. Nothing is exposed publicly, and you
+still get HTTPS.
+
+## Proxmox notes
+
+- **VM:** any Debian or Ubuntu VM with Docker works.
+- **LXC:** use an unprivileged Debian container with `nesting=1` (and `keyctl=1` if Docker requires it).
+  Keep the volumes on storage that your backups include.
+
+## Configuration reference
+
+See `.env.example`. Everything is environment variables; there are no hidden defaults for secrets.
+
+## Account recovery
+
+Shell access to the host is the recovery path. There is deliberately no web endpoint for it:
+
+```bash
+docker compose run --rm migrate pnpm --dir /src admin:recover <username-or-email> [--make-admin] [--unban]
+```
+
+The command prints a one-time temporary password, signs out all of that account's sessions, and records
+the action in the audit log.

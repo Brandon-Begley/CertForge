@@ -1,0 +1,153 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "comptia-network-plus",
+  "name": "CompTIA Network+",
+  "description": "Study pack for the CompTIA Network+ N10-009 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
+  "vendor": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/"
+  },
+  "certification": {
+    "name": "CompTIA Network+",
+    "level": "Core"
+  },
+  "exam": {
+    "code": "N10-009",
+    "revision": "V9",
+    "status": "current",
+    "launchDate": "2024-06-20",
+    "retirementNote": "CompTIA: retirement usually three years after launch (estimated 2027). Draft Network+ V10 objectives are published.",
+    "durationMinutes": 90,
+    "maxQuestions": 90,
+    "questionFormats": [
+      "multiple-choice",
+      "performance-based"
+    ],
+    "passingScore": {
+      "score": 720,
+      "scaleMin": 100,
+      "scaleMax": 900
+    },
+    "officialUrl": "https://www.comptia.org/en-us/certifications/network/",
+    "verification": {
+      "status": "verified",
+      "source": "https://www.comptia.org/en-us/certifications/network/ (exam details and domain summary)",
+      "checkedAt": "2026-12-17"
+    }
+  },
+  "version": "0.3.1",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by CompTIA. CompTIA and Network+ are trademarks of CompTIA, Inc. Practice content in this pack is original and is not taken from any CompTIA exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "30cb28964c031384f47d81b83202adc564fda4ee438c06161a66cdcca64b9282"
+    },
+    "README.md": {
+      "sha256": "37fe16a797858c6cf83a1984eeb29252c1db035b83b0570852206a478d5d35db"
+    },
+    "attribution.json": {
+      "sha256": "f35a50102b50706d8634caab40b11f51c39b66de3446c3e7608e9142d8740d49"
+    },
+    "lessons.json": {
+      "sha256": "794f405bcf4eacdae0825f5e6edf6e2dd425787f8eb0d58a2801b90db929aa47"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "c6647d3283c37a0ded48938604c58bb739291e0b772977f66a94e7064560079e"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "e0754f92043276117ab4167778be9c5ced6014a52a31e38a5ff96d6e6dfe26bb"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "7bb3395f09d3c40635fe8f9534ed2cd25e22369d15bbaf5125795d496e9f4fd0"
+    },
+    "lessons/lesson-1-4.md": {
+      "sha256": "7167e9012fcb3c8d93f3272d2140675ee137eed50b211f2b8855b4075844976d"
+    },
+    "lessons/lesson-1-5.md": {
+      "sha256": "c6bbaf462b11d870ceabcc6fd03e69a781b7175c3ca612aa1f0d4b727190ea5f"
+    },
+    "lessons/lesson-1-6.md": {
+      "sha256": "e10ef436d30a46ea38dca1292250024b280fc9025123c27eea359e06a1baa41b"
+    },
+    "lessons/lesson-1-7.md": {
+      "sha256": "0d45fdf48cd54cf0569c476e6be143a5576fabb47be1c03630b30b49109d5ccf"
+    },
+    "lessons/lesson-1-8.md": {
+      "sha256": "cb0112ebb927a1b55585d14ec9a0c0d6995b917189b15541149a67b898d679cc"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "e617d613fa603ae9bc9d474a959621a225d45c186c0ee89a694bcd97309f0e39"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "7f7e83aae86c0189e82adb960e4d04bbdea2027d7c120be46b7644a1f23e09fc"
+    },
+    "lessons/lesson-2-3.md": {
+      "sha256": "a9e9040feef1929edffc69e46840c9b9fc2001482b9e14589fbd8007d62d9cfe"
+    },
+    "lessons/lesson-2-4.md": {
+      "sha256": "44f0968f8fc0fa30780d1729615f55b661e94a76d44602ad2c76b1ef8c7ef4ed"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "616ee94726d9caae66587dfe91c5e5bb99a831bab217db6c35161229c5c7c109"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "8a31426219d958c159d1dedf6bb410a34859be67158a29c5b1ff0998dfeadca7"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "4e0984ec94064cffbc33d786e6b8d0d93b87848c905da8f6c6fb908ba6e0cc22"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "1fa9c2373d458de41b32d253e9285dea08bd0949ae9de052e6571693f9ad2a6f"
+    },
+    "lessons/lesson-3-5.md": {
+      "sha256": "719c8534420de92b7c7f8de2182ee327c33b873b3e085fe7dc517338cff43039"
+    },
+    "lessons/lesson-4-1.md": {
+      "sha256": "3a3f50ad76213cba410eaa2c6d262e74886f4359a539db9abb5c8e7a6c1dfae0"
+    },
+    "lessons/lesson-4-2.md": {
+      "sha256": "7c521030dd63e6939b2ac8c42874187c8b49e63deec3056b236e517d3c09e1dc"
+    },
+    "lessons/lesson-4-3.md": {
+      "sha256": "27aa902e471701f9ae78e566cc5eef4d6433b9c18d2ffde1f0a4409ea3f55d0c"
+    },
+    "lessons/lesson-5-1.md": {
+      "sha256": "5de3c72eec9824d34791521d2f0a87a39b8a19667218093ecf5ffdaf33554f80"
+    },
+    "lessons/lesson-5-2.md": {
+      "sha256": "edf7aeccddc1958a03eb82cbfb42295c90818962366c459b4b9093de25f1e200"
+    },
+    "lessons/lesson-5-3.md": {
+      "sha256": "2a4152466fdbc9be652a542ca1271dd92dd11d1960a0fd599b031e6a1512b0ee"
+    },
+    "lessons/lesson-5-4.md": {
+      "sha256": "dfcd9dd22fc0f250de0ecfb220ca9d1a78922fa06154abd38ddb6f34ead1d9dd"
+    },
+    "lessons/lesson-5-5.md": {
+      "sha256": "74f3e2fc39d2b36f9fa91e6b02e0c8c6a19a87d226b96dc6629fa0425c5e298e"
+    },
+    "objectives.json": {
+      "sha256": "a6b444176309c8930afed116104cfa7964e1c71076d60d61d4bd5c0f4483d4ad"
+    },
+    "questions.json": {
+      "sha256": "1ac1b914961b281f5d54c65dbc5d421f5cd69ebfc14c14c4eb7baa459676c076"
+    },
+    "resources.json": {
+      "sha256": "3b174f2b40e5d3c579a03e2e21f3aadf99492c3e099c8ccb56ad1455e05208d9"
+    }
+  }
+}

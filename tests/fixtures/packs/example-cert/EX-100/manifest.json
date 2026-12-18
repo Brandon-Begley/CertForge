@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "id": "example-cert",
+  "name": "Example Certification",
+  "description": "Fictional certification used by automated tests to prove the core is certification-agnostic.",
+  "vendor": {
+    "name": "Example Vendor"
+  },
+  "certification": {
+    "name": "Example Certified Practitioner",
+    "level": "Foundational"
+  },
+  "exam": {
+    "code": "EX-100",
+    "revision": "1",
+    "status": "current",
+    "durationMinutes": 60,
+    "maxQuestions": 40,
+    "questionFormats": [
+      "multiple-choice"
+    ],
+    "verification": {
+      "status": "verified",
+      "source": "Fictional",
+      "checkedAt": "2026-12-17"
+    }
+  },
+  "version": "1.0.0",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "disclaimer": "Fictional test certification.",
+  "files": {
+    "LICENSE": {
+      "sha256": "b372643c9cd8cc650af41262f2b04e75064c511aec07fcf836b9daad79939410"
+    },
+    "assessments.json": {
+      "sha256": "4faa9b86f624e753847016ac0df998ed5969f84e3ba0eb160554f71ba2d49a2c"
+    },
+    "attribution.json": {
+      "sha256": "cbeaed6a4d1e6af90af9e4d70485b2f9bc7edc40c7c6f411dea91880b5fe27a1"
+    },
+    "flashcards.json": {
+      "sha256": "493e949e2f3fbd3fa843a2f2eac06c669d76b13053184dbe0c2988bc611e6e23"
+    },
+    "glossary.json": {
+      "sha256": "4d1f02a8de83f7b3024e552a591eb8ba6b85b3585bc3623c3d668c1ac2dcf408"
+    },
+    "lessons.json": {
+      "sha256": "a4ca930cb0e756b78a18ef38ee6192f6b3527b0c7fdfe04b0194046c4065f1e5"
+    },
+    "lessons/a1-alpha-widgets.md": {
+      "sha256": "4b220f0273ae470587653a956874087aa0ae1ae2d40611de673c7e2e143237ec"
+    },
+    "objectives.json": {
+      "sha256": "f91acf83d9d3fd942857c0732227b3e4a98056cad82ed3475314e33ff4de56fb"
+    },
+    "questions.json": {
+      "sha256": "edb0628b0d0adea8f67940d59e988e07bf7bb4cfd285890817708a8ad0001081"
+    }
+  }
+}

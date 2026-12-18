@@ -1,0 +1,1 @@
+{ "items": [{ "id": "ex-diag", "title": "Diagnostic", "kind": "diagnostic", "durationMinutes": 10, "questionCount": 3, "selection": { "strategy": "fixed", "questionIds": ["exq-001", "exq-002", "exq-003"] } }] }

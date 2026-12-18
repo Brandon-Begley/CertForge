@@ -1,0 +1,59 @@
+# Changelog
+
+All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
+versioning: [SemVer](https://semver.org/).
+
+## [Unreleased] – 0.1.0
+
+### Added
+- Onboarding: prior certifications are picked from a list (with "None yet"); typing is only for unlisted ones.
+
+### Added (lessons and practice)
+- Lesson reader: sanitised Markdown lessons per objective, "Mark as read", and an "updated since you read
+  it" note when a lesson's revision changes.
+- Practice: all six question types (single and multiple choice, true/false, matching, ordering,
+  fill-in-the-blank), graded on the server; answers and explanations are only sent after you answer.
+  Missed questions come back first. New Practice section in the navigation.
+- Practice answers now feed the readiness estimate (unreviewed questions at reduced weight).
+- Pack format: new `origin` value `ai_generated` (AI-drafted, not yet edited by a person), also on lessons.
+- Network+ pack 0.3.1: 25 lessons and 150 questions, drafted by AI and labelled as such; not yet reviewed
+  by a person.
+
+### Fixed
+- Local development, test and E2E databases are now created as UTF-8 (on Windows they defaulted to
+  WIN1252 and rejected lesson text). Docker deployments were unaffected.
+
+### Added (study material)
+- Study material per objective: packs' `resources.json` is now installed (new tables `pack_resource`,
+  `resource_objective`, `resource_progress`) and shown on each objective with a "watched" checkbox;
+  course-wide material appears at the top of Study. Watching something starts the objective, never
+  completes it.
+- Network+ pack 0.2.0: 88 links to Professor Messer's free N10-009 videos, mapped to all 25 objectives.
+  Every link was opened on 2026-12-17 and its page title matched the video name.
+
+### Changed
+- Visual identity "study notebook": warm paper, ink text, forest-green accent, highlighter yellow for the
+  active section and selections, Fraunces serif headings, ruled-paper backgrounds, new tick-and-highlighter
+  logo. Re-validated colour contrast and chart palette. (Replaces a navy/terminal look that was too close
+  to the owner's personal site.)
+- Navigation renamed and explained: Today, Study, Certifications, Settings, Admin, each with a one-line
+  description; every page states its purpose; a dismissible "How CertForge works" guide on Today.
+- Onboarding is a five-step wizard (certification, experience, certifications held, schedule, plan
+  summary) with a progress bar, Back/Next and an editable summary.
+- Dashboard opens with a greeting and a "Start/Continue" button for the next objective.
+- First-run setup asks only for a username, password and confirmation (email optional) instead of a
+  token from the server log. The token is now opt-in via `CERTFORGE_SETUP_TOKEN`. New instances start with
+  invite-only registration; the site name stays "CertForge" for now.
+- Phase 0 foundations: architecture, ADRs 0001–0012, database schema, certification pack format v1 with
+  validator and installer, readiness model v1, design system, notification provider design.
+- Phase 1: setup wizard, sign-in with per-IP and per-account throttling, registration
+  policy and invites, onboarding, dashboard, objective tracking and study logging, certifications,
+  settings, administration (users, registration, packs, audit log), offline account recovery script,
+  background worker.
+- CompTIA Network+ N10-009 pack: exam facts and domain weights verified, objective titles **unverified**,
+  no study content yet.
+- Docker images, Compose file and CI workflow (written; not yet run).
+
+### Fixed
+- Forms no longer clear the user's answers when the server returns a validation error (onboarding, setup,
+  registration, settings, admin create-user).

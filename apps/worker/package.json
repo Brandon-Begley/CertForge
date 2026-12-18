@@ -1,0 +1,22 @@
+{
+  "name": "@certforge/worker",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "node build.mjs",
+    "start": "node dist/index.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@certforge/core": "workspace:*",
+    "@certforge/database": "workspace:*",
+    "dotenv": "^18.0.10",
+    "pg-boss": "^12.43.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

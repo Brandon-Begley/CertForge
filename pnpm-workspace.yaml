@@ -1,0 +1,36 @@
+packages:
+  - apps/*
+  - packages/*
+
+# pnpm only runs dependency install scripts for packages approved here.
+allowBuilds:
+  "@embedded-postgres/windows-x64": true
+  "@embedded-postgres/linux-x64": true
+  "@embedded-postgres/linux-arm64": true
+  "@embedded-postgres/darwin-x64": true
+  "@embedded-postgres/darwin-arm64": true
+  "@prisma/engines": true
+  prisma: true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+
+minimumReleaseAgeExclude:
+  - "@next/env@16.5.3"
+  - "@next/swc-darwin-arm64@16.5.3"
+  - "@next/swc-darwin-x64@16.5.3"
+  - "@next/swc-linux-arm64-gnu@16.5.3"
+  - "@next/swc-linux-arm64-musl@16.5.3"
+  - "@next/swc-linux-x64-gnu@16.5.3"
+  - "@next/swc-linux-x64-musl@16.5.3"
+  - "@next/swc-win32-arm64-msvc@16.5.3"
+  - "@next/swc-win32-x64-msvc@16.5.3"
+  - lucide-react@1.94.0
+  - next@16.5.3
+  - "@playwright/test@1.66.1"
+  - playwright-core@1.66.1
+  - playwright@1.66.1
+  - pg-boss@12.43.0
+
+# Run package scripts with a cross-platform shell (env-var prefixes work on Windows too).
+shellEmulator: true

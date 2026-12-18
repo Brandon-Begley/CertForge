@@ -1,0 +1,20 @@
+{
+  "domains": [
+    {
+      "id": "A",
+      "title": "Alpha concepts",
+      "weight": 60,
+      "objectives": [
+        { "id": "A.1", "title": "Describe alpha widgets", "verification": { "status": "verified" } },
+        { "id": "A.2", "title": "Configure alpha widgets", "children": [{ "id": "A.2.a", "title": "Widget ports" }], "verification": { "status": "verified" } }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Beta operations",
+      "weight": 40,
+      "objectives": [{ "id": "B.1", "title": "Operate beta gadgets", "verification": { "status": "verified" } }]
+    }
+  ],
+  "learningPaths": [{ "id": "default", "title": "Default path", "objectiveIds": ["A.1", "A.2", "B.1"] }]
+}

@@ -1,0 +1,387 @@
+import { expect, test, type Page } from "@playwright/test";
+import { strToU8, zipSync } from "fflate";
+import { execFileSync } from "node:child_process";
+import { mkdirSync } from "node:fs";
+
+/**
+ * Core Phase 1 flows against a fresh instance (scripts/e2e.ts). Tests run in order and share state:
+ * setup → onboarding → dashboard → study logging → invites → isolation → admin → packs → mobile.
+ */
+test.describe.configure({ mode: "serial" });
+
+const ADMIN = { username: "avery", password: "correct horse battery 1" };
+const LEARNER = { name: "Lee Learner", username: "lee", email: "lee@example.test", password: "another long password 2" };
+const SHOTS = "../../test-results/screenshots";
+mkdirSync(SHOTS, { recursive: true });
+
+let inviteLink = "";
+
+/**
+ * Each test signs in from its own documentation-range client address, so the per-IP sign-in limit
+ * (5 a minute) applies per test rather than across the whole run. The limiter itself is tested separately.
+ */
+let clientNo = 0;
+async function signIn(page: Page, identifier: string, password: string) {
+  clientNo += 1;
+  await page.setExtraHTTPHeaders({ "x-forwarded-for": `192.0.2.${clientNo}` });
+  await page.goto("/sign-in");
+  await page.getByLabel("Email or username").fill(identifier);
+  await page.getByLabel("Password").fill(password);
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page).not.toHaveURL(/\/sign-in/);
+}
+
+test("fresh instance sends everyone to setup, which asks only for a username and password", async ({ page }) => {
+  await page.goto("/");
+  await expect(page).toHaveURL(/\/setup$/);
+  await page.goto("/dashboard");
+  await expect(page).toHaveURL(/\/setup$/);
+  await expect(page.getByLabel("Setup token")).toHaveCount(0); // no token unless CERTFORGE_SETUP_TOKEN is set
+  await page.getByLabel("Username").fill(ADMIN.username);
+  await page.getByLabel("Password", { exact: true }).fill(ADMIN.password);
+  await page.getByLabel("Confirm password").fill("something else entirely");
+  await page.getByRole("button", { name: "Create administrator" }).click();
+  await expect(page.getByText("The passwords do not match")).toBeVisible();
+  await expect(page.getByLabel("Username")).toHaveValue(ADMIN.username);
+});
+
+test("first administrator completes setup and onboarding", async ({ page }) => {
+  await page.goto("/setup");
+  await page.getByLabel("Username").fill(ADMIN.username);
+  await page.getByLabel("Password", { exact: true }).fill(ADMIN.password);
+  await page.getByLabel("Confirm password").fill(ADMIN.password);
+  // Email left empty: the account works with the username alone.
+  await page.getByRole("button", { name: "Create administrator" }).click();
+
+  await expect(page).toHaveURL(/\/onboarding$/);
+  const next = page.getByRole("button", { name: "Next" });
+
+  // Step 1: certification. Both bundled packs were installed during setup.
+  await expect(page.getByText("Step 1 of 5")).toBeVisible();
+  await expect(page.getByRole("radio", { name: /N10-009/ })).toBeVisible();
+  await expect(page.getByRole("radio", { name: /EX-100/ })).toBeVisible();
+  await page.getByRole("radio", { name: /CompTIA Network\+/ }).check();
+  await page.screenshot({ path: `${SHOTS}/onboarding-step1.png`, fullPage: true });
+  await next.click();
+
+  // Step 2: experience.
+  await page.getByRole("radio", { name: /Working IT professional/ }).check();
+  await next.click();
+
+  // Step 3: prior certifications need an explicit answer (a selection or "None yet").
+  await next.click();
+  await expect(page.getByText("Pick the certifications you hold, or None yet.")).toBeVisible();
+  const none = page.getByRole("checkbox", { name: "None yet" });
+  const aPlus = page.getByRole("checkbox", { name: "CompTIA A+" });
+  await page.locator("label", { hasText: /^None yet$/ }).click();
+  await expect(none).toBeChecked();
+  await page.getByText("CompTIA A+", { exact: true }).click(); // choosing one clears "None yet"
+  await expect(aPlus).toBeChecked();
+  await expect(none).not.toBeChecked();
+  await page.getByText("Cisco CCNA", { exact: true }).click();
+  await page.screenshot({ path: `${SHOTS}/onboarding-step3.png`, fullPage: true });
+  await next.click();
+
+  // Step 4: schedule.
+  await page.getByLabel("Target exam date").fill("2027-03-15");
+  await page.getByLabel("Timezone").selectOption("America/Chicago");
+  await next.click();
+
+  // Step 5: the plan summary reflects every answer, and going back keeps them.
+  await expect(page.getByText("Step 5 of 5")).toBeVisible();
+  const plan = page.locator("dl");
+  await expect(plan.getByText("CompTIA A+, Cisco CCNA")).toBeVisible();
+  await expect(plan.getByText(/^2027-03-15/)).toBeVisible();
+  await expect(plan.getByText("Working IT professional")).toBeVisible();
+  await page.getByRole("button", { name: "Back" }).click();
+  await expect(page.getByLabel("Target exam date")).toHaveValue("2027-03-15");
+  await expect(page.getByLabel("Timezone")).toHaveValue("America/Chicago");
+  await next.click();
+  await page.screenshot({ path: `${SHOTS}/onboarding.png`, fullPage: true });
+  await page.getByRole("button", { name: "Start studying" }).click();
+
+  await expect(page).toHaveURL(/\/dashboard$/);
+  await expect(page.getByRole("heading", { name: /^(Good (morning|afternoon|evening)|Burning the midnight oil), avery\.$/ })).toBeVisible();
+  await expect(page.getByText("N10-009").first()).toBeVisible();
+  // Honest empty states: no fabricated numbers.
+  await expect(page.getByText("Insufficient evidence")).toBeVisible();
+  await expect(page.getByText("No study time logged yet")).toBeVisible();
+  await expect(page.getByText("0/25")).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/dashboard-empty.png`, fullPage: true });
+});
+
+test("setup cannot be repeated", async ({ page }) => {
+  await page.goto("/setup");
+  await expect(page).toHaveURL(/\/sign-in$/);
+});
+
+test("logging study time and completing an objective update the dashboard", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await expect(page).toHaveURL(/\/dashboard$/);
+
+  await page.getByRole("button", { name: "Log study time" }).click();
+  const dialog = page.getByRole("dialog");
+  await dialog.getByLabel("Minutes").fill("40");
+  await dialog.getByLabel("Activity").selectOption("video");
+  const objectiveValue = await dialog.locator('select[name="objectiveId"] option', { hasText: /^1\.4 / }).getAttribute("value");
+  await dialog.getByLabel("Objective").selectOption(objectiveValue!);
+  await dialog.getByRole("button", { name: "Save" }).click();
+  await expect(dialog).toBeHidden();
+
+  await expect(page.getByText("40 min").first()).toBeVisible();
+  await expect(page.getByText("1 day", { exact: true })).toBeVisible(); // streak
+  await expect(page.getByText("1 in progress")).toBeVisible();
+
+  await page.goto("/learn/1.4");
+  await expect(page.getByRole("heading", { name: /1\.4/ })).toBeVisible();
+  await page.getByRole("button", { name: "Completed" }).click();
+  await expect(page.getByRole("button", { name: "Completed" })).toHaveAttribute("aria-pressed", "true");
+
+  await page.goto("/dashboard");
+  await expect(page.getByText("1/25")).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/dashboard-activity.png`, fullPage: true });
+});
+
+test("study material: each objective links verified resources and tracks what you've watched", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/learn");
+  // Course-wide material sits above the domains; objectives show how much of their material is done.
+  await expect(page.getByRole("heading", { name: "Start here" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /free N10-009 Network\+ training course/ })).toHaveAttribute("href", /^https:\/\/www\.professormesser\.com\//);
+
+  await page.goto("/learn/1.1");
+  await expect(page.getByRole("heading", { name: "Videos and links" })).toBeVisible();
+  const video = page.getByRole("link", { name: /Understanding the OSI Model/ });
+  await expect(video).toHaveAttribute("href", "https://www.professormesser.com/network-plus/n10-009/n10-009-video/understanding-the-osi-model-n10-009/");
+  await expect(video).toHaveAttribute("target", "_blank");
+  await expect(video).toHaveAttribute("rel", /noopener/);
+  await expect(page.getByText("0 of 1 done")).toBeVisible();
+
+  const box = page.getByRole("checkbox", { name: /Understanding the OSI Model/ });
+  await expect(box).toHaveAttribute("aria-checked", "false");
+  await box.click();
+  await expect(page.getByText("1 of 1 done")).toBeVisible();
+  await expect(page.getByRole("checkbox", { name: /Understanding the OSI Model/ })).toHaveAttribute("aria-checked", "true");
+  // Watching material starts the objective (never completes it).
+  await expect(page.getByRole("button", { name: "In progress" })).toHaveAttribute("aria-pressed", "true");
+  await page.screenshot({ path: `${SHOTS}/objective-study-material.png`, fullPage: true });
+
+  await page.goto("/learn");
+  await expect(page.getByText("1/1 watched")).toBeVisible();
+});
+
+test("lessons: an objective links its lesson, which is labelled AI-drafted and can be marked read", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/learn/1.1");
+  await expect(page.getByRole("heading", { name: "Lesson" })).toBeVisible();
+  await page.getByRole("link", { name: "The OSI model, layer by layer" }).click();
+  await expect(page).toHaveURL(/\/learn\/1\.1\/lessons\/lesson-1-1$/);
+  await expect(page.getByRole("heading", { level: 1, name: "The OSI model, layer by layer" })).toBeVisible();
+  await expect(page.getByText("Drafted by AI and not yet reviewed by a person.")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Exam tips" })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/lesson.png`, fullPage: true });
+  await page.getByRole("button", { name: "Mark as read" }).click();
+  await expect(page.getByRole("button", { name: "Read" })).toHaveAttribute("aria-pressed", "true");
+});
+
+test("practice: answer a question, get graded with an explanation, and it counts on the objective", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/practice?objective=1.2");
+  await expect(page.getByRole("heading", { level: 1, name: "Check what you know" })).toBeVisible();
+  await expect(page.getByText("AI-drafted, not yet reviewed by a person")).toBeVisible();
+  const check = page.getByRole("button", { name: "Check answer" });
+  await expect(check).toBeDisabled();
+  await page.screenshot({ path: `${SHOTS}/practice-question.png`, fullPage: true });
+
+  // Answer whatever type was served (order is random): any valid answer will do.
+  const main = page.locator("main");
+  if (await main.getByRole("checkbox").count()) {
+    const boxes = main.getByRole("checkbox");
+    await boxes.nth(0).check();
+    await boxes.nth(1).check();
+  } else if (await main.getByRole("radio").count()) {
+    await main.getByRole("radio").first().check();
+  } else if (await main.getByRole("button", { name: /^Move ".*" down$/ }).count()) {
+    await main.getByRole("button", { name: /^Move ".*" down$/ }).first().click();
+  } else if ((await main.locator("fieldset select").count()) > 0) {
+    const selects = main.locator("fieldset select");
+    for (let i = 0; i < (await selects.count()); i++) await selects.nth(i).selectOption({ index: 1 });
+  } else {
+    await main.getByLabel("Your answer").fill("an answer");
+  }
+  await expect(check).toBeEnabled();
+  await check.click();
+  await expect(main.getByRole("status").filter({ hasText: /^(Correct|Partly correct|Not quite)/ })).toBeVisible();
+  await expect(page.getByText(/This session: [01] of 1 correct\./)).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/practice-feedback.png`, fullPage: true });
+  await page.getByRole("button", { name: "Next question" }).click();
+  await expect(page.getByRole("button", { name: "Check answer" })).toBeVisible();
+
+  await page.goto("/learn/1.2");
+  await expect(page.getByText(/^1 of 6 questions tried/)).toBeVisible();
+  await expect(page.getByRole("button", { name: "In progress" })).toHaveAttribute("aria-pressed", "true");
+});
+
+test("admin creates an invitation", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/admin/registration");
+  await page.getByLabel("Email (optional)").fill(LEARNER.email);
+  await page.getByRole("button", { name: "Create invitation link" }).click();
+  const link = page.getByLabel("Invitation link", { exact: true });
+  await expect(link).toBeVisible();
+  inviteLink = await link.inputValue();
+  expect(inviteLink).toContain("/register?invite=");
+  await page.screenshot({ path: `${SHOTS}/admin-registration.png`, fullPage: true });
+});
+
+test("registration without an invitation is refused", async ({ page }) => {
+  await page.goto("/register");
+  await expect(page.getByText("Registration is closed")).toBeVisible();
+  await page.goto("/register?invite=forged-token-forged-token-forged");
+  await expect(page.getByText("This invitation is not valid")).toBeVisible();
+});
+
+test("invited learner registers and sees only their own data", async ({ page }) => {
+  await page.goto(inviteLink);
+  await expect(page.getByLabel("Email")).toHaveValue(LEARNER.email);
+  await page.getByLabel("Name", { exact: true }).fill(LEARNER.name);
+  await page.getByLabel("Username").fill(LEARNER.username);
+  await page.getByLabel("Password").fill(LEARNER.password);
+  await page.getByRole("button", { name: "Create account" }).click();
+  await expect(page).toHaveURL(/\/onboarding$/);
+  const next = page.getByRole("button", { name: "Next" });
+  await page.getByRole("radio", { name: /CompTIA Network\+/ }).check();
+  await next.click();
+  await page.getByRole("radio", { name: /New to IT/ }).check();
+  await next.click();
+  await page.locator("label", { hasText: /^None yet$/ }).click();
+  await next.click();
+  await page.getByLabel("I don't have an exam date yet").check();
+  await next.click();
+  await expect(page.locator("dl").getByText("No date yet")).toBeVisible();
+  await page.getByRole("button", { name: "Start studying" }).click();
+  await expect(page).toHaveURL(/\/dashboard$/);
+
+  // Isolation: the admin's 40 minutes and completed objective are not visible here.
+  await expect(page.getByText("No study time logged yet")).toBeVisible();
+  await expect(page.getByText("0/25")).toBeVisible();
+  await expect(page.getByText("No date")).toBeVisible();
+  // Beginner path starts with the OSI model objective.
+  await expect(page.getByText("Start here (foundations-first order)")).toBeVisible();
+
+  // Learners cannot reach administration, and the nav does not offer it.
+  await expect(page.getByRole("link", { name: /^Admin/ })).toHaveCount(0);
+  await page.goto("/admin/users");
+  await expect(page).toHaveURL(/\/dashboard\?denied=1$/);
+});
+
+test("the invitation cannot be reused", async ({ browser }) => {
+  const ctx = await browser.newContext();
+  const page = await ctx.newPage();
+  await page.goto(inviteLink);
+  await expect(page.getByText("This invitation is not valid")).toBeVisible();
+  await ctx.close();
+});
+
+test("admin sees users, rejects a malicious pack and keeps an audit trail", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/admin/users");
+  await expect(page.getByText("@lee")).toBeVisible();
+  await expect(page.getByText("No email")).toBeVisible(); // the admin skipped email at setup
+  await expect(page.getByText("no-email.invalid")).toHaveCount(0);
+
+  await page.goto("/admin/packs");
+  await expect(page.getByText("comptia-network-plus")).toBeVisible();
+  const evil = zipSync({ "manifest.json": strToU8("{}"), "../../etc/evil.json": strToU8("{}") });
+  await page.locator('input[name="archive"]').setInputFiles({ name: "evil.zip", mimeType: "application/zip", buffer: Buffer.from(evil) });
+  await page.getByRole("button", { name: "Validate and install" }).click();
+  await expect(page.getByText(/The pack was rejected/)).toBeVisible();
+  await expect(page.getByText(/Unsafe or disallowed file/)).toBeVisible();
+
+  await page.goto("/admin/audit");
+  await expect(page.getByText("packs.upload_rejected")).toBeVisible();
+  await expect(page.getByText("invite.created")).toBeVisible();
+  await expect(page.getByText("setup.completed")).toBeVisible();
+
+  await page.goto("/admin");
+  await page.screenshot({ path: `${SHOTS}/admin-overview.png`, fullPage: true });
+});
+
+test("rotating spoofed IPs does not bypass the per-account sign-in limit", async ({ request, baseURL }) => {
+  const statuses: number[] = [];
+  for (let i = 0; i < 12; i++) {
+    const res = await request.post("/api/auth/sign-in/username", {
+      headers: { origin: baseURL!, "x-forwarded-for": `203.0.113.${i + 1}` },
+      data: { username: "nobody_here", password: `wrong-password-${i}` },
+    });
+    statuses.push(res.status());
+  }
+  expect(statuses.slice(0, 10), statuses.join(",")).toEqual(Array(10).fill(401));
+  expect(statuses.slice(10)).toEqual([429, 429]);
+});
+
+test("security headers and health endpoint", async ({ request }) => {
+  const res = await request.get("/sign-in");
+  const csp = res.headers()["content-security-policy"] ?? "";
+  expect(csp).toContain("frame-ancestors 'none'");
+  expect(csp).toMatch(/script-src 'self' 'nonce-[^']+' 'strict-dynamic'/);
+  expect(res.headers()["x-content-type-options"]).toBe("nosniff");
+  const health = await request.get("/api/health");
+  expect(health.status()).toBe(200);
+  expect(await health.json()).toMatchObject({ status: "ok" });
+});
+
+test("dark theme and mobile layout", async ({ browser }) => {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: "dark", isMobile: true, hasTouch: true });
+  const page = await ctx.newPage();
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await expect(page).toHaveURL(/\/dashboard$/);
+  const bottomNav = page.getByRole("navigation", { name: "Main" }).last();
+  await expect(bottomNav.getByRole("link", { name: "Study" })).toBeVisible();
+  await expect(page.locator("html")).toHaveClass(/dark/);
+  await page.screenshot({ path: `${SHOTS}/mobile-dark-dashboard.png`, fullPage: true });
+  // No page may scroll horizontally on a phone (it would detach the fixed bottom navigation).
+  for (const path of ["/dashboard", "/learn", "/learn/1.4", "/certifications", "/settings", "/admin", "/admin/users", "/admin/packs", "/admin/registration"]) {
+    await page.goto(path);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(overflow, `horizontal overflow on ${path}`).toBeLessThanOrEqual(0);
+  }
+  await page.goto("/dashboard");
+  await bottomNav.getByRole("button", { name: "More" }).click();
+  await expect(page.getByRole("dialog").getByRole("link", { name: /^Admin/ })).toBeVisible();
+  await ctx.close();
+});
+
+test("offline recovery resets a password and signs out existing sessions", async ({ browser }) => {
+  // A different client, as a reverse proxy would report it, so earlier sign-ins in this run do not
+  // count against this test's per-IP sign-in limit (5 per minute).
+  const ctx = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "198.51.100.23" } });
+  const page = await ctx.newPage();
+  await signIn(page, LEARNER.username, LEARNER.password);
+  const out = execFileSync(process.execPath, ["--import", "tsx", "scripts/admin-recover.ts", LEARNER.username], { cwd: "../..", env: process.env, encoding: "utf8" });
+  const temp = /Temporary password \(shown once\): (\S+)/.exec(out)?.[1];
+  expect(temp).toBeTruthy();
+  // The old session is gone.
+  await page.goto("/dashboard");
+  await expect(page).toHaveURL(/\/sign-in$/);
+  // The old password no longer works; the temporary one does.
+  await page.getByLabel("Email or username").fill(LEARNER.username);
+  await page.getByLabel("Password").fill(LEARNER.password);
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page.getByText("Those details did not match an account.")).toBeVisible();
+  await signIn(page, LEARNER.username, temp!);
+  await expect(page).toHaveURL(/\/dashboard$/);
+  await ctx.close();
+});
+
+test("signing out ends the session", async ({ browser }) => {
+  // Its own client address, so this run's earlier sign-ins don't count against the per-IP limit (5 per minute).
+  const ctx = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "198.51.100.24" } });
+  const page = await ctx.newPage();
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.getByRole("button", { name: "Sign out" }).first().click();
+  await expect(page).toHaveURL(/\/sign-in$/);
+  await page.goto("/dashboard");
+  await expect(page).toHaveURL(/\/sign-in$/);
+  await ctx.close();
+});

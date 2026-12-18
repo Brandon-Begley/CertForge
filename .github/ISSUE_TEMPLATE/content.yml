@@ -1,0 +1,20 @@
+name: Content correction
+description: An objective, exam fact, resource link or question is wrong or outdated
+labels: [content]
+body:
+  - type: input
+    id: pack
+    attributes: { label: Certification and exam code, placeholder: "CompTIA Network+ N10-009" }
+    validations: { required: true }
+  - type: input
+    id: item
+    attributes: { label: Item ID, description: "Objective number, question or resource ID", placeholder: "1.4" }
+    validations: { required: true }
+  - type: textarea
+    id: correction
+    attributes: { label: What is wrong and what should it say? }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source, description: "Official vendor document and version, or the page you checked. No exam dumps or copied course material." }
+    validations: { required: true }

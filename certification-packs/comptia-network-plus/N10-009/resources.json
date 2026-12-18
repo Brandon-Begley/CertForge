@@ -1,0 +1,1146 @@
+{
+  "$schema": "../../../docs/schemas/resources.schema.json",
+  "items": [
+    {
+      "id": "messer-n10-009-course",
+      "title": "Professor Messer's free N10-009 Network+ training course (all videos)",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/n10-009-training-course/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [],
+      "difficulty": "beginner",
+      "verifiedAt": "2026-12-17",
+      "notes": "Free video course covering every N10-009 objective. Linked, not embedded."
+    },
+    {
+      "id": "messer-how-to-pass-your-n10-009-network-plus-exam",
+      "title": "How to Pass Your N10-009 Network+ Exam",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/how-to-pass-your-n10-009-network-plus-exam/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-understanding-the-osi-model-n10-009",
+      "title": "Understanding the OSI Model",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/understanding-the-osi-model-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 14
+    },
+    {
+      "id": "messer-networking-devices-n10-009",
+      "title": "Networking Devices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/networking-devices-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "messer-networking-functions-n10-009",
+      "title": "Networking Functions",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/networking-functions-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 14
+    },
+    {
+      "id": "messer-designing-the-cloud-n10-009",
+      "title": "Designing the Cloud",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/designing-the-cloud-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-cloud-models-n10-009",
+      "title": "Cloud Models",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/cloud-models-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "messer-introduction-to-ip-n10-009",
+      "title": "Introduction to IP",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/introduction-to-ip-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "messer-common-ports-n10-009",
+      "title": "Common Ports",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/common-ports-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 21
+    },
+    {
+      "id": "messer-other-useful-protocols-n10-009",
+      "title": "Other Useful Protocols",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/other-useful-protocols-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-network-communication-n10-009",
+      "title": "Network Communication",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-communication-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "messer-wireless-networking-n10-009",
+      "title": "Wireless Networking",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-networking-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-ethernet-standards-n10-009",
+      "title": "Ethernet Standards",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ethernet-standards-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "messer-optical-fiber-n10-009",
+      "title": "Optical Fiber",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/optical-fiber-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "messer-copper-cabling-n10-009",
+      "title": "Copper Cabling",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/copper-cabling-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-network-transceivers-n10-009",
+      "title": "Network Transceivers",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-transceivers-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "messer-fiber-connectors-n10-009",
+      "title": "Fiber Connectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/fiber-connectors-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "messer-copper-connectors-n10-009",
+      "title": "Copper Connectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/copper-connectors-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "messer-network-topologies-n10-009",
+      "title": "Network Topologies",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-topologies-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "messer-network-architectures-n10-009",
+      "title": "Network Architectures",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-architectures-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "messer-binary-math-n10-009",
+      "title": "Binary Math",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/binary-math-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-ipv4-addressing-n10-009",
+      "title": "IPv4 Addressing",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv4-addressing-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "messer-classful-subnetting-n10-009",
+      "title": "Classful Subnetting",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/classful-subnetting-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 11
+    },
+    {
+      "id": "messer-ipv4-subnet-masks-n10-009",
+      "title": "IPv4 Subnet Masks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv4-subnet-masks-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-calculating-ipv4-subnets-and-hosts-n10-009",
+      "title": "Calculating IPv4 Subnets and Hosts",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/calculating-ipv4-subnets-and-hosts-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-magic-number-subnetting-n10-009",
+      "title": "Magic Number Subnetting",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/magic-number-subnetting-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 22
+    },
+    {
+      "id": "messer-seven-second-subnetting-n10-009",
+      "title": "Seven Second Subnetting",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/seven-second-subnetting-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "messer-software-defined-networking-n10-009",
+      "title": "Software Defined Networking",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/software-defined-networking-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-virtual-extensible-lan-n10-009",
+      "title": "Virtual Extensible LAN",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/virtual-extensible-lan-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "messer-zero-trust-n10-009",
+      "title": "Zero Trust",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/zero-trust-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-infrastructure-as-code-n10-009",
+      "title": "Infrastructure as Code",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/infrastructure-as-code-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-ipv6-addressing-n10-009",
+      "title": "IPv6 Addressing",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv6-addressing-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 14
+    },
+    {
+      "id": "messer-static-routing-n10-009",
+      "title": "Static Routing",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/static-routing-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-dynamic-routing-n10-009",
+      "title": "Dynamic Routing",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/dynamic-routing-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-routing-technologies-n10-009",
+      "title": "Routing Technologies",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/routing-technologies-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 17
+    },
+    {
+      "id": "messer-network-address-translation-n10-009",
+      "title": "Network Address Translation",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-address-translation-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-vlans-and-trunking-n10-009",
+      "title": "VLANs and Trunking",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vlans-and-trunking-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 13
+    },
+    {
+      "id": "messer-interface-configurations-n10-009",
+      "title": "Interface Configurations",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/interface-configurations-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-spanning-tree-protocol-n10-009",
+      "title": "Spanning Tree Protocol",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/spanning-tree-protocol-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-wireless-technologies-n10-009",
+      "title": "Wireless Technologies",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-technologies-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-wireless-networking-n10-009-2",
+      "title": "Wireless Networking",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-networking-n10-009-2/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "messer-network-types-n10-009",
+      "title": "Network Types",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-types-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "messer-wireless-encryption-n10-009",
+      "title": "Wireless Encryption",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-encryption-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "messer-installing-networks-n10-009",
+      "title": "Installing Networks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/installing-networks-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "messer-power-n10-009",
+      "title": "Power",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/power-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-environmental-factors-n10-009",
+      "title": "Environmental Factors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/environmental-factors-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "messer-network-documentation-n10-009",
+      "title": "Network Documentation",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-documentation-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 11
+    },
+    {
+      "id": "messer-life-cycle-management-n10-009",
+      "title": "Life Cycle Management",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/life-cycle-management-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-configuration-management-n10-009",
+      "title": "Configuration Management",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/configuration-management-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "messer-snmp-n10-009",
+      "title": "SNMP",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/snmp-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-logs-and-monitoring-n10-009",
+      "title": "Logs and Monitoring",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/logs-and-monitoring-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 14
+    },
+    {
+      "id": "messer-network-solutions-n10-009",
+      "title": "Network Solutions",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-solutions-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-disaster-recovery-n10-009",
+      "title": "Disaster Recovery",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/disaster-recovery-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 13
+    },
+    {
+      "id": "messer-network-redundancy-n10-009",
+      "title": "Network Redundancy",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-redundancy-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "messer-dhcp-n10-009",
+      "title": "DHCP",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/dhcp-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-configuring-dhcp-n10-009",
+      "title": "Configuring DHCP",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/configuring-dhcp-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 11
+    },
+    {
+      "id": "messer-ipv6-and-slaac-n10-009",
+      "title": "IPv6 and SLAAC",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv6-and-slaac-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "messer-an-overview-of-dns-n10-009",
+      "title": "An Overview of DNS",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/an-overview-of-dns-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 17
+    },
+    {
+      "id": "messer-dns-records-n10-009",
+      "title": "DNS Records",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/dns-records-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-time-protocols-n10-009",
+      "title": "Time Protocols",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/time-protocols-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "messer-vpns-n10-009",
+      "title": "VPNs",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vpns-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-remote-access-n10-009",
+      "title": "Remote Access",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/remote-access-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-security-concepts-n10-009",
+      "title": "Security Concepts",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/security-concepts-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 14
+    },
+    {
+      "id": "messer-authentication-n10-009",
+      "title": "Authentication",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/authentication-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 13
+    },
+    {
+      "id": "messer-security-technologies-n10-009",
+      "title": "Security Technologies",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/security-technologies-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-regulatory-compliance-n10-009",
+      "title": "Regulatory Compliance",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/regulatory-compliance-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "messer-segmentation-enforcement-n10-009",
+      "title": "Segmentation Enforcement",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/segmentation-enforcement-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-denial-of-service-n10-009",
+      "title": "Denial of Service",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/denial-of-service-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-vlan-hopping-n10-009",
+      "title": "VLAN Hopping",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vlan-hopping-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-mac-flooding-n10-009",
+      "title": "MAC Flooding",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/mac-flooding-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-arp-and-dns-poisoning-n10-009",
+      "title": "ARP and DNS Poisoning",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/arp-and-dns-poisoning-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-rogue-services-n10-009",
+      "title": "Rogue Services",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/rogue-services-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-social-engineering-n10-009",
+      "title": "Social Engineering",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/social-engineering-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 11
+    },
+    {
+      "id": "messer-malware-n10-009",
+      "title": "Malware",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/malware-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "messer-device-security-n10-009",
+      "title": "Device Security",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/device-security-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-security-rules-n10-009",
+      "title": "Security Rules",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/security-rules-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 11
+    },
+    {
+      "id": "messer-network-troubleshooting-methodology-n10-009",
+      "title": "Network Troubleshooting Methodology",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-troubleshooting-methodology-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-cable-issues-n10-009",
+      "title": "Cable Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/cable-issues-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "messer-interface-issues-n10-009",
+      "title": "Interface Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/interface-issues-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-hardware-issues-n10-009",
+      "title": "Hardware Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/hardware-issues-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-switching-issues-n10-009",
+      "title": "Switching Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/switching-issues-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-routing-and-ip-issues-n10-009",
+      "title": "Routing and IP Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/routing-and-ip-issues-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-performance-issues-n10-009",
+      "title": "Performance Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/performance-issues-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-wireless-issues-n10-009",
+      "title": "Wireless Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-issues-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "messer-software-tools-n10-009",
+      "title": "Software Tools",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/software-tools-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "messer-command-line-tools-n10-009",
+      "title": "Command Line Tools",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/command-line-tools-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "messer-hardware-tools-n10-009",
+      "title": "Hardware Tools",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/hardware-tools-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "messer-basic-network-device-commands-n10-009",
+      "title": "Basic Network Device Commands",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/basic-network-device-commands-n10-009/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "verifiedAt": "2026-12-17",
+      "estimatedMinutes": 9
+    }
+  ]
+}

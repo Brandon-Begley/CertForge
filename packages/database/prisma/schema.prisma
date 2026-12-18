@@ -1,0 +1,513 @@
+// CertForge database schema. See ARCHITECTURE.md §3.
+// Connection settings live in prisma.config.ts (Prisma 7).
+
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------------------------------------------------------------------------------------------------
+// Authentication (Better Auth core + username plugin). Field names are fixed by Better Auth.
+// ---------------------------------------------------------------------------------------------------
+
+model User {
+  id              String    @id
+  name            String
+  email           String    @unique
+  emailVerified   Boolean   @default(false)
+  image           String?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+  username        String?   @unique
+  displayUsername String?
+  /// "user" | "editor" | "admin". Set server-side only (Better Auth additionalField with input: false).
+  role            String    @default("user")
+  /// Banned users cannot create sessions; existing sessions are revoked when banned.
+  banned          Boolean   @default(false)
+
+  sessions             Session[]
+  accounts             Account[]
+  profile              UserProfile?
+  priorCertifications  PriorCertification[]
+  enrollments          Enrollment[]
+  studyActivities      StudyActivity[]
+  invitesCreated       Invite[]             @relation("InviteCreatedBy")
+  invitesUsed          Invite[]             @relation("InviteUsedBy")
+  auditEntries         AuditLog[]
+
+  @@map("user")
+}
+
+model Session {
+  id             String   @id
+  expiresAt      DateTime
+  token          String   @unique
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  ipAddress      String?
+  userAgent      String?
+  userId         String
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+  @@map("verification")
+}
+
+// ---------------------------------------------------------------------------------------------------
+// Instance administration
+// ---------------------------------------------------------------------------------------------------
+
+/// Instance settings as key/value JSON (e.g. registration_policy, instance_name, setup_completed_at).
+model AppSetting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+
+  @@map("app_setting")
+}
+
+model Invite {
+  id          String    @id @default(cuid())
+  /// SHA-256 hex of the invite token; the token itself is shown once and never stored.
+  tokenHash   String    @unique
+  email       String?
+  role        String    @default("user")
+  note        String?
+  createdById String
+  createdBy   User      @relation("InviteCreatedBy", fields: [createdById], references: [id], onDelete: Cascade)
+  expiresAt   DateTime
+  usedAt      DateTime?
+  usedById    String?
+  usedBy      User?     @relation("InviteUsedBy", fields: [usedById], references: [id], onDelete: SetNull)
+  revokedAt   DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@map("invite")
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?
+  actor      User?    @relation(fields: [actorId], references: [id], onDelete: SetNull)
+  action     String
+  targetType String?
+  targetId   String?
+  /// Sanitized details; never secrets.
+  metadata   Json     @default("{}")
+  ipAddress  String?
+  createdAt  DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([actorId])
+  @@map("audit_log")
+}
+
+// ---------------------------------------------------------------------------------------------------
+// Learner profile
+// ---------------------------------------------------------------------------------------------------
+
+enum ExperienceLevel {
+  new_to_it
+  some_experience
+  working_professional
+  expert
+}
+
+enum ThemePreference {
+  system
+  light
+  dark
+}
+
+model UserProfile {
+  userId                String           @id
+  user                  User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  timezone              String           @default("UTC")
+  experienceLevel       ExperienceLevel?
+  /// Preferred study days, 0 = Sunday … 6 = Saturday.
+  studyDays             Int[]            @default([])
+  dailyStudyMinutes     Int?
+  theme                 ThemePreference  @default(system)
+  /// Notification preferences captured at onboarding; channels are configured in Phase 4.
+  notificationPrefs     Json             @default("{}")
+  onboardingCompletedAt DateTime?
+  activeEnrollmentId    String?          @unique
+  activeEnrollment      Enrollment?      @relation("ActiveEnrollment", fields: [activeEnrollmentId], references: [id], onDelete: SetNull)
+  createdAt             DateTime         @default(now())
+  updatedAt             DateTime         @updatedAt
+
+  @@map("user_profile")
+}
+
+model PriorCertification {
+  id        String    @id @default(cuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name      String
+  earnedOn  DateTime? @db.Date
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+  @@map("prior_certification")
+}
+
+// ---------------------------------------------------------------------------------------------------
+// Certification content (installed from packs)
+// ---------------------------------------------------------------------------------------------------
+
+enum PackSource {
+  bundled
+  upload
+  registry
+}
+
+/// One row per (pack id, exam code). A different exam code is a different certification: progress never merges.
+model CertificationPack {
+  id            String        @id @default(cuid())
+  packId        String
+  examCode      String
+  name          String
+  vendorName    String
+  version       String
+  checksum      String
+  manifest      Json
+  attribution   Json
+  /// Learning paths from objectives.json (ordered objective keys per audience).
+  learningPaths Json          @default("[]")
+  /// Coverage report computed at install time.
+  coverage      Json          @default("{}")
+  /// Non-fatal validation warnings at install time.
+  warnings      Json          @default("[]")
+  source        PackSource
+  enabled       Boolean       @default(true)
+  installedAt   DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  domains       Domain[]
+  objectives    Objective[]
+  enrollments   Enrollment[]
+  resources     PackResource[]
+  lessons       PackLesson[]
+  questions     PackQuestion[]
+
+  @@unique([packId, examCode])
+  @@map("certification_pack")
+}
+
+model Domain {
+  id         String            @id @default(cuid())
+  packRowId  String
+  pack       CertificationPack @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  key        String
+  title      String
+  weight     Float
+  sortOrder  Int
+  retiredAt  DateTime?
+  objectives Objective[]
+
+  @@unique([packRowId, key])
+  @@map("domain")
+}
+
+enum VerificationStatus {
+  verified
+  unverified
+}
+
+model Objective {
+  id                 String             @id @default(cuid())
+  packRowId          String
+  pack               CertificationPack  @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  domainId           String
+  domain             Domain             @relation(fields: [domainId], references: [id], onDelete: Cascade)
+  parentId           String?
+  parent             Objective?         @relation("ObjectiveChildren", fields: [parentId], references: [id], onDelete: Cascade)
+  children           Objective[]        @relation("ObjectiveChildren")
+  key                String
+  title              String
+  summary            String?
+  sortOrder          Int
+  verification       VerificationStatus @default(unverified)
+  retiredAt          DateTime?
+  progress           ObjectiveProgress[]
+  activities         StudyActivity[]
+  resources          ResourceObjective[]
+  lessons            LessonObjective[]
+  questions          QuestionObjective[]
+
+  @@unique([packRowId, key])
+  @@index([domainId])
+  @@map("objective")
+}
+
+// ---------------------------------------------------------------------------------------------------
+// Learner progress. LEARNING progress only; mastery evidence (attempts, mocks, reviews) arrives in Phase 2/3.
+// ---------------------------------------------------------------------------------------------------
+
+enum EnrollmentStatus {
+  active
+  paused
+  completed
+  archived
+}
+
+model Enrollment {
+  id             String            @id @default(cuid())
+  userId         String
+  user           User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  packRowId      String
+  pack           CertificationPack @relation(fields: [packRowId], references: [id], onDelete: Restrict)
+  status         EnrollmentStatus  @default(active)
+  targetExamDate DateTime?         @db.Date
+  startedAt      DateTime          @default(now())
+  completedAt    DateTime?
+  activeFor      UserProfile?      @relation("ActiveEnrollment")
+  progress       ObjectiveProgress[]
+  activities     StudyActivity[]
+  resourcesDone  ResourceProgress[]
+  lessonsRead    LessonProgress[]
+  attempts       QuestionAttempt[]
+
+  @@unique([userId, packRowId])
+  @@map("enrollment")
+}
+
+enum LearningStatus {
+  not_started
+  in_progress
+  completed
+}
+
+model ObjectiveProgress {
+  id             String         @id @default(cuid())
+  enrollmentId   String
+  enrollment     Enrollment     @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  objectiveId    String
+  objective      Objective      @relation(fields: [objectiveId], references: [id], onDelete: Cascade)
+  status         LearningStatus @default(not_started)
+  startedAt      DateTime?
+  completedAt    DateTime?
+  lastActivityAt DateTime?
+  updatedAt      DateTime       @updatedAt
+
+  @@unique([enrollmentId, objectiveId])
+  @@map("objective_progress")
+}
+
+enum StudyActivityKind {
+  reading
+  video
+  practice
+  flashcards
+  lab
+  mock_exam
+  review
+  other
+}
+
+/// Time spent studying. Powers streaks, weekly activity and plan adherence. Self-reported in Phase 1.
+model StudyActivity {
+  id            String            @id @default(cuid())
+  userId        String
+  user          User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  enrollmentId  String?
+  enrollment    Enrollment?       @relation(fields: [enrollmentId], references: [id], onDelete: SetNull)
+  objectiveId   String?
+  objective     Objective?        @relation(fields: [objectiveId], references: [id], onDelete: SetNull)
+  kind          StudyActivityKind
+  minutes       Int
+  note          String?
+  occurredAt    DateTime
+  /// "manual" (logged by the learner) or "automatic" (recorded by the app).
+  source        String            @default("manual")
+  createdAt     DateTime          @default(now())
+
+  @@index([userId, occurredAt])
+  @@map("study_activity")
+}
+
+// ---------------------------------------------------------------------------------------------------
+// Study material from packs: external resources (links). Lessons and questions follow in Phase 2.
+// ---------------------------------------------------------------------------------------------------
+
+/// A link to outside study material (video, article, documentation...). CertForge never copies the content.
+model PackResource {
+  id               String              @id @default(cuid())
+  packRowId        String
+  pack             CertificationPack   @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  /// Stable id from resources.json.
+  key              String
+  title            String
+  provider         String
+  url              String
+  format           String
+  cost             String
+  difficulty       String?
+  estimatedMinutes Int?
+  notes            String?
+  /// When someone last opened the link and confirmed it matches the title.
+  verifiedAt       DateTime            @db.Date
+  sortOrder        Int
+  retiredAt        DateTime?
+  objectives       ResourceObjective[]
+  completions      ResourceProgress[]
+
+  @@unique([packRowId, key])
+  @@map("pack_resource")
+}
+
+model ResourceObjective {
+  resourceId  String
+  resource    PackResource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  objectiveId String
+  objective   Objective    @relation(fields: [objectiveId], references: [id], onDelete: Cascade)
+
+  @@id([resourceId, objectiveId])
+  @@index([objectiveId])
+  @@map("resource_objective")
+}
+
+/// A learner marked a resource as watched/read. Learning progress only, never mastery evidence.
+model ResourceProgress {
+  id           String       @id @default(cuid())
+  enrollmentId String
+  enrollment   Enrollment   @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  resourceId   String
+  resource     PackResource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  completedAt  DateTime     @default(now())
+
+  @@unique([enrollmentId, resourceId])
+  @@map("resource_progress")
+}
+
+/// A lesson from a pack (sanitized Markdown is rendered at view time; raw Markdown is stored).
+model PackLesson {
+  id               String            @id @default(cuid())
+  packRowId        String
+  pack             CertificationPack @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  key              String
+  revision         Int
+  title            String
+  markdown         String
+  estimatedMinutes Int
+  reviewStatus     String
+  origin           String
+  sortOrder        Int
+  retiredAt        DateTime?
+  objectives       LessonObjective[]
+  reads            LessonProgress[]
+
+  @@unique([packRowId, key])
+  @@map("pack_lesson")
+}
+
+model LessonObjective {
+  lessonId    String
+  lesson      PackLesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  objectiveId String
+  objective   Objective  @relation(fields: [objectiveId], references: [id], onDelete: Cascade)
+
+  @@id([lessonId, objectiveId])
+  @@index([objectiveId])
+  @@map("lesson_objective")
+}
+
+model LessonProgress {
+  id           String     @id @default(cuid())
+  enrollmentId String
+  enrollment   Enrollment @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  lessonId     String
+  lesson       PackLesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  /// Revision that was read; a newer revision shows as "updated since you read it".
+  revision     Int
+  completedAt  DateTime   @default(now())
+
+  @@unique([enrollmentId, lessonId])
+  @@map("lesson_progress")
+}
+
+/// A practice question. `data` holds the full pack item INCLUDING the answer: never send it to the browser.
+model PackQuestion {
+  id           String              @id @default(cuid())
+  packRowId    String
+  pack         CertificationPack   @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  key          String
+  revision     Int
+  type         String
+  difficulty   Int
+  reviewStatus String
+  origin       String
+  data         Json
+  retiredAt    DateTime?
+  objectives   QuestionObjective[]
+  attempts     QuestionAttempt[]
+
+  @@unique([packRowId, key])
+  @@map("pack_question")
+}
+
+model QuestionObjective {
+  questionId  String
+  question    PackQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  objectiveId String
+  objective   Objective    @relation(fields: [objectiveId], references: [id], onDelete: Cascade)
+
+  @@id([questionId, objectiveId])
+  @@index([objectiveId])
+  @@map("question_objective")
+}
+
+/// One graded answer. This is assessment EVIDENCE (feeds readiness), unlike self-reported progress.
+model QuestionAttempt {
+  id           String       @id @default(cuid())
+  enrollmentId String
+  enrollment   Enrollment   @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  questionId   String
+  question     PackQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  revision     Int
+  /// 0..1 (partial credit where the question allows it).
+  score        Float
+  correct      Boolean
+  response     Json
+  answeredAt   DateTime     @default(now())
+
+  @@index([enrollmentId, answeredAt])
+  @@index([enrollmentId, questionId])
+  @@map("question_attempt")
+}

@@ -1,0 +1,83 @@
+import { renderMarkdown } from "@certforge/certification-engine";
+import { Check, ListChecks } from "lucide-react";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
+import { toggleLessonRead } from "@/app/(app)/study-actions";
+import { Button } from "@/components/ui/button";
+import { Notice } from "@/components/ui/notice";
+import { db } from "@/server/db";
+import { getActiveStudy } from "@/server/learner";
+import { requireUser } from "@/server/session";
+
+export const dynamic = "force-dynamic";
+
+type Params = { params: Promise<{ key: string; lesson: string }> };
+
+async function load({ params }: Params) {
+  const user = await requireUser();
+  const study = await getActiveStudy(user.id);
+  if (!study) redirect("/certifications");
+  const { key: rawKey, lesson: rawLesson } = await params;
+  const key = decodeURIComponent(rawKey);
+  const objective = study.domains.flatMap((d) => d.objectives).find((o) => o.key === key);
+  if (!objective) notFound();
+  const lesson = await db().packLesson.findFirst({
+    where: { packRowId: study.pack.id, key: decodeURIComponent(rawLesson), retiredAt: null, objectives: { some: { objectiveId: objective.id } } },
+    include: { reads: { where: { enrollmentId: study.enrollment.id } } },
+  });
+  if (!lesson) notFound();
+  return { objective, lesson };
+}
+
+export async function generateMetadata(p: Params): Promise<Metadata> {
+  const { lesson } = await load(p);
+  return { title: lesson.title };
+}
+
+export default async function LessonPage(p: Params) {
+  const { objective, lesson } = await load(p);
+  const read = lesson.reads[0];
+  const html = renderMarkdown(lesson.markdown);
+  const unreviewed = lesson.reviewStatus !== "reviewed";
+
+  return (
+    <article className="mx-auto max-w-3xl">
+      <nav aria-label="Breadcrumb" className="mb-3 text-xs text-text-3">
+        <Link href="/learn" className="hover:text-text">
+          Study
+        </Link>{" "}
+        /{" "}
+        <Link href={`/learn/${encodeURIComponent(objective.key)}`} className="hover:text-text">
+          {objective.key} {objective.title}
+        </Link>
+      </nav>
+      <p className="eyebrow mb-1">Lesson · about {lesson.estimatedMinutes} min</p>
+      <h1 className="font-serif text-3xl font-semibold tracking-tight md:text-4xl">{lesson.title}</h1>
+
+      {unreviewed ? (
+        <Notice tone="warning" className="mt-4">
+          {lesson.origin === "ai_generated" ? "Drafted by AI and not yet reviewed by a person." : "Not yet reviewed."} It may contain mistakes, so check anything
+          surprising against the linked videos or official documentation.
+        </Notice>
+      ) : null}
+
+      <div className="prose-cf mt-6 rounded-xl border bg-surface px-5 py-6 shadow-sm md:px-8" dangerouslySetInnerHTML={{ __html: html }} />
+
+      <div className="mt-6 flex flex-wrap items-center gap-3">
+        <form action={toggleLessonRead}>
+          <input type="hidden" name="lessonId" value={lesson.id} />
+          <Button type="submit" variant={read ? "secondary" : "primary"} aria-pressed={!!read}>
+            <Check /> {read ? "Read" : "Mark as read"}
+          </Button>
+        </form>
+        <Button asChild>
+          <Link href={`/practice?objective=${encodeURIComponent(objective.key)}`}>
+            <ListChecks /> Practise {objective.key}
+          </Link>
+        </Button>
+        {read && read.revision < lesson.revision ? <span className="text-xs text-warning">Updated since you read it.</span> : null}
+      </div>
+    </article>
+  );
+}

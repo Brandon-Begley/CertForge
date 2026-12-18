@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+/* Design system: docs/design-system.md. Tokens are CSS variables so light/dark switch without class soup. */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Identity: a study notebook. Warm paper, ink text, a forest-green pen and a highlighter. */
+  --bg: #f8f5ee;
+  --surface: #fffdf8;
+  --surface-2: #f2ede2;
+  --surface-3: #e9e2d3;
+  --border: #e4dccb;
+  --border-strong: #8f8574;
+  --text: #1f1b16;
+  --text-2: #4a433a;
+  --text-3: #655c50;
+  --accent: #24613a;
+  --accent-hover: #1b4d2d;
+  --accent-soft: #e3efe4;
+  --accent-text: #ffffff;
+  /* Highlighter: active navigation, selected chips, <mark>. Text on it stays ink-coloured. */
+  --highlight: #fbe38a;
+  /* Faint notebook rules and the red margin line. Decorative only, never information. */
+  --rule: #e6dfcf;
+  --margin: #e9b3a8;
+  --success: #1c7a3c;
+  --success-soft: #e5f3ea;
+  --warning: #8a5a00;
+  --warning-soft: #fbf1dc;
+  --danger: #b42a2a;
+  --danger-soft: #fbe9e9;
+  --danger-text: #ffffff;
+  --focus: #24613a;
+  /* Chart series (validated with the dataviz palette checker, see docs/design-system.md) */
+  --chart-1: #2e7d4f;
+  --chart-2: #3b5bcc;
+  --chart-3: #b26a00;
+  --chart-4: #8a3fb5;
+  --chart-5: #c0394b;
+  --chart-muted: #ddd5c4;
+  color-scheme: light;
+}
+
+.dark {
+  /* Night notebook: warm charcoal pages, cream ink. */
+  --bg: #161410;
+  --surface: #1e1b16;
+  --surface-2: #27231d;
+  --surface-3: #312c24;
+  --border: #36302a;
+  --border-strong: #7b7161;
+  --text: #f0eadd;
+  --text-2: #cbc2b2;
+  --text-3: #a69d8d;
+  --accent: #8fd3a0;
+  --accent-hover: #aee0b9;
+  --accent-soft: #1f3324;
+  --accent-text: #0f2214;
+  --highlight: #3d3511;
+  --rule: #26221c;
+  --margin: #4a2e2a;
+  --success: #6fcf8c;
+  --success-soft: #142a1d;
+  --warning: #e7b54e;
+  --warning-soft: #2c2312;
+  --danger: #f07a72;
+  --danger-soft: #2f1719;
+  --danger-text: #1a0b0c;
+  --focus: #aee0b9;
+  --chart-1: #47a366;
+  --chart-2: #7c94f0;
+  --chart-3: #c48a1c;
+  --chart-4: #a874cc;
+  --chart-5: #dc5a66;
+  --chart-muted: #3a342c;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-text: var(--text);
+  --color-text-2: var(--text-2);
+  --color-text-3: var(--text-3);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-text: var(--accent-text);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-text: var(--danger-text);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-muted: var(--chart-muted);
+  --color-highlight: var(--highlight);
+  --color-rule: var(--rule);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces Variable", ui-serif, Georgia, serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 0.875rem;
+  --text-base--line-height: 1.375rem;
+  --text-lg: 1rem;
+  --text-lg--line-height: 1.5rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.625rem;
+  --text-2xl--line-height: 2rem;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-bg text-text font-sans text-base antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--highlight);
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  /* Small section label above a heading or a group. */
+  .eyebrow {
+    @apply text-[11px] font-semibold tracking-[0.08em] text-text-3 uppercase;
+  }
+  h1,
+  h2.font-serif,
+  .font-serif {
+    font-optical-sizing: auto;
+  }
+  mark {
+    background: var(--highlight);
+    color: inherit;
+    border-radius: 2px;
+    padding: 0 0.15em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Rendered Markdown (lessons, notes). Content is sanitized server-side before it gets here. */
+.prose-cf {
+  @apply text-base leading-relaxed text-text;
+}
+.prose-cf h1 { @apply mt-8 mb-3 font-serif text-2xl font-semibold; }
+.prose-cf h2 { @apply mt-8 mb-2 font-serif text-xl font-semibold; }
+.prose-cf > h2:first-child { @apply mt-0; }
+.prose-cf h3 { @apply mt-5 mb-1.5 font-serif text-lg font-semibold; }
+.prose-cf p { @apply my-3; }
+.prose-cf ul { @apply my-3 list-disc pl-5; }
+.prose-cf li { @apply my-1; }
+.prose-cf li::marker { @apply text-text-3; }
+.prose-cf strong { @apply font-semibold; }
+.prose-cf ol { @apply my-3 list-decimal pl-5; }
+.prose-cf a { @apply text-accent underline underline-offset-2; }
+.prose-cf code { @apply rounded-sm bg-surface-2 px-1 py-0.5 font-mono text-sm; }
+.prose-cf pre { @apply my-3 overflow-x-auto rounded-md border bg-surface-2 p-3 text-sm; }
+.prose-cf pre code { @apply bg-transparent p-0; }
+.prose-cf table { @apply my-4 block w-full max-w-full overflow-x-auto border-collapse text-sm md:table; }
+.prose-cf th { @apply border-b border-border-strong bg-surface-2 px-3 py-2 text-left font-semibold; }
+.prose-cf td { @apply border-b px-3 py-2 align-top; }
+.prose-cf blockquote { @apply my-4 rounded-r-md border-l-4 border-highlight bg-surface-2 py-1 pl-4 pr-3 text-text-2; }
+.prose-cf kbd { @apply rounded-sm border border-border-strong bg-surface px-1 font-mono text-xs; }
+
+/* Notebook paper: faint horizontal rules every 28px and a red margin line. Purely decorative. */
+.ruled {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(to right, transparent 47px, var(--margin) 47px, var(--margin) 48px, transparent 48px),
+    repeating-linear-gradient(to bottom, transparent 0, transparent 27px, var(--rule) 27px, var(--rule) 28px);
+}
+@media (max-width: 640px) {
+  .ruled {
+    background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 27px, var(--rule) 27px, var(--rule) 28px);
+  }
+}
+
+/* A highlighter stroke behind inline text (headings, the wordmark). */
+.highlighter {
+  background-image: linear-gradient(transparent 55%, var(--highlight) 55%, var(--highlight) 92%, transparent 92%);
+  padding: 0 0.1em;
+}
