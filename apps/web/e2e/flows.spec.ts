@@ -373,14 +373,14 @@ test("practice by domain, practice history and the readiness trend", async ({ pa
   // A domain linked from Progress preselects that domain; every question comes from it.
   await page.goto("/practice?domain=2.0");
   await expect(page.getByLabel("Questions from")).toHaveValue("d:2.0");
-  await page.locator("label", { hasText: /^5 questions$/ }).click();
+  await page.locator("label", { hasText: /^20 questions$/ }).click();
   await page.getByRole("button", { name: "Start" }).click();
   const set = page.getByRole("dialog", { name: "Practice set" });
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 20; i++) {
     await expect(set.getByText(/Objective 2\.\d/).first()).toBeVisible();
     const option = set.locator("fieldset label").first();
     if (await option.count()) await option.click();
-    if (i < 4) await set.getByRole("button", { name: "Next question" }).click();
+    if (i < 19) await set.getByRole("button", { name: "Next question" }).click();
   }
   await set.getByRole("button", { name: "Finish and check" }).click();
   await page.getByRole("alertdialog").getByRole("button", { name: "Finish and check" }).click();
@@ -397,9 +397,16 @@ test("practice by domain, practice history and the readiness trend", async ({ pa
   await expect(page).toHaveURL(/show=wrong/);
   for (const result of await page.locator("tbody tr td:nth-child(3)").allTextContents()) expect(result).not.toBe("Right");
 
-  // Progress shows readiness over time, and each domain links to practice.
+  // Progress shows readiness over time (answers spread over several days first), and each domain links to practice.
+  const out = execFileSync(process.execPath, ["--import", "tsx", "apps/web/e2e/helpers/backdate-answers.ts", ADMIN.username], { cwd: "../..", env: process.env, encoding: "utf8" });
+  expect(out).toMatch(/backdated [1-9]\d*/);
   await page.goto("/progress");
   await expect(page.getByRole("heading", { name: "Readiness over time" })).toBeVisible();
+  const trend = page.locator("section", { has: page.getByRole("heading", { name: "Readiness over time" }) });
+  await expect(trend.getByRole("list", { name: "Legend" })).toBeVisible();
+  await expect(trend.locator("path.recharts-line-curve")).toHaveCount(2);
+  await trend.locator(".recharts-wrapper").scrollIntoViewIfNeeded();
+  await trend.screenshot({ path: `${SHOTS}/app-desktop-readiness-trend.png` });
   await expect(page.getByRole("link", { name: /^Practise / }).first()).toHaveAttribute("href", /\/practice\?domain=/);
 });
 

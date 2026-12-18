@@ -67,12 +67,20 @@ export function WeeklyMinutesChart({ weeks }: { weeks: Array<{ start: string; mi
  */
 export function ReadinessTrendChart({ points }: { points: Array<{ date: string; score: number | null; mastery: number | null; questions: number }> }) {
   const data = points.map((p) => ({ ...p, label: short(p.date), masteryPct: p.mastery === null ? null : Math.round(p.mastery * 100) }));
-  if (data.filter((d) => d.masteryPct !== null).length < 2) return <p className="py-10 text-center text-[14px] text-text-2">Answer practice questions on at least two days to see a trend.</p>;
+  if (data.filter((d) => d.masteryPct !== null).length < 2)
+    return (
+      <p className="py-10 text-center text-[14px] text-text-2">
+        {data.some((d) => d.questions > 0)
+          ? "The trend starts once an objective has enough answers to be assessed, on at least two different days. Practise a few objectives in depth."
+          : "Answer practice questions on at least two days to see a trend."}
+      </p>
+    );
   return (
     <div className="flex flex-col gap-2">
       <ul className="flex flex-wrap gap-4 text-[13px] text-text-2" aria-label="Legend">
         <li className="flex items-center gap-2">
           <span className="h-0.5 w-5 rounded bg-[#3478ff]" aria-hidden="true" /> Readiness estimate
+          {data.every((d) => d.score === null) ? <span className="text-text-3">(appears once there&apos;s enough evidence)</span> : null}
         </li>
         <li className="flex items-center gap-2">
           <span className="w-5 border-t-2 border-dashed border-[#c88a1e]" aria-hidden="true" /> Practice mastery
