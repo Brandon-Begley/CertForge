@@ -10,64 +10,72 @@
           "id": "1.1",
           "title": "Explain concepts related to the Open Systems Interconnection (OSI) reference model.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "1.2",
           "title": "Compare and contrast networking appliances, applications, and functions.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "1.3",
           "title": "Summarize cloud concepts and connectivity options.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "1.4",
           "title": "Explain common networking ports, protocols, services, and traffic types.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "1.5",
           "title": "Compare and contrast transmission media and transceivers.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "1.6",
           "title": "Compare and contrast network topologies, architectures, and types.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "1.7",
           "title": "Given a scenario, use appropriate IPv4 network addressing.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "1.8",
           "title": "Summarize evolving use cases for modern network environments.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         }
       ]
@@ -81,32 +89,36 @@
           "id": "2.1",
           "title": "Explain characteristics of routing technologies.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "2.2",
           "title": "Given a scenario, configure switching technologies and features.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "2.3",
           "title": "Given a scenario, select and configure wireless devices and technologies.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "2.4",
           "title": "Explain important factors of physical installations.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         }
       ]
@@ -120,40 +132,45 @@
           "id": "3.1",
           "title": "Explain the purpose of organizational processes and procedures.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "3.2",
           "title": "Given a scenario, use network monitoring technologies.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "3.3",
           "title": "Explain disaster recovery (DR) concepts.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "3.4",
           "title": "Given a scenario, implement IPv4 and IPv6 network services.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "3.5",
           "title": "Compare and contrast network access and management methods.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         }
       ]
@@ -167,24 +184,27 @@
           "id": "4.1",
           "title": "Explain the importance of basic network security concepts.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "4.2",
           "title": "Summarize various types of attacks and their impact to the network.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "4.3",
           "title": "Given a scenario, apply network security features, defense techniques, and solutions.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         }
       ]
@@ -198,40 +218,45 @@
           "id": "5.1",
           "title": "Explain the troubleshooting methodology.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "5.2",
           "title": "Given a scenario, troubleshoot common cabling and physical interface issues.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "5.3",
           "title": "Given a scenario, troubleshoot common issues with network services.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "5.4",
           "title": "Given a scenario, troubleshoot common performance issues.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         },
         {
           "id": "5.5",
           "title": "Given a scenario, use the appropriate tool or protocol to solve networking issues.",
           "verification": {
-            "status": "unverified",
-            "source": "Pending check against the official N10-009 exam objectives document"
+            "status": "verified",
+            "source": "CompTIA Network+ N10-009 Exam Objectives (V9, document version 6.0): titles compared word for word",
+            "checkedAt": "2026-12-18"
           }
         }
       ]

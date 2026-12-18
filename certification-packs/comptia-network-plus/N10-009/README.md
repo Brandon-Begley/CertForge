@@ -16,6 +16,6 @@ documentation, edit it, then set `reviewStatus` to `reviewed` (and `origin` to `
 changed it).
 
 - Exam facts verified against CompTIA's Network+ page on 2026-12-17.
-- Objective titles are **unverified** until checked against the official objectives PDF.
+- All 25 objective titles and the domain weights were checked word for word against CompTIA's official N10-009 exam objectives (V9, document version 6.0) on 2026-12-18.
 - CompTIA has published draft Network+ V10 objectives; an N10-010 pack will be a separate pack row and
   progress will not be merged across exam codes.
