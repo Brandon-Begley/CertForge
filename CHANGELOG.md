@@ -5,6 +5,7 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Network+ pack 0.5.1:** the maintainer reviewed the glossary; all 629 items are now reviewed by a person.
 - **Licensing decided:** original pack content is CC BY-SA 4.0 (code stays AGPL-3.0-only); vendor objective
   titles are quoted exactly with attribution; contributors sign off commits (DCO), no CLA.
 - **Study plan** (sidebar, or "Week-by-week plan" on Home): every week up to your exam date, with objectives

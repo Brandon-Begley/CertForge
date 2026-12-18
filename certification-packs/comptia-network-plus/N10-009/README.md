@@ -1,6 +1,6 @@
 # CompTIA Network+ (N10-009) pack
 
-Status: **community content** (v0.5.0). Run `pnpm packs:validate` for the current coverage report.
+Status: **community content** (v0.5.1). Run `pnpm packs:validate` for the current coverage report.
 
 - Exam outline: 5 domains, 25 objectives, learning paths.
 - 88 links to Professor Messer's free N10-009 videos (linked, never copied; each checked on 2026-12-17).
@@ -19,8 +19,8 @@ CompTIA text or question bank. They are marked `origin: ai_generated`.
   project maintainer then reviewed all 250 cards on 2026-12-18, so they are `reviewStatus: reviewed`.
 
 - *Glossary:* drafted by AI on 2026-12-18 and fact-checked by an independent AI pass (no factual errors;
-  six misleading aliases and one imprecise definition corrected). **Not yet reviewed by a person**, so the
-  terms are `reviewStatus: draft` and labelled in the app.
+  six misleading aliases and one imprecise definition corrected). The project maintainer then reviewed all
+  204 terms on 2026-12-18, so they are `reviewStatus: reviewed`.
 
 To review an item, check it against official documentation, edit it if needed, then set `reviewStatus` to
 `reviewed` (and `origin` to `ai_assisted` if you changed it).

@@ -13,7 +13,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -27,7 +27,7 @@
       "objectiveIds": [
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -40,7 +40,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -53,7 +53,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -67,7 +67,7 @@
         "4.3",
         "5.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -80,7 +80,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -94,7 +94,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -108,7 +108,7 @@
       "objectiveIds": [
         "2.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -121,7 +121,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -135,7 +135,7 @@
       "objectiveIds": [
         "1.7"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -149,7 +149,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -162,7 +162,7 @@
       "objectiveIds": [
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -176,7 +176,7 @@
       "objectiveIds": [
         "3.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -191,7 +191,7 @@
       "objectiveIds": [
         "2.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -202,7 +202,7 @@
       "objectiveIds": [
         "5.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -215,7 +215,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -229,7 +229,7 @@
         "5.5",
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -240,7 +240,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -254,7 +254,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -267,7 +267,7 @@
       "objectiveIds": [
         "3.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -280,7 +280,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -294,7 +294,7 @@
       "objectiveIds": [
         "1.7"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -308,7 +308,7 @@
       "objectiveIds": [
         "3.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -322,7 +322,7 @@
       "objectiveIds": [
         "3.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -333,7 +333,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -346,7 +346,7 @@
       "objectiveIds": [
         "1.6"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -360,7 +360,7 @@
       "objectiveIds": [
         "3.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -371,7 +371,7 @@
       "objectiveIds": [
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -385,7 +385,7 @@
       "objectiveIds": [
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -401,7 +401,7 @@
       "objectiveIds": [
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -415,7 +415,7 @@
       "objectiveIds": [
         "1.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -429,7 +429,7 @@
         "4.3",
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -444,7 +444,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -457,7 +457,7 @@
       "objectiveIds": [
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -470,7 +470,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -483,7 +483,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -498,7 +498,7 @@
       "objectiveIds": [
         "3.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -512,7 +512,7 @@
       "objectiveIds": [
         "5.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -524,7 +524,7 @@
         "4.3",
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -537,7 +537,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -548,7 +548,7 @@
       "objectiveIds": [
         "5.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -561,7 +561,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -575,7 +575,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -590,7 +590,7 @@
         "4.3",
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -603,7 +603,7 @@
       "objectiveIds": [
         "3.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -616,7 +616,7 @@
       "objectiveIds": [
         "3.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -629,7 +629,7 @@
       "objectiveIds": [
         "1.8"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -641,7 +641,7 @@
         "5.2",
         "5.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -654,7 +654,7 @@
       "objectiveIds": [
         "5.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -667,7 +667,7 @@
       "objectiveIds": [
         "1.6"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -680,7 +680,7 @@
       "objectiveIds": [
         "2.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -693,7 +693,7 @@
       "objectiveIds": [
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -706,7 +706,7 @@
       "objectiveIds": [
         "1.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -720,7 +720,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -734,7 +734,7 @@
       "objectiveIds": [
         "3.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -748,7 +748,7 @@
       "objectiveIds": [
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -759,7 +759,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -773,7 +773,7 @@
         "2.1",
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -788,7 +788,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -801,7 +801,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -814,7 +814,7 @@
       "objectiveIds": [
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -828,7 +828,7 @@
       "objectiveIds": [
         "3.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -841,7 +841,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -852,7 +852,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -866,7 +866,7 @@
       "objectiveIds": [
         "2.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -877,7 +877,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -891,7 +891,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -905,7 +905,7 @@
       "objectiveIds": [
         "1.6"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -918,7 +918,7 @@
       "objectiveIds": [
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -931,7 +931,7 @@
       "objectiveIds": [
         "1.8"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -944,7 +944,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -958,7 +958,7 @@
       "objectiveIds": [
         "2.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -971,7 +971,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -984,7 +984,7 @@
       "objectiveIds": [
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -998,7 +998,7 @@
         "3.1",
         "3.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1009,7 +1009,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1022,7 +1022,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1037,7 +1037,7 @@
         "1.4",
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1050,7 +1050,7 @@
       "objectiveIds": [
         "1.8"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1063,7 +1063,7 @@
       "objectiveIds": [
         "5.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1078,7 +1078,7 @@
       "objectiveIds": [
         "3.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1093,7 +1093,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1108,7 +1108,7 @@
       "objectiveIds": [
         "5.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1122,7 +1122,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1135,7 +1135,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1149,7 +1149,7 @@
       "objectiveIds": [
         "1.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1166,7 +1166,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1179,7 +1179,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1193,7 +1193,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1206,7 +1206,7 @@
       "objectiveIds": [
         "2.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1221,7 +1221,7 @@
       "objectiveIds": [
         "1.7"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1236,7 +1236,7 @@
       "objectiveIds": [
         "1.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1247,7 +1247,7 @@
       "objectiveIds": [
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1261,7 +1261,7 @@
         "4.2",
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1274,7 +1274,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1287,7 +1287,7 @@
       "objectiveIds": [
         "2.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1302,7 +1302,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1315,7 +1315,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1329,7 +1329,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1344,7 +1344,7 @@
         "5.4",
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1357,7 +1357,7 @@
       "objectiveIds": [
         "1.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1370,7 +1370,7 @@
       "objectiveIds": [
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1383,7 +1383,7 @@
       "objectiveIds": [
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1396,7 +1396,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1410,7 +1410,7 @@
         "1.7",
         "2.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1423,7 +1423,7 @@
       "objectiveIds": [
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1434,7 +1434,7 @@
       "objectiveIds": [
         "1.8"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1447,7 +1447,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1461,7 +1461,7 @@
       "objectiveIds": [
         "3.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1474,7 +1474,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1487,7 +1487,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1501,7 +1501,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1515,7 +1515,7 @@
         "1.2",
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1528,7 +1528,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1541,7 +1541,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1552,7 +1552,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1566,7 +1566,7 @@
         "1.4",
         "3.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1581,7 +1581,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1595,7 +1595,7 @@
       "objectiveIds": [
         "1.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1608,7 +1608,7 @@
       "objectiveIds": [
         "2.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1622,7 +1622,7 @@
       "objectiveIds": [
         "3.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1635,7 +1635,7 @@
       "objectiveIds": [
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1646,7 +1646,7 @@
       "objectiveIds": [
         "5.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1661,7 +1661,7 @@
       "objectiveIds": [
         "2.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1674,7 +1674,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1688,7 +1688,7 @@
       "objectiveIds": [
         "2.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1703,7 +1703,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1714,7 +1714,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1727,7 +1727,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1741,7 +1741,7 @@
       "objectiveIds": [
         "1.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1755,7 +1755,7 @@
       "objectiveIds": [
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1770,7 +1770,7 @@
       "objectiveIds": [
         "3.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1781,7 +1781,7 @@
       "objectiveIds": [
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1796,7 +1796,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1811,7 +1811,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1825,7 +1825,7 @@
       "objectiveIds": [
         "3.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1838,7 +1838,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1852,7 +1852,7 @@
       "objectiveIds": [
         "2.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1866,7 +1866,7 @@
         "4.1",
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1879,7 +1879,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1893,7 +1893,7 @@
       "objectiveIds": [
         "1.7"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1904,7 +1904,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1917,7 +1917,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1928,7 +1928,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1943,7 +1943,7 @@
         "2.1",
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1956,7 +1956,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1969,7 +1969,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1980,7 +1980,7 @@
       "objectiveIds": [
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1993,7 +1993,7 @@
       "objectiveIds": [
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2007,7 +2007,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2020,7 +2020,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2035,7 +2035,7 @@
       "objectiveIds": [
         "1.8"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2050,7 +2050,7 @@
       "objectiveIds": [
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2063,7 +2063,7 @@
       "objectiveIds": [
         "1.8"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2076,7 +2076,7 @@
       "objectiveIds": [
         "1.8"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2092,7 +2092,7 @@
       "objectiveIds": [
         "1.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2106,7 +2106,7 @@
       "objectiveIds": [
         "1.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2119,7 +2119,7 @@
       "objectiveIds": [
         "3.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2132,7 +2132,7 @@
       "objectiveIds": [
         "1.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2145,7 +2145,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2160,7 +2160,7 @@
         "3.1",
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2173,7 +2173,7 @@
       "objectiveIds": [
         "3.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2186,7 +2186,7 @@
       "objectiveIds": [
         "3.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2199,7 +2199,7 @@
       "objectiveIds": [
         "3.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2213,7 +2213,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2226,7 +2226,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2240,7 +2240,7 @@
         "1.4",
         "3.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2253,7 +2253,7 @@
       "objectiveIds": [
         "3.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2267,7 +2267,7 @@
       "objectiveIds": [
         "1.6"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2280,7 +2280,7 @@
       "objectiveIds": [
         "3.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2293,7 +2293,7 @@
       "objectiveIds": [
         "1.4"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2307,7 +2307,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2322,7 +2322,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2336,7 +2336,7 @@
       "objectiveIds": [
         "1.7"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2350,7 +2350,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2364,7 +2364,7 @@
       "objectiveIds": [
         "3.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2377,7 +2377,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2390,7 +2390,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2404,7 +2404,7 @@
         "1.4",
         "1.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2415,7 +2415,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2428,7 +2428,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2442,7 +2442,7 @@
       "objectiveIds": [
         "1.6"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2456,7 +2456,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2469,7 +2469,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2482,7 +2482,7 @@
       "objectiveIds": [
         "5.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2496,7 +2496,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2510,7 +2510,7 @@
       "objectiveIds": [
         "1.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2524,7 +2524,7 @@
       "objectiveIds": [
         "5.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2538,7 +2538,7 @@
         "1.4",
         "1.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2552,7 +2552,7 @@
         "2.4",
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2565,7 +2565,7 @@
       "objectiveIds": [
         "4.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2578,7 +2578,7 @@
       "objectiveIds": [
         "1.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2591,7 +2591,7 @@
       "objectiveIds": [
         "5.5"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2605,7 +2605,7 @@
       "objectiveIds": [
         "2.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2619,7 +2619,7 @@
       "objectiveIds": [
         "4.2"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2632,7 +2632,7 @@
       "objectiveIds": [
         "1.7"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2647,7 +2647,7 @@
       "objectiveIds": [
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2661,7 +2661,7 @@
         "1.2",
         "1.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2672,7 +2672,7 @@
       "objectiveIds": [
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2685,7 +2685,7 @@
       "objectiveIds": [
         "1.8"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2696,7 +2696,7 @@
       "objectiveIds": [
         "3.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2710,7 +2710,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2725,7 +2725,7 @@
       "objectiveIds": [
         "2.3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2740,7 +2740,7 @@
         "1.8",
         "4.1"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     }
   ]
