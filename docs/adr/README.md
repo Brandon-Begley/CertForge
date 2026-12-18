@@ -11,7 +11,7 @@ confirmed by the project owner before public release.
 | 0003 | PostgreSQL + Prisma 7 with the pg driver adapter | Accepted |
 | 0004 | pg-boss for background jobs | Accepted |
 | 0005 | Certification packs are declarative data validated by Zod-generated schemas | Accepted |
-| 0006 | Licensing: AGPL-3.0 code, separately licensed content | Accepted for code; content licence proposed |
+| 0006 | Licensing: AGPL-3.0 code, separately licensed content | Accepted (code AGPL-3.0-only, content CC BY-SA 4.0) |
 | 0007 | Encrypting integration secrets at rest | Accepted |
 | 0008 | First-run setup (optional token) | Accepted, revised 2026-12-17 |
 | 0009 | Readiness model v1 is an explainable heuristic | Accepted |
