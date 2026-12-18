@@ -5,7 +5,9 @@ import type { PackFiles } from "./files";
 import type { ParsedPack } from "./validate";
 
 /** Fixed timestamp so the same pack always produces the same archive bytes (and SHA-256). */
-const FIXED_MTIME = new Date("2000-01-01T00:00:00Z");
+// Zip timestamps are stored as local wall-clock time, so build the date from local components: every
+// machine then writes 2000-01-01 00:00 and archives are byte-identical whatever the timezone.
+const FIXED_MTIME = new Date(2000, 0, 1, 0, 0, 0);
 
 /** Zip a pack's files deterministically (sorted paths, fixed timestamps). */
 export function packArchive(files: PackFiles): Uint8Array {
