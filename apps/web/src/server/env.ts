@@ -19,6 +19,11 @@ const schema = z.object({
     .transform((v) => (v?.trim() || "x-forwarded-for").toLowerCase())
     .pipe(z.string().regex(/^[a-z0-9-]+$/, "must be an HTTP header name")),
   CERTFORGE_TRUSTED_PROXIES: z.string().optional(),
+  /**
+   * Pack catalog for "Add a certification" (admin only, fetched only when an admin opens that page).
+   * "off" disables it. HTTPS is required except for loopback addresses (local testing).
+   */
+  CERTFORGE_CATALOG_URL: z.string().optional(),
 });
 
 export type Env = z.infer<typeof schema> & { trustedOrigins: string[]; trustedProxies: string[]; secureCookies: boolean };

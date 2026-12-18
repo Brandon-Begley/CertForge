@@ -5,6 +5,7 @@ export * from "./plan";
 export * from "./coverage";
 export * from "./hash";
 export * from "./grading";
+export * from "./catalog";
 
 import { readPackArchive, readPackDirectory, type PackLimits, DEFAULT_LIMITS, PackReadError } from "./files";
 import { validatePack, type ValidationReport, type ValidateOptions } from "./validate";

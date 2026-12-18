@@ -59,6 +59,8 @@ Last updated: 2026-12-17 (v0.1.0, unreleased).
   checked by a second AI pass (6 fixes, no wrong keys). Still needs review by a person before any item
   is marked `reviewed`.
 
+- ✅ Pack catalog: "Add a certification" with one-click, checksum-verified installs (`pnpm packs:catalog`)
+
 ## Phase 3: Assessment and readiness ☐
 
 - ☐ Diagnostic and timed mock exams (domain-weighted selection, unseen-first)

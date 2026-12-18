@@ -6,6 +6,7 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import type { FormState } from "@/components/ui/form-message";
 import { audit } from "@/server/audit";
+import { CatalogError, downloadArchive, fetchCatalog } from "@/server/catalog";
 import { db } from "@/server/db";
 import { env } from "@/server/env";
 import { requireRole } from "@/server/session";
@@ -168,6 +169,44 @@ export async function adminUploadPack(_: PackActionState, form: FormData): Promi
       ? [`Objectives: ${plan.objectives.created.length} new, ${plan.objectives.updated.length} kept (progress preserved), ${plan.objectives.retired.length} retired.`]
       : [`${plan.objectives.created.length} objectives installed.`];
   return { ok: true, message: `${report.pack.manifest.name} ${report.pack.manifest.exam.code} v${report.pack.manifest.version}: ${plan.action === "install" ? "installed" : "updated"}.`, details: [...details, ...(report.warnings.length ? [`${report.warnings.length} warning(s) — see the pack details.`] : [])] };
+}
+
+/** Install or update a pack from the catalog. The catalog is re-read here; nothing from the browser is trusted but the key. */
+export async function adminInstallFromCatalog(_: PackActionState, form: FormData): Promise<PackActionState> {
+  const admin = await requireRole("admin");
+  const key = z.object({ id: z.string().min(1).max(80), examCode: z.string().min(1).max(40) }).safeParse(Object.fromEntries(form));
+  if (!key.success) return { message: "Unknown pack." };
+  const { id, examCode } = key.data;
+  try {
+    const catalog = await fetchCatalog();
+    if (!catalog) return { message: "The catalog is turned off on this server." };
+    const entry = catalog.index.packs.find((p) => p.id === id && p.examCode === examCode);
+    if (!entry) return { message: "That pack is no longer in the catalog." };
+    const archive = await downloadArchive(catalog.url, entry);
+    const report = loadPack({ archive });
+    if (!report.ok || !report.pack) {
+      await audit(admin.id, "packs.catalog_rejected", undefined, { id, examCode, version: entry.version, errors: report.errors.slice(0, 10) });
+      return { message: `The pack failed validation (${report.errors.length} problem${report.errors.length === 1 ? "" : "s"}), so nothing was installed.`, details: report.errors.slice(0, 10).map((e) => `${e.file}: ${e.message}`) };
+    }
+    const m = report.pack.manifest;
+    if (m.id !== entry.id || m.exam.code !== entry.examCode || m.version !== entry.version) {
+      await audit(admin.id, "packs.catalog_rejected", undefined, { id, examCode, reason: "manifest does not match catalog entry" });
+      return { message: "The downloaded pack is not the one the catalog describes, so it was not installed." };
+    }
+    const { plan } = await installPack(db(), report.pack, "registry", report.warnings);
+    await audit(admin.id, "packs.catalog_installed", undefined, { id, examCode, version: m.version, action: plan.action, catalog: catalog.url.origin });
+    // Not the catalog page itself: re-rendering it would replace this result message with the new status.
+    for (const path of ["/certifications", "/admin/packs", "/onboarding"]) revalidatePath(path);
+    if (plan.action === "refused") return { message: `Not installed: ${plan.reason}.` };
+    if (plan.action === "unchanged") return { ok: true, message: "Already up to date." };
+    return { ok: true, message: `${m.name} ${m.exam.code} v${m.version} ${plan.action === "install" ? "installed" : "updated"}. Learners can pick it under Certifications.` };
+  } catch (e) {
+    if (e instanceof CatalogError) {
+      await audit(admin.id, "packs.catalog_failed", undefined, { id, examCode, error: e.message });
+      return { message: e.message };
+    }
+    throw e;
+  }
 }
 
 export async function adminSetPackEnabled(form: FormData): Promise<void> {

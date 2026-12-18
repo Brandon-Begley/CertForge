@@ -8,9 +8,12 @@
 import EmbeddedPostgres from "embedded-postgres";
 import { execSync, spawn } from "node:child_process";
 import { randomBytes } from "node:crypto";
-import { cpSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { computeFileHashes, readPackDirectory } from "@certforge/certification-engine";
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { createServer } from "node:http";
 import { tmpdir } from "node:os";
-import { join, resolve } from "node:path";
+import { extname, join, resolve } from "node:path";
+import { buildCatalog } from "./build-catalog";
 
 const root = resolve(import.meta.dirname, "..");
 const work = mkdtempSync(join(tmpdir(), "certforge-e2e-"));
@@ -22,6 +25,30 @@ const packsDir = join(work, "packs");
 cpSync(join(root, "certification-packs"), packsDir, { recursive: true });
 cpSync(join(root, "tests/fixtures/packs/example-cert"), join(packsDir, "example-cert"), { recursive: true });
 
+// A pack catalog served over loopback HTTP: one installable pack (a renamed copy of the test certification)
+// and one entry whose checksum is wrong, which must be refused.
+const catalogSrc = join(work, "catalog-src", "catalog-example", "CX-100");
+cpSync(join(root, "tests/fixtures/packs/example-cert/EX-100"), catalogSrc, { recursive: true });
+const manifestPath = join(catalogSrc, "manifest.json");
+const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
+manifest.id = "catalog-example";
+manifest.name = "Catalog Example Certification";
+manifest.exam.code = "CX-100";
+writeFileSync(manifestPath, JSON.stringify(manifest));
+manifest.files = computeFileHashes(readPackDirectory(catalogSrc));
+writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
+const catalogOut = join(work, "catalog");
+const index = buildCatalog(join(work, "catalog-src"), catalogOut, "E2E test catalog");
+index.packs.push({ ...index.packs[0]!, id: "tampered-example", name: "Tampered Example", archive: { ...index.packs[0]!.archive, sha256: "0".repeat(64) } });
+writeFileSync(join(catalogOut, "index.json"), JSON.stringify(index));
+const catalogServer = createServer((req, res) => {
+  const path = join(catalogOut, decodeURIComponent((req.url ?? "/").split("?")[0]!).replace(/\.\./g, ""));
+  if (!path.startsWith(catalogOut) || !existsSync(path)) return void res.writeHead(404).end();
+  res.writeHead(200, { "content-type": extname(path) === ".json" ? "application/json" : "application/zip" }).end(readFileSync(path));
+});
+await new Promise<void>((r) => catalogServer.listen(0, "127.0.0.1", () => r()));
+const catalogPort = (catalogServer.address() as { port: number }).port;
+
 const env = {
   ...process.env,
   NODE_ENV: "production",
@@ -31,6 +58,7 @@ const env = {
   BETTER_AUTH_SECRET: randomBytes(32).toString("base64"),
   CERTFORGE_DATA_DIR: join(work, "data"),
   CERTFORGE_PACKS_DIR: packsDir,
+  CERTFORGE_CATALOG_URL: `http://127.0.0.1:${catalogPort}/index.json`,
   E2E_BASE_URL: "http://127.0.0.1:3100",
 };
 
@@ -62,12 +90,11 @@ try {
     await new Promise((r) => setTimeout(r, 500));
   }
   const args = process.argv.slice(2).join(" ");
-  try {
-    execSync(`pnpm exec playwright test ${args}`, { cwd: join(root, "apps/web"), env, stdio: "inherit" });
-    code = 0;
-  } catch {
-    code = 1;
-  }
+  // Asynchronous, so this process keeps serving the test catalog while Playwright runs.
+  code = await new Promise<number>((done) => {
+    const pw = spawn(`pnpm exec playwright test ${args}`, { cwd: join(root, "apps/web"), env, stdio: "inherit", shell: true });
+    pw.on("exit", (c) => done(c === 0 ? 0 : 1));
+  });
 } finally {
   if (server?.pid) {
     try {
@@ -76,6 +103,7 @@ try {
       // already exited
     }
   }
+  catalogServer.close();
   await pg.stop().catch(() => {});
   rmSync(work, { recursive: true, force: true, maxRetries: 5 });
 }

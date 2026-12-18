@@ -307,6 +307,30 @@ test("admin sees users, rejects a malicious pack and keeps an audit trail", asyn
   await page.screenshot({ path: `${SHOTS}/admin-overview.png`, fullPage: true });
 });
 
+test("admin adds a certification from the catalog; a tampered archive is refused", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/certifications");
+  await expect(page.getByRole("link", { name: "Add a certification" }).first()).toHaveAttribute("href", "/admin/catalog");
+  await page.goto("/admin/catalog");
+  await expect(page.getByRole("heading", { name: "E2E test catalog" })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/catalog.png`, fullPage: true });
+
+  await page.getByRole("button", { name: "Install Tampered Example CX-100" }).click();
+  await expect(page.getByText("The downloaded pack does not match the catalog's checksum, so it was not installed.")).toBeVisible();
+
+  const row = page.getByRole("listitem").filter({ hasText: "Catalog Example Certification CX-100" });
+  await row.getByRole("button", { name: "Install Catalog Example Certification CX-100" }).click();
+  await expect(row.getByText("Installed", { exact: true })).toBeVisible();
+  // The tampered entry is still not installed.
+  await expect(page.getByRole("button", { name: "Install Tampered Example CX-100" })).toBeVisible();
+
+  await page.goto("/certifications");
+  await expect(page.getByText("Catalog Example Certification")).toBeVisible();
+  await page.goto("/admin/audit");
+  await expect(page.getByText("packs.catalog_installed")).toBeVisible();
+  await expect(page.getByText("packs.catalog_failed")).toBeVisible();
+});
+
 test("rotating spoofed IPs does not bypass the per-account sign-in limit", async ({ request, baseURL }) => {
   const statuses: number[] = [];
   for (let i = 0; i < 12; i++) {

@@ -106,3 +106,7 @@ identification and remain the vendor's material, so record their source in `attr
 3. Run `pnpm packs:hash <dir>` to write the file hashes, then `pnpm packs:validate <dir>`.
 4. In CertForge: **Administration → Certification packs → Upload** (a `.zip` of the folder), or place the
    folder under `CERTFORGE_PACKS_DIR` and use **Sync bundled packs**.
+5. To publish it in a catalog, run `pnpm packs:catalog`. It validates every pack, writes a deterministic
+   archive per version to `catalog/packs/` and lists the latest of each in `catalog/index.json`
+   (with a SHA-256 per archive and an honest one-line note on how much content is reviewed). A changed
+   pack needs a new version number; the script refuses to overwrite a published archive.

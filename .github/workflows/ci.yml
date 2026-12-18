@@ -31,6 +31,8 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm packs:validate
+      - name: Catalog is up to date with the packs
+        run: pnpm packs:catalog && git add -N catalog && git diff --exit-code -I '"updatedAt"' -- catalog
       - run: pnpm packs:schemas --check
 
   e2e:

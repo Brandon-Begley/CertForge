@@ -79,6 +79,25 @@ For a private, tailnet-only instance, run `tailscale serve --bg --https=443 http
 host and set `CERTFORGE_URL=https://<machine>.<tailnet>.ts.net`. Nothing is exposed publicly, and you
 still get HTTPS.
 
+In an **unprivileged LXC container** there is no `/dev/net/tun`. Run Tailscale in userspace mode instead
+(`FLAGS="--tun=userspace-networking"` in `/etc/default/tailscaled`); `tailscale serve` works the same, and
+no change on the Proxmox host is needed.
+
+## Pack catalog
+
+**Administration → Add a certification** lists packs from a catalog and installs one with a click. The
+server downloads the archive, checks its SHA-256 against the catalog, then validates it exactly like an
+upload. Nothing is fetched until an administrator opens that page, and no information about the instance
+or its users is sent.
+
+- `CERTFORGE_CATALOG_URL` (empty): the CertForge project's catalog,
+  `https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/catalog/index.json`. This only works
+  once that repository is public.
+- `CERTFORGE_CATALOG_URL=off`: no catalog; uploads and bundled packs still work.
+- Your own catalog: run `pnpm packs:catalog <packsDir> <outDir>`, host `<outDir>` on any HTTPS server and
+  point `CERTFORGE_CATALOG_URL` at its `index.json`. Archives must be on the same server as the index;
+  redirects are not followed.
+
 ## Proxmox notes
 
 - **VM:** any Debian or Ubuntu VM with Docker works.

@@ -25,7 +25,8 @@
     "packs:validate": "tsx scripts/validate-packs.ts",
     "packs:hash": "tsx scripts/pack-hash.ts",
     "packs:schemas": "tsx scripts/export-json-schemas.ts",
-    "admin:recover": "tsx scripts/admin-recover.ts"
+    "admin:recover": "tsx scripts/admin-recover.ts",
+    "packs:catalog": "tsx scripts/build-catalog.ts"
   },
   "devDependencies": {
     "@certforge/certification-engine": "workspace:*",

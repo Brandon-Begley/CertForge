@@ -27,7 +27,8 @@ archives and (later) user-supplied URLs are untrusted input.
 | Secret disclosure in logs or errors | Structured logger redacts tokens, webhook URLs and credentials in URLs; generic error messages | Implemented, unit-tested |
 | Notification credentials at rest | AES-256-GCM with a versioned key ID ([ADR-0007](adr/0007-secret-encryption.md)) | Crypto implemented and tested; no credentials stored until Phase 4 |
 | SSRF through webhooks | Design in `docs/notification-providers.md` | Planned (Phase 4) |
-| Telemetry or data leaving the instance | No telemetry (Next.js and Better Auth telemetry disabled); fonts self-hosted; no external calls in Phase 1 | Implemented |
+| Telemetry or data leaving the instance | No telemetry (Next.js and Better Auth telemetry disabled); fonts self-hosted. The only outbound call is the pack catalog, made when an admin opens "Add a certification"; it sends no instance or user data and can be turned off | Implemented |
+| Malicious or tampered catalog pack | Admin-only; HTTPS (loopback HTTP for tests only); no redirects; archive must be on the catalog's origin; size caps on index (1 MB) and archive (25 MB); SHA-256 must match the index; then full pack validation; manifest must match the entry; every attempt audited | Implemented, E2E-tested with a tampered entry |
 | Lost admin access | `pnpm admin:recover` needs shell access; it has no web surface | Implemented, E2E-tested |
 
 ## Known gaps

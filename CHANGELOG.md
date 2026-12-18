@@ -8,6 +8,14 @@ versioning: [SemVer](https://semver.org/).
 ### Added
 - Onboarding: prior certifications are picked from a list (with "None yet"); typing is only for unlisted ones.
 
+### Added (pack catalog)
+- **Add a certification** (Administration): lists packs from a catalog with what each contains and how
+  much is reviewed, and installs or updates one with a click. Downloads are checksum-verified and then
+  validated like uploads; tampered archives are refused and audited.
+- `pnpm packs:catalog` builds a catalog (deterministic archives plus `catalog/index.json`); the repository
+  ships one for the bundled packs. `CERTFORGE_CATALOG_URL` selects another catalog or turns it off.
+- Licence decided: AGPL-3.0-only for code.
+
 ### Added (lessons and practice)
 - Lesson reader: sanitised Markdown lessons per objective, "Mark as read", and an "updated since you read
   it" note when a lesson's revision changes.

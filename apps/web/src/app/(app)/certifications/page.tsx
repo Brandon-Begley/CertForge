@@ -1,5 +1,7 @@
+import { Plus } from "lucide-react";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import { SubmitButton } from "@/components/ui/submit-button";
 import { EmptyState, PageHeader, Panel, PanelBody } from "@/components/ui/panel";
 import { db } from "@/server/db";
@@ -21,11 +23,28 @@ export default async function CertificationsPage() {
 
   return (
     <>
-      <PageHeader eyebrow="Certifications" title="What you can study" description="Exams installed on this server. Pick one to study; each exam code keeps its own progress." />
+      <PageHeader
+        eyebrow="Certifications"
+        title="What you can study"
+        description={
+          user.role === "admin"
+            ? "Exams installed on this server. Pick one to study; each exam code keeps its own progress."
+            : "Exams installed on this server. Pick one to study; each exam code keeps its own progress. Ask an administrator to add others."
+        }
+        actions={
+          user.role === "admin" ? (
+            <Button asChild variant="primary">
+              <Link href="/admin/catalog">
+                <Plus aria-hidden /> Add a certification
+              </Link>
+            </Button>
+          ) : null
+        }
+      />
       {packs.length === 0 ? (
         <Panel>
           <PanelBody>
-            <EmptyState title="No certifications installed">{user.role === "admin" ? <Link href="/admin/packs" className="text-accent hover:underline">Install a certification pack</Link> : "Ask an administrator to install one."}</EmptyState>
+            <EmptyState title="No certifications installed">{user.role === "admin" ? <Link href="/admin/catalog" className="text-accent hover:underline">Add a certification</Link> : "Ask an administrator to install one."}</EmptyState>
           </PanelBody>
         </Panel>
       ) : (
