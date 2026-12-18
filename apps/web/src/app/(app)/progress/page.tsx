@@ -6,11 +6,14 @@ import { AccuracyChart, WeeklyMinutesChart } from "@/components/cfx/charts";
 import { ProgressLine, SegmentedGauge } from "@/components/cfx/gauge";
 import { ActivityHeatmap } from "@/components/cfx/heatmap";
 import { getDashboard } from "@/server/learner";
-import { getDailyActivity } from "@/server/preview";
+import { getDailyActivity } from "@/server/study-data";
 import { requireUser } from "@/server/session";
 import { dayOfWeek } from "@certforge/core";
 
-export default async function ProgressPreview() {
+export const dynamic = "force-dynamic";
+export const metadata = { title: "Progress" };
+
+export default async function ProgressPage() {
   const user = await requireUser();
   const dash = await getDashboard(user.id);
   if (!dash) redirect("/certifications");
@@ -34,12 +37,12 @@ export default async function ProgressPreview() {
   const weak = readiness.weakestObjectives.filter((o) => o.mastery !== null).slice(0, 6);
 
   return (
-    <div className="mx-auto flex max-w-[1240px] flex-col gap-8 px-4 pt-5 sm:px-6 lg:px-8 lg:pt-8">
+    <div className="mx-auto flex max-w-[1240px] flex-col gap-8">
       <div>
         <p className="text-[14px] text-text-2">
           {study.pack.name} {study.pack.examCode}
         </p>
-        <h2 className="text-[24px] font-semibold tracking-tight lg:text-[30px]">Progress and readiness</h2>
+        <h1 className="text-[24px] font-semibold tracking-tight lg:text-[30px]">Progress and readiness</h1>
       </div>
 
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-[1fr_1fr_1.2fr]">
@@ -128,7 +131,7 @@ export default async function ProgressPreview() {
               <ul className="flex flex-col gap-3">
                 {weak.map((o) => (
                   <li key={o.objectiveId}>
-                    <Link href={`/preview/practice?objective=${o.objectiveId}`} className="flex flex-col gap-1.5 rounded-xl p-2 hover:bg-surface-2">
+                    <Link href={`/practice?objective=${o.objectiveId}`} className="flex flex-col gap-1.5 rounded-xl p-2 hover:bg-surface-2">
                       <span className="flex justify-between gap-3 text-[14px]">
                         <span className="line-clamp-1">
                           <span className="font-medium">{o.objectiveId}</span> {titleOf.get(o.objectiveId)}

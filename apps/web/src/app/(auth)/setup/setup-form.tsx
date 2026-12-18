@@ -29,7 +29,7 @@ export function SetupForm({ tokenRequired }: { tokenRequired: boolean }) {
       <Field label="Email (optional)" htmlFor="email" error={err("email")} hint="Lets you sign in with your email too.">
         <Input id="email" name="email" type="email" autoComplete="email" />
       </Field>
-      <SubmitButton variant="primary" className="mt-1" pendingText="Creating account…">
+      <SubmitButton variant="primary" size="lg" className="mt-2" pendingText="Creating account…">
         Create administrator
       </SubmitButton>
     </ActionForm>

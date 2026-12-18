@@ -2,8 +2,8 @@
 import { ArrowLeft, ArrowRight, Flag, LayoutGrid, ListChecks, RotateCcw, Timer, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { AnswerInput, emptyDraft, toResponse, type Draft } from "@/app/(app)/practice/answer-input";
-import { nextQuestion, submitAnswer, type AnswerFeedback, type ServedQuestion } from "@/app/(app)/practice/actions";
+import { nextQuestion, submitAnswer, type AnswerFeedback, type ServedQuestion } from "./actions";
+import { AnswerInput, emptyDraft, toResponse, type Draft } from "./answer-input";
 import { BadgeArt, CompassArt } from "@/components/cfx/art";
 import { ProgressLine } from "@/components/cfx/gauge";
 import { cn } from "@/lib/utils";
@@ -115,10 +115,10 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
   // ---------- Setup ----------
   if (phase === "setup" || phase === "loading") {
     return (
-      <div className="mx-auto flex max-w-[760px] flex-col gap-6 px-4 pt-6 sm:px-6 lg:pt-10">
+      <div className="mx-auto flex max-w-[760px] flex-col gap-6">
         <div>
           <p className="text-[14px] text-text-2">{certification}</p>
-          <h2 className="text-[24px] font-semibold tracking-tight lg:text-[30px]">Start a practice set</h2>
+          <h1 className="text-[24px] font-semibold tracking-tight lg:text-[30px]">Start a practice set</h1>
           <p className="mt-1 text-[15px] text-text-2">Answer every question, then see your score, the explanations and what to study next. New questions come first.</p>
         </div>
         <div className="cfx-card flex flex-col gap-5 p-5 sm:p-6">
@@ -183,12 +183,12 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
     const review = slots.map((s, i) => ({ s, i })).filter(({ s }) => !reviewOnlyWrong || !s.feedback?.correct);
 
     return (
-      <div className="mx-auto flex max-w-[960px] flex-col gap-6 px-4 pt-6 sm:px-6 lg:pt-10">
+      <div className="mx-auto flex max-w-[960px] flex-col gap-6">
         <div className={cn("flex flex-col items-center gap-3 rounded-3xl px-6 py-8 text-center", strong ? "cfx-feature" : "cfx-card")}>
           {strong ? <BadgeArt className="size-24" /> : <CompassArt className="size-24" />}
-          <h2 className="text-[24px] font-semibold tracking-tight">{strong ? "Strong set" : pct >= 50 ? "Good progress" : "Now you know where to focus"}</h2>
+          <h1 className="text-[24px] font-semibold tracking-tight">{strong ? "Strong set" : pct >= 50 ? "Good progress" : "Now you know where to focus"}</h1>
           <p className={cn("text-[44px] leading-none font-semibold tabular", !strong && "text-text")}>{pct}%</p>
-          <p className={cn("max-w-md text-[15px]", strong ? "text-white/85" : "text-text-2")}>
+          <p className={cn("max-w-md text-[15px]", strong ? "text-white" : "text-text-2")}>
             {strong
               ? "Most of these are solid. Keep mixing objectives so the score reflects the whole exam."
               : "Every miss below has an explanation. Read those, then try the objectives listed under What to study next."}
@@ -201,7 +201,7 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
               ["Time", clock(elapsed)],
             ].map(([k, v]) => (
               <div key={k} className={cn("rounded-2xl px-2 py-3", strong ? "bg-white/12" : "bg-surface-2")}>
-                <dt className={cn("text-[12px]", strong ? "text-white/80" : "text-text-2")}>{k}</dt>
+                <dt className={cn("text-[12px]", strong ? "text-white" : "text-text-2")}>{k}</dt>
                 <dd className="text-[20px] font-semibold tabular">{v}</dd>
               </div>
             ))}
@@ -256,7 +256,7 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
           <button type="button" onClick={start} className="cfx-btn cfx-btn-primary">
             <RotateCcw /> New set
           </button>
-          <Link href="/preview" className="cfx-btn cfx-btn-outline">
+          <Link href="/dashboard" className="cfx-btn cfx-btn-outline">
             Back to home
           </Link>
         </div>
@@ -429,7 +429,7 @@ export function PracticeSet({ objectives, initialObjective, certification }: { o
                     Keep going
                   </button>
                 </div>
-                <Link href="/preview" className="text-center text-[14px] text-accent">
+                <Link href="/dashboard" className="text-center text-[14px] text-accent">
                   Leave without saving any answers
                 </Link>
               </>

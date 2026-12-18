@@ -1,7 +1,6 @@
 "use client";
 import { ActionForm } from "@/components/ui/action-form";
 import { useRouter } from "next/navigation";
-import { useTheme } from "next-themes";
 import { useActionState, useEffect, useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Checkbox, Field, Input, Select } from "@/components/ui/field";
@@ -122,21 +121,6 @@ export function ExamDateForm({ examDate, certification }: { examDate: string | n
         ) : null}
       </div>
     </ActionForm>
-  );
-}
-
-export function AppearanceForm() {
-  const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
-  return (
-    <Field label="Theme" htmlFor="theme" hint="Saved on this device.">
-      <Select id="theme" value={mounted ? theme : "system"} onChange={(e) => setTheme(e.target.value)} className="max-w-48">
-        <option value="system">Match system</option>
-        <option value="light">Light</option>
-        <option value="dark">Dark</option>
-      </Select>
-    </Field>
   );
 }
 

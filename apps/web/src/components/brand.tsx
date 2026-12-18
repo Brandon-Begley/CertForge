@@ -1,26 +1,24 @@
 import { cn } from "@/lib/utils";
 
 /**
- * CertForge mark: a hand-drawn pen tick over a highlighter stroke, on a forest-green tile.
- * Fixed colours (not theme tokens) so the mark looks the same everywhere, including the favicon.
+ * CertForge mark: a check on a blue-to-violet badge. A CSS gradient (not an SVG gradient id), so
+ * several copies on one page, some hidden, all render.
  */
 export function BrandMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" aria-hidden className={cn("size-6 shrink-0", className)}>
-      <rect x="1" y="1" width="22" height="22" rx="6" fill="#24613a" />
-      <path d="M5 16.6h14" stroke="#fbe38a" strokeWidth="3.2" strokeLinecap="round" opacity="0.95" />
-      <path d="M6.6 11.4l3.4 3.3 7.6-8.2" fill="none" stroke="#fffdf8" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
+    <span aria-hidden className={cn("inline-flex size-7 shrink-0 rounded-[28%]", className)} style={{ background: "linear-gradient(135deg, #3478ff, #713ae8)" }}>
+      <svg viewBox="0 0 32 32" width="100%" height="100%">
+        <path d="M9 16.5 L14 21.5 L23.5 11" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      </svg>
+    </span>
   );
 }
 
 export function Wordmark({ className }: { className?: string }) {
   return (
-    <span className={cn("inline-flex items-center gap-2 font-serif text-text", className)}>
-      <BrandMark />
-      <span className="font-semibold tracking-tight">
-        Cert<span className="highlighter !px-0">Forge</span>
-      </span>
+    <span className={cn("inline-flex items-center gap-2.5 text-text", className)}>
+      <BrandMark className="size-[1.4em]" />
+      <span className="font-semibold tracking-tight">CertForge</span>
     </span>
   );
 }

@@ -1,61 +1,293 @@
 "use client";
-import { ChevronsLeft, ChevronsRight, LogOut, Menu, Monitor, Moon, Sun } from "lucide-react";
+import {
+  Award,
+  BookOpen,
+  ChartNoAxesColumn,
+  ChevronRight,
+  ChevronsLeft,
+  ChevronsRight,
+  House,
+  Library,
+  ListChecks,
+  LogOut,
+  Search,
+  Settings,
+  Shield,
+  UserRound,
+  type LucideIcon,
+} from "lucide-react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
-import { useTheme } from "next-themes";
-import { type ReactNode, useEffect, useState } from "react";
-import { BrandMark, Wordmark } from "@/components/brand";
-import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { useState, type ReactNode } from "react";
+import { studyCertification } from "@/app/(app)/certifications/actions";
+import { BrandMark } from "@/components/brand";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { authClient } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
-import { NAV, type NavItem } from "./nav";
 
-interface ShellUser {
+/**
+ * Only features that work are listed. Planned sections (mock exams, flashcards, notifications) are
+ * added as they ship; see ROADMAP.md.
+ */
+interface Item {
+  href: string;
+  label: string;
+  icon: LucideIcon;
+  /** Active when the path starts with this and (if given) the tab query matches. */
+  path: string;
+  tab?: string;
+  admin?: boolean;
+}
+
+const SIDEBAR: Item[] = [
+  { href: "/dashboard", label: "Home", icon: House, path: "/dashboard" },
+  { href: "/certifications", label: "Certifications", icon: Award, path: "/certifications" },
+  { href: "/learn", label: "Study", icon: BookOpen, path: "/learn" },
+  { href: "/practice", label: "Practice", icon: ListChecks, path: "/practice" },
+  { href: "/progress", label: "Progress", icon: ChartNoAxesColumn, path: "/progress" },
+  { href: "/learn?tab=resources", label: "Resources", icon: Library, path: "/learn", tab: "resources" },
+];
+const SECONDARY: Item[] = [
+  { href: "/settings", label: "Settings", icon: Settings, path: "/settings" },
+  { href: "/admin", label: "Admin", icon: Shield, path: "/admin", admin: true },
+];
+const BOTTOM: Item[] = [
+  { href: "/dashboard", label: "Home", icon: House, path: "/dashboard" },
+  { href: "/learn", label: "Study", icon: BookOpen, path: "/learn" },
+  { href: "/practice", label: "Practice", icon: ListChecks, path: "/practice" },
+  { href: "/progress", label: "Progress", icon: ChartNoAxesColumn, path: "/progress" },
+];
+
+function titleFor(pathname: string) {
+  const table: Array<[string, string]> = [
+    ["/dashboard", "Home"],
+    ["/learn", "Study"],
+    ["/practice", "Practice"],
+    ["/progress", "Progress"],
+    ["/search", "Search"],
+    ["/certifications", "Certifications"],
+    ["/settings", "Settings"],
+    ["/admin", "Admin"],
+  ];
+  return table.find(([p]) => pathname === p || pathname.startsWith(`${p}/`))?.[1] ?? "CertForge";
+}
+
+const inSection = (pathname: string, path: string) => pathname === path || pathname.startsWith(`${path}/`);
+
+export interface ShellUser {
   name: string;
   username: string | null;
-  role: "user" | "editor" | "admin";
+  role: string;
 }
 
-const rank = { user: 0, editor: 1, admin: 2 } as const;
-
-function useNav(user: ShellUser) {
-  return NAV.filter((n) => !n.minRole || rank[user.role] >= rank[n.minRole]);
+export interface Enrollment {
+  packRowId: string;
+  name: string;
+  examCode: string;
+  active: boolean;
 }
 
-function isActive(pathname: string, href: string) {
-  return pathname === href || pathname.startsWith(`${href}/`);
-}
+export function AppShell({
+  user,
+  instanceName,
+  enrollments,
+  initialCollapsed,
+  children,
+}: {
+  user: ShellUser;
+  instanceName: string;
+  enrollments: Enrollment[];
+  initialCollapsed: boolean;
+  children: ReactNode;
+}) {
+  const pathname = usePathname();
+  const tab = useSearchParams().get("tab");
+  const [rail, setRail] = useState(initialCollapsed);
+  const [sheet, setSheet] = useState(false);
+  const isAdmin = user.role === "admin";
 
-function ThemeSwitch({ compact }: { compact?: boolean }) {
-  const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
-  const options = [
-    { value: "light", label: "Light", Icon: Sun },
-    { value: "dark", label: "Dark", Icon: Moon },
-    { value: "system", label: "System", Icon: Monitor },
-  ] as const;
+  const isActive = (i: Item) => {
+    if (!inSection(pathname, i.path)) return false;
+    if (i.tab) return tab === i.tab;
+    // An untabbed item is inactive when a tabbed sibling on the same page is the active one.
+    return !SIDEBAR.some((s) => s.path === i.path && s.tab && s.tab === tab);
+  };
+  const toggleRail = () => {
+    const next = !rail;
+    setRail(next);
+    document.cookie = `cf_sidebar=${next ? "collapsed" : "expanded"}; path=/; max-age=31536000; samesite=lax`;
+  };
+  const initial = (user.name.trim().charAt(0) || user.username?.charAt(0) || "?").toUpperCase();
+  const title = titleFor(pathname);
+  const showInstance = instanceName && instanceName !== "CertForge";
+  const profileActive = ["/settings", "/admin", "/certifications"].some((p) => inSection(pathname, p));
+
   return (
-    <div role="radiogroup" aria-label="Theme" className={cn("inline-flex rounded-md border border-border bg-surface p-0.5", compact && "flex-col")}>
-      {options.map(({ value, label, Icon }) => (
-        <button
-          key={value}
-          type="button"
-          role="radio"
-          aria-checked={mounted && theme === value}
-          title={label}
-          onClick={() => setTheme(value)}
-          className={cn("inline-flex size-6 items-center justify-center rounded-sm text-text-3 hover:text-text", mounted && theme === value && "bg-highlight text-text")}
-        >
-          <Icon className="size-3.5" aria-hidden />
-          <span className="sr-only">{label}</span>
-        </button>
-      ))}
+    <div className="flex min-h-dvh bg-bg">
+      <a href="#main" className="sr-only z-50 rounded-full bg-brand px-4 py-2 text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3">
+        Skip to content
+      </a>
+
+      {/* Desktop sidebar */}
+      <aside className={cn("sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-border bg-bg-2 transition-[width] duration-200 lg:flex", rail ? "w-[76px]" : "w-[236px]")}>
+        <Link href="/dashboard" className={cn("flex h-16 items-center gap-2.5", rail ? "justify-center" : "px-5")} aria-label="CertForge home">
+          <BrandMark className="size-8" />
+          {!rail ? (
+            <span className="flex min-w-0 flex-col leading-tight">
+              <span className="text-[18px] font-semibold tracking-tight">CertForge</span>
+              {showInstance ? <span className="truncate text-xs text-text-2">{instanceName}</span> : null}
+            </span>
+          ) : null}
+        </Link>
+        <nav aria-label="Main" className="flex flex-1 flex-col gap-1 overflow-y-auto px-3 pt-2">
+          {SIDEBAR.map((i) => (
+            <NavLink key={i.label} item={i} active={isActive(i)} rail={rail} />
+          ))}
+          <div className="my-3 border-t border-border" />
+          {SECONDARY.filter((i) => !i.admin || isAdmin).map((i) => (
+            <NavLink key={i.label} item={i} active={isActive(i)} rail={rail} />
+          ))}
+        </nav>
+        <div className={cn("flex flex-col gap-1 p-3", rail && "items-center")}>
+          <Link href="/settings" className={cn("flex items-center gap-3 rounded-xl p-2 hover:bg-surface", rail && "justify-center")} title={rail ? user.name : undefined}>
+            <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-violet text-[14px] font-semibold text-white">{initial}</span>
+            {!rail ? (
+              <span className="flex min-w-0 flex-col leading-tight">
+                <span className="truncate text-[14px] font-medium">{user.name}</span>
+                <span className="truncate text-[12px] text-text-2">{user.username ? `@${user.username}` : "Profile"}</span>
+              </span>
+            ) : null}
+          </Link>
+          <SignOutButton rail={rail} />
+          <button
+            type="button"
+            onClick={toggleRail}
+            className={cn("flex min-h-10 w-full items-center gap-3 rounded-xl px-3 text-[14px] text-text-2 hover:bg-surface hover:text-text", rail && "justify-center px-0")}
+            aria-label={rail ? "Expand sidebar" : "Collapse sidebar"}
+          >
+            {rail ? <ChevronsRight className="size-[18px]" /> : <ChevronsLeft className="size-[18px]" />}
+            {!rail ? "Collapse" : null}
+          </button>
+        </div>
+      </aside>
+
+      <div className="flex min-w-0 flex-1 flex-col">
+        {/* Desktop header */}
+        <header className="sticky top-0 z-30 hidden h-16 items-center gap-4 border-b border-border bg-bg/90 px-8 backdrop-blur lg:flex">
+          <p className="text-[20px] font-semibold tracking-tight">{title}</p>
+          <form action="/search" role="search" className="ml-auto flex h-10 w-full max-w-[340px] items-center gap-2 rounded-full border border-border bg-surface px-4 focus-within:border-accent">
+            <Search className="size-[18px] text-text-3" aria-hidden="true" />
+            <label htmlFor="cf-search" className="sr-only">
+              Search objectives, lessons and resources
+            </label>
+            <input id="cf-search" name="q" placeholder="Search objectives, lessons, resources" className="min-w-0 flex-1 bg-transparent text-[14px] outline-none placeholder:text-text-3" />
+          </form>
+          <CertSwitcher enrollments={enrollments} />
+          <Link href="/settings" aria-label="Profile and settings" className="flex size-10 shrink-0 items-center justify-center rounded-full bg-violet text-[14px] font-semibold text-white">
+            {initial}
+          </Link>
+        </header>
+
+        {/* Phone top bar on inner pages (Home has its own greeting header). */}
+        {pathname !== "/dashboard" ? (
+          <header className="sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-border bg-bg/90 px-4 backdrop-blur lg:hidden">
+            <Link href="/dashboard" aria-label="CertForge home">
+              <BrandMark className="size-7" />
+            </Link>
+            <p className="text-[18px] font-semibold">{title}</p>
+            <Link href="/search" aria-label="Search" className="ml-auto flex size-11 items-center justify-center rounded-full text-text-2 hover:bg-surface">
+              <Search className="size-5" />
+            </Link>
+          </header>
+        ) : null}
+
+        <main id="main" className="cfx-main-pad mx-auto w-full max-w-[1480px] flex-1 px-4 pt-5 sm:px-6 lg:px-8 lg:pt-8">
+          {children}
+        </main>
+      </div>
+
+      {/* Phone bottom navigation: a solid royal blue bar. */}
+      <nav aria-label="Main" className="cfx-bottom-nav fixed inset-x-0 bottom-0 z-40 bg-brand-bar lg:hidden">
+        <ul className="mx-auto grid max-w-xl grid-cols-5">
+          {BOTTOM.map((i) => {
+            const active = inSection(pathname, i.path);
+            return (
+              <li key={i.label}>
+                <Link href={i.href} aria-current={active ? "page" : undefined} className={bottomCls(active)}>
+                  <BottomIcon icon={i.icon} active={active} />
+                  {i.label}
+                </Link>
+              </li>
+            );
+          })}
+          <li>
+            <button type="button" onClick={() => setSheet(true)} aria-haspopup="dialog" className={cn(bottomCls(profileActive), "w-full")}>
+              <BottomIcon icon={UserRound} active={profileActive} />
+              Profile
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <Dialog open={sheet} onOpenChange={setSheet}>
+        <DialogContent title={user.name} description={user.username ? `@${user.username}` : undefined}>
+          <ul className="-mx-2 flex flex-col">
+            {[
+              { href: "/settings", label: "Settings", icon: Settings },
+              { href: "/certifications", label: "Certifications", icon: Award },
+              { href: "/learn?tab=resources", label: "Resources", icon: Library },
+              ...(isAdmin ? [{ href: "/admin", label: "Admin", icon: Shield }] : []),
+            ].map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} onClick={() => setSheet(false)} className="flex min-h-12 items-center gap-3 rounded-xl px-3 text-base hover:bg-surface-2">
+                  <l.icon className="size-5 text-accent" aria-hidden="true" />
+                  <span className="flex-1">{l.label}</span>
+                  <ChevronRight className="size-4 text-text-3" aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="-mx-2 mt-3 border-t pt-3">
+            <SignOutButton />
+          </div>
+        </DialogContent>
+      </Dialog>
     </div>
   );
 }
 
-function SignOutButton({ iconOnly }: { iconOnly?: boolean }) {
+function bottomCls(active: boolean) {
+  return cn("flex min-h-[60px] flex-col items-center justify-center gap-1 text-[12px]", active ? "font-semibold text-white" : "text-[#e3eafd]");
+}
+
+function BottomIcon({ icon: Icon, active }: { icon: LucideIcon; active: boolean }) {
+  return (
+    <span className={cn("flex h-7 w-12 items-center justify-center rounded-full transition-colors", active && "bg-white/20")}>
+      <Icon className="size-[22px]" strokeWidth={active ? 2.4 : 1.8} aria-hidden="true" />
+    </span>
+  );
+}
+
+function NavLink({ item, active, rail }: { item: Item; active: boolean; rail: boolean }) {
+  const Icon = item.icon;
+  return (
+    <Link
+      href={item.href}
+      aria-current={active ? "page" : undefined}
+      title={rail ? item.label : undefined}
+      className={cn(
+        "flex min-h-11 items-center gap-3 rounded-xl px-3 text-[15px] transition-colors duration-150",
+        active ? "bg-brand font-medium text-white" : "text-text-2 hover:bg-surface hover:text-text",
+        rail && "justify-center px-0",
+      )}
+    >
+      <Icon className="size-5 shrink-0" strokeWidth={active ? 2.3 : 1.8} aria-hidden="true" />
+      {rail ? <span className="sr-only">{item.label}</span> : item.label}
+    </Link>
+  );
+}
+
+function SignOutButton({ rail }: { rail?: boolean }) {
   const router = useRouter();
   return (
     <button
@@ -65,148 +297,38 @@ function SignOutButton({ iconOnly }: { iconOnly?: boolean }) {
         router.replace("/sign-in");
         router.refresh();
       }}
-      title="Sign out"
-      className="inline-flex h-7 items-center gap-1.5 rounded-md px-2 text-sm text-text-2 hover:bg-surface-3 hover:text-text"
+      title={rail ? "Sign out" : undefined}
+      className={cn("flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-[15px] text-text-2 hover:bg-surface hover:text-text", rail && "justify-center px-0")}
     >
-      <LogOut className="size-4" aria-hidden />
-      {iconOnly ? <span className="sr-only">Sign out</span> : "Sign out"}
+      <LogOut className="size-5" aria-hidden="true" />
+      {rail ? <span className="sr-only">Sign out</span> : "Sign out"}
     </button>
   );
 }
 
-function NavLink({ item, collapsed, pathname }: { item: NavItem; collapsed: boolean; pathname: string }) {
-  const active = isActive(pathname, item.href);
+function CertSwitcher({ enrollments }: { enrollments: Enrollment[] }) {
+  const active = enrollments.find((e) => e.active);
+  if (enrollments.length <= 1) {
+    return active ? (
+      <Link href="/certifications" className="flex h-10 shrink-0 items-center gap-2 rounded-full border border-border bg-surface px-4 text-[14px] hover:border-accent">
+        <span className="size-2 rounded-full bg-brand" aria-hidden="true" />
+        {active.name} <span className="text-text-2">{active.examCode}</span>
+      </Link>
+    ) : null;
+  }
   return (
-    <Link
-      href={item.href}
-      aria-current={active ? "page" : undefined}
-      title={collapsed ? `${item.label}: ${item.hint}` : undefined}
-      className={cn(
-        "group flex items-start gap-3 rounded-lg px-2.5 py-2 transition-colors",
-        active ? "bg-highlight text-text" : "text-text-2 hover:bg-surface-3 hover:text-text",
-        collapsed && "justify-center px-0",
-      )}
-    >
-      <item.icon className={cn("mt-0.5 size-4 shrink-0", active ? "text-accent" : "text-text-3 group-hover:text-text-2")} aria-hidden />
-      {collapsed ? (
-        <span className="sr-only">{item.label}</span>
-      ) : (
-        <span className="min-w-0">
-          <span className={cn("block text-sm leading-5", active && "font-semibold")}>{item.label}</span>
-          <span className="block truncate text-xs leading-4 text-text-3">{item.hint}</span>
-        </span>
-      )}
-    </Link>
-  );
-}
-
-export function AppShell({ user, instanceName, initialCollapsed, children }: { user: ShellUser; instanceName: string; initialCollapsed: boolean; children: ReactNode }) {
-  const pathname = usePathname();
-  const nav = useNav(user);
-  const [collapsed, setCollapsed] = useState(initialCollapsed);
-  const [moreOpen, setMoreOpen] = useState(false);
-  useEffect(() => setMoreOpen(false), [pathname]);
-
-  const toggle = () => {
-    const next = !collapsed;
-    setCollapsed(next);
-    document.cookie = `cf_sidebar=${next ? "collapsed" : "expanded"}; path=/; max-age=31536000; samesite=lax`;
-  };
-
-  const primary = nav.filter((n) => n.primary).slice(0, 4);
-  const overflow = nav.filter((n) => !primary.includes(n));
-
-  return (
-    <div className="flex min-h-dvh">
-      <a href="#main" className="sr-only z-50 rounded-md bg-surface px-3 py-2 focus:not-sr-only focus:fixed focus:top-2 focus:left-2">
-        Skip to content
-      </a>
-      {/* Desktop sidebar */}
-      <aside className={cn("sticky top-0 hidden h-dvh shrink-0 flex-col border-r bg-surface-2 transition-[width] duration-150 md:flex", collapsed ? "w-16" : "w-64")}>
-        <div className={cn("flex h-16 items-center px-4", collapsed && "justify-center px-0")}>
-          {collapsed ? <BrandMark /> : <Wordmark className="truncate text-lg" />}
-        </div>
-        {!collapsed && instanceName !== "CertForge" ? <p className="-mt-3 truncate px-4 pb-2 text-xs text-text-3">{instanceName}</p> : null}
-        <nav aria-label="Main" className="flex flex-1 flex-col gap-1 overflow-y-auto px-2 py-1">
-          {nav.map((item) => (
-            <NavLink key={item.href} item={item} collapsed={collapsed} pathname={pathname} />
-          ))}
-        </nav>
-        <div className={cn("border-t p-2", collapsed ? "flex flex-col items-center gap-2" : "")}>
-          {collapsed ? null : (
-            <div className="mb-2 flex items-center gap-2.5 px-1">
-              <span aria-hidden className="inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-accent font-serif text-sm font-semibold text-accent-text">
-                {(user.name || user.username || "?").charAt(0).toUpperCase()}
-              </span>
-              <span className="min-w-0">
-                <span className="block truncate text-sm font-medium">{user.name}</span>
-                <span className="block truncate text-xs text-text-3">
-                  {user.username ? `@${user.username}` : ""}
-                  {user.role !== "user" ? ` · ${user.role}` : ""}
-                </span>
-              </span>
-            </div>
-          )}
-          <div className={cn("flex items-center justify-between gap-2", collapsed && "flex-col")}>
-            <ThemeSwitch compact={collapsed} />
-            <SignOutButton iconOnly={collapsed} />
-          </div>
-          <button
-            type="button"
-            onClick={toggle}
-            aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
-            className={cn("mt-2 flex h-7 w-full items-center gap-2 rounded-md px-2 text-xs text-text-3 hover:bg-surface-3 hover:text-text", collapsed && "justify-center px-0")}
-          >
-            {collapsed ? <ChevronsRight className="size-4" /> : <ChevronsLeft className="size-4" />}
-            {collapsed ? null : "Collapse"}
-          </button>
-        </div>
-      </aside>
-
-      <div className="flex min-w-0 flex-1 flex-col">
-        {/* Mobile top bar */}
-        <header className="sticky top-0 z-30 flex h-12 items-center justify-between border-b bg-surface-2 px-4 md:hidden">
-          <Wordmark className="text-base" />
-          <span className="truncate text-xs text-text-3">{instanceName !== "CertForge" ? instanceName : ""}</span>
-        </header>
-        <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-4 pt-5 pb-24 md:px-8 md:pt-8 md:pb-12">
-          {children}
-        </main>
-      </div>
-
-      {/* Mobile bottom navigation */}
-      <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 grid border-t bg-surface-2 pb-[env(safe-area-inset-bottom)] md:hidden" style={{ gridTemplateColumns: `repeat(${primary.length + 1}, minmax(0, 1fr))` }}>
-        {primary.map((item) => {
-          const active = isActive(pathname, item.href);
-          return (
-            <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined} className={cn("flex h-14 flex-col items-center justify-center gap-0.5 text-[11px]", active ? "font-semibold text-text" : "text-text-3")}>
-              <span className={cn("inline-flex h-7 w-12 items-center justify-center rounded-full", active && "bg-highlight")}>
-                <item.icon className={cn("size-5", active && "text-accent")} aria-hidden />
-              </span>
-              {item.label}
-            </Link>
-          );
-        })}
-        <Dialog open={moreOpen} onOpenChange={setMoreOpen}>
-          <DialogTrigger className="flex h-14 flex-col items-center justify-center gap-0.5 text-[11px] text-text-3">
-            <span className="inline-flex h-7 w-12 items-center justify-center">
-              <Menu className="size-5" aria-hidden />
-            </span>
-            More
-          </DialogTrigger>
-          <DialogContent title={user.name} description={user.username ? `@${user.username}` : undefined}>
-            <div className="flex flex-col gap-1">
-              {overflow.map((item) => (
-                <NavLink key={item.href} item={item} collapsed={false} pathname={pathname} />
-              ))}
-            </div>
-            <div className="mt-3 flex items-center justify-between border-t pt-3">
-              <ThemeSwitch />
-              <SignOutButton />
-            </div>
-          </DialogContent>
-        </Dialog>
-      </nav>
-    </div>
+    <form action={studyCertification} className="flex h-10 shrink-0 items-center rounded-full border border-border bg-surface pr-2 pl-4 text-[14px] focus-within:border-accent">
+      <label htmlFor="cf-cert" className="sr-only">
+        Certification you are studying
+      </label>
+      <select id="cf-cert" name="packRowId" defaultValue={active?.packRowId ?? ""} onChange={(e) => e.currentTarget.form?.requestSubmit()} className="bg-transparent outline-none">
+        {!active ? <option value="">Choose a certification</option> : null}
+        {enrollments.map((e) => (
+          <option key={e.packRowId} value={e.packRowId} className="bg-surface">
+            {e.name} {e.examCode}
+          </option>
+        ))}
+      </select>
+    </form>
   );
 }

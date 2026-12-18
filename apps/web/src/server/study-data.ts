@@ -4,7 +4,7 @@ import { db } from "./db";
 import { getDashboard, type DashboardData, type ObjectiveView } from "./learner";
 
 /**
- * Data for the redesign prototype (/preview). Everything here is read from what CertForge already
+ * Data for Home, Study and Progress. Everything here is read from what CertForge already
  * records: objectives, lessons, resources, practice answers and logged study time. Nothing is estimated
  * that the app cannot back up.
  */
@@ -152,7 +152,7 @@ export async function getHome(userId: string, now = new Date()): Promise<HomeDat
       kind: "practice",
       title: `Practise ${focus.key}`,
       detail: `${tried} of ${focusQuestions.length} questions tried`,
-      href: `/preview/practice?objective=${encodeURIComponent(focus.key)}`,
+      href: `/practice?objective=${encodeURIComponent(focus.key)}`,
       done: tried === focusQuestions.length,
     });
   }

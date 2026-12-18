@@ -20,6 +20,5 @@ export async function studyCertification(form: FormData) {
     await tx.userProfile.update({ where: { userId: user.id }, data: { activeEnrollmentId: enrollment.id } });
   });
   revalidatePath("/", "layout");
-  // Only the redesign preview may ask to come back to itself; anything else goes to the dashboard.
-  redirect(form.get("next") === "/preview" ? "/preview" : "/dashboard");
+  redirect("/dashboard");
 }

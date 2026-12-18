@@ -19,7 +19,7 @@ CertForge is independent and not affiliated with or endorsed by CompTIA or any c
   readiness estimate (shown as "insufficient evidence" until there is real practice data)
 - Per-objective progress and study-time logging, per user and isolated between users
 - Administration: users, registration, invites, certification packs, health and audit log
-- Light and dark themes, a mobile layout, keyboard and screen-reader support
+- A dark design built for long study sessions, a phone layout with a bottom bar, keyboard and screen-reader support
 - No telemetry. The only outbound request is the pack catalog, and only when an administrator opens
   "Add a certification" (can be turned off)
 

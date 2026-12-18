@@ -73,7 +73,7 @@ export default async function PacksPage() {
       </Panel>
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <Panel>
-          <PanelHeader title="Bundled packs" description={<span className="font-mono">{env().CERTFORGE_PACKS_DIR}</span>} />
+          <PanelHeader title="Bundled packs" description={<span className="font-mono break-all">{env().CERTFORGE_PACKS_DIR}</span>} />
           <PanelBody>
             <SyncBundledForm />
           </PanelBody>

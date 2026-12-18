@@ -2,19 +2,19 @@ import { cloneElement, isValidElement, type ComponentProps, type ReactElement, t
 import { cn } from "@/lib/utils";
 
 const control =
-  "w-full rounded-md border border-border-strong bg-surface px-2.5 text-sm text-text placeholder:text-text-3 disabled:opacity-60 aria-[invalid=true]:border-danger";
+  "w-full rounded-xl border border-border-strong bg-surface-2 px-3.5 text-base text-text transition-colors placeholder:text-text-3 hover:border-text-3 focus:border-accent focus:outline-none disabled:opacity-60 aria-[invalid=true]:border-danger";
 
 export function Input({ className, ...props }: ComponentProps<"input">) {
-  return <input className={cn(control, "h-8", className)} {...props} />;
+  return <input className={cn(control, "h-11", className)} {...props} />;
 }
 
 export function Textarea({ className, ...props }: ComponentProps<"textarea">) {
-  return <textarea className={cn(control, "min-h-20 py-1.5", className)} {...props} />;
+  return <textarea className={cn(control, "min-h-24 py-2.5", className)} {...props} />;
 }
 
 export function Select({ className, children, ...props }: ComponentProps<"select">) {
   return (
-    <select className={cn(control, "h-10 pr-7 md:h-8", className)} {...props}>
+    <select className={cn(control, "h-11 pr-8", className)} {...props}>
       {children}
     </select>
   );
@@ -49,15 +49,15 @@ export function Field({
         })
       : children;
   return (
-    <div className={cn("flex flex-col gap-1", className)}>
+    <div className={cn("flex flex-col gap-1.5", className)}>
       <Label htmlFor={htmlFor}>{label}</Label>
       {control}
       {error ? (
-        <p id={descId} className="text-xs text-danger" role="alert">
+        <p id={descId} className="text-sm text-[#ff8a87]" role="alert">
           {error}
         </p>
       ) : hint ? (
-        <p id={descId} className="text-xs text-text-3">
+        <p id={descId} className="text-sm text-text-2">
           {hint}
         </p>
       ) : null}
@@ -66,5 +66,5 @@ export function Field({
 }
 
 export function Checkbox({ className, ...props }: ComponentProps<"input">) {
-  return <input type="checkbox" className={cn("size-4 rounded-sm border-border-strong accent-[var(--accent)]", className)} {...props} />;
+  return <input type="checkbox" className={cn("size-[18px] rounded-sm border-border-strong accent-[var(--brand)]", className)} {...props} />;
 }

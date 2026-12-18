@@ -3,15 +3,17 @@
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning: [SemVer](https://semver.org/).
 
-## Unreleased: redesign prototype
+## Unreleased: new design across the whole app
 
-- **Redesign preview at `/preview`** (signed-in only; the rest of the app keeps the current look until the design is approved). Dark "night study" look: royal blue and violet on near-black, Roboto (OFL), Lucide icons.
-  - Home with a layered "continue studying" card, today's plan (lesson, video, practice for the objective you are on), domain cards, recommended links, recent activity, and a side column with the readiness gauge, exam countdown, study heatmap, weakest domains and your schedule.
-  - Certification page with Overview, Curriculum (status per objective, including "needs review" below 60% practice mastery), Practice, Resources and Progress tabs.
-  - Practice sets: 5, 10 or 20 questions, answered in a full-screen view with a question navigator, flags and an elapsed-time clock, then graded together with a results page (score, by-domain results, explanations, what to study next). Uses the existing grading; skipped questions are not recorded.
-  - Progress page: readiness and course-completion gauges (labelled separately), how readiness is worked out, domain mastery, practice accuracy by day, study time per week, a six-month activity heatmap and weakest objectives.
-  - Search across objectives, lessons and resources; a desktop sidebar that collapses to icons; a blue bottom bar on phones.
-- Answer inputs moved to a shared component used by both practice pages.
+- **New look everywhere** ("night study"): near-black surfaces, royal blue and violet, Roboto, Lucide icons, fully rounded buttons, segmented gauges and a study heatmap. Sign-in, setup, registration, onboarding, every learner page and the admin console use it. Design notes: `docs/design-system.md`.
+- **Home** (`/dashboard`): a layered "continue studying" card, today's 3-step plan (lesson, video, practice), domain cards, recommended links, recent activity, and a side column with readiness, exam countdown, activity heatmap, weakest domains and your schedule.
+- **Study** (`/learn`): Overview, Curriculum, Practice, Resources and Progress tabs. The curriculum shows a status per objective, including "needs review" below 60% practice mastery.
+- **Practice**: new practice sets (5, 10 or 20 questions) answered full screen with a navigator, flags and a clock, then graded together with a results page. The one-question-at-a-time mode stays as "Quick practice".
+- **Progress** (`/progress`, new): readiness and course completion as separate gauges, how readiness is worked out, domain mastery, daily accuracy, weekly study time, a 6-month heatmap and weakest objectives.
+- **Search** (`/search`, new) across objectives, lessons and resources.
+- **Navigation**: desktop sidebar that collapses to icons; a blue bottom bar on phones with a Profile sheet (Settings, Certifications, Resources, Admin, Sign out).
+- The theme setting is gone: the design is dark only for now.
+- Removed the Fraunces font and the notebook styles.
 
 ## [Unreleased] – 0.1.0
 

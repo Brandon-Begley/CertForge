@@ -27,7 +27,7 @@ export function RegisterForm({ invite, invitedEmail }: { invite: string | null; 
       <Field label="Password" htmlFor="password" error={err("password")} hint="At least 12 characters.">
         <Input id="password" name="password" type="password" autoComplete="new-password" required minLength={12} aria-invalid={!!err("password")} />
       </Field>
-      <SubmitButton variant="primary" className="mt-1" pendingText="Creating account…">
+      <SubmitButton variant="primary" size="lg" className="mt-2" pendingText="Creating account…">
         Create account
       </SubmitButton>
     </ActionForm>

@@ -1,10 +1,9 @@
 import { GeistMono } from "geist/font/mono";
-import { GeistSans } from "geist/font/sans";
 import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
 import type { ReactNode } from "react";
 import { ThemeProvider } from "@/components/theme-provider";
-import "@fontsource-variable/fraunces";
+import "@fontsource-variable/roboto";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -14,16 +13,15 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f8f5ee" },
-    { media: "(prefers-color-scheme: dark)", color: "#161410" },
-  ],
+  themeColor: "#0d0d10",
+  colorScheme: "dark",
+  viewportFit: "cover",
 };
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
   const nonce = (await headers()).get("x-nonce") ?? undefined;
   return (
-    <html lang="en" suppressHydrationWarning className={`${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="en" suppressHydrationWarning className={GeistMono.variable}>
       <body>
         <ThemeProvider nonce={nonce}>{children}</ThemeProvider>
       </body>

@@ -19,12 +19,12 @@ export default async function OnboardingPage() {
     return { id: p.id, name: p.name, examCode: p.examCode, vendor: p.vendorName, status: m.exam.status, durationMinutes: m.exam.durationMinutes ?? null, maxQuestions: m.exam.maxQuestions ?? null };
   });
   return (
-    <div className="ruled min-h-dvh">
+    <div className="cfx-glow min-h-dvh">
       <main className="mx-auto w-full max-w-2xl px-4 py-8 md:py-12">
-        <Wordmark className="text-lg" />
-        <p className="eyebrow mt-8">Welcome</p>
-        <h1 className="mt-1 font-serif text-3xl font-semibold tracking-tight md:text-4xl">
-          Let&apos;s set up your study plan, <span className="highlighter">{user.name.split(" ")[0]}</span>.
+        <Wordmark className="text-xl" />
+        <p className="mt-10 text-[14px] text-text-2">Welcome</p>
+        <h1 className="mt-1 text-[28px] leading-tight font-semibold tracking-tight md:text-[34px]">
+          Let&apos;s set up your study plan, {user.name.split(" ")[0]}.
         </h1>
         <p className="mt-2 text-base text-text-2">Five quick steps, about a minute.</p>
         <div className="mt-6">

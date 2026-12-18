@@ -41,7 +41,7 @@ export function SignInForm() {
       <Field label="Password" htmlFor="password">
         <Input id="password" name="password" type="password" autoComplete="current-password" required />
       </Field>
-      <Button type="submit" variant="primary" disabled={pending} aria-busy={pending} className="mt-1">
+      <Button type="submit" variant="primary" size="lg" disabled={pending} aria-busy={pending} className="mt-2">
         {pending ? <Loader2 className="animate-spin" aria-hidden /> : null}
         Sign in
       </Button>

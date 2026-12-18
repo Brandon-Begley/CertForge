@@ -110,7 +110,7 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
     <ActionForm
       action={action}
       noValidate
-      className="overflow-hidden rounded-xl border bg-surface shadow-[0_1px_2px_rgb(60_45_20/0.06),0_8px_24px_rgb(60_45_20/0.08)]"
+      className="overflow-hidden rounded-3xl border bg-surface"
       beforeSubmit={() => {
         if (step === STEPS.length - 1) return true;
         next();
@@ -127,7 +127,7 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
         </div>
         <ol className="mt-2 grid grid-cols-5 gap-1.5" aria-label="Progress">
           {STEPS.map((s, i) => (
-            <li key={s.key} className={cn("h-1.5 rounded-full", i <= step ? "bg-accent" : "bg-surface-3")}>
+            <li key={s.key} className={cn("h-1.5 rounded-full transition-colors", i <= step ? "bg-brand" : "bg-surface-3")}>
               <span className="sr-only">
                 {s.label}
                 {i < step ? " (done)" : i === step ? " (current)" : ""}
@@ -138,10 +138,10 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
       </div>
 
       <div className="px-5 py-6 md:px-7">
-        <h2 ref={headingRef} tabIndex={-1} className="font-serif text-2xl font-semibold tracking-tight outline-none md:text-[28px]">
+        <h2 ref={headingRef} tabIndex={-1} className="text-[24px] leading-tight font-semibold tracking-tight outline-none md:text-[28px]">
           {current.title}
         </h2>
-        <p className="mt-1 text-sm text-text-2">{current.lead}</p>
+        <p className="mt-1.5 text-base text-text-2">{current.lead}</p>
         {state?.message ? (
           <div className="mt-4">
             <FormMessage state={state} />
@@ -154,13 +154,13 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
             <legend className="sr-only">Certification</legend>
             <div className="grid gap-2.5" role="radiogroup" aria-label="Certification">
               {packs.map((p) => (
-                <label key={p.id} className={cn("flex cursor-pointer items-start gap-3 rounded-lg border px-4 py-3.5 transition-colors", pack === p.id ? "border-accent bg-accent-soft" : "hover:bg-surface-2")}>
-                  <input type="radio" name="packRowId" value={p.id} checked={pack === p.id} onChange={() => setPack(p.id)} className="mt-1 accent-[var(--accent)]" />
+                <label key={p.id} className={cn("flex min-h-14 cursor-pointer items-start gap-3 rounded-2xl border px-4 py-4 transition-colors", pack === p.id ? "border-brand bg-brand text-white [&_.opt-sub]:text-white" : "border-border bg-surface-2 hover:border-border-strong")}>
+                  <input type="radio" name="packRowId" value={p.id} checked={pack === p.id} onChange={() => setPack(p.id)} className="mt-1 size-4 accent-white" />
                   <span className="min-w-0">
                     <span className="block font-medium">
-                      {p.name} <span className="ml-1 rounded-sm bg-surface-3 px-1.5 py-px text-xs font-medium text-text-2">{p.examCode}</span>
+                      {p.name} <span className="opt-sub ml-1 rounded-full bg-black/20 px-2 py-0.5 text-xs font-medium text-text-2">{p.examCode}</span>
                     </span>
-                    <span className="mt-0.5 block text-xs text-text-3">
+                    <span className="opt-sub mt-0.5 block text-sm text-text-2">
                       {p.vendor}
                       {p.maxQuestions ? ` · up to ${p.maxQuestions} questions` : ""}
                       {p.durationMinutes ? ` · ${p.durationMinutes} min` : ""}
@@ -177,11 +177,11 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
             <legend className="sr-only">Your experience</legend>
             <div className="grid gap-2.5 sm:grid-cols-2">
               {EXPERIENCE.map((e) => (
-                <label key={e.value} className={cn("flex cursor-pointer items-start gap-3 rounded-lg border px-4 py-3.5 transition-colors", experience === e.value ? "border-accent bg-accent-soft" : "hover:bg-surface-2")}>
-                  <input type="radio" name="experienceLevel" value={e.value} checked={experience === e.value} onChange={() => setExperience(e.value)} className="mt-1 accent-[var(--accent)]" />
+                <label key={e.value} className={cn("flex min-h-14 cursor-pointer items-start gap-3 rounded-2xl border px-4 py-4 transition-colors", experience === e.value ? "border-brand bg-brand text-white [&_.opt-sub]:text-white" : "border-border bg-surface-2 hover:border-border-strong")}>
+                  <input type="radio" name="experienceLevel" value={e.value} checked={experience === e.value} onChange={() => setExperience(e.value)} className="mt-1 size-4 accent-white" />
                   <span>
                     <span className="block font-medium">{e.label}</span>
-                    <span className="mt-0.5 block text-xs text-text-3">{e.hint}</span>
+                    <span className="opt-sub mt-0.5 block text-sm text-text-2">{e.hint}</span>
                   </span>
                 </label>
               ))}
@@ -231,7 +231,7 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
                       }
                       className="peer sr-only"
                     />
-                    <span className="inline-flex h-9 w-12 items-center justify-center rounded-md border text-sm text-text-2 peer-checked:border-border-strong peer-checked:bg-highlight peer-checked:font-medium peer-checked:text-text peer-focus-visible:outline-2 peer-focus-visible:outline-[var(--focus)]">
+                    <span className="inline-flex h-11 w-14 items-center justify-center rounded-full border text-sm text-text-2 transition-colors peer-checked:border-brand peer-checked:bg-brand peer-checked:font-medium peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-[var(--focus)]">
                       {d}
                     </span>
                   </label>
@@ -250,7 +250,7 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
           </fieldset>
 
           <div hidden={step !== 4}>
-            <dl className="divide-y rounded-lg border bg-surface-2/50 text-sm">
+            <dl className="divide-y rounded-2xl border bg-surface-2 text-sm">
               <SummaryRow label="Studying for" onEdit={() => setStep(0)}>
                 {chosenPack ? (
                   <>
@@ -298,20 +298,20 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
         </div>
       </div>
 
-      <div className="flex items-center justify-between gap-3 border-t bg-surface-2/40 px-5 py-3.5 md:px-7">
+      <div className="flex items-center justify-between gap-3 border-t px-5 py-4 md:px-7">
         {step > 0 ? (
-          <Button type="button" variant="ghost" onClick={back}>
+          <Button type="button" variant="secondary" size="lg" onClick={back}>
             <ArrowLeft aria-hidden /> Back
           </Button>
         ) : (
           <span />
         )}
         {step < STEPS.length - 1 ? (
-          <Button type="button" variant="primary" className="h-9 px-4" onClick={next}>
+          <Button type="button" variant="primary" size="lg" className="min-w-32" onClick={next}>
             Next <ArrowRight aria-hidden />
           </Button>
         ) : (
-          <SubmitButton variant="primary" className="h-9 px-4" pendingText="Saving…">
+          <SubmitButton variant="primary" size="lg" className="min-w-32" pendingText="Saving…">
             <Check aria-hidden /> Start studying
           </SubmitButton>
         )}
@@ -333,7 +333,7 @@ function SummaryRow({ label, onEdit, children }: { label: string; onEdit: () => 
 }
 
 const chip =
-  "inline-flex min-h-9 items-center rounded-md border px-3 text-sm text-text-2 transition-colors hover:bg-surface-2 peer-checked:hover:bg-highlight peer-checked:border-border-strong peer-checked:bg-highlight peer-checked:font-medium peer-checked:text-text peer-focus-visible:outline-2 peer-focus-visible:outline-[var(--focus)]";
+  "inline-flex min-h-11 items-center rounded-full border bg-surface-2 px-4 text-sm text-text-2 transition-colors hover:border-border-strong peer-checked:border-brand peer-checked:bg-brand peer-checked:font-medium peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-[var(--focus)]";
 
 /** Tap to select; "None yet" clears the others and vice versa. Typing is only for certifications not listed. */
 function PriorCertifications({

@@ -101,12 +101,13 @@ test("first administrator completes setup and onboarding", async ({ page }) => {
   await page.getByRole("button", { name: "Start studying" }).click();
 
   await expect(page).toHaveURL(/\/dashboard$/);
-  await expect(page.getByRole("heading", { name: /^(Good (morning|afternoon|evening)|Burning the midnight oil), avery\.$/ })).toBeVisible();
+  await expect(page.getByText(/^Good (morning|afternoon|evening), avery$/)).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await expect(page.getByText("N10-009").first()).toBeVisible();
   // Honest empty states: no fabricated numbers.
-  await expect(page.getByText("Insufficient evidence")).toBeVisible();
-  await expect(page.getByText("No study time logged yet")).toBeVisible();
-  await expect(page.getByText("0/25")).toBeVisible();
+  await expect(page.getByText("Not enough evidence yet")).toBeVisible();
+  await expect(page.getByText("0 active days · 0 min logged · 0 questions")).toBeVisible();
+  await expect(page.getByText("0 of 25 objectives done").first()).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/dashboard-empty.png`, fullPage: true });
 });
 
@@ -128,9 +129,9 @@ test("logging study time and completing an objective update the dashboard", asyn
   await dialog.getByRole("button", { name: "Save" }).click();
   await expect(dialog).toBeHidden();
 
-  await expect(page.getByText("40 min").first()).toBeVisible();
-  await expect(page.getByText("1 day", { exact: true })).toBeVisible(); // streak
-  await expect(page.getByText("1 in progress")).toBeVisible();
+  await expect(page.getByText("40 min logged")).toBeVisible();
+  await expect(page.getByText(/1-day streak/)).toBeVisible();
+  await expect(page.getByText("1 in progress").first()).toBeVisible();
 
   await page.goto("/learn/1.4");
   await expect(page.getByRole("heading", { name: /1\.4/ })).toBeVisible();
@@ -138,7 +139,7 @@ test("logging study time and completing an objective update the dashboard", asyn
   await expect(page.getByRole("button", { name: "Completed" })).toHaveAttribute("aria-pressed", "true");
 
   await page.goto("/dashboard");
-  await expect(page.getByText("1/25")).toBeVisible();
+  await expect(page.getByText("1 of 25 objectives done").first()).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/dashboard-activity.png`, fullPage: true });
 });
 
@@ -166,8 +167,8 @@ test("study material: each objective links verified resources and tracks what yo
   await expect(page.getByRole("button", { name: "In progress" })).toHaveAttribute("aria-pressed", "true");
   await page.screenshot({ path: `${SHOTS}/objective-study-material.png`, fullPage: true });
 
-  await page.goto("/learn");
-  await expect(page.getByText("1/1 watched")).toBeVisible();
+  await page.goto("/learn?tab=curriculum");
+  await expect(page.getByText("1/1 watched").first()).toBeVisible();
 });
 
 test("lessons: an objective links its lesson, which is labelled AI-drafted and can be marked read", async ({ page }) => {
@@ -186,7 +187,7 @@ test("lessons: an objective links its lesson, which is labelled AI-drafted and c
 
 test("practice: answer a question, get graded with an explanation, and it counts on the objective", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
-  await page.goto("/practice?objective=1.2");
+  await page.goto("/practice?mode=quick&objective=1.2");
   await expect(page.getByRole("heading", { level: 1, name: "Check what you know" })).toBeVisible();
   await expect(page.getByText("AI-drafted, not yet reviewed by a person")).toBeVisible();
   const check = page.getByRole("button", { name: "Check answer" });
@@ -225,7 +226,7 @@ test("practice: answer a question, get graded with an explanation, and it counts
 test("practice: ordering questions can be answered by dragging", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   // 5.1 has one ordering question among six; skip forward until it is served.
-  await page.goto("/practice?objective=5.1");
+  await page.goto("/practice?mode=quick&objective=5.1");
   const handles = page.getByRole("button", { name: /^Drag "/ });
   await expect(page.getByRole("button", { name: "Check answer" })).toBeVisible(); // first question loaded
   for (let i = 0; i < 6 && !(await handles.count()); i++) {
@@ -302,9 +303,9 @@ test("invited learner registers and sees only their own data", async ({ page }) 
   await expect(page).toHaveURL(/\/dashboard$/);
 
   // Isolation: the admin's 40 minutes and completed objective are not visible here.
-  await expect(page.getByText("No study time logged yet")).toBeVisible();
-  await expect(page.getByText("0/25")).toBeVisible();
-  await expect(page.getByText("No date")).toBeVisible();
+  await expect(page.getByText("0 active days · 0 min logged · 0 questions")).toBeVisible();
+  await expect(page.getByText("0 of 25 objectives done").first()).toBeVisible();
+  await expect(page.getByText("No exam date yet")).toBeVisible();
   // Beginner path starts with the OSI model objective.
   await expect(page.getByText("Start here (foundations-first order)")).toBeVisible();
 
@@ -410,7 +411,7 @@ test("dark theme and mobile layout", async ({ browser }) => {
     expect(overflow, `horizontal overflow on ${path}`).toBeLessThanOrEqual(0);
   }
   await page.goto("/dashboard");
-  await bottomNav.getByRole("button", { name: "More" }).click();
+  await bottomNav.getByRole("button", { name: "Profile" }).click();
   await expect(page.getByRole("dialog").getByRole("link", { name: /^Admin/ })).toBeVisible();
   await ctx.close();
 });
@@ -449,12 +450,17 @@ test("signing out ends the session", async ({ browser }) => {
   await ctx.close();
 });
 
-test("redesign preview: home, certification, practice set and progress at desktop and phone sizes", async ({ page }) => {
+test("new design: home, study, practice set, progress and sign-in at desktop and phone sizes", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   const noSideScroll = async () => {
     const wide = await page.evaluate(() =>
       [...document.querySelectorAll("body *")]
-        .filter((el) => el.getBoundingClientRect().right > window.innerWidth + 1 && !el.closest(".cfx-scroll"))
+        .filter((el) => {
+          if (el.getBoundingClientRect().right <= window.innerWidth + 1) return false;
+          // Content inside a horizontal scroller (tables, tab bars, carousels) is fine.
+          for (let p = el.parentElement; p; p = p.parentElement) if (["auto", "scroll"].includes(getComputedStyle(p).overflowX)) return false;
+          return true;
+        })
         .slice(0, 5)
         .map((el) => `${el.tagName}.${String(el.className).slice(0, 80)} right=${Math.round(el.getBoundingClientRect().right)}`),
     );
@@ -463,7 +469,7 @@ test("redesign preview: home, certification, practice set and progress at deskto
 
   // Desktop, 1440 wide.
   await page.setViewportSize({ width: 1440, height: 1000 });
-  await page.goto("/preview/practice");
+  await page.goto("/practice");
   await page.getByLabel("Questions from").selectOption("");
   await page.locator("label", { hasText: /^10 questions$/ }).click();
   await page.getByRole("button", { name: "Start" }).click();
@@ -473,48 +479,67 @@ test("redesign preview: home, certification, practice set and progress at deskto
     const option = set.locator("fieldset label").nth(i % 2);
     if (i !== 3 && (await option.count())) await option.click();
     if (i === 2) await set.getByRole("button", { name: "Flag for review" }).click();
-    if (i === 4) await page.screenshot({ path: `${SHOTS}/preview-desktop-practice.png` });
+    if (i === 4) await page.screenshot({ path: `${SHOTS}/app-desktop-practice.png` });
     if (i < 9) await set.getByRole("button", { name: "Next question" }).click();
   }
   await set.getByRole("button", { name: "Finish and check" }).click();
   await page.getByRole("alertdialog").getByRole("button", { name: "Finish and check" }).click();
   await expect(page.getByRole("button", { name: "Review incorrect answers" })).toBeVisible({ timeout: 30_000 });
-  await page.screenshot({ path: `${SHOTS}/preview-desktop-results.png`, fullPage: true });
+  await page.screenshot({ path: `${SHOTS}/app-desktop-results.png`, fullPage: true });
 
-  await page.goto("/preview");
+  await page.goto("/dashboard");
   await expect(page.getByText("Today's study plan")).toBeVisible();
   await expect(page.getByRole("img", { name: /Exam readiness/ })).toBeVisible();
   await page.waitForTimeout(800); // gauge segments animate in
-  await page.screenshot({ path: `${SHOTS}/preview-desktop-home.png`, fullPage: true });
-  await page.goto("/preview/certification");
+  await page.screenshot({ path: `${SHOTS}/app-desktop-home.png`, fullPage: true });
+  await page.goto("/learn");
   await page.waitForTimeout(800);
-  await page.screenshot({ path: `${SHOTS}/preview-desktop-certification.png`, fullPage: true });
-  await page.goto("/preview/certification?tab=curriculum");
-  await page.screenshot({ path: `${SHOTS}/preview-desktop-curriculum.png`, fullPage: true });
-  await page.goto("/preview/progress");
+  await page.screenshot({ path: `${SHOTS}/app-desktop-certification.png`, fullPage: true });
+  await page.goto("/learn?tab=curriculum");
+  await page.screenshot({ path: `${SHOTS}/app-desktop-curriculum.png`, fullPage: true });
+  await page.goto("/progress");
   await expect(page.getByRole("img", { name: /Course completion/ })).toBeVisible();
   await page.waitForTimeout(800);
-  await page.screenshot({ path: `${SHOTS}/preview-desktop-progress.png`, fullPage: true });
-  await page.goto("/preview/search?q=wireless");
+  await page.screenshot({ path: `${SHOTS}/app-desktop-progress.png`, fullPage: true });
+  await page.goto("/search?q=wireless");
   await expect(page.getByRole("heading", { name: "Objectives" })).toBeVisible();
 
   // Phone, 390 wide.
   await page.setViewportSize({ width: 390, height: 844 });
   for (const [path, name] of [
-    ["/preview", "home"],
-    ["/preview/certification?tab=curriculum", "certification"],
-    ["/preview/progress", "progress"],
+    ["/dashboard", "home"],
+    ["/learn?tab=curriculum", "study"],
+    ["/progress", "progress"],
+    ["/settings", "settings"],
+    ["/admin/packs", "admin-packs"],
   ] as const) {
     await page.goto(path);
-    await expect(page.locator("#cfx-main").getByRole("heading").first()).toBeVisible();
+    await expect(page.locator("#main").getByRole("heading").first()).toBeVisible();
     await page.waitForTimeout(800);
     await noSideScroll();
-    await page.screenshot({ path: `${SHOTS}/preview-mobile-${name}.png`, fullPage: true });
+    await page.screenshot({ path: `${SHOTS}/app-mobile-${name}.png`, fullPage: true });
   }
-  await expect(page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Progress" })).toHaveAttribute("aria-current", "page");
-  await page.goto("/preview/practice?objective=1.1");
+  await page.goto("/progress");
+  await expect(page.getByRole("navigation", { name: "Main" }).last().getByRole("link", { name: "Progress" })).toHaveAttribute("aria-current", "page");
+  await page.goto("/practice?objective=1.1");
   await page.getByRole("button", { name: "Start" }).click();
   await expect(page.getByRole("dialog", { name: "Practice set" }).getByText("Question 1")).toBeVisible();
   await noSideScroll();
-  await page.screenshot({ path: `${SHOTS}/preview-mobile-practice.png` });
+  await page.screenshot({ path: `${SHOTS}/app-mobile-practice.png` });
+
+  // Old preview links redirect to the real pages.
+  await page.goto("/preview/progress");
+  await expect(page).toHaveURL(/\/progress$/);
+});
+
+test("sign-in page uses the new design at desktop and phone sizes", async ({ browser }) => {
+  for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
+    const ctx = await browser.newContext({ viewport });
+    const page = await ctx.newPage();
+    await page.goto("/sign-in");
+    await expect(page.getByRole("button", { name: "Sign in" })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+    await page.screenshot({ path: `${SHOTS}/app-${viewport.width}-sign-in.png`, fullPage: true });
+    await ctx.close();
+  }
 });

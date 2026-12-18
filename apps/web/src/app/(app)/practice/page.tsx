@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
-import { PageHeader } from "@/components/ui/panel";
+import { cn } from "@/lib/utils";
 import { db } from "@/server/db";
 import { getActiveStudy } from "@/server/learner";
 import { requireUser } from "@/server/session";
 import { PracticeSession } from "./practice-session";
+import { PracticeSet, type SetObjective } from "./practice-set";
 
 export const metadata: Metadata = { title: "Practice" };
 export const dynamic = "force-dynamic";
 
-export default async function PracticePage({ searchParams }: { searchParams: Promise<{ objective?: string }> }) {
+/** Two ways to practise: a set graded at the end (default), or one question at a time with instant feedback. */
+export default async function PracticePage({ searchParams }: { searchParams: Promise<{ objective?: string; mode?: string }> }) {
   const user = await requireUser();
   const study = await getActiveStudy(user.id);
   if (!study) redirect("/certifications");
@@ -19,18 +22,48 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
     _count: { _all: true },
   });
   const byId = new Map(counts.map((c) => [c.objectiveId, c._count._all]));
-  const objectives = study.domains.flatMap((d) => d.objectives.map((o) => ({ key: o.key, title: o.title, questions: byId.get(o.id) ?? 0 })));
-  const requested = (await searchParams).objective ?? null;
-  const initial = requested && objectives.some((o) => o.key === requested) ? requested : null;
+  const objectives: SetObjective[] = study.domains.flatMap((d) =>
+    d.objectives.map((o) => ({ key: o.key, title: o.title, domainKey: d.key, domainTitle: d.title, questions: byId.get(o.id) ?? 0 })),
+  );
+  const params = await searchParams;
+  const requested = params.objective ?? null;
+  const initial = requested && objectives.some((o) => o.key === requested && o.questions > 0) ? requested : null;
+  const quick = params.mode === "quick";
+  const keep = initial ? `objective=${encodeURIComponent(initial)}` : "";
 
   return (
-    <>
-      <PageHeader
-        eyebrow="Practice"
-        title="Check what you know"
-        description="Answer a question, then read why each option is right or wrong. Questions you miss come back first next time, and your answers feed your readiness estimate."
-      />
-      <PracticeSession objectives={objectives} initialObjective={initial} />
-    </>
+    <div className="flex flex-col gap-6">
+      <nav aria-label="Practice mode" className="mx-auto flex w-full max-w-[760px] gap-1 rounded-full bg-surface p-1">
+        {[
+          { href: `/practice${keep ? `?${keep}` : ""}`, label: "Practice set", on: !quick },
+          { href: `/practice?mode=quick${keep ? `&${keep}` : ""}`, label: "Quick practice", on: quick },
+        ].map((m) => (
+          <Link
+            key={m.label}
+            href={m.href}
+            aria-current={m.on ? "page" : undefined}
+            className={cn("flex min-h-10 flex-1 items-center justify-center rounded-full text-[14px] transition-colors", m.on ? "bg-brand font-medium text-white" : "text-text-2 hover:text-text")}
+          >
+            {m.label}
+          </Link>
+        ))}
+      </nav>
+      {quick ? (
+        <div className="mx-auto flex w-full max-w-[760px] flex-col gap-5">
+          <div>
+            <p className="text-[14px] text-text-2">
+              {study.pack.name} {study.pack.examCode}
+            </p>
+            <h1 className="text-[24px] font-semibold tracking-tight lg:text-[30px]">Check what you know</h1>
+            <p className="mt-1 text-[15px] text-text-2">
+              Answer a question, then read why each option is right or wrong. Questions you miss come back first next time, and your answers feed your readiness estimate.
+            </p>
+          </div>
+          <PracticeSession objectives={objectives.map(({ key, title, questions }) => ({ key, title, questions }))} initialObjective={initial} />
+        </div>
+      ) : (
+        <PracticeSet objectives={objectives} initialObjective={initial} certification={`${study.pack.name} ${study.pack.examCode}`} />
+      )}
+    </div>
   );
 }

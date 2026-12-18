@@ -6,7 +6,10 @@ import { getActiveStudy } from "@/server/learner";
 import { requireUser } from "@/server/session";
 
 /** Search the active certification's objectives, lessons and resources by title. */
-export default async function SearchPreview({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+export const dynamic = "force-dynamic";
+export const metadata = { title: "Search" };
+
+export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const user = await requireUser();
   const study = await getActiveStudy(user.id);
   if (!study) redirect("/certifications");
@@ -24,7 +27,8 @@ export default async function SearchPreview({ searchParams }: { searchParams: Pr
   const total = objectives.length + lessons.length + resources.length;
 
   return (
-    <div className="mx-auto flex max-w-[860px] flex-col gap-6 px-4 pt-5 sm:px-6 lg:pt-8">
+    <div className="mx-auto flex max-w-[860px] flex-col gap-6">
+      <h1 className="sr-only">Search</h1>
       <form role="search" className="flex h-12 items-center gap-2 rounded-full border border-border bg-surface px-4 focus-within:border-accent">
         <Search className="size-5 text-text-3" aria-hidden="true" />
         <label htmlFor="s-q" className="sr-only">

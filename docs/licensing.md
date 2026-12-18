@@ -13,7 +13,7 @@
 | Vendor exam facts (codes, domain names and weights, objective numbers and titles) | Vendor's own; used for identification only | Each pack's `attribution.json` |
 | External resources (videos, articles, docs) | Their owners' | Linked only, never copied or re-hosted |
 | Fonts (Geist, Geist Mono) | SIL OFL 1.1 | Via the `geist` npm package |
-| Font (Fraunces) | SIL OFL 1.1 | Via `@fontsource-variable/fraunces` |
+| Font (Roboto) | SIL OFL 1.1 | Via `@fontsource-variable/roboto` |
 
 Contributions: a Developer Certificate of Origin sign-off (`git commit -s`) is proposed instead of a CLA.
 
