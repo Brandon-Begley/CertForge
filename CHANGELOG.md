@@ -8,6 +8,10 @@ versioning: [SemVer](https://semver.org/).
 ### Added
 - Onboarding: prior certifications are picked from a list (with "None yet"); typing is only for unlisted ones.
 
+### Changed (practice)
+- Ordering questions: drag items into place (mouse, touch, or keyboard with screen-reader announcements);
+  the up/down buttons remain. Uses dnd-kit (MIT).
+
 ### Added (pack catalog)
 - **Add a certification** (Administration): lists packs from a catalog with what each contains and how
   much is reviewed, and installs or updates one with a click. Downloads are checksum-verified and then

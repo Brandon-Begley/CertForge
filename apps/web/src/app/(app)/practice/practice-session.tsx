@@ -1,6 +1,6 @@
 "use client";
 import type { QuestionResponse } from "@certforge/certification-engine";
-import { ArrowDown, ArrowUp, Check, CircleAlert, RotateCcw, X } from "lucide-react";
+import { Check, CircleAlert, RotateCcw, X } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState, useTransition } from "react";
 import { Badge } from "@/components/ui/badge";
@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Panel, PanelBody } from "@/components/ui/panel";
 import { cn } from "@/lib/utils";
 import { nextQuestion, submitAnswer, type AnswerFeedback, type ServedQuestion } from "./actions";
+import { OrderingInput } from "./ordering-input";
 
 export interface ObjectiveOption {
   key: string;
@@ -379,41 +380,14 @@ function AnswerInput({
   }
 
   if (draft.type === "ordering") {
-    const text = new Map(v.items!.map((i) => [i.id, i.text]));
-    const right = ans?.type === "ordering" ? ans.order : [];
-    const move = (i: number, dir: -1 | 1) => {
-      const order = [...draft.order];
-      const j = i + dir;
-      if (j < 0 || j >= order.length) return;
-      [order[i], order[j]] = [order[j]!, order[i]!];
-      setDraft({ ...draft, order });
-    };
     return (
-      <fieldset disabled={locked}>
-        <legend className="mb-2 text-sm text-text-2">Put these in the right order, first at the top. Use the arrows to move an item.</legend>
-        <ol className="flex flex-col gap-2">
-          {draft.order.map((id, i) => {
-            const ok = locked && right[i] === id;
-            return (
-              <li key={id} className={cn("flex items-center gap-2 rounded-lg border px-3 py-2 text-sm", locked && (ok ? "border-success bg-success/10" : "border-danger bg-danger/10"))}>
-                <span className="tabular w-5 text-text-3">{i + 1}.</span>
-                <span className="flex-1">{text.get(id)}</span>
-                {locked && !ok ? <span className="text-xs text-text-2">Should be {right.indexOf(id) + 1}</span> : null}
-                {!locked ? (
-                  <span className="flex gap-1">
-                    <Button size="icon" variant="ghost" onClick={() => move(i, -1)} disabled={i === 0} aria-label={`Move "${text.get(id)}" up`}>
-                      <ArrowUp />
-                    </Button>
-                    <Button size="icon" variant="ghost" onClick={() => move(i, 1)} disabled={i === draft.order.length - 1} aria-label={`Move "${text.get(id)}" down`}>
-                      <ArrowDown />
-                    </Button>
-                  </span>
-                ) : null}
-              </li>
-            );
-          })}
-        </ol>
-      </fieldset>
+      <OrderingInput
+        order={draft.order}
+        text={new Map(v.items!.map((i) => [i.id, i.text]))}
+        onChange={(order) => setDraft({ ...draft, order })}
+        locked={locked}
+        correctOrder={ans?.type === "ordering" ? ans.order : []}
+      />
     );
   }
 

@@ -222,6 +222,44 @@ test("practice: answer a question, get graded with an explanation, and it counts
   await expect(page.getByRole("button", { name: "In progress" })).toHaveAttribute("aria-pressed", "true");
 });
 
+test("practice: ordering questions can be answered by dragging", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  // 5.1 has one ordering question among six; skip forward until it is served.
+  await page.goto("/practice?objective=5.1");
+  const handles = page.getByRole("button", { name: /^Drag "/ });
+  for (let i = 0; i < 6 && !(await handles.count()); i++) {
+    const main = page.locator("main");
+    if (await main.getByRole("radio").count()) await main.getByRole("radio").first().check();
+    else if (await main.getByRole("checkbox").count()) {
+      await main.getByRole("checkbox").nth(0).check();
+      await main.getByRole("checkbox").nth(1).check();
+    } else if (await main.locator("fieldset select").count()) {
+      const selects = main.locator("fieldset select");
+      for (let k = 0; k < (await selects.count()); k++) await selects.nth(k).selectOption({ index: 1 });
+    } else await main.getByLabel("Your answer").fill("x");
+    await page.getByRole("button", { name: "Check answer" }).click();
+    await page.getByRole("button", { name: "Next question" }).click();
+    await expect(page.getByRole("button", { name: "Check answer" })).toBeVisible();
+  }
+  await expect(handles.first()).toBeVisible();
+  const items = page.locator("main ol > li");
+  const before = await items.allInnerTexts();
+  // Drag the first item below the last one with the mouse.
+  const from = await handles.first().boundingBox();
+  const to = await items.last().boundingBox();
+  await page.mouse.move(from!.x + from!.width / 2, from!.y + from!.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(from!.x + 10, from!.y + 20, { steps: 5 });
+  await page.mouse.move(to!.x + 40, to!.y + to!.height - 4, { steps: 15 });
+  await page.mouse.up();
+  const after = await items.allInnerTexts();
+  const label = (t: string) => t.replace(/^\d+\.\s*/, "").trim();
+  expect(label(after.at(-1)!)).toBe(label(before[0]!));
+  await page.screenshot({ path: `${SHOTS}/practice-ordering.png`, fullPage: true });
+  await page.getByRole("button", { name: "Check answer" }).click();
+  await expect(page.locator("main").getByRole("status").filter({ hasText: /^(Correct|Partly correct|Not quite)/ })).toBeVisible();
+});
+
 test("admin creates an invitation", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/admin/registration");
