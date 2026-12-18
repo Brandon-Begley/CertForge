@@ -16,7 +16,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ✅ Testing strategy: Vitest unit and integration tests with embedded PostgreSQL; Playwright E2E against
   the production build
 - ✅ Code licence AGPL-3.0-only; repository public on GitHub (2026-12-18)
-- ☐ **Owner decision pending:** content licence ([ADR-0006](docs/adr/0006-licensing.md))
+- ✅ Content licence CC BY-SA 4.0 for original pack content, owner decision 2026-12-18 ([ADR-0006](docs/adr/0006-licensing.md))
 
 ## Phase 1: Usable core ✅ (with the caveats below)
 

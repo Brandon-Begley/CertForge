@@ -68,5 +68,5 @@ throwaway database).
 
 ## Licence
 
-Code: AGPL-3.0-only ([LICENSE](LICENSE)). Original pack content: CC BY-SA 4.0 (proposed, pending the
-owner's decision); see [docs/licensing.md](docs/licensing.md).
+Code: AGPL-3.0-only ([LICENSE](LICENSE)). Original pack content: CC BY-SA 4.0; see
+[docs/licensing.md](docs/licensing.md).

@@ -1,7 +1,7 @@
 # ADR-0006: Licensing — AGPL-3.0 code, separately licensed content
 
-Status: **Accepted for code (owner, 2026-12-18): AGPL-3.0-only.** The content licence (CC BY-SA 4.0) and
-the handling of vendor objective titles are still proposals awaiting the owner's decision.
+Status: **Accepted (owner, 2026-12-18):** AGPL-3.0-only for code and CC BY-SA 4.0 for original pack
+content. Still open: how vendor objective titles are handled under CompTIA's terms, and DCO vs CLA.
 
 ## Context
 CertForge is a network service. Certification content has different needs from code (attribution, reuse by
@@ -10,7 +10,7 @@ other study tools), and third-party material (vendor exam objectives, external r
 ## Proposal
 - Application code: **AGPL-3.0-only** (LICENSE). Network use counts as distribution, so hosted forks must
   share changes.
-- Original first-party pack content (lessons, questions, flashcards): **CC BY-SA 4.0**, declared per pack in
+- Original first-party pack content (lessons, questions, flashcards, glossary): **CC BY-SA 4.0** (accepted), declared per pack in
   `manifest.json` and the pack's `LICENSE` file.
 - Vendor material: only facts needed to organize study (exam code, domain names and weights, objective
   numbers and titles) with attribution; no copying of the vendor's detailed objective sub-bullets, prose or
