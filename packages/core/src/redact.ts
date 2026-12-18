@@ -14,6 +14,8 @@ const INLINE_PATTERNS: Array<[RegExp, string]> = [
   [/\b(Bearer|Basic)\s+[A-Za-z0-9._~+/=-]+/gi, "$1 [REDACTED]"],
   // query-string secrets
   [/([?&](token|key|secret|password|access_token|api_key)=)[^&\s"']+/gi, "$1[REDACTED]"],
+  // key=value / key: value pairs in free text (e.g. an error body echoing a token)
+  [/(\b(token|secret|password|passwd|access_token|api[-_]?key|apikey)\b["']?\s*[=:]\s*["']?)[^\s"'&,;]+/gi, "$1[REDACTED]"],
 ];
 
 export function redactText(text: string): string {

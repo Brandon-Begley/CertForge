@@ -19,6 +19,13 @@ describe("redaction", () => {
     expect(redactText("https://x.test/a?token=abc&b=1")).toBe("https://x.test/a?token=[REDACTED]&b=1");
   });
 
+  it("redacts key=value secrets echoed in free text", () => {
+    expect(redactText("busy token=abc123, retry")).toBe("busy token=[REDACTED], retry");
+    expect(redactText('{"api_key": "k-999"}')).toBe('{"api_key": "[REDACTED]"}');
+    expect(redactText("password: hunter2")).toBe("password: [REDACTED]");
+    expect(redactText("a tokenizer is fine")).toBe("a tokenizer is fine");
+  });
+
   it("handles errors without leaking secrets in messages", () => {
     const e = new Error("connect failed for https://hooks.slack.com/services/T/B/XYZ");
     expect(redact({ error: e })).toEqual({ error: { name: "Error", message: "connect failed for https://hooks.slack.com/services/[REDACTED]" } });

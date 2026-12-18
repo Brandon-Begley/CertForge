@@ -32,6 +32,7 @@
     "@certforge/certification-engine": "workspace:*",
     "@certforge/core": "workspace:*",
     "@certforge/database": "workspace:*",
+    "@certforge/notifications": "workspace:*",
     "@certforge/schemas": "workspace:*",
     "@types/node": "^24.19.5",
     "better-auth": "1.7.30",

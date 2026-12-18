@@ -194,6 +194,9 @@ importers:
       '@certforge/database':
         specifier: workspace:*
         version: link:packages/database
+      '@certforge/notifications':
+        specifier: workspace:*
+        version: link:packages/notifications
       '@certforge/schemas':
         specifier: workspace:*
         version: link:packages/schemas
