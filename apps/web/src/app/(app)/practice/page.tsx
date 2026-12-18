@@ -14,7 +14,7 @@ export const metadata: Metadata = { title: "Practice" };
 export const dynamic = "force-dynamic";
 
 /** Three ways to practise: a set graded at the end (default), one question at a time with instant feedback, or a timed mock exam. */
-export default async function PracticePage({ searchParams }: { searchParams: Promise<{ objective?: string; mode?: string }> }) {
+export default async function PracticePage({ searchParams }: { searchParams: Promise<{ objective?: string; domain?: string; mode?: string }> }) {
   const user = await requireUser();
   const study = await getActiveStudy(user.id);
   if (!study) redirect("/certifications");
@@ -30,6 +30,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
   const [params, tracker] = await Promise.all([searchParams, getTrackerState(study)]);
   const requested = params.objective ?? null;
   const initial = requested && objectives.some((o) => o.key === requested && o.questions > 0) ? requested : null;
+  const domainScope = params.domain && objectives.some((o) => o.domainKey === params.domain && o.questions > 0) ? `d:${params.domain}` : null;
   const quick = params.mode === "quick";
   const isMock = params.mode === "mock";
   let mock: MockOptions | undefined;
@@ -63,8 +64,11 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
           </Link>
         ))}
       </nav>
-      <div className="mx-auto -mt-3 flex w-full max-w-[760px] justify-center">
+      <div className="mx-auto -mt-3 flex w-full max-w-[760px] flex-wrap items-center justify-center gap-x-4 gap-y-2">
         <StudyTracker kind="practice" objectiveKey={initial} enabled={tracker.enabled} initialMinutes={tracker.minutesToday} />
+        <Link href="/practice/history" className="text-[14px] text-accent">
+          Practice history
+        </Link>
       </div>
       {quick ? (
         <div className="mx-auto flex w-full max-w-[760px] flex-col gap-5">
@@ -82,7 +86,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
       ) : isMock ? (
         <PracticeSet key="mock" objectives={objectives} initialObjective={null} certification={`${study.pack.name} ${study.pack.examCode}`} mock={mock} />
       ) : (
-        <PracticeSet objectives={objectives} initialObjective={initial} certification={`${study.pack.name} ${study.pack.examCode}`} />
+        <PracticeSet objectives={objectives} initialObjective={initial ?? domainScope} certification={`${study.pack.name} ${study.pack.examCode}`} />
       )}
     </div>
   );

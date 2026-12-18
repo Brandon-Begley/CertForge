@@ -1,7 +1,7 @@
 import "server-only";
 import { computeStreak, dailySeries, daysBetween, localDateKey, dayOfWeek } from "@certforge/core";
 import type { LearningStatus } from "@certforge/database";
-import { computeReadiness, type ReadinessReport } from "@certforge/readiness-engine";
+import { computeReadiness, readinessTrend, type ReadinessInput, type ReadinessReport } from "@certforge/readiness-engine";
 import { cache } from "react";
 import { db } from "./db";
 import { reviewEvidence } from "./flashcards";
@@ -136,27 +136,7 @@ export async function getDashboard(userId: string, now = new Date()): Promise<Da
   const exam = study.enrollment.targetExamDate;
   const daysUntilExam = exam ? daysBetween(today, exam.toISOString().slice(0, 10)) : null;
 
-  // Evidence: practice answers, submitted mock exams and flashcard reviews.
-  // Questions that are not human-reviewed count at the model's reduced weight.
-  const attemptRows = await db().questionAttempt.findMany({
-    where: { enrollmentId: study.enrollment.id },
-    select: { score: true, answeredAt: true, question: { select: { key: true, difficulty: true, reviewStatus: true, objectives: { select: { objective: { select: { key: true } } } } } } },
-  });
-  const [mockExams, reviews] = await Promise.all([mockEvidence(study.enrollment.id), reviewEvidence(study.enrollment.id)]);
-  const readiness = computeReadiness({
-    now,
-    domains: study.domains.map((d) => ({ id: d.key, title: d.title, weight: d.weight, objectiveIds: d.objectives.map((o) => o.key) })),
-    attempts: attemptRows.map((a) => ({
-      questionId: a.question.key,
-      objectiveIds: a.question.objectives.map((o) => o.objective.key),
-      score: a.score,
-      answeredAt: a.answeredAt,
-      difficulty: a.question.difficulty,
-      reviewed: a.question.reviewStatus === "reviewed",
-    })),
-    mockExams,
-    reviews,
-  });
+  const readiness = computeReadiness({ now, ...(await readinessEvidence(study)) });
 
   return {
     study,
@@ -177,6 +157,41 @@ export async function getDashboard(userId: string, now = new Date()): Promise<Da
     recentActivity: activities.slice(0, 6),
     hasAnyActivity: activities.length > 0,
   };
+}
+
+/**
+ * The evidence the readiness model uses: practice answers, submitted mock exams and flashcard reviews.
+ * Questions not reviewed by a person count at the model's reduced weight.
+ */
+export async function readinessEvidence(study: ActiveStudy): Promise<Omit<ReadinessInput, "now">> {
+  const attemptRows = await db().questionAttempt.findMany({
+    where: { enrollmentId: study.enrollment.id },
+    select: { score: true, answeredAt: true, question: { select: { key: true, difficulty: true, reviewStatus: true, objectives: { select: { objective: { select: { key: true } } } } } } },
+  });
+  const [mockExams, reviews] = await Promise.all([mockEvidence(study.enrollment.id), reviewEvidence(study.enrollment.id)]);
+  return {
+    domains: study.domains.map((d) => ({ id: d.key, title: d.title, weight: d.weight, objectiveIds: d.objectives.map((o) => o.key) })),
+    attempts: attemptRows.map((a) => ({
+      questionId: a.question.key,
+      objectiveIds: a.question.objectives.map((o) => o.objective.key),
+      score: a.score,
+      answeredAt: a.answeredAt,
+      difficulty: a.question.difficulty,
+      reviewed: a.question.reviewStatus === "reviewed",
+    })),
+    mockExams,
+    reviews,
+  };
+}
+
+/** Readiness at the end of each of the last `days` days (from the first day with evidence), replayed. */
+export async function readinessHistory(study: ActiveStudy, now = new Date(), days = 60) {
+  const evidence = await readinessEvidence(study);
+  const first = Math.min(...evidence.attempts.map((a) => a.answeredAt.getTime()), ...evidence.mockExams.map((m) => m.completedAt.getTime()), now.getTime());
+  const start = Math.max(first, now.getTime() - (days - 1) * 86_400_000);
+  const instants: Date[] = [];
+  for (let t = now.getTime(); t >= start - 86_400_000 + 1; t -= 86_400_000) instants.unshift(new Date(t));
+  return readinessTrend(evidence, instants).map((p) => ({ date: localDateKey(p.at, study.profile.timezone), score: p.score, mastery: p.mastery, questions: p.distinctQuestions }));
 }
 
 /**

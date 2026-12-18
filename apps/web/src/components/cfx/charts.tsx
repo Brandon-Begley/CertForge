@@ -60,3 +60,48 @@ export function WeeklyMinutesChart({ weeks }: { weeks: Array<{ start: string; mi
     </div>
   );
 }
+
+/**
+ * Readiness over time, replayed from the evidence that existed each day. Two series on one 0–100% scale:
+ * the readiness estimate (only once there is enough evidence) and practice mastery (earlier). Legend above.
+ */
+export function ReadinessTrendChart({ points }: { points: Array<{ date: string; score: number | null; mastery: number | null; questions: number }> }) {
+  const data = points.map((p) => ({ ...p, label: short(p.date), masteryPct: p.mastery === null ? null : Math.round(p.mastery * 100) }));
+  if (data.filter((d) => d.masteryPct !== null).length < 2) return <p className="py-10 text-center text-[14px] text-text-2">Answer practice questions on at least two days to see a trend.</p>;
+  return (
+    <div className="flex flex-col gap-2">
+      <ul className="flex flex-wrap gap-4 text-[13px] text-text-2" aria-label="Legend">
+        <li className="flex items-center gap-2">
+          <span className="h-0.5 w-5 rounded bg-[#3478ff]" aria-hidden="true" /> Readiness estimate
+        </li>
+        <li className="flex items-center gap-2">
+          <span className="w-5 border-t-2 border-dashed border-[#c88a1e]" aria-hidden="true" /> Practice mastery
+        </li>
+      </ul>
+      <div className="h-56 w-full">
+        <ResponsiveContainer>
+          <LineChart data={data} margin={{ top: 8, right: 12, left: -16, bottom: 0 }}>
+            <CartesianGrid stroke={GRID} vertical={false} />
+            <XAxis dataKey="label" {...AXIS} tickLine={false} interval="preserveStartEnd" minTickGap={24} />
+            <YAxis domain={[0, 100]} ticks={[0, 50, 100]} unit="%" {...AXIS} tickLine={false} />
+            <Tooltip
+              cursor={{ stroke: "#4a4b57" }}
+              content={
+                <Tip
+                  render={(p) => [
+                    String(p.label),
+                    p.score === null ? "Readiness: not enough evidence yet" : `Readiness ${p.score}%`,
+                    p.masteryPct === null ? "Mastery: not assessed yet" : `Mastery ${p.masteryPct}%`,
+                    `${p.questions} different questions answered`,
+                  ]}
+                />
+              }
+            />
+            <Line type="monotone" dataKey="masteryPct" name="Practice mastery" stroke="#c88a1e" strokeWidth={2} strokeDasharray="6 4" dot={false} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
+            <Line type="monotone" dataKey="score" name="Readiness estimate" stroke="#3478ff" strokeWidth={2} dot={false} activeDot={{ r: 5 }} connectNulls={false} isAnimationActive={false} />
+          </LineChart>
+        </ResponsiveContainer>
+      </div>
+    </div>
+  );
+}

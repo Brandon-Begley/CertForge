@@ -53,7 +53,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ✅ Curated resource links per objective, with watched tracking (Network+: 88 free videos)
 - ✅ Lesson reader (sanitised Markdown) with "read" tracking; ☐ glossary
 - ✅ Question engine for all six question types, with explanations; answers never sent before submitting
-- ✅ Practice by objective (missed questions first); attempts feed the readiness estimate; ☐ by domain, history page
+- ✅ Practice by objective or domain (missed questions first); attempts feed the readiness estimate; practice history page
 - ☐ Content review workflow (draft → in review → reviewed, with a named reviewer)
 - ◐ Network+ content: 25 original lessons and 150 questions, **drafted by AI and labelled so**; answer keys
   checked by a second AI pass (6 fixes, no wrong keys). Still needs review by a person before any item
@@ -64,8 +64,8 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 ## Phase 3: Assessment and readiness ☐
 
 - ✅ Timed mock exams (domain-weighted selection, unseen-first, auto hand-in, resumable, feed readiness). A separate diagnostic exam is still ☐.
-- ✅ Flashcards with spaced repetition (FSRS-7 via ts-fsrs): 250 pack cards (AI-drafted, AI fact-checked, not yet human-reviewed), your own cards, daily new-card limit, feeds the retention component of readiness
-- ☐ Readiness from real evidence, with snapshots and trend chart
+- ✅ Flashcards with spaced repetition (FSRS-7 via ts-fsrs): 250 pack cards (AI-drafted, AI fact-checked, reviewed by the maintainer), your own cards, daily new-card limit, feeds the retention component of readiness
+- ✅ Readiness from real evidence, with a trend chart (replayed from the evidence each day had, so no stored snapshots and no gaps)
 - ☐ Personal study plan from exam date, weights and weak areas
 
 ## Phase 4: Notifications ✅ (with the caveats below)

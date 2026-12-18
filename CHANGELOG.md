@@ -5,6 +5,11 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Readiness over time** on Progress: the estimate and practice mastery for each of the last 60 days, worked
+  out again from the evidence you had on each day.
+- **Practice by domain** (the "Questions from" list, or tap a domain on Progress) and a **practice history**
+  page listing every answer, with a filter for wrong ones.
+- **Network+ pack 0.4.1:** the maintainer reviewed the 250 flashcards; all 425 items are now reviewed.
 - **Flashcards** (sidebar → Flashcards, or Practice → Flashcards). Recall, reveal, then rate Again / Hard /
   Good / Easy; FSRS spaced repetition decides when each card comes back, and each button shows that
   interval. Keyboard: Space shows the answer, 1–4 rate it. Up to 20 new cards a day (Settings → Study

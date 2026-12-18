@@ -343,9 +343,10 @@ test("flashcards: your own card comes first, ratings reschedule, keyboard works,
   await expect(review.getByRole("button", { name: /^Again again in 1 min$/ })).toBeVisible();
   await review.getByRole("button", { name: /^Again/ }).click();
 
-  // A pack card next, labelled as not yet reviewed by a person; Space and 3 work from the keyboard.
+  // A pack card next (reviewed, so no warning label); Space and 3 work from the keyboard.
   await expect(review.getByText("19 left")).toBeVisible();
-  await expect(review.getByText("AI-drafted, not reviewed")).toBeVisible();
+  await expect(review.getByText("New", { exact: true })).toBeVisible();
+  await expect(review.getByText("AI-drafted, not reviewed")).toHaveCount(0);
   await page.keyboard.press("Space");
   await expect(review.getByRole("button", { name: /^Good again in \d+ d$/ })).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/app-desktop-flashcards.png` });
@@ -364,6 +365,42 @@ test("flashcards: your own card comes first, ratings reschedule, keyboard works,
 
   await page.goto("/dashboard");
   await expect(page.getByRole("link", { name: /Review 19 flashcards/ })).toBeVisible();
+});
+
+test("practice by domain, practice history and the readiness trend", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+
+  // A domain linked from Progress preselects that domain; every question comes from it.
+  await page.goto("/practice?domain=2.0");
+  await expect(page.getByLabel("Questions from")).toHaveValue("d:2.0");
+  await page.locator("label", { hasText: /^5 questions$/ }).click();
+  await page.getByRole("button", { name: "Start" }).click();
+  const set = page.getByRole("dialog", { name: "Practice set" });
+  for (let i = 0; i < 5; i++) {
+    await expect(set.getByText(/Objective 2\.\d/).first()).toBeVisible();
+    const option = set.locator("fieldset label").first();
+    if (await option.count()) await option.click();
+    if (i < 4) await set.getByRole("button", { name: "Next question" }).click();
+  }
+  await set.getByRole("button", { name: "Finish and check" }).click();
+  await page.getByRole("alertdialog").getByRole("button", { name: "Finish and check" }).click();
+  await expect(page.getByRole("button", { name: "Review incorrect answers" })).toBeVisible({ timeout: 30_000 });
+
+  // History lists those answers, newest first, and filters to the wrong ones.
+  await page.goto("/practice");
+  await page.getByRole("link", { name: "Practice history" }).click();
+  await expect(page.getByRole("heading", { name: "Practice history", level: 1 })).toBeVisible();
+  const rows = page.locator("tbody tr");
+  expect(await rows.count()).toBeGreaterThanOrEqual(5);
+  await expect(rows.first().getByRole("link", { name: /^2\.\d$/ })).toBeVisible();
+  await page.getByRole("link", { name: "Wrong or partly right" }).click();
+  await expect(page).toHaveURL(/show=wrong/);
+  for (const result of await page.locator("tbody tr td:nth-child(3)").allTextContents()) expect(result).not.toBe("Right");
+
+  // Progress shows readiness over time, and each domain links to practice.
+  await page.goto("/progress");
+  await expect(page.getByRole("heading", { name: "Readiness over time" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /^Practise / }).first()).toHaveAttribute("href", /\/practice\?domain=/);
 });
 
 test("admin creates an invitation", async ({ page }) => {
@@ -673,6 +710,7 @@ test("new design: home, study, practice set, progress and sign-in at desktop and
     ["/learn?tab=curriculum", "study"],
     ["/progress", "progress"],
     ["/flashcards", "flashcards"],
+    ["/practice/history", "practice-history"],
     ["/settings", "settings"],
     ["/settings/notifications", "notification-settings"],
     ["/notifications", "inbox"],

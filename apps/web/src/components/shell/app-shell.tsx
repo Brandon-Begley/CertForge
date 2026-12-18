@@ -65,6 +65,7 @@ function titleFor(pathname: string) {
   const table: Array<[string, string]> = [
     ["/dashboard", "Home"],
     ["/learn", "Study"],
+    ["/practice/history", "Practice history"],
     ["/practice", "Practice"],
     ["/flashcards", "Flashcards"],
     ["/progress", "Progress"],

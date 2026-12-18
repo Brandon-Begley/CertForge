@@ -15,7 +15,7 @@ const pick = z.object({
 });
 
 /**
- * The next practice question for the learner's active certification (optionally one objective).
+ * The next practice question for the learner's active certification (optionally one objective or domain).
  * Order: never answered first, then last answered wrong, then longest ago. The answer is never sent.
  */
 export async function nextQuestion(input: z.infer<typeof pick>): Promise<ServedQuestion | { done: true; poolSize: number } | { error: string }> {
@@ -26,13 +26,18 @@ export async function nextQuestion(input: z.infer<typeof pick>): Promise<ServedQ
   if (!study) return { error: "Choose a certification first." };
   const { objectiveKey, exclude } = parsed.data;
 
-  let objectiveId: string | undefined;
-  if (objectiveKey) {
-    objectiveId = study.domains.flatMap((d) => d.objectives).find((o) => o.key === objectiveKey)?.id;
-    if (!objectiveId) return { error: "Unknown objective." };
+  // Scope: one objective ("1.1"), a whole domain ("d:1.0"), or everything (null).
+  let objectiveIds: string[] | undefined;
+  if (objectiveKey?.startsWith("d:")) {
+    objectiveIds = study.domains.find((d) => d.key === objectiveKey.slice(2))?.objectives.map((o) => o.id);
+    if (!objectiveIds) return { error: "Unknown domain." };
+  } else if (objectiveKey) {
+    const id = study.domains.flatMap((d) => d.objectives).find((o) => o.key === objectiveKey)?.id;
+    if (!id) return { error: "Unknown objective." };
+    objectiveIds = [id];
   }
   const pool = await db().packQuestion.findMany({
-    where: { packRowId: study.pack.id, retiredAt: null, ...(objectiveId ? { objectives: { some: { objectiveId } } } : {}) },
+    where: { packRowId: study.pack.id, retiredAt: null, ...(objectiveIds ? { objectives: { some: { objectiveId: { in: objectiveIds } } } } : {}) },
     select: {
       id: true,
       attempts: { where: { enrollmentId: study.enrollment.id }, orderBy: { answeredAt: "desc" }, take: 1, select: { correct: true, answeredAt: true } },

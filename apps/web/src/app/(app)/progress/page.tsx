@@ -2,11 +2,11 @@ import { Check, Minus } from "lucide-react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Card, minutesLabel, Section } from "@/components/cfx/bits";
-import { AccuracyChart, WeeklyMinutesChart } from "@/components/cfx/charts";
+import { AccuracyChart, ReadinessTrendChart, WeeklyMinutesChart } from "@/components/cfx/charts";
 import { ProgressLine, SegmentedGauge } from "@/components/cfx/gauge";
 import { ActivityHeatmap } from "@/components/cfx/heatmap";
 import { db } from "@/server/db";
-import { getDashboard } from "@/server/learner";
+import { getDashboard, readinessHistory } from "@/server/learner";
 import { MIN_UNSEEN_SHARE } from "@/server/mock";
 import { getDailyActivity } from "@/server/study-data";
 import { requireUser } from "@/server/session";
@@ -20,7 +20,7 @@ export default async function ProgressPage() {
   const dash = await getDashboard(user.id);
   if (!dash) redirect("/certifications");
   const { study, readiness } = dash;
-  const [daily, mocks] = await Promise.all([
+  const [daily, mocks, trend] = await Promise.all([
     getDailyActivity(user.id, study.enrollment.id, study.profile.timezone, new Date(), 182),
     db().mockExam.findMany({
       where: { enrollmentId: study.enrollment.id, submittedAt: { not: null } },
@@ -28,6 +28,7 @@ export default async function ProgressPage() {
       take: 10,
       select: { id: true, submittedAt: true, score: true, questionCount: true, answered: true, unseenCount: true, late: true, timeLimitSec: true, startedAt: true },
     }),
+    readinessHistory(study),
   ]);
   const dateFmt = new Intl.DateTimeFormat("en", { dateStyle: "medium", timeZone: study.profile.timezone });
 
@@ -107,6 +108,13 @@ export default async function ProgressPage() {
         </Card>
       </Section>
 
+      <Section title="Readiness over time">
+        <Card className="flex flex-col gap-2">
+          <ReadinessTrendChart points={trend} />
+          <p className="text-[13px] text-text-2">Worked out again for each day from the answers, mock exams and flashcard reviews you had by then, so it never has gaps. Last 60 days.</p>
+        </Card>
+      </Section>
+
       <Section title="Mock exams">
         <Card>
           {mocks.length ? (
@@ -157,9 +165,10 @@ export default async function ProgressPage() {
       <Section title="Domain mastery">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-5">
           {readiness.domains.map((d) => (
-            <Card key={d.id} className="flex flex-col items-center px-3 pt-5 pb-4">
+            <Link key={d.id} href={`/practice?domain=${encodeURIComponent(d.id)}`} className="cfx-card flex flex-col items-center px-3 pt-5 pb-4 transition-colors hover:border-accent" aria-label={`Practise ${d.title}`}>
               <SegmentedGauge value={d.mastery} label={d.title} caption={d.mastery === null ? "Not assessed yet" : `${d.weight}% of exam`} segments={18} />
-            </Card>
+              <span className="mt-1 text-[13px] text-accent">Practise</span>
+            </Link>
           ))}
         </div>
       </Section>

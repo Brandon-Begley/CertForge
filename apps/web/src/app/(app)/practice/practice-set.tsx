@@ -62,7 +62,16 @@ export function PracticeSet({ objectives, initialObjective, certification, mock 
 
   const domainOf = useMemo(() => new Map(objectives.map((o) => [o.key, o])), [objectives]);
   const available = objectives.filter((o) => o.questions > 0);
-  const poolSize = scope ? (domainOf.get(scope)?.questions ?? 0) : available.reduce((s, o) => s + o.questions, 0);
+  const poolSize = scope.startsWith("d:")
+    ? available.filter((o) => o.domainKey === scope.slice(2)).reduce((s, o) => s + o.questions, 0)
+    : scope
+      ? (domainOf.get(scope)?.questions ?? 0)
+      : available.reduce((s, o) => s + o.questions, 0);
+  const domainGroups = [...new Map(available.map((o) => [o.domainKey, o.domainTitle])).entries()].map(([key, title]) => ({
+    key,
+    title,
+    objectives: available.filter((o) => o.domainKey === key),
+  }));
 
   useEffect(() => {
     if (phase !== "running") return;
@@ -245,10 +254,17 @@ export function PracticeSet({ objectives, initialObjective, certification, mock 
             </label>
             <select id="set-scope" value={scope} onChange={(e) => setScope(e.target.value)} className="h-12 rounded-xl border border-border bg-surface-2 px-3 text-[15px] focus:border-accent focus:outline-none">
               <option value="">All objectives (mixed)</option>
-              {available.map((o) => (
-                <option key={o.key} value={o.key}>
-                  {o.key} {o.title} ({o.questions})
-                </option>
+              {domainGroups.map((d) => (
+                <optgroup key={d.key} label={`${d.key} ${d.title}`}>
+                  <option value={`d:${d.key}`}>
+                    All of {d.key} {d.title} ({d.objectives.reduce((s, o) => s + o.questions, 0)})
+                  </option>
+                  {d.objectives.map((o) => (
+                    <option key={o.key} value={o.key}>
+                      {o.key} {o.title} ({o.questions})
+                    </option>
+                  ))}
+                </optgroup>
               ))}
             </select>
           </div>
