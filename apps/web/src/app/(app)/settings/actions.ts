@@ -21,13 +21,13 @@ export async function updateProfile(_: FormState, form: FormData): Promise<FormS
 export async function updateStudyPrefs(_: FormState, form: FormData): Promise<FormState> {
   const user = await requireUser();
   const parsed = studyPrefsSchema
-    .extend({ experienceLevel: z.enum(["new_to_it", "some_experience", "working_professional", "expert"]) })
+    .extend({ experienceLevel: z.enum(["new_to_it", "some_experience", "working_professional", "expert"]), newCardsPerDay: z.coerce.number().int().min(0).max(200).default(20) })
     .safeParse({ ...Object.fromEntries(form), studyDays: form.getAll("studyDays") });
   if (!parsed.success) return fail(parsed.error);
   const v = parsed.data;
   await db().userProfile.update({
     where: { userId: user.id },
-    data: { timezone: v.timezone, studyDays: [...new Set(v.studyDays)].sort(), dailyStudyMinutes: v.dailyStudyMinutes, experienceLevel: v.experienceLevel, autoTrackStudy: form.get("autoTrackStudy") === "on" },
+    data: { timezone: v.timezone, studyDays: [...new Set(v.studyDays)].sort(), dailyStudyMinutes: v.dailyStudyMinutes, experienceLevel: v.experienceLevel, autoTrackStudy: form.get("autoTrackStudy") === "on", newCardsPerDay: v.newCardsPerDay },
   });
   revalidatePath("/", "layout");
   return { ok: true, message: "Study preferences saved." };

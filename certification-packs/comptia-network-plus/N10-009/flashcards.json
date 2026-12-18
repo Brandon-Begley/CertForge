@@ -1,0 +1,3666 @@
+{
+  "$schema": "../../../docs/schemas/flashcards.schema.json",
+  "items": [
+    {
+      "id": "fc-1.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which OSI layer is responsible for logical addressing and choosing paths between networks?",
+      "back": "Layer 3, the Network layer. IP addresses live here, and routers make forwarding decisions at this layer.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi"
+      ]
+    },
+    {
+      "id": "fc-1.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is the protocol data unit (PDU) name at OSI Layer 2?",
+      "back": "A frame. The Data Link layer adds a header with source and destination MAC addresses and a trailer with an error-check (FCS).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi",
+        "pdu"
+      ]
+    },
+    {
+      "id": "fc-1.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which OSI layer handles encryption, compression, and translating data formats such as character encoding?",
+      "back": "Layer 6, the Presentation layer. It makes sure data from one system is in a form the receiving application can use.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi"
+      ]
+    },
+    {
+      "id": "fc-1.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What does a Layer 4 port number identify?",
+      "back": "The specific application or service on a host. The IP address gets traffic to the right device; the port gets it to the right process, such as a web server.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi",
+        "transport"
+      ]
+    },
+    {
+      "id": "fc-1.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "At which OSI layer do hubs and repeaters operate, and why?",
+      "back": "Layer 1, Physical. They only regenerate and repeat electrical or optical signals and never read addresses.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi",
+        "devices"
+      ]
+    },
+    {
+      "id": "fc-1.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is encapsulation in the context of the OSI model?",
+      "back": "Each layer wraps the data from the layer above with its own header (and sometimes trailer) on the way down the sending stack. The receiver strips them off in reverse, which is decapsulation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi",
+        "encapsulation"
+      ]
+    },
+    {
+      "id": "fc-1.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which OSI layer sets up, manages, and tears down dialogs between two hosts?",
+      "back": "Layer 5, the Session layer. It controls the conversation, including checkpoints that let a long transfer resume after an interruption.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi"
+      ]
+    },
+    {
+      "id": "fc-1.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "When would an application choose UDP over TCP?",
+      "back": "When speed and low overhead matter more than guaranteed delivery, such as voice, live video, or short DNS queries. A late retransmitted packet is useless for real-time media.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi",
+        "transport"
+      ]
+    },
+    {
+      "id": "fc-1.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "A user's link light is off and the cable tester shows an open pair. Which OSI layer is the problem on?",
+      "back": "Layer 1, Physical. Cabling, connectors, and signaling problems are Physical layer faults, so start troubleshooting there.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "fc-1.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which OSI layers map to the Application layer of the TCP/IP model?",
+      "back": "OSI Layers 5, 6, and 7 (Session, Presentation, and Application). TCP/IP folds those three functions into a single layer.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "osi",
+        "tcp-ip"
+      ]
+    },
+    {
+      "id": "fc-1.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is the main difference between an IDS and an IPS?",
+      "back": "An IDS detects and alerts on suspicious traffic but does not block it; an IPS sits inline and can drop or block the traffic itself. An IPS failure can therefore affect traffic flow.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "security",
+        "ids-ips"
+      ]
+    },
+    {
+      "id": "fc-1.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "How does a stateful firewall differ from a stateless packet filter?",
+      "back": "A stateful firewall tracks active connections and automatically permits reply traffic for an allowed session. A stateless filter judges each packet alone, so return traffic needs its own rule.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "firewall"
+      ]
+    },
+    {
+      "id": "fc-1.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What does a next-generation firewall (NGFW) add beyond a stateful firewall?",
+      "back": "Application awareness, so it can allow or block by application rather than only by port. It often also adds user identity, intrusion prevention, and TLS inspection.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "firewall"
+      ]
+    },
+    {
+      "id": "fc-1.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "NAS versus SAN: which provides file-level access and which provides block-level access?",
+      "back": "NAS is file-level (clients see a shared folder over SMB or NFS). SAN is block-level (servers see what looks like a local disk over Fibre Channel or iSCSI).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "fc-1.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What does a load balancer do?",
+      "back": "Spreads incoming client requests across a pool of servers. It improves performance and availability, and health checks let it stop sending traffic to a failed server.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "appliances"
+      ]
+    },
+    {
+      "id": "fc-1.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is a forward proxy, and why might an organization deploy one?",
+      "back": "A server that makes requests to outside resources on behalf of internal clients. It can filter content, cache frequently requested pages, and log or control user web access.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "appliances",
+        "proxy"
+      ]
+    },
+    {
+      "id": "fc-1.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What problem does a content delivery network (CDN) solve?",
+      "back": "Slow delivery to distant users and overload on the origin server. A CDN caches content on servers spread across many locations and serves each user from a nearby one.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cdn"
+      ]
+    },
+    {
+      "id": "fc-1.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is the purpose of the TTL field in an IPv4 header?",
+      "back": "It prevents packets from looping forever. Each router decrements it by one, and when it reaches zero the router discards the packet and usually sends an ICMP Time Exceeded message.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ttl",
+        "functions"
+      ]
+    },
+    {
+      "id": "fc-1.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is QoS used for on a network?",
+      "back": "Prioritizing some traffic over other traffic when links are congested. Delay-sensitive traffic such as voice is typically given priority over bulk transfers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "qos",
+        "functions"
+      ]
+    },
+    {
+      "id": "fc-1.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is the role of a wireless LAN controller?",
+      "back": "Centrally managing many lightweight access points, including their configuration, channel and power settings, and client roaming. It avoids configuring each AP individually.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "appliances"
+      ]
+    },
+    {
+      "id": "fc-1.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is network functions virtualization (NFV)?",
+      "back": "Running network functions such as routers, firewalls, and load balancers as software on standard servers instead of dedicated hardware appliances. It makes them faster to deploy and scale.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "nfv"
+      ]
+    },
+    {
+      "id": "fc-1.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is a virtual private cloud (VPC)?",
+      "back": "A logically isolated private network inside a public cloud provider's infrastructure. The customer defines its address ranges, subnets, routing, and security controls.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "vpc"
+      ]
+    },
+    {
+      "id": "fc-1.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "How does a network security group typically differ from a network security list (network ACL) in a cloud VPC?",
+      "back": "A security group applies to individual instances or interfaces and is usually stateful. A security list or network ACL applies to a whole subnet and is often stateless, so return traffic needs its own rule.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-1.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Internet gateway versus NAT gateway: what does each allow?",
+      "back": "An internet gateway allows two-way internet traffic for resources with public addresses. A NAT gateway lets private resources start outbound connections to the internet while blocking unsolicited inbound connections.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "gateways"
+      ]
+    },
+    {
+      "id": "fc-1.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "When would you choose a direct connection to a cloud provider over a site-to-site VPN?",
+      "back": "When you need predictable performance, consistent latency, or high bandwidth. It uses a private dedicated link but costs more, takes longer to provision, and is not encrypted by default.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "connectivity"
+      ]
+    },
+    {
+      "id": "fc-1.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "In IaaS, which layers does the customer manage?",
+      "back": "The operating system, runtime, applications, and data. The provider manages the physical hardware, storage, networking, and virtualization layer.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "service-models"
+      ]
+    },
+    {
+      "id": "fc-1.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Which cloud service model gives the customer a complete, ready-to-use application, such as web-based email?",
+      "back": "SaaS (software as a service). The provider runs the whole stack; the customer manages only its data, users, and settings.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "service-models"
+      ]
+    },
+    {
+      "id": "fc-1.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is a hybrid cloud?",
+      "back": "A deployment that combines public cloud with private cloud or on-premises infrastructure, working together. For example, sensitive data stays in-house while web servers scale out into the public cloud.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "deployment"
+      ]
+    },
+    {
+      "id": "fc-1.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Scalability versus elasticity: what is the difference?",
+      "back": "Scalability is the ability to grow capacity to meet increased demand. Elasticity is doing that automatically and dynamically, adding and removing resources as demand rises and falls.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "fc-1.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is multitenancy in cloud computing?",
+      "back": "Multiple customers (tenants) sharing the same underlying physical infrastructure while their data and resources are kept logically isolated. It is what makes public cloud economical.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "fc-1.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which ports does DHCP use, and over which transport?",
+      "back": "UDP 67 and 68. The server listens on 67 and the client uses 68.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ports",
+        "dhcp"
+      ]
+    },
+    {
+      "id": "fc-1.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "DNS mostly uses UDP port 53. When does it use TCP port 53?",
+      "back": "For zone transfers between DNS servers and for responses too large for UDP. TCP gives reliable delivery for those bigger transfers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ports",
+        "dns"
+      ]
+    },
+    {
+      "id": "fc-1.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which SNMP port receives traps, and which port do agents listen on for manager queries?",
+      "back": "Traps go to UDP 162 on the manager; agents listen for queries on UDP 161.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ports",
+        "snmp"
+      ]
+    },
+    {
+      "id": "fc-1.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which ports do LDAP and LDAPS use?",
+      "back": "LDAP uses port 389; LDAPS (LDAP over TLS) uses TCP 636.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ports",
+        "ldap"
+      ]
+    },
+    {
+      "id": "fc-1.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which port does RDP use?",
+      "back": "TCP 3389 (UDP 3389 can also be used for better performance). It provides graphical Remote Desktop access.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ports",
+        "remote-access"
+      ]
+    },
+    {
+      "id": "fc-1.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Why should SSH on port 22 be used instead of Telnet on port 23?",
+      "back": "Telnet sends everything, including passwords, in clear text. SSH encrypts the whole session.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ports",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-1.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What is the difference between the IPsec AH and ESP protocols?",
+      "back": "AH (IP protocol 51) provides integrity and authentication but no encryption. ESP (IP protocol 50) adds encryption for confidentiality, which is why it is used far more often.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ipsec",
+        "protocols"
+      ]
+    },
+    {
+      "id": "fc-1.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What does GRE do, and is it encrypted?",
+      "back": "GRE (IP protocol 47) encapsulates one packet inside another to build tunnels, including for multicast and routing protocols. It provides no encryption, so it is often paired with IPsec.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "gre",
+        "protocols"
+      ]
+    },
+    {
+      "id": "fc-1.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Anycast versus multicast: how do they differ?",
+      "back": "Multicast delivers one stream to every host that has joined a group. Anycast sends to only the nearest of several hosts sharing the same address, as decided by routing.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "traffic-types"
+      ]
+    },
+    {
+      "id": "fc-1.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which port range holds the dynamic (ephemeral) ports that clients use as temporary source ports?",
+      "back": "49152 to 65535. Well-known ports are 0 to 1023, and registered ports are 1024 to 49151.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-1.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "Which twisted pair category is the lowest one rated to carry 10GBASE-T across the full 100 m channel?",
+      "back": "Cat 6a. Cat 6 can carry 10 Gbps only over shorter runs, so Cat 6a is the safe choice for full-length 10G copper.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "copper",
+        "cabling"
+      ]
+    },
+    {
+      "id": "fc-1.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What is the maximum segment length for standard twisted pair Ethernet such as 1000BASE-T?",
+      "back": "100 meters. Longer runs need a switch in between, or a move to fiber.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "copper",
+        "distance"
+      ]
+    },
+    {
+      "id": "fc-1.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "When would you choose single-mode fiber over multimode fiber?",
+      "back": "When the link must span long distances, such as kilometers between buildings or sites. Its narrow core (about 9 microns) and laser source limit dispersion, while multimode is cheaper but limited to a few hundred meters.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "fiber"
+      ]
+    },
+    {
+      "id": "fc-1.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What is a direct attach copper (DAC) cable and where is it typically used?",
+      "back": "A short twinaxial cable with transceiver-style ends permanently attached. It is a cheap, low-power option for in-rack links such as server to top-of-rack switch over a few meters.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "twinax",
+        "transceivers"
+      ]
+    },
+    {
+      "id": "fc-1.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What speed is an SFP+ transceiver slot designed for?",
+      "back": "10 Gbps. The original SFP is typically 1 Gbps, and QSFP+ bundles four 10 Gbps lanes for 40 Gbps.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "transceivers"
+      ]
+    },
+    {
+      "id": "fc-1.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does a bidirectional (BiDi) optical transceiver allow you to do?",
+      "back": "Send and receive over a single fiber strand. It transmits and receives on different wavelengths, so the two ends must use a matched pair of BiDi optics.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "fiber",
+        "transceivers"
+      ]
+    },
+    {
+      "id": "fc-1.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "Why must cable run through the space above a drop ceiling used for air return be plenum-rated?",
+      "back": "That space carries building air, so code requires jackets that resist fire and produce less toxic smoke. Ordinary PVC (non-plenum) cable would spread smoke through the ventilation system.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cabling",
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-1.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "Which connector would you expect on RG-6 coax feeding a cable modem?",
+      "back": "An F-type connector, which threads onto the port. BNC is the bayonet coax connector seen on legacy networks and video gear.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "connectors",
+        "coax"
+      ]
+    },
+    {
+      "id": "fc-1.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "How do you tell LC, SC, and ST fiber connectors apart?",
+      "back": "LC is small and latches (common on SFP modules), SC is a larger square push-pull connector, and ST is round with a bayonet twist-lock.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "connectors",
+        "fiber"
+      ]
+    },
+    {
+      "id": "fc-1.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "Users on a geostationary satellite link complain that voice calls lag. What is the cause?",
+      "back": "High latency. GEO satellites orbit so far away that a round trip takes well over half a second; low Earth orbit (LEO) services have much lower latency.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "satellite"
+      ]
+    },
+    {
+      "id": "fc-1.6-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What is the difference between a physical topology and a logical topology?",
+      "back": "Physical is how devices are actually cabled; logical is how data flows between them. For example, PCs cabled in a star to one switch can be split into separate logical networks with VLANs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "topology"
+      ]
+    },
+    {
+      "id": "fc-1.6-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What is the main weakness of a star (or hub and spoke) topology?",
+      "back": "The central device or hub site is a single point of failure. If it goes down, every spoke attached to it loses connectivity.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "topology"
+      ]
+    },
+    {
+      "id": "fc-1.6-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "How many links are needed to fully mesh 6 sites?",
+      "back": "15 links, using n(n-1)/2 = 6 x 5 / 2. The rapid growth in link count is why partial mesh is the usual compromise.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "topology",
+        "mesh"
+      ]
+    },
+    {
+      "id": "fc-1.6-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "When would you choose a partial mesh instead of a full mesh?",
+      "back": "When only the most critical nodes need redundant paths and a full mesh would cost too much. It is common for WAN cores and backbones.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "topology",
+        "mesh"
+      ]
+    },
+    {
+      "id": "fc-1.6-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "In the three-tier hierarchical model, which layer connects end devices and typically provides PoE and port security?",
+      "back": "The access layer. Distribution aggregates access switches and applies policy, and the core moves traffic between distribution blocks as fast as possible.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "architecture",
+        "three-tier"
+      ]
+    },
+    {
+      "id": "fc-1.6-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What is a collapsed core design?",
+      "back": "A two-tier design that merges the core and distribution layers into one set of switches, with the access layer kept separate. It suits smaller networks that do not need three tiers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "fc-1.6-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "In a spine and leaf data center, how are the switches interconnected?",
+      "back": "Every leaf connects to every spine; leaves do not connect to each other and spines do not connect to each other. Any leaf-to-leaf path crosses exactly one spine, giving predictable latency.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "architecture",
+        "data-center"
+      ]
+    },
+    {
+      "id": "fc-1.6-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What is the difference between north-south and east-west traffic?",
+      "back": "North-south traffic enters or leaves the data center, such as internet users reaching a web server. East-west traffic stays inside it, such as a web server querying a database.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "traffic-flow",
+        "data-center"
+      ]
+    },
+    {
+      "id": "fc-1.6-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What is a hybrid topology?",
+      "back": "A network that combines two or more topologies, such as star-wired offices joined by a partial-mesh WAN core. Most real networks are hybrids, mixing designs to balance cost and redundancy.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "network-types"
+      ]
+    },
+    {
+      "id": "fc-1.6-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "A company needs to link exactly two buildings with one dedicated connection. Which topology is this?",
+      "back": "Point to point. Examples include a leased line, a fiber run, or a wireless bridge between the two sites.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "topology"
+      ]
+    },
+    {
+      "id": "fc-1.7-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What are the three RFC 1918 private IPv4 address blocks?",
+      "back": "10.0.0.0/8, 172.16.0.0/12 (172.16.0.0 to 172.31.255.255), and 192.168.0.0/16. They are not routed on the internet and reach it through NAT.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "private",
+        "rfc1918"
+      ]
+    },
+    {
+      "id": "fc-1.7-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Is 172.32.10.5 a private or public IPv4 address?",
+      "back": "Public. The 172.16.0.0/12 private block ends at 172.31.255.255.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "private",
+        "rfc1918"
+      ]
+    },
+    {
+      "id": "fc-1.7-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "A Windows client shows the address 169.254.12.40. What does this most likely indicate?",
+      "back": "It is an APIPA (link-local) address, meaning the client could not get a lease from a DHCP server. It can reach only other link-local hosts on the same segment.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "apipa",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "fc-1.7-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What does a successful `ping 127.0.0.1` prove?",
+      "back": "That the local TCP/IP stack is working. Loopback traffic (127.0.0.0/8) never leaves the host, so it says nothing about the NIC, cable, or network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "loopback"
+      ]
+    },
+    {
+      "id": "fc-1.7-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "How many usable host addresses does a /27 subnet provide?",
+      "back": "30. A /27 leaves 5 host bits, so 2^5 = 32 addresses minus the network ID and broadcast.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "subnetting"
+      ]
+    },
+    {
+      "id": "fc-1.7-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What is the network ID and broadcast address for host 10.1.1.200/26?",
+      "back": "Network 10.1.1.192 and broadcast 10.1.1.255. A /26 has a block size of 64, so subnets start at 0, 64, 128, and 192.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "subnetting"
+      ]
+    },
+    {
+      "id": "fc-1.7-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What is the longest prefix that still supports 1,000 hosts on one subnet?",
+      "back": "/22 (255.255.252.0). It has 10 host bits, giving 1,022 usable addresses; a /23 gives only 510.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "subnetting",
+        "cidr"
+      ]
+    },
+    {
+      "id": "fc-1.7-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Why is a /30 commonly used for point-to-point router links?",
+      "back": "It provides exactly 2 usable addresses, one for each router interface, so no addresses are wasted. Its 4 total addresses include the network ID and broadcast.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "subnetting",
+        "vlsm"
+      ]
+    },
+    {
+      "id": "fc-1.7-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "When carving subnets of different sizes with VLSM, which subnet should you allocate first?",
+      "back": "The largest one. Allocating from biggest to smallest keeps each block aligned on its boundary and avoids overlaps and wasted gaps.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlsm"
+      ]
+    },
+    {
+      "id": "fc-1.7-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What is the default subnet mask for a Class B address such as 150.20.1.1?",
+      "back": "255.255.0.0 (/16). Class B covers first octets 128 to 191; classful masks still appear as defaults even though routing is now classless.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "classes"
+      ]
+    },
+    {
+      "id": "fc-1.8-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What does software-defined networking (SDN) separate, and where does control logic live?",
+      "back": "It separates the control plane from the data (forwarding) plane. A central controller makes forwarding decisions and programs many devices, which simply forward traffic.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "sdn"
+      ]
+    },
+    {
+      "id": "fc-1.8-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "In SDN, what is the difference between northbound and southbound APIs?",
+      "back": "Northbound APIs connect the controller to applications and orchestration tools; southbound APIs connect the controller to the switches and routers it programs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "sdn"
+      ]
+    },
+    {
+      "id": "fc-1.8-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "Which SD-WAN feature lets a new branch appliance pull its configuration automatically when it is first plugged in?",
+      "back": "Zero-touch provisioning. The device contacts the central controller and downloads its configuration, so no engineer is needed on site.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "sd-wan"
+      ]
+    },
+    {
+      "id": "fc-1.8-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What does it mean that SD-WAN is application aware and transport agnostic?",
+      "back": "It identifies traffic by application and steers it over the best available path, and it can use any mix of links such as broadband, MPLS, or cellular.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "sd-wan"
+      ]
+    },
+    {
+      "id": "fc-1.8-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "Why does VXLAN support far more network segments than traditional VLANs?",
+      "back": "It uses a 24-bit VXLAN Network Identifier (about 16 million segments) instead of the 12-bit VLAN ID (about 4,094 usable VLANs).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vxlan"
+      ]
+    },
+    {
+      "id": "fc-1.8-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "How does VXLAN carry Layer 2 traffic across a routed network?",
+      "back": "It encapsulates Ethernet frames inside UDP packets, using UDP port 4789 by default. VXLAN tunnel endpoints (VTEPs) add and remove the encapsulation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vxlan"
+      ]
+    },
+    {
+      "id": "fc-1.8-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is the core assumption of a zero trust architecture?",
+      "back": "No user, device, or network location is trusted by default. Every request to every resource is authenticated and authorized by policy, with least privilege and continuous verification.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "zero-trust",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-1.8-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is the relationship between SASE and SSE?",
+      "back": "SASE combines SD-WAN networking with SSE, the cloud-delivered security services such as a secure web gateway, CASB, and ZTNA.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "sase",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-1.8-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is configuration drift, and how does infrastructure as code help with it?",
+      "back": "Drift is when a device's running config gradually diverges from the approved standard through manual changes. IaC tools compare actual state to the defined state, report differences, and can correct them.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iac",
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-1.8-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "Which IPv6 transition method lets IPv6-only clients reach IPv4-only servers?",
+      "back": "NAT64, usually paired with DNS64. Dual stack is the most common migration approach, and tunneling carries IPv6 packets across an IPv4-only network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ipv6"
+      ]
+    },
+    {
+      "id": "fc-2.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "A router has a /16 route learned by OSPF and a /24 static route that both cover the destination. Which route is used?",
+      "back": "The /24 route. Longest prefix match is evaluated before administrative distance, so the more specific route wins no matter how it was learned.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "routing",
+        "route-selection"
+      ]
+    },
+    {
+      "id": "fc-2.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is administrative distance (AD)?",
+      "back": "A trust rating for the source of a route; lower is preferred. It only breaks ties between different sources offering the same prefix, e.g. static (1) beats OSPF (110).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "routing",
+        "ad"
+      ]
+    },
+    {
+      "id": "fc-2.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What are the default Cisco administrative distances for connected, static, eBGP, internal EIGRP, OSPF, and RIP routes?",
+      "back": "0, 1, 20, 90, 110, and 120. External EIGRP is 170 and iBGP is 200.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "routing",
+        "ad"
+      ]
+    },
+    {
+      "id": "fc-2.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is a floating static route?",
+      "back": "A static route given a higher AD than the dynamic protocol in use, so it stays out of the table until the dynamic route disappears. It acts as a cheap backup path.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "routing",
+        "static"
+      ]
+    },
+    {
+      "id": "fc-2.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Compare OSPF, EIGRP, and BGP by protocol type.",
+      "back": "OSPF is link state, EIGRP is advanced distance vector (hybrid), and BGP is path vector. OSPF and EIGRP are interior protocols; BGP routes between autonomous systems.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "routing",
+        "dynamic"
+      ]
+    },
+    {
+      "id": "fc-2.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Why must every OSPF area connect to area 0?",
+      "back": "Area 0 is the backbone, and OSPF passes routes between areas through it. Splitting the network into areas limits how far link-state updates flood.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ospf"
+      ]
+    },
+    {
+      "id": "fc-2.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Which transport and port does BGP use to form sessions with peers?",
+      "back": "TCP port 179. BGP peers set up a TCP session and then exchange routes, choosing paths mainly by attributes and policy rather than speed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "bgp",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-2.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What does an EIGRP feasible successor provide?",
+      "back": "A precomputed loop-free backup route. If the successor (best route) fails, EIGRP can switch to it almost immediately without a full recalculation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "eigrp"
+      ]
+    },
+    {
+      "id": "fc-2.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "How does PAT let many inside hosts share one public IPv4 address?",
+      "back": "It rewrites each session's source address to the shared public IP and tracks a unique source port per session, so return traffic maps back to the right host.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "nat",
+        "pat"
+      ]
+    },
+    {
+      "id": "fc-2.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Hosts lose all off-subnet access whenever their single gateway router fails. What fixes this?",
+      "back": "A first hop redundancy protocol such as VRRP or HSRP. Routers share a virtual IP that hosts use as their gateway, and a standby router takes it over on failure.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "fhrp",
+        "redundancy"
+      ]
+    },
+    {
+      "id": "fc-2.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What problem do VLANs solve on a single physical switch?",
+      "back": "They split it into separate Layer 2 broadcast domains. This isolates traffic such as guest, staff, and management, and traffic between VLANs must be routed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlan"
+      ]
+    },
+    {
+      "id": "fc-2.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is the difference between an access port and a trunk port?",
+      "back": "An access port carries one data VLAN untagged to an end device; a trunk carries many VLANs between switches, routers, or APs using 802.1Q tags.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlan",
+        "trunking"
+      ]
+    },
+    {
+      "id": "fc-2.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Why are there 4096 possible VLAN IDs, and which ones are usable?",
+      "back": "The 802.1Q tag holds a 12-bit VLAN ID, giving 4096 values. IDs 1 to 4094 are usable; 0 and 4095 are reserved.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlan",
+        "802.1q"
+      ]
+    },
+    {
+      "id": "fc-2.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is the native VLAN on an 802.1Q trunk?",
+      "back": "The one VLAN whose frames cross the trunk untagged, VLAN 1 by default. Both ends must match, and setting it to an unused VLAN is a common hardening step.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlan",
+        "trunking"
+      ]
+    },
+    {
+      "id": "fc-2.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is a switch virtual interface (SVI) used for?",
+      "back": "A logical Layer 3 interface for a VLAN, e.g. `interface vlan 10`. It gives a switch a management IP or, on a multilayer switch, acts as the VLAN's gateway for inter-VLAN routing.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlan",
+        "svi"
+      ]
+    },
+    {
+      "id": "fc-2.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "How should speed and duplex be configured on a switch port and the device attached to it?",
+      "back": "Either leave both ends on autonegotiation or hard-code both ends to the same speed and duplex. Hard-coding only one end makes the other side fall back to half duplex, causing a duplex mismatch. 1000BASE-T requires autonegotiation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "interfaces",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "fc-2.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which protocol negotiates standards-based link aggregation, and what does bundling links give you?",
+      "back": "LACP (IEEE 802.3ad, now 802.1AX). It combines physical links into one logical link for more total bandwidth and redundancy, though one flow usually uses a single member.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "link-aggregation"
+      ]
+    },
+    {
+      "id": "fc-2.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What must be true along a path before enabling jumbo frames?",
+      "back": "Every device on the path must support the larger MTU, commonly about 9000 bytes versus the standard 1500. One device left at 1500 causes drops or fragmentation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mtu"
+      ]
+    },
+    {
+      "id": "fc-2.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "How does Spanning Tree Protocol choose the root bridge?",
+      "back": "The switch with the lowest bridge ID wins: lowest priority first (default 32768), then lowest MAC address as the tie-breaker. Set the priority deliberately on the core switch.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "stp"
+      ]
+    },
+    {
+      "id": "fc-2.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Why pair PortFast with BPDU guard on access ports?",
+      "back": "PortFast skips the STP listening and learning delays so end devices connect immediately; BPDU guard disables the port if a switch is plugged in, preventing an accidental loop.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "stp",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-2.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Which 2.4 GHz channels are non-overlapping in North America?",
+      "back": "Channels 1, 6, and 11 at 20 MHz width. Adjacent APs should cycle through these three rather than use partially overlapping channels.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "channels"
+      ]
+    },
+    {
+      "id": "fc-2.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Which bands do 802.11n, 802.11ac, 802.11ax, and Wi-Fi 6E use?",
+      "back": "802.11n (Wi-Fi 4): 2.4 and 5 GHz. 802.11ac (Wi-Fi 5): 5 GHz only. 802.11ax (Wi-Fi 6): 2.4 and 5 GHz. Wi-Fi 6E adds 6 GHz.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "standards"
+      ]
+    },
+    {
+      "id": "fc-2.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is the trade-off when choosing a wider Wi-Fi channel such as 80 or 160 MHz?",
+      "back": "More throughput per channel, but fewer non-overlapping channels, so neighboring APs are more likely to interfere. Dense deployments favor 20 or 40 MHz.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "channels"
+      ]
+    },
+    {
+      "id": "fc-2.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What do DFS and TPC do, and which amendment introduced them?",
+      "back": "802.11h. DFS moves the AP off a 5 GHz channel when radar is detected; TPC reduces transmit power to the minimum needed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "regulatory"
+      ]
+    },
+    {
+      "id": "fc-2.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "How do SSID and BSSID differ?",
+      "back": "The SSID is the network name users see; the BSSID is the MAC address of the specific AP radio serving it. When a client roams, the SSID stays the same but the BSSID changes.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless"
+      ]
+    },
+    {
+      "id": "fc-2.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "When would you choose lightweight APs with a wireless LAN controller over autonomous APs?",
+      "back": "When managing many APs across a campus or multiple sites. The controller centrally pushes configuration and coordinates channels, power, and roaming; autonomous APs suit a few APs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "ap"
+      ]
+    },
+    {
+      "id": "fc-2.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "When would you use a directional antenna instead of an omnidirectional one?",
+      "back": "For point-to-point links between buildings or covering a long hallway or aisle. Directional types like Yagi, patch, and parabolic focus energy; omni suits general ceiling coverage.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "antennas"
+      ]
+    },
+    {
+      "id": "fc-2.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What does WPA3-Personal use in place of the WPA2 pre-shared key handshake?",
+      "back": "SAE (Simultaneous Authentication of Equals). It resists offline dictionary attacks against captured handshakes.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-2.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "When should a wireless network use Enterprise mode rather than PSK?",
+      "back": "When you need per-user credentials, accountability, or individual revocation. Enterprise uses 802.1X with EAP and a RADIUS server; PSK shares one passphrase with everyone.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "security",
+        "802.1x"
+      ]
+    },
+    {
+      "id": "fc-2.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is a captive portal?",
+      "back": "A web page that intercepts a guest's first request and requires accepting terms, entering a code, or signing in before internet access is granted. Common on guest SSIDs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "guest"
+      ]
+    },
+    {
+      "id": "fc-2.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is the difference between an MDF and an IDF?",
+      "back": "The MDF is the central room where outside services enter and core equipment lives; IDFs serve individual floors or wings with access switches and link back to the MDF.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "facilities",
+        "closets"
+      ]
+    },
+    {
+      "id": "fc-2.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Why does IDF placement matter for twisted-pair horizontal cabling?",
+      "back": "Copper Ethernet channels are limited to 100 meters, so each wall jack must be within that distance of its closet. Backbone links back to the MDF are usually fiber.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cabling",
+        "facilities"
+      ]
+    },
+    {
+      "id": "fc-2.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "How tall is one rack unit, and how wide is a standard network rack?",
+      "back": "One U is 1.75 inches (44.45 mm), so a 3U device needs 5.25 inches. Standard racks take 19-inch-wide equipment, measured across the mounting ears, and 42U is a common full height.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "racks"
+      ]
+    },
+    {
+      "id": "fc-2.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does port-side exhaust mean, and why does it matter?",
+      "back": "Air enters the non-port side and leaves on the port side. Airflow direction must match the hot aisle/cold aisle layout so the device draws cool air instead of neighbors' exhaust.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "racks",
+        "cooling"
+      ]
+    },
+    {
+      "id": "fc-2.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Why terminate horizontal runs on a patch panel instead of plugging them straight into a switch?",
+      "back": "The permanent in-wall cable stays untouched and protected, while short patch cables make moves and changes quick. Labeled panel ports also speed troubleshooting.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cabling"
+      ]
+    },
+    {
+      "id": "fc-2.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Which UPS type has no transfer time to battery?",
+      "back": "Online (double-conversion). The load always runs from the inverter, giving the cleanest power; standby and line-interactive units switch over when utility power fails.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "power",
+        "ups"
+      ]
+    },
+    {
+      "id": "fc-2.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does a switched (managed) PDU add over a basic PDU?",
+      "back": "Remote control of individual outlets, so you can power cycle a frozen device at a remote site. Metered PDUs report current draw.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "power",
+        "pdu"
+      ]
+    },
+    {
+      "id": "fc-2.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Why should you size a UPS by its watt rating rather than its VA rating?",
+      "back": "The watt figure, the real power it can deliver, is usually lower than the VA figure. Sum device loads in watts and keep a safety margin.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "power",
+        "ups"
+      ]
+    },
+    {
+      "id": "fc-2.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What are the risks of humidity that is too low or too high in an equipment room?",
+      "back": "Too low raises static and electrostatic discharge risk; too high allows condensation, corrosion, and shorts. Monitor and alert on humidity alongside temperature.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-2.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Why do equipment rooms often use clean agent or pre-action fire suppression instead of standard wet sprinklers?",
+      "back": "Clean agent gas extinguishes fire without residue or water damage; pre-action pipes stay dry until a detector triggers, reducing accidental discharge onto electronics.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment",
+        "fire"
+      ]
+    },
+    {
+      "id": "fc-3.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Which kind of network diagram shows subnets, VLANs, and routing boundaries rather than cable runs?",
+      "back": "A logical diagram. It describes how addressing and traffic flow work, while a physical diagram shows where equipment sits and how it is cabled.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation",
+        "diagrams"
+      ]
+    },
+    {
+      "id": "fc-3.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does a rack diagram document?",
+      "back": "The position of each device in a rack by rack unit (U). Front and rear elevations also show power strips and cable managers, which helps with installs and remote hands work.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation",
+        "diagrams"
+      ]
+    },
+    {
+      "id": "fc-3.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is the practical difference between a product's end-of-life (EOL) and end-of-support (EOS) dates?",
+      "back": "EOS is the bigger risk. EOL means the vendor stops selling or developing the product; EOS means patches and technical support stop, so new vulnerabilities stay unfixed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "fc-3.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is a golden (baseline) configuration used for?",
+      "back": "Detecting configuration drift. It is the approved standard for a device type, and comparing each device's running config to it reveals unapproved or accidental changes.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "configuration"
+      ]
+    },
+    {
+      "id": "fc-3.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does a service-level agreement (SLA) define?",
+      "back": "Measurable commitments from a provider, such as uptime percentage, support response time, and time to restore. It usually also states the penalty, often service credits, for missing them.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation",
+        "sla"
+      ]
+    },
+    {
+      "id": "fc-3.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is a wireless heat map?",
+      "back": "A floor plan colored by measured signal strength. It is the visual output of a wireless site survey, used to plan AP placement and confirm coverage after changes.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation",
+        "wireless"
+      ]
+    },
+    {
+      "id": "fc-3.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What problem does IP address management (IPAM) solve?",
+      "back": "Tracking which subnets and addresses are assigned, reserved, or free. Tying this to DHCP scopes and DNS records prevents duplicate address conflicts caused by stale spreadsheets.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation",
+        "ipam"
+      ]
+    },
+    {
+      "id": "fc-3.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Why must a change request include a rollback plan?",
+      "back": "So the team can quickly return to a known-good state if the change causes an outage. It is part of the standard request, approve, schedule, implement, validate, document cycle.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-3.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "A switch worked after a config change but lost the change after a reboot. What most likely happened?",
+      "back": "The running configuration was never saved to the startup configuration. The running config lives in memory and is lost on reboot unless it is written to persistent storage.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "configuration",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "fc-3.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Besides unplugging it, what must happen when a network device is decommissioned?",
+      "back": "Confirm nothing depends on it, back up its config, wipe or destroy storage holding keys or data, and update inventory, IPAM, DNS, and diagrams before disposal.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "fc-3.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What does availability monitoring check, and how?",
+      "back": "Whether devices and services are up and reachable. It polls targets on a schedule with ping, SNMP, or service checks such as an HTTP request, and alerts when something stops responding.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "snmp",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-3.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "How does an SNMP inform differ from an SNMP trap?",
+      "back": "The manager acknowledges an inform. A trap is fire-and-forget, so the agent never knows whether it arrived; informs were added in SNMPv2c.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "snmp"
+      ]
+    },
+    {
+      "id": "fc-3.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Why is SNMPv3 preferred over SNMPv1 and SNMPv2c?",
+      "back": "It adds per-user authentication, message integrity, and optional encryption. v1 and v2c rely on community strings sent in cleartext.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "snmp",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-3.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "In SNMP, what are an OID and a MIB?",
+      "back": "An OID identifies one value a device can report, such as an interface counter. A MIB is the structured collection that describes those OIDs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "snmp"
+      ]
+    },
+    {
+      "id": "fc-3.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "When would you use flow data instead of a packet capture?",
+      "back": "When you need to know who is talking to whom and how much, such as finding top talkers. Flow records (NetFlow, IPFIX, sFlow) summarize conversations; captures hold full packet detail.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "flow",
+        "traffic-analysis"
+      ]
+    },
+    {
+      "id": "fc-3.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Why might an analyzer plugged into a switch port see no traffic between two other servers?",
+      "back": "A switch forwards unicast frames only to the destination port. Use port mirroring (SPAN) or a network TAP to copy that traffic to the analyzer.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "port-mirroring",
+        "packet-capture"
+      ]
+    },
+    {
+      "id": "fc-3.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Why must you establish a baseline before configuring anomaly alerts?",
+      "back": "Alerts need a definition of normal. Without baseline values for bandwidth, CPU, latency, and errors, you cannot tell whether a reading is a problem or an ordinary peak.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "baseline",
+        "alerting"
+      ]
+    },
+    {
+      "id": "fc-3.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Which syslog severity level is the most severe, and which is the least?",
+      "back": "0 (Emergency) is the most severe and 7 (Debug) the least. Setting a logging level normally captures that level and everything more severe.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "syslog"
+      ]
+    },
+    {
+      "id": "fc-3.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What does a SIEM add beyond a basic syslog collector?",
+      "back": "Normalization, correlation, and alerting across many log sources. It is aimed at security monitoring, such as linking failed logins seen on firewalls and servers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "siem",
+        "logging"
+      ]
+    },
+    {
+      "id": "fc-3.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Which monitoring approach would tell you when an unknown device joins the network?",
+      "back": "Scheduled network discovery. Regular scans compare what is found against known assets, catching new or rogue devices that an ad hoc scan would miss.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "discovery"
+      ]
+    },
+    {
+      "id": "fc-3.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does a recovery point objective (RPO) measure?",
+      "back": "The maximum acceptable data loss, expressed as time. An RPO of 4 hours means backups or replication must capture data at least every 4 hours.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dr-metrics"
+      ]
+    },
+    {
+      "id": "fc-3.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does a recovery time objective (RTO) measure?",
+      "back": "The maximum acceptable downtime before a service must be restored. It drives the choice of recovery site, automation, and staffing.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dr-metrics"
+      ]
+    },
+    {
+      "id": "fc-3.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "For MTBF and MTTR, which direction is better?",
+      "back": "Higher MTBF and lower MTTR. MTBF measures how long a repairable system runs between failures; MTTR measures the average time to repair or restore it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dr-metrics"
+      ]
+    },
+    {
+      "id": "fc-3.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Your average repair time for a core switch is 6 hours but the RTO is 2 hours. What does this indicate?",
+      "back": "You need redundancy, not just faster repair. When MTTR exceeds RTO, a failure cannot be fixed in time, so the service must fail over to standby equipment.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dr-metrics",
+        "high-availability"
+      ]
+    },
+    {
+      "id": "fc-3.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is a cold site?",
+      "back": "An alternate location with space, power, and connectivity but little or no equipment and no current data. It is the cheapest DR site and the slowest to bring online.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dr-sites"
+      ]
+    },
+    {
+      "id": "fc-3.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "A system must be back online within 15 minutes of a disaster. Which DR site type fits?",
+      "back": "A hot site. It is fully equipped, running, and kept in sync with production, which makes it the fastest and most expensive option.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dr-sites"
+      ]
+    },
+    {
+      "id": "fc-3.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is a warm site?",
+      "back": "A middle-ground DR site with some equipment and connectivity in place. Systems must be updated or restored from backup before use, so recovery takes hours to days.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dr-sites"
+      ]
+    },
+    {
+      "id": "fc-3.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "In an active-active pair, what must be true for failover to work without degrading service?",
+      "back": "The surviving node must have enough spare capacity to carry the full load. Both nodes share traffic normally, so each must be sized for the combined load.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "high-availability"
+      ]
+    },
+    {
+      "id": "fc-3.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is the main trade-off of an active-passive design?",
+      "back": "Simplicity at the cost of idle capacity. The standby carries no traffic until failover, and takeover may cause a brief interruption.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "high-availability"
+      ]
+    },
+    {
+      "id": "fc-3.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "How does a tabletop exercise differ from a validation test?",
+      "back": "A tabletop is a discussion that walks through a scenario without touching systems. A validation test actually runs recovery steps, such as restoring backups or failing over.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dr-testing"
+      ]
+    },
+    {
+      "id": "fc-3.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What are the four messages of the DHCPv4 lease process, in order?",
+      "back": "Discover, Offer, Request, Acknowledge (DORA). The client broadcasts a Discover, a server offers settings, the client requests them, and the server confirms the lease.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dhcp"
+      ]
+    },
+    {
+      "id": "fc-3.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "When does a DHCPv4 client try to renew its lease?",
+      "back": "At 50% of the lease time (T1) it unicasts a Request to the server that issued the lease. If that fails, it broadcasts a Request to any server at 87.5% (T2), and it stops using the address when the lease expires.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dhcp",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-3.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is the difference between a DHCP reservation and an exclusion?",
+      "back": "A reservation always gives a specific address to a specific client, usually matched by MAC. An exclusion keeps an address out of the pool so it is never assigned.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dhcp"
+      ]
+    },
+    {
+      "id": "fc-3.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Hosts on a newly created VLAN get 169.254.x.x addresses while other VLANs work. What is the likely cause?",
+      "back": "No DHCP relay (IP helper) on that VLAN's router interface. Routers do not forward broadcasts, so the Discover never reaches the server and hosts fall back to APIPA.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dhcp",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "fc-3.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "How does an IPv6 host obtain an address using SLAAC?",
+      "back": "It takes the prefix from a router advertisement and generates its own interface ID, via EUI-64 or randomly. Duplicate address detection then confirms the address is unique.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ipv6",
+        "slaac"
+      ]
+    },
+    {
+      "id": "fc-3.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Which DNS record type is used for reverse lookups?",
+      "back": "PTR. It maps an address back to a name; IPv4 reverse zones live under in-addr.arpa and IPv6 reverse zones under ip6.arpa.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dns"
+      ]
+    },
+    {
+      "id": "fc-3.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Why lower a DNS record's TTL before a planned server migration?",
+      "back": "So resolvers cache the old record for a shorter time and the new address takes effect quickly once the record is changed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dns"
+      ]
+    },
+    {
+      "id": "fc-3.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does DNSSEC provide, and what does it not provide?",
+      "back": "It provides integrity and authenticity through signed records, which blocks forged answers. It does not encrypt queries; DoT (TCP 853) or DoH (443) handle privacy.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dns",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-3.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is an NTP stratum 1 server?",
+      "back": "A time server attached directly to a stratum 0 reference clock such as GPS. Each additional hop adds one to the stratum. NTP uses UDP 123.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ntp",
+        "time"
+      ]
+    },
+    {
+      "id": "fc-3.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "When would you choose PTP over NTP?",
+      "back": "When you need sub-microsecond accuracy, as in finance, industrial control, broadcast, or telecom. PTP (IEEE 1588) often relies on hardware timestamping in NICs and switches.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ptp",
+        "time"
+      ]
+    },
+    {
+      "id": "fc-3.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "How does a site-to-site VPN differ from a client-to-site VPN?",
+      "back": "A site-to-site VPN joins two networks through gateways, with no software on user devices. A client-to-site VPN connects one user's device, which runs a client or uses a browser.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vpn"
+      ]
+    },
+    {
+      "id": "fc-3.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Which UDP ports does an IPsec VPN use for key exchange and NAT traversal?",
+      "back": "IKE uses UDP 500, and UDP 4500 is used when NAT traversal is needed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vpn",
+        "ipsec",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-3.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What is a clientless VPN?",
+      "back": "Browser-based remote access over HTTPS through a portal, with nothing installed. Access is usually limited to published web apps rather than the full network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vpn"
+      ]
+    },
+    {
+      "id": "fc-3.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "In a split-tunnel VPN, which traffic goes through the tunnel?",
+      "back": "Only traffic destined for corporate networks. Internet traffic goes directly out the user's connection, saving headquarters bandwidth but bypassing corporate inspection.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vpn"
+      ]
+    },
+    {
+      "id": "fc-3.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Which management method suits pushing the same change to hundreds of switches?",
+      "back": "An API, typically driven by automation tooling. It applies changes programmatically and consistently, unlike configuring each device by hand over SSH or a GUI.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "management",
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-3.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "When is a device's web GUI a reasonable management method, and how should it be secured?",
+      "back": "For occasional or visual tasks on a single device. Allow HTTPS only (disable HTTP), restrict access to a management network or jump box, and use the CLI or an API for repeatable bulk changes.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "management",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-3.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "An admin applied an ACL that blocked their own SSH session to a router. How can they get back in?",
+      "back": "Through the console port, directly or via a console server. Console access does not depend on IP connectivity, so it works when network configuration is broken.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "management",
+        "console"
+      ]
+    },
+    {
+      "id": "fc-3.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What serial settings do many network devices use by default on the console port?",
+      "back": "Commonly 9600 baud, 8 data bits, no parity, 1 stop bit, and no flow control. Always confirm against the vendor's documentation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "console"
+      ]
+    },
+    {
+      "id": "fc-3.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What is the main security benefit of a jump box?",
+      "back": "It is a single hardened, monitored entry point. Management interfaces accept connections only from it, which shrinks the attack surface and centralizes logging.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "management",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-3.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What is the key advantage of out-of-band management over in-band management?",
+      "back": "It keeps working when the production network is down. It uses a separate path, such as a console server reached over a cellular link, rather than the production LAN.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "management",
+        "oob"
+      ]
+    },
+    {
+      "id": "fc-4.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Which part of the CIA triad does hashing a file and comparing the hash later mainly protect?",
+      "back": "Integrity. A matching hash shows the data was not altered; hashing does not hide the data, so it does nothing for confidentiality.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cia",
+        "integrity"
+      ]
+    },
+    {
+      "id": "fc-4.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "When would you use symmetric encryption instead of asymmetric encryption?",
+      "back": "For bulk data such as file or session traffic. One shared key (e.g. AES) is much faster; asymmetric key pairs are usually used only to exchange that session key or to sign data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "encryption"
+      ]
+    },
+    {
+      "id": "fc-4.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why does a browser warn about a self-signed certificate even though the connection is encrypted?",
+      "back": "No trusted CA vouches for the identity. The traffic is still encrypted, but the client cannot verify the server is who it claims to be.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "pki",
+        "certificates"
+      ]
+    },
+    {
+      "id": "fc-4.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does each A in AAA stand for?",
+      "back": "Authentication, authorization, accounting. Prove who you are, decide what you may do, and record what you actually did.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "aaa",
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "A login asks for a password and then a smart card. Is this multifactor authentication, and why?",
+      "back": "Yes. The password is something you know and the smart card is something you have, two different factor categories.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mfa"
+      ]
+    },
+    {
+      "id": "fc-4.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "How do RADIUS and TACACS+ differ in transport and encryption?",
+      "back": "RADIUS uses UDP (1812/1813) and encrypts only the password; TACACS+ uses TCP 49 and encrypts the entire payload. TACACS+ also separates authorization, making per-command control of network devices easier.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "radius",
+        "tacacs"
+      ]
+    },
+    {
+      "id": "fc-4.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does single sign-on (SSO) provide, and which protocol commonly enables it for web applications?",
+      "back": "One sign-in gives access to many applications without re-entering credentials. SAML is common for web SSO: an identity provider authenticates the user and passes a signed assertion to each service provider.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ldap",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-4.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What is the difference between a vulnerability, a threat, and an exploit?",
+      "back": "A vulnerability is a weakness, a threat is the actor or event that could use it, and an exploit is the actual technique or code that takes advantage of it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "risk"
+      ]
+    },
+    {
+      "id": "fc-4.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What is a honeypot used for?",
+      "back": "Detecting and studying attackers. It is a decoy no legitimate user should touch, so any activity on it is suspicious; it must be isolated so it cannot become a stepping stone.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "deception"
+      ]
+    },
+    {
+      "id": "fc-4.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why are IoT devices and guest users commonly placed in their own network segments?",
+      "back": "To contain compromise. These devices are hard to patch or not company-controlled, so separating them with VLANs, firewalls and ACLs keeps a breach from reaching internal systems.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "segmentation",
+        "iot"
+      ]
+    },
+    {
+      "id": "fc-4.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What happens to a switch during a MAC flooding attack?",
+      "back": "Its MAC address table fills with fake entries, so it floods unknown unicast frames out all ports in the VLAN like a hub. Port security that limits MACs per port prevents this.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "layer2",
+        "mac-flooding"
+      ]
+    },
+    {
+      "id": "fc-4.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "How does ARP poisoning put an attacker on path?",
+      "back": "Forged ARP replies map the gateway's IP to the attacker's MAC, so victims send their traffic to the attacker. Dynamic ARP Inspection blocks it by checking ARP against trusted bindings.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "layer2",
+        "arp"
+      ]
+    },
+    {
+      "id": "fc-4.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "How does a double-tagging VLAN hopping attack work?",
+      "back": "The attacker sends a frame with two 802.1Q tags; the first switch strips the outer native-VLAN tag and the next switch delivers it to the inner tag's VLAN. It is one-way, and using an unused native VLAN defeats it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlan-hopping"
+      ]
+    },
+    {
+      "id": "fc-4.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is switch spoofing and how do you prevent it?",
+      "back": "An attacker's device negotiates a trunk with the switch to reach multiple VLANs. Prevent it by statically setting user ports to access mode and disabling automatic trunk negotiation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlan-hopping"
+      ]
+    },
+    {
+      "id": "fc-4.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is DNS cache poisoning?",
+      "back": "Getting a resolver to store a forged record, so every client that queries it is sent to the attacker's address until the record expires. DNSSEC lets resolvers validate that records are genuinely signed by the zone.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dns"
+      ]
+    },
+    {
+      "id": "fc-4.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Users suddenly get IP settings with an unknown default gateway. What is the likely cause and the switch defense?",
+      "back": "A rogue DHCP server. DHCP snooping trusts only specific ports to send server messages and drops DHCP offers from untrusted ports.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dhcp",
+        "rogue"
+      ]
+    },
+    {
+      "id": "fc-4.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is the difference between a rogue AP and an evil twin?",
+      "back": "A rogue AP is an unauthorized AP plugged into your network, bypassing perimeter controls. An evil twin imitates your SSID to lure your users and need not be connected to your network at all.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "rogue"
+      ]
+    },
+    {
+      "id": "fc-4.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Why is a DDoS attack harder to stop than a single-source DoS?",
+      "back": "Traffic comes from many sources, often a botnet, so blocking one IP does little. Upstream scrubbing or ISP filtering, rate limiting and spare capacity are the usual defenses.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ddos",
+        "availability"
+      ]
+    },
+    {
+      "id": "fc-4.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is tailgating and how is it mitigated?",
+      "back": "Following an authorized person through a secured door without badging in. Access control vestibules, guards and a culture of challenging strangers reduce it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "social-engineering"
+      ]
+    },
+    {
+      "id": "fc-4.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "How does a worm differ from a virus?",
+      "back": "A worm spreads across the network by itself without user action; a virus attaches to a host file or program and spreads when that host is run.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "malware"
+      ]
+    },
+    {
+      "id": "fc-4.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What are the three roles in IEEE 802.1X?",
+      "back": "Supplicant (the client), authenticator (the switch or AP), and authentication server (usually RADIUS). Until authentication succeeds, the port passes only EAP traffic.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "802.1x",
+        "nac"
+      ]
+    },
+    {
+      "id": "fc-4.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Why is MAC filtering considered weak access control?",
+      "back": "MAC addresses are visible on the network and can be changed in software, so an attacker can copy an allowed address. Treat it as a minor extra layer only.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "nac",
+        "mac-filtering"
+      ]
+    },
+    {
+      "id": "fc-4.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What can a switch do when a port security violation occurs?",
+      "back": "Depending on the violation mode, drop the offending frames, drop and log them, or shut the port down entirely.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "port-security"
+      ]
+    },
+    {
+      "id": "fc-4.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "In what order are ACL rules evaluated, and what happens to unmatched traffic?",
+      "back": "Top to bottom with the first match winning; traffic that matches no rule is dropped by the implicit deny at the end. Put specific rules above general ones.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "acl"
+      ]
+    },
+    {
+      "id": "fc-4.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Where should a company's public-facing web server be placed?",
+      "back": "In the screened subnet (formerly DMZ). The internet can reach its specific services, but firewall rules keep it separated from the internal trusted network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "zones",
+        "screened-subnet"
+      ]
+    },
+    {
+      "id": "fc-4.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "How does URL filtering differ from content filtering?",
+      "back": "URL filtering decides by where the request goes (address or site category); content filtering inspects what is inside the traffic, such as file types, malware or sensitive data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filtering"
+      ]
+    },
+    {
+      "id": "fc-4.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Why might deep content filtering require TLS inspection?",
+      "back": "Most traffic is encrypted, so the filtering device must decrypt it to see the content. This raises privacy and policy concerns that need to be addressed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filtering",
+        "tls"
+      ]
+    },
+    {
+      "id": "fc-4.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What are the first device hardening steps for a newly installed router or switch?",
+      "back": "Change default credentials, disable unused ports and services (e.g. Telnet, HTTP), apply current firmware, and restrict management access to an admin network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "hardening"
+      ]
+    },
+    {
+      "id": "fc-4.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Where should encryption keys be stored, and when should they be rotated?",
+      "back": "In protected hardware such as an HSM or TPM, never in plaintext files. Rotate on a schedule and immediately if compromise is suspected or someone who knew a shared key leaves.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "key-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Employees keep plugging personal switches into wall jacks. Which controls address this?",
+      "back": "Port security to limit MAC addresses per port, or 802.1X to require authentication before the port passes traffic. Unused jacks should also be shut down.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "port-security",
+        "802.1x"
+      ]
+    },
+    {
+      "id": "fc-5.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What are the seven steps of the troubleshooting methodology, in order?",
+      "back": "Identify the problem; establish a theory of probable cause; test the theory; establish a plan of action and identify potential effects; implement the solution or escalate; verify full system functionality and implement preventive measures; document findings, actions, outcomes, and lessons learned.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "steps"
+      ]
+    },
+    {
+      "id": "fc-5.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "In which troubleshooting step do you ask users whether anything has changed recently?",
+      "back": "Step 1, identify the problem. Recent changes such as patches, new cabling, or firewall edits are gathered as evidence before any theory is formed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "identify"
+      ]
+    },
+    {
+      "id": "fc-5.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "You tested your theory and it was not confirmed. What should you do next?",
+      "back": "Establish a new theory and test again, or escalate. If the issue is outside your skills, access, or authority, escalate rather than guessing at a fix.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "testing"
+      ]
+    },
+    {
+      "id": "fc-5.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "A test has just confirmed the cause of an outage. Which step comes next?",
+      "back": "Establish a plan of action and identify potential effects. Consider side effects, change approval, maintenance windows, and a rollback plan before touching production gear.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "planning"
+      ]
+    },
+    {
+      "id": "fc-5.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "One application fails while every other application on the host works. Which OSI troubleshooting approach fits best?",
+      "back": "Top-to-bottom. Start at the application layer, since working apps show the lower layers are probably healthy.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "osi"
+      ]
+    },
+    {
+      "id": "fc-5.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Nothing on a workstation can reach the network and its link light is off. Which OSI troubleshooting approach fits best?",
+      "back": "Bottom-to-top. Start at the physical layer (cable, port, NIC) and work upward, because no higher layer can work without a link.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "osi"
+      ]
+    },
+    {
+      "id": "fc-5.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What is the divide-and-conquer troubleshooting approach?",
+      "back": "Start in the middle of the OSI model, often Layer 3 with `ping`, then move up or down based on the result. A successful ping to the gateway suggests Layers 1 to 3 work locally.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "osi"
+      ]
+    },
+    {
+      "id": "fc-5.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "A user reports that printing fails and that Wi-Fi keeps dropping. How should you handle this during problem identification?",
+      "back": "Approach each problem individually. Open separate lines of investigation instead of assuming one cause explains both symptoms.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "identify"
+      ]
+    },
+    {
+      "id": "fc-5.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "In which step of the troubleshooting methodology are preventive measures put in place?",
+      "back": "Step 6, alongside verifying full system functionality. Examples include adding monitoring, replacing a faulty batch of cables, or training users so the issue does not recur.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "verify"
+      ]
+    },
+    {
+      "id": "fc-5.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What is the final step of the troubleshooting methodology, and why does it matter?",
+      "back": "Document findings, actions, outcomes, and lessons learned. Good records speed up future fixes, reveal recurring patterns, and support audits.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "methodology",
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-5.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "A switch interface shows a steadily increasing count of CRC errors. What are the likely causes?",
+      "back": "A physical-layer problem: damaged or poor cable, bad termination, EMI, or a failing transceiver. A duplex mismatch can also cause CRC errors.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "counters",
+        "cabling"
+      ]
+    },
+    {
+      "id": "fc-5.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "An interface's giant counter keeps rising after jumbo frames were enabled on some servers. What is the likely cause?",
+      "back": "An MTU mismatch. Jumbo frames are enabled on one side but not on the switch port, so oversized frames are counted as giants.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "counters",
+        "mtu"
+      ]
+    },
+    {
+      "id": "fc-5.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "An interface shows increasing runts and late collisions, and transfers are very slow. What is a likely cause?",
+      "back": "A duplex mismatch, with one side at full duplex and the other at half. Set both sides to auto-negotiate or hard-code both to the same speed and duplex.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "counters",
+        "duplex"
+      ]
+    },
+    {
+      "id": "fc-5.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "A new duplex fiber link stays down even though both optics are correct and clean. What simple mistake should you check?",
+      "back": "TX/RX transposed. If the strands are swapped at one end, each transmitter feeds the other transmitter; swap the strands at one end.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "fiber",
+        "link"
+      ]
+    },
+    {
+      "id": "fc-5.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What is the difference between an administratively down port and an error-disabled port?",
+      "back": "Administratively down was set by configuration (shut down). Error disabled was triggered automatically by a protection feature such as port security or BPDU guard; fix the cause before re-enabling it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "port-status"
+      ]
+    },
+    {
+      "id": "fc-5.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "A member port of a link aggregation group shows as suspended. What is the likely cause?",
+      "back": "Its settings do not match the rest of the bundle or the far end. Make speed, duplex, VLAN, and aggregation settings consistent on all members.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "port-status",
+        "lag"
+      ]
+    },
+    {
+      "id": "fc-5.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "New PoE+ cameras will not power on, but older PoE phones on the same switch work. What should you check?",
+      "back": "Whether the switch PoE power budget is exhausted, or whether those ports only supply the older 802.3af standard (15.4 W) instead of 802.3at PoE+ (30 W).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "poe",
+        "hardware"
+      ]
+    },
+    {
+      "id": "fc-5.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "A newly terminated cable passes a basic continuity test but performs badly. What termination fault could explain this?",
+      "back": "Split pairs. Pins connect correctly end to end, but the wires are not kept in twisted pairs, so crosstalk is high. A cable certifier detects it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "termination",
+        "crosstalk"
+      ]
+    },
+    {
+      "id": "fc-5.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "A patch cable is terminated T568A on one end and T568B on the other. What is it, and when does it matter?",
+      "back": "A crossover cable, which swaps the orange and green pairs. A straight-through cable uses the same standard (usually T568B) on both ends. Most modern ports support Auto-MDIX and correct for either cable automatically, so crossovers are rarely needed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cabling",
+        "copper"
+      ]
+    },
+    {
+      "id": "fc-5.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "A fiber link is flapping and digital optical monitoring shows very low receive power. What are likely causes?",
+      "back": "Dirty connectors, damaged or tightly bent fiber, too many connections, excessive distance, or a single-mode/multimode mismatch. Inspect and clean end faces first.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "fiber",
+        "transceiver"
+      ]
+    },
+    {
+      "id": "fc-5.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "The whole LAN slows to a crawl, switch CPUs spike, and MAC addresses flap between ports. What is the likely cause?",
+      "back": "A Layer 2 switching loop causing a broadcast storm, often from two jacks patched together or a rogue switch with STP not working.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "stp",
+        "loop"
+      ]
+    },
+    {
+      "id": "fc-5.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "In STP, what are the root port and the designated port?",
+      "back": "Each non-root switch picks one root port, its lowest-cost path to the root bridge. Each segment has one designated port that forwards onto it. Any remaining ports are blocked (alternate/non-designated) to break loops.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "stp",
+        "root-bridge"
+      ]
+    },
+    {
+      "id": "fc-5.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Which classic 802.1D STP port state learns MAC addresses but does not yet forward frames?",
+      "back": "Learning. Blocking and listening do neither; forwarding both learns and forwards.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "stp",
+        "port-states"
+      ]
+    },
+    {
+      "id": "fc-5.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "A PC on a switch running classic STP fails to get a DHCP address right after boot but works a minute later. What is likely happening?",
+      "back": "The access port is still moving through listening and learning (around 30 to 50 seconds). PortFast or Rapid STP lets edge ports forward almost immediately.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "stp",
+        "dhcp"
+      ]
+    },
+    {
+      "id": "fc-5.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Existing devices work, but newly connected ones get no DHCP address. The scope is a /24 with a 7-day lease on a busy guest network. What is the likely cause?",
+      "back": "DHCP address pool (scope) exhaustion: every address is leased, many to devices that have left. Shorten the lease time, enlarge the scope, or clear stale leases.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dhcp",
+        "addressing"
+      ]
+    },
+    {
+      "id": "fc-5.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "A host can reach devices on its own subnet but nothing on other subnets, while its neighbours are fine. What should you check first?",
+      "back": "Its default gateway setting (and subnet mask). A wrong or missing gateway leaves the host with no path off the local subnet.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "gateway",
+        "addressing"
+      ]
+    },
+    {
+      "id": "fc-5.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "After an ACL change, one service from one subnet is blocked while everything else works. What are common ACL mistakes to check?",
+      "back": "An earlier, broader deny matching first (rules are processed top-down), the implicit deny at the end, or the ACL applied to the wrong interface or direction.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "acl"
+      ]
+    },
+    {
+      "id": "fc-5.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Internal subnets are reachable from every host, but nothing on the internet is. What should you check on the edge router?",
+      "back": "A missing or incorrect default route (0.0.0.0/0). Without it, the router drops packets for any destination not in its routing table; check with `show ip route`.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "routing"
+      ]
+    },
+    {
+      "id": "fc-5.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Two hosts have intermittent connectivity, and other devices' ARP entries for one IP keep switching MAC addresses. What is the likely cause?",
+      "back": "A duplicate IP address. Use `arp -a` and the switch MAC address table to find the second device, then fix the static assignment or add a DHCP reservation or exclusion.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "addressing",
+        "arp"
+      ]
+    },
+    {
+      "id": "fc-5.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "A device plugged into a new desk port gets an address from the wrong subnet. What is the likely cause?",
+      "back": "Incorrect VLAN assignment on the switchport. Verify with `show vlan brief` or the switchport details, and check the trunk allowed list if the VLAN spans switches.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vlan"
+      ]
+    },
+    {
+      "id": "fc-5.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What is the difference between bandwidth and throughput?",
+      "back": "Bandwidth is a link's maximum capacity; throughput is the data rate actually achieved. Throughput is always somewhat lower because of protocol overhead and retransmissions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "metrics"
+      ]
+    },
+    {
+      "id": "fc-5.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "VoIP calls sound choppy even though average latency is low. Which metric is the likely problem, and what is the usual fix?",
+      "back": "Jitter, the variation in delay between packets. QoS that prioritises voice traffic, plus reducing congestion on the path, is the usual fix.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "jitter",
+        "voip"
+      ]
+    },
+    {
+      "id": "fc-5.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "The network is slow every afternoon, an uplink sits near 100% utilisation, and output drops are increasing. What is the issue?",
+      "back": "Congestion. Add capacity or aggregate links, schedule bulk traffic such as backups for off-hours, or apply QoS.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "congestion"
+      ]
+    },
+    {
+      "id": "fc-5.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What is a bottleneck in network performance terms?",
+      "back": "The slowest point along a path, which limits end-to-end performance no matter how fast other segments are, such as many access ports feeding one uplink or an overloaded firewall.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "bottleneck"
+      ]
+    },
+    {
+      "id": "fc-5.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "Wireless clients repeatedly drop off and reconnect to the network. What can cause this client disassociation?",
+      "back": "Weak signal at the edge of coverage, interference, an overloaded AP, or deauthentication frames from an attacker. Check signal strength, channel use, AP client counts, and wireless IDS alerts.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "channels"
+      ]
+    },
+    {
+      "id": "fc-5.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "Wi-Fi performance drops only near the break room at lunchtime. What is a likely cause?",
+      "back": "Interference from a microwave oven, which operates in the 2.4 GHz band. Moving clients to 5 GHz or 6 GHz avoids it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "interference"
+      ]
+    },
+    {
+      "id": "fc-5.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "Wireless users lose their sessions when walking between two APs, and each AP puts clients in a different subnet. What is the problem?",
+      "back": "Roaming misconfiguration. APs serving one network should share the SSID, security settings, and VLAN so clients keep their IP address as they move.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "roaming"
+      ]
+    },
+    {
+      "id": "fc-5.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "A path test shows packet loss at one intermediate router hop but none at the final destination. What does this usually mean?",
+      "back": "Usually not real loss. Many routers deprioritise replies to diagnostic traffic aimed at themselves while still forwarding transit traffic normally.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "packet-loss"
+      ]
+    },
+    {
+      "id": "fc-5.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "Which Wi-Fi signal reading is stronger: -55 dBm or -80 dBm?",
+      "back": "-55 dBm. Values closer to zero are stronger; weak signals force clients to lower data rates and retransmit more.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "signal"
+      ]
+    },
+    {
+      "id": "fc-5.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "Several nearby APs are all set to the same channel. What performance problem does this cause?",
+      "back": "Co-channel interference (contention). The APs and their clients must take turns on the shared channel, reducing capacity for all of them.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless",
+        "interference"
+      ]
+    },
+    {
+      "id": "fc-5.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "A website loads when you browse to its IP address but not by its name. Which tools should you use next?",
+      "back": "`nslookup` or `dig`. Success by IP but failure by name points to DNS resolution.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "dns",
+        "cli"
+      ]
+    },
+    {
+      "id": "fc-5.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Which command traces the router hops to a destination on Windows, and which on Linux?",
+      "back": "`tracert` on Windows; `traceroute` on Linux and macOS. Both show the last hop that answered when traffic stops.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cli",
+        "path"
+      ]
+    },
+    {
+      "id": "fc-5.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Which hardware tool helps you find which patch panel port an unlabelled wall jack connects to?",
+      "back": "A toner and probe. The toner puts a signal on the cable and the probe detects it at the other end.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "hardware",
+        "cabling"
+      ]
+    },
+    {
+      "id": "fc-5.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Which tool helps locate a break or tight bend in a fiber patch cord by shining visible light into it?",
+      "back": "A visual fault locator. Bright visible light leaks out at breaks, sharp bends, or bad connectors.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "hardware",
+        "fiber"
+      ]
+    },
+    {
+      "id": "fc-5.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "An uplink port is unlabelled. Which protocols can identify the neighbouring device and its port?",
+      "back": "LLDP (vendor-neutral IEEE standard) or CDP (Cisco proprietary), for example with `show lldp neighbors`.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "discovery"
+      ]
+    },
+    {
+      "id": "fc-5.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Which switch command helps you find the port a specific laptop is connected to?",
+      "back": "`show mac address-table`. It lists the MAC addresses learned on each port and VLAN; it can also reveal MAC flapping from loops.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "device-commands"
+      ]
+    },
+    {
+      "id": "fc-5.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "How do you confirm that a service on a server is listening on its expected TCP port?",
+      "back": "Run `netstat -an` on the server to see listening ports, or scan from another host with Nmap to confirm the port is reachable.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cli",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-5.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What does a cable certifier do that a basic cable tester does not?",
+      "back": "It proves the cable meets a category's performance standard by measuring attenuation, crosstalk, and similar values. A basic tester only checks wiring and continuity.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "hardware",
+        "cabling"
+      ]
+    },
+    {
+      "id": "fc-5.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Which Linux command-line tool captures packets, and how do you save a capture for Wireshark?",
+      "back": "`tcpdump`, for example `tcpdump -i eth0 -w capture.pcap` to write packets to a file that Wireshark can open. A filter such as `port 53` limits what is captured.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "capture"
+      ]
+    },
+    {
+      "id": "fc-5.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Which Linux command set replaces `ifconfig` for viewing addresses and routes?",
+      "back": "The `ip` command, for example `ip addr show` for addresses and `ip route show` for the routing table.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cli",
+        "linux"
+      ]
+    }
+  ]
+}

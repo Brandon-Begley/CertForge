@@ -36,7 +36,7 @@
         "choiceId": "a"
       },
       "explanation": "Link lights indicate whether a physical connection exists, so a dark light means the problem is most likely a cable, patch panel, switch port, or adapter at Layer 1. Higher layers such as Data Link, Network, and Application depend on a working physical link, so checking them first would waste time.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -74,7 +74,7 @@
         "choiceId": "c"
       },
       "explanation": "Adding a TCP header with port numbers happens at the Transport layer, where the TCP PDU is called a segment (UDP's is usually called a datagram). Packets belong to Layer 3, frames to Layer 2, and bits to Layer 1.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -112,7 +112,7 @@
         "choiceId": "b"
       },
       "explanation": "Routers decapsulate each frame, make a forwarding decision based on the destination IP address, and re-encapsulate the packet in a new frame with new source and destination MAC addresses for the next link. The IP source and destination addresses are not changed unless NAT is involved. The TTL is also decremented at every router, so it does not survive unchanged either.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -158,7 +158,7 @@
         ]
       },
       "explanation": "Bridges and switches read the MAC addresses in frame headers to decide where to forward traffic, which places them at the Data Link layer. Hubs and repeaters only handle signals at Layer 1, and routers use IP addresses at Layer 3.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -202,7 +202,7 @@
         ]
       },
       "explanation": "Encapsulation moves down the stack: the application creates data, the Transport layer adds ports, the Network layer adds IP addresses, the Data Link layer adds the frame header and trailer, and the Physical layer transmits the bits. The receiver performs the same steps in reverse, which is decapsulation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -271,7 +271,7 @@
         ]
       },
       "explanation": "MAC addresses identify interfaces on the local segment at Layer 2, IP addresses (IPv4 or IPv6) provide logical addressing at Layer 3, and port numbers identify services at Layer 4. Translation, compression, and encryption are the classic Presentation layer functions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -309,7 +309,7 @@
         "choiceId": "b"
       },
       "explanation": "Blocking traffic requires the device to be inline, which is the defining feature of an IPS. An IDS monitors a copy of the traffic and can only alert. Proxies and load balancers serve other purposes and are not signature-based prevention tools.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -347,7 +347,7 @@
         "choiceId": "c"
       },
       "explanation": "Block-level access that appears as a local disk, delivered over iSCSI or Fibre Channel, is the hallmark of a storage area network. A NAS shares files rather than blocks, and the other options are not storage technologies.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -385,7 +385,7 @@
         "choiceId": "c"
       },
       "explanation": "Each router decrements the IPv4 TTL by one. When the value reaches zero, the packet is discarded and an ICMP time exceeded message is usually returned to the sender, which prevents routing loops from circulating packets forever. Traceroute deliberately uses this behavior to discover each hop. Routers neither reset TTL nor forward packets with a TTL of zero.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -431,7 +431,7 @@
         ]
       },
       "explanation": "A CDN caches content on servers distributed around the world, so users are served from a nearby edge location with less delay and the origin handles far fewer requests. Address assignment, block storage, and site-to-site encryption are handled by DHCP, SANs, and VPNs respectively.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -500,7 +500,7 @@
         ]
       },
       "explanation": "A load balancer spreads requests across healthy servers. A forward proxy acts for internal clients going out, while a reverse proxy acts for servers receiving requests from outside. A wireless LAN controller centralizes management of lightweight access points.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -516,7 +516,7 @@
         "value": false
       },
       "explanation": "This describes a full-tunnel configuration. With split tunneling, only traffic destined for corporate networks goes through the VPN, and general internet traffic leaves directly from the user's local connection. Split tunneling saves bandwidth at headquarters, but the organization loses visibility of the user's internet traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -554,7 +554,7 @@
         "choiceId": "b"
       },
       "explanation": "A NAT gateway translates the private servers' addresses for outbound traffic and allows only the return traffic back in, so the servers can reach update sources without being reachable from the internet. Giving them public IPs through the internet gateway would expose them. A direct connection and VPC peering solve different connectivity problems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -592,7 +592,7 @@
         "choiceId": "b"
       },
       "explanation": "Platform as a service hands operating system and runtime management to the provider, leaving the customer responsible for the application and its data. IaaS leaves the OS to the customer, and SaaS provides a complete application rather than a platform. Private cloud describes where the infrastructure lives, not what is managed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -630,7 +630,7 @@
         "choiceId": "c"
       },
       "explanation": "A direct connection is a dedicated private link into the provider's network, giving consistent latency and high bandwidth without traversing the internet. VPN options ride the internet and are subject to its variability. An internet gateway is for internet access, not private connectivity.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -676,7 +676,7 @@
         ]
       },
       "explanation": "A site-to-site VPN is an IPsec-encrypted tunnel across the public internet, which makes it quick and inexpensive to deploy but subject to variable performance. Dedicated circuits, predictable latency, and long lead times all describe a direct connection instead.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -745,7 +745,7 @@
         ]
       },
       "explanation": "Elasticity is automatic scaling in both directions. Multitenancy is the sharing of infrastructure among isolated customers. Vertical scaling (scaling up) grows a single server, while horizontal scaling adds more servers. A hybrid cloud combines private or on-premises resources with public cloud.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -761,7 +761,7 @@
         "value": true
       },
       "explanation": "Under the shared responsibility model for IaaS, the provider manages the physical hardware, networking, and virtualization layer, while the customer manages everything installed on the virtual machines, including the guest operating system. In PaaS and SaaS, operating system patching shifts to the provider.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -799,7 +799,7 @@
         "choiceId": "b"
       },
       "explanation": "SNMP polling goes from the manager to agents on UDP 161, while unsolicited traps go from agents to the manager on UDP 162. Since polling works but traps do not arrive, UDP 162 inbound on the monitoring server is the likely gap. Syslog on UDP 514 is a different logging mechanism.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -837,7 +837,7 @@
         "choiceId": "b"
       },
       "explanation": "GRE encapsulates traffic but provides no encryption, so it is commonly protected with IPsec. Of the IPsec protocols, ESP provides confidentiality through encryption, while AH only authenticates and checks integrity. ICMP and extra GRE layers do nothing for confidentiality.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -875,7 +875,7 @@
         "choiceId": "d"
       },
       "explanation": "With anycast, the same address is advertised from multiple locations and routing delivers each client's traffic to the nearest one, which is why it is popular for DNS and CDNs. Multicast reaches all group members, broadcast reaches all local hosts, and unicast targets one specific host.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -921,7 +921,7 @@
         ]
       },
       "explanation": "TFTP (UDP 69) and NTP (UDP 123) are classic UDP services that favor low overhead. SSH, SMB, and Telnet all rely on TCP for reliable, connection-oriented sessions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1002,7 +1002,7 @@
         ]
       },
       "explanation": "Remote Desktop Protocol uses 3389, Microsoft SQL Server uses 1433, SMB file sharing uses 445, syslog uses 514, and LDAP over TLS (LDAPS) uses 636. Plain LDAP, by contrast, uses 389.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1025,7 +1025,7 @@
         "caseSensitive": false
       },
       "explanation": "SSH, the encrypted replacement for Telnet, listens on TCP port 22. Telnet uses TCP port 23 and sends everything, including passwords, in clear text.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1038,7 +1038,7 @@
       "type": "single_choice",
       "stem": "A company needs to connect two buildings on a business park that are 12 km apart using its own cabling. Which medium is the best fit?",
       "explanation": "Single-mode fiber uses a narrow core and laser light, which keeps signal dispersion low enough to span many kilometers. Multimode fiber is limited to a few hundred meters, Cat 6a copper is limited to 100 m, and DAC cables are only a few meters long.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1076,7 +1076,7 @@
       "type": "single_choice",
       "stem": "A technician plugs a new optic into a switch port and connects it to an existing fiber run. The link stays down. The far end uses a single-mode 1310 nm optic, and the cable is single-mode. What is the most likely cause if the new optic is labeled `10GBASE-SR`?",
       "explanation": "`SR` (short reach) optics are multimode transceivers, typically using an 850 nm wavelength. They will not interoperate with a single-mode long-reach optic on the far end. The cable and the far-end optic are matched to each other, so the newly installed transceiver is the mismatch.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1114,7 +1114,7 @@
       "type": "single_choice",
       "stem": "A home user is installing a cable modem. Which connector will the incoming coaxial line most likely use?",
       "explanation": "Cable TV and cable broadband use RG-6 coax terminated with a threaded F-type connector. BNC is a bayonet coax connector found in legacy networks and video equipment. RJ11 is for telephone lines and LC is a fiber connector.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1152,7 +1152,7 @@
       "type": "multiple_choice",
       "stem": "A network administrator is running new Ethernet cable through the space above a drop ceiling that is used for air return. The runs are 70 m long and must support 10 Gbps. Which two requirements apply? (Choose two.)",
       "explanation": "Air-handling spaces require plenum-rated cable because its jacket resists fire and produces less toxic smoke. For 10 Gbps over 70 m of twisted pair, Cat 6a is needed, because Cat 6 supports 10 Gbps only on shorter runs of about 55 m. Cat 5e tops out at 1 Gbps, and PVC jackets are non-plenum.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1198,7 +1198,7 @@
       "type": "matching",
       "stem": "Match each transceiver form factor with the speed it is typically associated with.",
       "explanation": "SFP modules are typically 1 Gbps and SFP+ modules 10 Gbps. QSFP packs four lanes into one module; the original QSFP carried about 4 Gbps total, and QSFP+ carries 40 Gbps using four 10 Gbps lanes.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "prompts": [
         {
@@ -1255,7 +1255,7 @@
       "type": "true_false",
       "stem": "True or false: A remote office that relies on a geostationary (GEO) satellite link should expect noticeably higher latency than an office on a terrestrial fiber connection.",
       "explanation": "True. GEO satellites orbit very far from Earth, so the signal's round trip takes a long time, often well over half a second. Fiber and other terrestrial links have far lower latency. Low Earth orbit systems reduce this delay because their satellites are much closer.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "value": true
@@ -1271,7 +1271,7 @@
       "type": "single_choice",
       "stem": "A data center is being redesigned so that every top-of-rack switch connects to every backbone switch, and server-to-server traffic always crosses the same number of hops. Which architecture is this?",
       "explanation": "In spine and leaf, every leaf (often top-of-rack) switch connects to every spine switch, so any leaf-to-leaf path is leaf, spine, leaf. The three-tier model has separate core, distribution, and access layers, and hop counts can vary. Hub and spoke and point to point describe different link layouts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1309,7 +1309,7 @@
       "type": "single_choice",
       "stem": "A small company wants a hierarchical design but cannot justify separate core and distribution switches. Which design should the network engineer propose?",
       "explanation": "A collapsed core merges the core and distribution layers into one set of switches while keeping a separate access layer. This keeps a hierarchy at lower cost. A full mesh would add cost rather than reduce it, and spine and leaf targets data centers.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1347,7 +1347,7 @@
       "type": "single_choice",
       "stem": "A company with six branch offices wants each office directly connected to every other office so that no single link or site failure isolates anyone. How many WAN links are required?",
       "explanation": "A full mesh needs n(n-1)/2 links. With six sites that is 6 × 5 ÷ 2 = 15. Thirty counts each link twice, six would only be enough for a ring, and five would only connect each branch to one hub.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1385,7 +1385,7 @@
       "type": "multiple_choice",
       "stem": "Which two examples describe east-west traffic in a data center? (Choose two.)",
       "explanation": "East-west traffic stays inside the data center, moving between servers or services. An application server querying a database and virtual machines replicating storage both qualify. Customer web requests, software updates from a vendor, and remote-user VPN sessions cross the data center boundary, so they are north-south.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1431,7 +1431,7 @@
       "type": "matching",
       "stem": "Match each layer of the three-tier hierarchical model with its primary role.",
       "explanation": "The access layer is where end devices such as PCs, phones, and access points plug in. The distribution layer aggregates access switches and applies policy such as inter-VLAN routing and ACLs. The core layer moves traffic between distribution blocks as quickly as possible with minimal filtering.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "prompts": [
         {
@@ -1488,7 +1488,7 @@
       "type": "true_false",
       "stem": "True or false: In a star topology, a failed cable between one workstation and the central switch takes down every other workstation on that switch.",
       "explanation": "False. In a star, each device has its own cable to the central point, so a single cable failure affects only that one device. The weakness of a star is the central device itself: if the switch fails, every connected device loses connectivity.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "value": false
@@ -1504,7 +1504,7 @@
       "type": "single_choice",
       "stem": "A host is configured as `172.16.45.200/20`. What is the network ID of its subnet?",
       "explanation": "A /20 mask is 255.255.240.0, so the third octet has a block size of 16. Subnets begin at 0, 16, 32, 48, and 45 falls in the 32 block, giving 172.16.32.0. 172.16.45.0 assumes a /24, 172.16.48.0 is the next subnet, and 172.16.0.0 assumes a /16.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1542,7 +1542,7 @@
       "type": "single_choice",
       "stem": "A user reports no network access. Their laptop shows the address `169.254.22.81` with mask `255.255.0.0`. What is the most likely cause?",
       "explanation": "Addresses in 169.254.0.0/16 are APIPA (link-local) addresses that a client assigns itself when it cannot obtain a lease from a DHCP server. The problem is therefore DHCP reachability or availability. A wrong gateway or DNS failure would not cause a 169.254 address, and the address is not a loopback address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1580,7 +1580,7 @@
       "type": "multiple_choice",
       "stem": "Which two addresses are private addresses as defined by RFC 1918? (Choose two.)",
       "explanation": "RFC 1918 reserves 10.0.0.0/8, 172.16.0.0/12 (172.16.0.0 through 172.31.255.255), and 192.168.0.0/16. 10.200.4.9 and 172.31.250.1 fall inside those ranges. 172.32.0.5 is just outside the 172.16.0.0/12 block, 169.254.10.10 is APIPA link-local, and 192.169.1.1 is outside 192.168.0.0/16.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1626,7 +1626,7 @@
       "type": "fill_blank",
       "stem": "A network engineer subnets a network using a `/27` prefix. Each subnet provides _____ usable host addresses.",
       "explanation": "A /27 leaves 5 host bits. 2^5 = 32 total addresses, minus 2 for the network ID and broadcast address, gives 30 usable hosts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "accepted": [
@@ -1646,7 +1646,7 @@
       "type": "fill_blank",
       "stem": "A server is assigned `10.4.130.9/22`. The broadcast address for its subnet is _____.",
       "explanation": "A /22 mask is 255.255.252.0, giving a block size of 4 in the third octet. Subnets start at 128, 132, and so on, so 130 falls in 10.4.128.0/22. The last address before the next subnet (10.4.132.0) is 10.4.131.255, which is the broadcast.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "accepted": [
@@ -1665,7 +1665,7 @@
       "type": "single_choice",
       "stem": "An administrator must carve subnets from `192.168.50.0/24` using VLSM. The largest department needs 100 hosts and is assigned `192.168.50.0/25`. The next department needs 50 hosts. Which subnet is the most efficient correct choice for it?",
       "explanation": "50 hosts need 6 host bits (2^6 − 2 = 62), so a /26 is the right size. The first free /26 after 192.168.50.0/25 starts at 192.168.50.128. A /27 holds only 30 hosts, 192.168.50.64/26 overlaps the /25 already in use, and a /25 at .128 would waste half the remaining space.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1703,7 +1703,7 @@
       "type": "single_choice",
       "stem": "A retail chain is opening 40 new stores. The network team wants to ship a router to each store, have staff plug it in, and let it pull its configuration from a central controller automatically. Which SD-WAN feature does this describe?",
       "explanation": "Zero-touch provisioning lets a new device contact a central controller and download its configuration with no on-site technician. Application awareness concerns steering traffic by application, transport agnosticism concerns working over any link type, and dual stack is an IPv6 transition method.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1741,7 +1741,7 @@
       "type": "single_choice",
       "stem": "A cloud provider needs to give thousands of tenants isolated Layer 2 segments and stretch some of them between two data centers across a routed network. Which technology best fits?",
       "explanation": "VXLAN encapsulates Layer 2 frames in UDP so they can cross a Layer 3 network, and its 24-bit identifier allows about 16 million segments. Standard 802.1Q VLANs are limited to roughly 4,094 IDs and stay within a Layer 2 domain. NAT64 and SASE solve different problems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1779,7 +1779,7 @@
       "type": "single_choice",
       "stem": "An organization's IPv6-only mobile network must allow subscribers to reach websites that are reachable only over IPv4. Which approach should be implemented?",
       "explanation": "NAT64 translates traffic between IPv6 clients and IPv4 servers, and it is usually paired with DNS64 to synthesize IPv6 addresses for IPv4-only names. Dual stack would require the clients to have IPv4 addresses, which an IPv6-only network does not provide. APIPA and VXLAN are unrelated to IPv4/IPv6 translation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1817,7 +1817,7 @@
       "type": "multiple_choice",
       "stem": "A security architect is adopting a zero trust architecture. Which two practices align with zero trust principles? (Choose two.)",
       "explanation": "Zero trust removes implicit trust based on network location, so every request is evaluated against policy and users get only the access they need. Trusting all internal traffic, granting broad access after one VPN login, and relying only on the perimeter firewall are the older perimeter-based model that zero trust replaces.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -1863,7 +1863,7 @@
       "type": "ordering",
       "stem": "A team manages switch configurations as infrastructure as code. Put these steps for making a change in the correct order.",
       "explanation": "The engineer first creates a branch so work is isolated from the approved configuration. The change is made and committed there, then reviewed by a peer. After approval it is merged into the main branch in the central repository, and finally the automation tool applies the approved configuration to the devices. Applying before review or merge would bypass the controls that version control provides.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "items": [
         {
@@ -1907,7 +1907,7 @@
       "type": "matching",
       "stem": "Match each term with its description.",
       "explanation": "SDN separates the control plane from the data plane and centralizes control in a controller. SASE combines SD-WAN with cloud-delivered security services. Configuration drift is when a device's actual configuration diverges from the approved baseline. Dual stack runs IPv4 and IPv6 side by side on the same devices.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "prompts": [
         {
@@ -2001,7 +2001,7 @@
         "choiceId": "b"
       },
       "explanation": "Routers first select the route with the longest matching prefix. The `/24` learned by EIGRP is the most specific match for `10.4.7.25`, so it wins even though a static route has a lower administrative distance. Administrative distance only breaks ties between identical prefixes from different sources.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2039,7 +2039,7 @@
         "choiceId": "c"
       },
       "explanation": "When two routing sources offer the exact same prefix, the router prefers the source with the lower administrative distance. Internal EIGRP has a default AD of 90 and OSPF has 110, so EIGRP is installed. Metrics are only compared between routes from the same protocol.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2077,7 +2077,7 @@
         "choiceId": "b"
       },
       "explanation": "PAT, also called NAT overload, maps many private addresses to a single public address and keeps sessions apart by rewriting and tracking source port numbers. Static NAT is strictly one-to-one, and FHRPs and floating static routes deal with redundancy rather than translation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2123,7 +2123,7 @@
         ]
       },
       "explanation": "BGP is a path-vector protocol that connects autonomous systems and runs its sessions over TCP port 179. Areas and link-state flooding belong to OSPF, feasible successors belong to EIGRP, and an AD of 110 is OSPF's default rather than BGP's.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2192,7 +2192,7 @@
         ]
       },
       "explanation": "OSPF is a link-state protocol that runs the SPF (Dijkstra) algorithm on a shared map of the area. EIGRP is an advanced distance-vector protocol created by Cisco. BGP is a path-vector protocol used between autonomous systems, and a static route is entered by an administrator and stays fixed unless changed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2208,7 +2208,7 @@
         "value": false
       },
       "explanation": "False. With any First Hop Redundancy Protocol such as VRRP or HSRP, clients point at the shared virtual IP address. If they used the active router's physical address, they would lose their gateway when that router failed, which defeats the purpose of the protocol.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2246,7 +2246,7 @@
         "choiceId": "a"
       },
       "explanation": "On an 802.1Q trunk the native VLAN is sent untagged, and each switch places untagged frames into its own configured native VLAN. If the two ends disagree, frames leave in VLAN 1 on one side and arrive in VLAN 99 on the other. The fix is to configure the same native VLAN on both ends.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2284,7 +2284,7 @@
         "choiceId": "d"
       },
       "explanation": "The root bridge is the switch with the lowest bridge ID, which compares priority first and MAC address only as a tiebreaker. SW2 and SW4 share the lowest priority of 24576, and SW4 has the lower MAC address. SW3's low MAC does not matter because its priority is higher.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2322,7 +2322,7 @@
         "choiceId": "b"
       },
       "explanation": "When one side is hard-coded and the other autonegotiates, the autonegotiating side often falls back to half duplex. The resulting duplex mismatch causes late collisions, CRC errors, and poor throughput while the link still appears up. Setting both ends the same, ideally both on auto, resolves it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2368,7 +2368,7 @@
         ]
       },
       "explanation": "Link aggregation combines physical links into one logical link, increasing total capacity and providing redundancy if a member fails. Individual flows are usually assigned to one member, so a single transfer does not get the combined speed. Members must have consistent settings, and aggregation has nothing to do with VLAN tagging.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2412,7 +2412,7 @@
         ]
       },
       "explanation": "Switches first exchange BPDUs, which carry the information needed to elect the root bridge (lowest bridge ID). Each other switch then picks its best path to the root as its root port, and each segment gets a designated port. Any port that is neither root nor designated is blocked to prevent loops.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2432,7 +2432,7 @@
         "caseSensitive": false
       },
       "explanation": "Standard Ethernet carries a payload of up to 1500 bytes. Jumbo frames raise this, commonly to around 9000 bytes, but every device on the path must support the larger size.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2470,7 +2470,7 @@
         "choiceId": "b"
       },
       "explanation": "In the 2.4 GHz band, channels are 5 MHz apart while each 20 MHz channel is much wider, so only 1, 6, and 11 avoid overlapping in North America. Adjacent channels overlap and corrupt each other, a single shared channel wastes airtime, and channel 13 falls outside the usual US channel set.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2508,7 +2508,7 @@
         "choiceId": "c"
       },
       "explanation": "Enterprise mode uses 802.1X with an EAP method and a RADIUS server, so every user authenticates with personal credentials or a certificate. Disabling one account removes only that person's access. Pre-shared keys are shared secrets, and SSID hiding or MAC filtering provide no real authentication.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2546,7 +2546,7 @@
         "choiceId": "b"
       },
       "explanation": "A point-to-point wireless bridge with directional antennas such as Yagi, patch, or parabolic types concentrates signal toward a single distant target. Omnidirectional antennas lose most of their energy in unwanted directions, and ad hoc networks or band steering do not solve a building-to-building link.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2592,7 +2592,7 @@
         ]
       },
       "explanation": "802.11h added dynamic frequency selection and transmit power control so 5 GHz Wi-Fi can share spectrum with radar and satellite systems. SAE belongs to WPA3, while band steering and client isolation are AP features unrelated to this amendment.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2661,7 +2661,7 @@
         ]
       },
       "explanation": "The SSID is the network name, while the BSSID identifies the particular AP radio by its MAC address. An ESSID is the same SSID extended across multiple APs to allow roaming. Band steering pushes capable clients toward 5 GHz or 6 GHz to relieve the crowded 2.4 GHz band.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2677,7 +2677,7 @@
         "value": false
       },
       "explanation": "False. 802.11ac is defined only for the 5 GHz band. Dual-band Wi-Fi 5 access points still serve 2.4 GHz clients, but they do so with an older standard such as 802.11n on that radio.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2700,7 +2700,7 @@
         "caseSensitive": false
       },
       "explanation": "One rack unit is 1.75 inches, so 3U is 3 x 1.75 = 5.25 inches. This is why rack capacity is planned in U rather than in raw inches.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2738,7 +2738,7 @@
         "choiceId": "c"
       },
       "explanation": "An online double-conversion UPS continuously powers the load from its inverter, so an outage causes no transfer gap at all. Standby and line-interactive designs switch to battery when power fails, which involves a short transfer time. A PDU has no stored energy.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2776,7 +2776,7 @@
         "choiceId": "b"
       },
       "explanation": "With the ports facing the hot aisle, the opposite (non-port) side faces the cold aisle. The switch must draw cool air from that side and exhaust it through the port side, which is port-side exhaust. Port-side intake would make the switch draw in hot air from the hot aisle.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2822,7 +2822,7 @@
         ]
       },
       "explanation": "Humidity that is too low raises the risk of electrostatic discharge, while humidity that is too high can cause condensation, corrosion, and short circuits. The other options are network or protocol issues that humidity does not cause.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2903,7 +2903,7 @@
         ]
       },
       "explanation": "The MDF is the main distribution point where services enter and core gear sits, and IDFs serve individual floors or areas. Patch panels terminate permanent copper runs, fiber distribution panels do the same for fiber while protecting splices, and PDUs distribute power within a rack.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2941,7 +2941,7 @@
         "choiceId": "b"
       },
       "explanation": "Switched or managed PDUs can be reached over the network and let an administrator cycle power on a specific outlet. Basic power strips offer no remote control, and patch or fiber panels only manage cabling.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2979,7 +2979,7 @@
         "choiceId": "b"
       },
       "explanation": "Physical diagrams (and the cable maps that accompany them) document where equipment sits and how each cable connects. A logical diagram focuses on addressing and traffic flow, while an SLA and IPAM data describe service commitments and address usage, so none of them identify a specific patch panel port.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3017,7 +3017,7 @@
         "choiceId": "c"
       },
       "explanation": "End of support means the vendor stops releasing patches and providing technical help. The device keeps running, but any vulnerability found from then on stays unfixed, which is a growing security risk. It does not suddenly stop forwarding traffic or lose its configuration.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3055,7 +3055,7 @@
         "choiceId": "c"
       },
       "explanation": "A baseline or golden configuration is the approved standard for a device type. Comparing each device's running (production) configuration against it reveals drift. A backup configuration is just a stored copy for restoration and may itself contain drift.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3101,7 +3101,7 @@
         ]
       },
       "explanation": "A change request should describe what is changing, which systems are affected, the risk, and how to back out if something goes wrong. Those details let reviewers make an informed approval decision. A heat map, an ISP SLA, and an unrelated decommissioning record do not help evaluate this change.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3150,7 +3150,7 @@
         ]
       },
       "explanation": "A change starts with a request, which must be approved before it is scheduled. The work is done in the scheduled window, then validated, and finally documentation is updated and the ticket closed. Implementing before approval or skipping validation defeats the purpose of change management.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3219,7 +3219,7 @@
         ]
       },
       "explanation": "An SLA states measurable commitments such as uptime. A heat map visualizes wireless survey results on a floor plan. IPAM tracks address allocation, and an asset inventory records what the organization owns along with licensing and warranty information.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3257,7 +3257,7 @@
         "choiceId": "a"
       },
       "explanation": "Flow data records source and destination addresses, ports, protocol, and byte counts for each conversation, which is exactly what is needed to find top talkers. A full packet capture is far more detailed and storage-heavy than necessary. SNMP traps and syslog report events, not traffic breakdowns by host.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3295,7 +3295,7 @@
         "choiceId": "b"
       },
       "explanation": "Switches forward unicast frames only toward the destination's port, so an analyzer on another port will not see traffic between other hosts. Port mirroring copies traffic from chosen ports or VLANs to the analyzer port. SNMP and syslog provide status and logs, not packet copies.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3316,7 +3316,7 @@
         "caseSensitive": false
       },
       "explanation": "SNMP traps and informs are sent to the manager on UDP 162. UDP 161 is the port agents listen on for polling requests from the manager, which is the most common mix-up.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3362,7 +3362,7 @@
         ]
       },
       "explanation": "SNMPv1 and v2c rely on community strings sent in cleartext. SNMPv3 introduces user-based authentication and optional encryption, which is why it is the recommended version. Traps and MIBs are present in earlier versions, and port 514 belongs to syslog.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3400,7 +3400,7 @@
         "choiceId": "b"
       },
       "explanation": "Syslog severities run from 0 (Emergency, most severe) to 7 (Debug, least severe). Configuring level 4 sends levels 0 through 4. Only the level 3 Error message falls in that range; levels 5, 6, and 7 are less severe and are filtered.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3469,7 +3469,7 @@
         ]
       },
       "explanation": "Scheduled discovery regularly scans for devices and can flag new ones. Configuration monitoring compares current settings with a stored copy to detect changes. Availability monitoring checks whether systems are up, and performance monitoring tracks metrics such as latency against a baseline.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3507,7 +3507,7 @@
         "choiceId": "c"
       },
       "explanation": "The recovery point objective expresses how much data, measured as time before the incident, the business can afford to lose. RTO addresses allowable downtime instead. MTBF and MTTR describe equipment reliability and repair speed rather than business tolerance for data loss.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3545,7 +3545,7 @@
         "choiceId": "b"
       },
       "explanation": "A warm site sits between hot and cold: some hardware and connectivity are ready, but data must be restored and systems brought current before use. A hot site would already be synchronized and running, while a cold site would lack the installed servers.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3561,7 +3561,7 @@
         "value": false
       },
       "explanation": "A tabletop exercise is a discussion-based walkthrough of a scenario in which participants talk through their roles and decisions without touching any systems. Actually failing over systems and timing the recovery is a validation test.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3630,7 +3630,7 @@
         ]
       },
       "explanation": "RPO limits data loss and RTO limits downtime; both are business targets. MTTR describes how quickly failures are typically repaired, and MTBF describes how long a repairable component typically runs between failures.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3676,7 +3676,7 @@
         ]
       },
       "explanation": "In active-passive, one node carries all traffic and the other monitors it, taking over only on failure, so its capacity is idle during normal operation. Load sharing is the defining trait of active-active. HA designs still need configuration backups and have nothing to do with cold sites.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3714,7 +3714,7 @@
         "choiceId": "b"
       },
       "explanation": "With nightly backups, a failure just before the next backup could lose almost 24 hours of data, far beyond a 4-hour RPO. The only fix is to capture recoverable copies at least every 4 hours, through more frequent backups, snapshots, or replication. A hot site addresses RTO, and MTBF and tabletop exercises do not change the backup interval.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3752,7 +3752,7 @@
         "choiceId": "a"
       },
       "explanation": "DHCP Discover messages are broadcasts that routers do not forward, so clients on the new VLAN never reach the server and fall back to APIPA addresses. A relay agent on the router interface forwards the requests to the server as unicast. A scope for the lab subnet must also exist, but without the relay the requests never arrive.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3774,7 +3774,7 @@
         "caseSensitive": false
       },
       "explanation": "AAAA records map a hostname to an IPv6 address. An A record is used for IPv4 addresses, and a PTR record handles the reverse direction, from address to name.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3820,7 +3820,7 @@
         ]
       },
       "explanation": "DoT and DoH both encrypt DNS messages in transit, preventing observers from reading queries. DNSSEC is a common distractor: it protects integrity and authenticity with signatures but leaves queries readable. Zone transfers and hosts files do not address the privacy of client queries.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3858,7 +3858,7 @@
         "choiceId": "b"
       },
       "explanation": "A DHCP reservation binds an address to a client identifier, usually its MAC address, so the client always gets the same address while still using DHCP. An exclusion does the opposite by keeping the address out of DHCP entirely. Lease length and DNS aliases do not guarantee a fixed address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3939,7 +3939,7 @@
         ]
       },
       "explanation": "MX records direct mail delivery, CNAME records create aliases, PTR records support reverse lookups, NS records name a zone's authoritative servers, and TXT records carry free-form text used for things like SPF and domain ownership checks.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3977,7 +3977,7 @@
         "choiceId": "b"
       },
       "explanation": "Network Time Security uses a TLS-based key exchange so NTP clients can authenticate the time packets they receive. PTP addresses precision rather than authentication, DNSSEC protects DNS, and choosing a lower-stratum server does not prove the server is legitimate.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4015,7 +4015,7 @@
         "choiceId": "b"
       },
       "explanation": "A site-to-site VPN connects two networks through their gateways, so every device at the branch can reach headquarters transparently. Client-to-site and clientless VPNs serve individual users and require each user to connect. Out-of-band management is unrelated to carrying user traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4053,7 +4053,7 @@
         "choiceId": "a"
       },
       "explanation": "With a full tunnel, every packet, including general internet traffic, travels to headquarters first. Split tunneling sends only traffic for corporate networks through the VPN, relieving the headquarters link. The trade-off is that internet traffic no longer passes through corporate security inspection.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4069,7 +4069,7 @@
         "value": true
       },
       "explanation": "Out-of-band management uses a separate path, such as a console server reached over a dedicated network or cellular link, so it does not depend on the production network. In-band management uses the production network and is lost when that network fails.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4115,7 +4115,7 @@
         ]
       },
       "explanation": "A jump box concentrates administrative access in one hardened, monitored system, and devices can be configured to accept management connections only from it. It does not remove the need for MFA, it does not replace out-of-band console access, and it has no role in encrypting ordinary user traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4184,7 +4184,7 @@
         ]
       },
       "explanation": "SSH gives encrypted CLI access across the network. The console port works without any IP configuration, making it ideal for initial setup. APIs suit automation at scale, and a GUI presents visual dashboards in a browser or management application.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4222,7 +4222,7 @@
         "choiceId": "b"
       },
       "explanation": "Once an ACL blocks management traffic, every in-band method that relies on the router's network path fails. An out-of-band console server reached over a separate cellular link connects to the router's console port, which does not depend on IP connectivity or ACLs, letting the administrator correct the configuration remotely.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4260,7 +4260,7 @@
         "choiceId": "b"
       },
       "explanation": "The login uses two factors from different categories: a password the user knows and a code generated by a device she has. That is multifactor authentication. SSO, RBAC and geofencing are real security concepts, but none of them describes combining two factor types at login.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4298,7 +4298,7 @@
         "choiceId": "c"
       },
       "explanation": "TACACS+ is designed for device administration: it runs over TCP, encrypts the whole body of the packet, and keeps authentication, authorization and accounting separate so each command can be authorized. RADIUS is better suited to network access and encrypts only the password. LDAP and SAML solve different problems (directory lookups and web SSO).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4344,7 +4344,7 @@
         ]
       },
       "explanation": "SSH and HTTPS both encrypt traffic as it moves between the administrator and the device, protecting confidentiality in transit. Full-disk encryption protects data at rest, hashing supports integrity, and RAID supports availability, so none of those meet the stated goal.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4413,7 +4413,7 @@
         ]
       },
       "explanation": "A vulnerability is the weakness itself (the unpatched bug). A threat is the actor or event that could take advantage of it (the criminal group). An exploit is the specific technique or code used against the weakness (the crafted packet). Risk combines how likely that is to happen with how much damage it would cause.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4451,7 +4451,7 @@
         "choiceId": "a"
       },
       "explanation": "Role-based access control ties permissions to roles that reflect job functions. Moving a user between roles updates all of their access at once. SSO, time-based authentication and accounting are parts of IAM, but none of them organizes authorization around job functions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4467,7 +4467,7 @@
         "value": false
       },
       "explanation": "A self-signed certificate still allows TLS to encrypt the session. The browser warning appears because the certificate was not signed by a trusted certificate authority, so the browser cannot verify the server's identity. The weakness is in identity verification, not in encryption.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4505,7 +4505,7 @@
         "choiceId": "c"
       },
       "explanation": "In MAC flooding, a device sends frames with large numbers of fake source MAC addresses until the switch's table is full. The switch can no longer learn where hosts are, so it floods unknown unicast frames out every port in the VLAN, letting the attacker see other users' traffic. Port security is the usual defense.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4543,7 +4543,7 @@
         "choiceId": "a"
       },
       "explanation": "The consumer router is acting as a rogue DHCP server, handing out wrong addressing information. DHCP snooping marks only the uplinks toward legitimate DHCP servers as trusted and drops DHCP offers that arrive on untrusted access ports. The other options address DNS, VLAN hopping or web content instead.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4589,7 +4589,7 @@
         ]
       },
       "explanation": "VLAN hopping is usually done by switch spoofing (negotiating a trunk) or double tagging (abusing the native VLAN). Setting access ports statically and disabling trunk negotiation stops the first, and moving the native VLAN to an unused VLAN stops the second. DHCP snooping, MAC table size and DNSSEC address different attacks.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4658,7 +4658,7 @@
         ]
       },
       "explanation": "Dynamic ARP Inspection drops ARP messages that do not match trusted IP-to-MAC bindings. DNSSEC lets resolvers verify that DNS records were signed by the zone owner. Port security limits the MAC addresses a port can learn, stopping MAC flooding. Enterprise Wi-Fi with certificate validation lets clients detect that a look-alike access point cannot prove it is the real network.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4696,7 +4696,7 @@
         "choiceId": "b"
       },
       "explanation": "Traffic from a very large number of sources aimed at exhausting a service's capacity is a distributed denial-of-service attack, which targets availability. Because the sources are so numerous, blocking single IPs is ineffective, and upstream filtering or scrubbing is usually required. The other options describe interception, physical intrusion or unauthorized wireless.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4712,7 +4712,7 @@
         "value": false
       },
       "explanation": "A worm spreads on its own, typically by exploiting vulnerable network services, without needing a user to open anything. The description in the statement fits a virus, which attaches to a host file and spreads when that file is run. Because worms self-propagate, they can also consume significant bandwidth.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4750,7 +4750,7 @@
         "choiceId": "b"
       },
       "explanation": "A screened subnet (formerly called a DMZ) is a zone for public-facing servers. The internet can reach specific services there, but firewall rules tightly limit connections from that zone into the internal network. Placing the server on the internal, guest or management networks would either expose internal systems or misuse those segments.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4788,7 +4788,7 @@
         "choiceId": "c"
       },
       "explanation": "ACLs are processed from top to bottom and stop at the first matching rule. HTTPS traffic to 10.50.0.25 matches line 1 (the whole 10.50.0.0/24 subnet is denied) before it ever reaches the more specific permit on line 2. Placing the specific permit above the broad deny fixes the problem; adding rules lower in the list or changing the protocol does not.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4834,7 +4834,7 @@
         ]
       },
       "explanation": "Hardening reduces a device's attack surface. Replacing default credentials and shutting down unused ports both remove easy paths for an attacker. Enabling Telnet, trunking every port and turning off logging all weaken security rather than strengthen it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4878,7 +4878,7 @@
         ]
       },
       "explanation": "With 802.1X, the port starts in an unauthorized state where only EAP traffic is permitted. The switch (authenticator) requests the client's identity, the client (supplicant) responds, and the switch relays the exchange to the RADIUS authentication server. Only after the server accepts the credentials does the switch open the port for regular traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4916,7 +4916,7 @@
         "choiceId": "c"
       },
       "explanation": "The requirement is about what is being transferred, not where it comes from. Content filtering examines the traffic itself and can block file types such as executables even from permitted sites. URL filtering only judges the destination, and MAC filtering and port security are access controls that do not look at web content.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4938,7 +4938,7 @@
         "caseSensitive": false
       },
       "explanation": "Port security restricts the number (and optionally the specific values) of MAC addresses allowed on a switch port. When a violation occurs it can drop frames, log the event or shut down the port, depending on the configured mode. It is the standard defense against MAC flooding and against unauthorized devices plugged into wall jacks.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4951,7 +4951,7 @@
       "type": "ordering",
       "stem": "Put the steps of the CompTIA troubleshooting methodology in the correct order.",
       "explanation": "The model starts by identifying the problem, then forms and tests a theory. Only after the cause is confirmed do you plan the fix (including its side effects) and implement it. Verification and preventive measures follow, and documentation is the final step.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "items": [
         {
@@ -5005,7 +5005,7 @@
       "type": "single_choice",
       "stem": "A help desk technician receives a ticket saying a user's VPN stopped working. Before forming any theory, the technician asks the user whether any software was installed or updated since the VPN last worked. Which troubleshooting step is the technician performing?",
       "explanation": "Asking users questions and determining whether anything has changed are information-gathering activities that belong to **identify the problem**. A theory of probable cause comes next, based on what this step reveals. Testing and verification happen later in the process.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5043,7 +5043,7 @@
       "type": "single_choice",
       "stem": "A technician suspects a failed DNS server is causing a site-wide outage. After testing, the DNS server responds normally to queries from every subnet. What should the technician do next?",
       "explanation": "When testing does not confirm a theory, the technician should establish a new theory or escalate. Planning and implementing a fix are only appropriate once the cause is confirmed. Restarting a healthy server is an unplanned change that does not address the real cause.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5081,7 +5081,7 @@
       "type": "multiple_choice",
       "stem": "A technician is in the **establish a theory of probable cause** step. Which of the following activities belong to this step? (Choose two.)",
       "explanation": "Establishing a theory includes questioning the obvious and considering multiple approaches such as top-to-bottom, bottom-to-top, or divide and conquer. Duplicating the problem belongs to identifying the problem. Identifying potential effects belongs to the plan-of-action step, and preventive measures belong to verification.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5127,7 +5127,7 @@
       "type": "true_false",
       "stem": "True or false: In the CompTIA troubleshooting methodology, documenting findings, actions, outcomes, and lessons learned is the final step.",
       "explanation": "Documentation is the seventh and last step, after verifying full system functionality and implementing any preventive measures. Keeping notes along the way is good practice, but the formal documentation step closes the process.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "value": true
@@ -5143,7 +5143,7 @@
       "type": "single_choice",
       "stem": "A network administrator has confirmed that a misconfigured switch uplink is causing packet loss for one department. Correcting the configuration will briefly interrupt the uplink, which also carries traffic for the VoIP phones of two other departments. What should the administrator do before applying the change?",
       "explanation": "After the cause is confirmed, the next step is to establish a plan of action and identify potential effects. Here the fix would interrupt voice service for other departments, so the plan might involve a maintenance window, change approval, and a rollback plan. Applying the change immediately skips this step, and verification only happens after implementation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5181,7 +5181,7 @@
       "type": "single_choice",
       "stem": "A technician installs a new duplex fiber patch cord between two switches. Both SFP modules are correct and the connectors are clean, but the link never comes up. What is the most likely cause?",
       "explanation": "A duplex fiber link needs each side's transmit strand to reach the other side's receive strand. If the strands are transposed, the link stays down even with correct, clean optics. Crosstalk and EMI affect copper, and PoE is irrelevant to fiber.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5219,7 +5219,7 @@
       "type": "single_choice",
       "stem": "After a storage team enables 9000-byte frames on their servers, the switch ports connecting them show a steadily increasing number of giants. What is the most likely cause?",
       "explanation": "Giants are frames larger than the interface's maximum allowed size. Enabling jumbo frames on the servers without matching the switch MTU produces exactly this symptom. Duplex mismatches, cable length, and failing optics tend to produce CRC errors or runts instead.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5257,7 +5257,7 @@
       "type": "multiple_choice",
       "stem": "An access switch interface connected to a desktop shows a rapidly increasing number of CRC errors. Which of the following are likely causes? (Choose two.)",
       "explanation": "CRC errors mean frames arrived corrupted. Physical problems such as damaged cable, bad terminations, or interference are common causes, and so is a duplex mismatch. Gateway and DHCP problems are higher-layer issues, and a port that is shut down cannot accumulate new errors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5303,7 +5303,7 @@
       "type": "single_choice",
       "stem": "A user reports that their network jack stopped working right after they connected a small unmanaged switch under their desk. The access switch shows the port status as **err-disabled**. What does this status indicate?",
       "explanation": "Error-disabled means the switch itself shut the port because a protection feature fired. For example, port security may see more MAC addresses than allowed once several devices sit behind the small switch, or BPDU guard may see BPDUs if that switch runs spanning tree. An administrator's shutdown appears as administratively down, and a cut cable simply shows no link. The cause must be removed before re-enabling the port.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5341,7 +5341,7 @@
       "type": "fill_blank",
       "stem": "A run of copper cable picks up noise from a nearby elevator motor, and frames are being corrupted. This type of signal degradation from electrical sources is called electromagnetic _____.",
       "explanation": "Electromagnetic interference (EMI) is noise induced in copper cabling by nearby electrical equipment such as motors, power cables, and lighting ballasts. Fixes include rerouting the cable, using shielded cable that is properly grounded, or switching to fiber, which is immune to EMI.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "accepted": [
@@ -5362,7 +5362,7 @@
       "type": "single_choice",
       "stem": "A company replaces several older access points with new models that require IEEE 802.3bt power. The new APs boot, but report that some radios are disabled due to insufficient power. The switch reports plenty of remaining PoE budget. What is the most likely cause?",
       "explanation": "If the switch has budget left but the devices still lack power, the per-port capability is the likely limit. An 802.3at (PoE+) port supplies up to about 30 W, while 802.3bt devices may need more, so the APs disable features to fit. Fiber types and transposed pairs are unrelated, and the budget is not exhausted.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5400,7 +5400,7 @@
       "type": "single_choice",
       "stem": "Several laptops in a busy conference center cannot connect to the network. Each failing laptop shows an IPv4 address in the 169.254.0.0/16 range, while laptops that connected earlier in the day work normally. What is the most likely cause?",
       "explanation": "A 169.254.x.x address means the client did not get a DHCP lease and self-assigned a link-local address. Because earlier clients are fine and only new ones fail, the scope has most likely run out of addresses. A wrong gateway or a loop would affect everyone, including the working laptops.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5438,7 +5438,7 @@
       "type": "single_choice",
       "stem": "A network engineer notices that a small access switch in a remote closet has become the spanning tree root bridge, causing traffic to take inefficient paths. All switches use default STP settings. Why did this switch win the election?",
       "explanation": "STP elects the switch with the lowest bridge ID, which is the priority followed by the MAC address. When every switch keeps the default priority, the lowest MAC address decides the election. The fix is to set a lower priority on the switch that should be root, such as a core switch.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5476,7 +5476,7 @@
       "type": "multiple_choice",
       "stem": "A workstation can reach other hosts on its own subnet but cannot reach any server on other subnets. Other workstations on the same subnet work normally. Which of the following are the most likely causes? (Choose two.)",
       "explanation": "Local traffic works, so the physical link, VLAN, and IP address are basically correct. When only one host cannot leave the subnet, its own gateway or mask setting is the prime suspect. Router or infrastructure problems would affect every host on the subnet, and a blocked port or missing lease would stop local traffic too.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5522,7 +5522,7 @@
       "type": "single_choice",
       "stem": "A new printer is connected to a switch port. It receives an IP address from the guest network's DHCP scope instead of the office scope. What is the most likely cause?",
       "explanation": "Receiving an address from the wrong scope means the device is in the wrong broadcast domain, which points to an incorrect VLAN assignment on the switch port. Correcting the access VLAN places the printer on the office subnet. ACLs, gateways, and duplicate addresses do not change which scope serves the device.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5560,7 +5560,7 @@
       "type": "true_false",
       "stem": "True or false: When a router has two matching routes for a destination, 10.20.0.0/16 and 10.20.30.0/24, it forwards a packet for 10.20.30.15 using the /16 route because it covers more addresses.",
       "explanation": "Routers choose the most specific match, which is the route with the longest prefix. The /24 route is more specific than the /16 route, so the packet for 10.20.30.15 follows the /24 route. Covering more addresses makes a route less specific, not more preferred.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "value": false
@@ -5576,7 +5576,7 @@
       "type": "single_choice",
       "stem": "After a firewall change, users can browse the web but can no longer reach an internal application on TCP port 8443. The administrator added a rule permitting TCP 8443 at the bottom of the ACL, but the problem continues. Earlier in the list is a rule that denies all TCP traffic to the application server's subnet except ports 80 and 443. What is the most likely reason the new rule has no effect?",
       "explanation": "ACLs are evaluated from top to bottom, and processing stops at the first matching rule. Because the earlier rule denies TCP traffic to that subnet, the 8443 traffic is dropped before it reaches the new permit. Moving the permit above the deny, or narrowing the deny, fixes the problem. The implicit deny only catches traffic that matches nothing else.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5614,7 +5614,7 @@
       "type": "single_choice",
       "stem": "Users complain that VoIP calls sound choppy and robotic. Ping tests show an average latency of 30 ms, but individual replies vary between 4 ms and 180 ms. Which issue best explains the poor call quality?",
       "explanation": "Jitter is the variation in latency between packets. Voice and video need packets to arrive at a steady pace, so large swings cause choppy audio even if the average delay is fine. QoS and reducing congestion on the path are typical fixes.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5652,7 +5652,7 @@
       "type": "single_choice",
       "stem": "Three access points in an open-plan office are configured on 2.4 GHz channels 2, 4, and 9. Users report slow and unreliable Wi-Fi. What change would most directly reduce interference between these APs?",
       "explanation": "Channels 2 and 4 are only 10 MHz apart, so their roughly 20-22 MHz wide signals overlap heavily and cause adjacent-channel interference. Channel 9 also falls outside the standard plan. Using the non-overlapping set of 1, 6 and 11 is the standard 2.4 GHz channel plan. Raising power or widening channels makes interference worse, and hiding the SSID has no effect on radio overlap.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5690,7 +5690,7 @@
       "type": "multiple_choice",
       "stem": "A wireless user's video calls drop every time they walk from one wing of a building to the other. Which of the following are likely causes? (Choose two.)",
       "explanation": "Drops that happen only while moving between areas point to roaming problems. APs that should behave as one network need matching SSIDs and security settings, and they should keep roaming clients in the same VLAN so the client keeps its IP address. A duplex mismatch, DNS settings, or lease time would not be tied to physical movement.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5736,7 +5736,7 @@
       "type": "true_false",
       "stem": "True or false: Throughput describes the maximum theoretical capacity of a link, while bandwidth describes the data rate actually achieved.",
       "explanation": "It is the other way around. Bandwidth is the maximum capacity of a link, and throughput is the amount of data actually delivered. Throughput is normally lower than bandwidth because of overhead, retransmissions, and other factors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "value": false
@@ -5752,7 +5752,7 @@
       "type": "single_choice",
       "stem": "Every weekday between 1:00 and 3:00 p.m., users at a branch office report slow file transfers. During that window, the branch router's WAN interface shows 98% utilization and a rising number of output drops. At other times performance is normal. What is the most likely issue?",
       "explanation": "When a link runs near full utilization and output drops rise during the same predictable window, demand is exceeding capacity: congestion. Fixes include adding bandwidth, rescheduling bulk transfers, or applying QoS. Physical faults and misconfigurations would not appear only during busy periods.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5790,7 +5790,7 @@
       "type": "single_choice",
       "stem": "A company upgrades all access switch ports to 1 Gbps, but users see no improvement when copying large files from a data center server. Each access switch connects to the core with a single 1 Gbps uplink shared by 48 users, and the uplink is regularly saturated. Which term best describes the uplink in this situation?",
       "explanation": "A bottleneck is the slowest point along a path, and it caps overall performance no matter how fast the other segments are. Upgrading the access ports does not help while 48 users share one saturated 1 Gbps uplink. Adding uplink capacity, for example with faster or aggregated links, would address it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5828,7 +5828,7 @@
       "type": "matching",
       "stem": "Match each hardware tool to the job it is best suited for.",
       "explanation": "A toner and probe traces a specific cable, while a cable tester checks wiring and continuity. A visual fault locator sends visible light down a fiber so breaks and tight bends glow. A Wi-Fi analyzer shows channels and signal strength, and a network tap copies link traffic to a monitoring device.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "prompts": [
         {
@@ -5909,7 +5909,7 @@
       "type": "single_choice",
       "stem": "A user can reach an internal web server by typing its IP address into a browser, but the server's hostname fails to load. Which command-line tool should the technician use next?",
       "explanation": "Working by IP but failing by name points to DNS. nslookup (or dig) queries a DNS server and shows whether the name resolves and which address is returned. ARP, netstat, and tracert do not test name resolution.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5947,7 +5947,7 @@
       "type": "multiple_choice",
       "stem": "A network technician needs to determine which device and port sit at the far end of an unlabelled uplink between two switches. Which of the following can provide this information? (Choose two.)",
       "explanation": "Discovery protocols let directly connected devices advertise their name, model, and connecting port. LLDP is the vendor-neutral standard, and CDP does the same job between Cisco devices. The MAC address table identifies MAC addresses but not the neighbor's port, and nslookup and ipconfig are host-level tools.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -5993,7 +5993,7 @@
       "type": "fill_blank",
       "stem": "On a Windows workstation, the command that lists each router hop between the host and a destination is _____.",
       "explanation": "Windows uses `tracert` to show each hop along a path. `pathping` also lists the hops and adds per-hop loss statistics. Linux and macOS use `traceroute` for the same purpose. The output helps identify where traffic stops or where latency increases.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "answer": {
         "accepted": [
@@ -6015,7 +6015,7 @@
       "type": "single_choice",
       "stem": "A switch administrator needs to confirm whether an interface is experiencing a duplex mismatch and how many CRC errors it has logged. Which command is the best choice?",
       "explanation": "`show interfaces` reports link status, negotiated speed and duplex, and counters such as CRC errors, runts, giants, and drops. The VLAN, routing, and MAC address table commands answer different questions and do not show error counters or duplex settings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {
@@ -6053,7 +6053,7 @@
       "type": "single_choice",
       "stem": "A client's TLS connection to a web application fails intermittently. Ping and traceroute succeed every time, and the server is listening on TCP 443. The technician needs to see exactly which side ends the session and at what point in the handshake. Which tool is most appropriate?",
       "explanation": "A protocol analyzer captures and decodes the actual packets, so the technician can see the TCP handshake, the TLS exchange, and which side sends a reset or alert. Nmap only confirms the port is open, and a speed test measures performance. A toner and probe is a physical cable tool.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "choices": [
         {

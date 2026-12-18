@@ -1,19 +1,25 @@
 # CompTIA Network+ (N10-009) pack
 
-Status: **draft content** (v0.3.1). Run `pnpm packs:validate` for the current coverage report.
+Status: **community content** (v0.4.0). Run `pnpm packs:validate` for the current coverage report.
 
 - Exam outline: 5 domains, 25 objectives, learning paths.
 - 88 links to Professor Messer's free N10-009 videos (linked, never copied; each checked on 2026-12-17).
-- 25 lessons (one per objective) and 150 practice questions (six per objective, all six question types).
+- 25 lessons (one per objective), 150 practice questions (six per objective, all six question types) and
+  250 flashcards (ten per objective).
 
-**How the lessons and questions were made.** They were drafted by an AI model (Claude) on 2026-12-18 from
-general networking knowledge, in original wording, without copying any book, course, CompTIA text or
-question bank. A second, independent AI pass checked every answer key; it found no wrong keys and six
-smaller problems, which were fixed. **No person has reviewed them yet.** Every item is therefore
-`origin: ai_generated` and `reviewStatus: draft`, the app says so on every lesson and question, and draft
-answers count at reduced weight in the readiness estimate. To review an item, check it against official
-documentation, edit it, then set `reviewStatus` to `reviewed` (and `origin` to `ai_assisted` if you
-changed it).
+**How the content was made.** Lessons, questions and flashcards were drafted by an AI model (Claude) in
+December 2026 from general networking knowledge, in original wording, without copying any book, course,
+CompTIA text or question bank. They are marked `origin: ai_generated`.
+
+- *Lessons and questions:* a second, independent AI pass checked every answer key (no wrong keys; six smaller
+  problems fixed). The project maintainer then reviewed all 25 lessons and 150 questions on 2026-12-18, so
+  they are `reviewStatus: reviewed`.
+- *Flashcards:* an independent AI pass fact-checked all 250 cards; it found two errors (rack-width and
+  gigabit duplex wording), one card on the wrong objective and ten near-duplicates, all corrected. **No
+  person has reviewed the flashcards yet**, so they are `reviewStatus: draft` and labelled in the app.
+
+To review an item, check it against official documentation, edit it if needed, then set `reviewStatus` to
+`reviewed` (and `origin` to `ai_assisted` if you changed it).
 
 - Exam facts verified against CompTIA's Network+ page on 2026-12-17.
 - All 25 objective titles and the domain weights were checked word for word against CompTIA's official N10-009 exam objectives (V9, document version 6.0) on 2026-12-18.

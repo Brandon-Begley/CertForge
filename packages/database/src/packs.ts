@@ -152,6 +152,27 @@ export async function installPack(db: Db, pack: ParsedPack, source: PackSourceKi
     }
     await tx.packQuestion.updateMany({ where: { packRowId: row.id, key: { notIn: keptQuestions }, retiredAt: null }, data: { retiredAt: new Date() } });
 
+    // Flashcards.
+    const keptCards: string[] = [];
+    for (const [i, f] of pack.flashcards.entries()) {
+      const data = {
+        revision: f.revision,
+        front: f.front,
+        back: f.back,
+        reviewStatus: f.reviewStatus,
+        origin: f.origin,
+        tags: f.tags,
+        sortOrder: i,
+        retiredAt: f.reviewStatus === "retired" ? new Date() : null,
+      };
+      const card = await tx.packFlashcard.upsert({ where: { packRowId_key: { packRowId: row.id, key: f.id } }, create: { packRowId: row.id, key: f.id, ...data }, update: data });
+      keptCards.push(f.id);
+      await tx.flashcardObjective.deleteMany({ where: { flashcardId: card.id } });
+      const links = f.objectiveIds.map((k) => objectiveIdByKey.get(k)).filter((id): id is string => !!id);
+      if (links.length) await tx.flashcardObjective.createMany({ data: links.map((objectiveId) => ({ flashcardId: card.id, objectiveId })) });
+    }
+    await tx.packFlashcard.updateMany({ where: { packRowId: row.id, key: { notIn: keptCards }, retiredAt: null }, data: { retiredAt: new Date() } });
+
     if (plan.action === "update") {
       const now = new Date();
       if (plan.domains.retired.length) {

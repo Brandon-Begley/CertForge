@@ -8,19 +8,20 @@
       "examCode": "N10-009",
       "name": "CompTIA Network+",
       "vendor": "CompTIA",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "description": "Study pack for the CompTIA Network+ N10-009 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
-      "contentNote": "Lessons and questions drafted by AI; 175 of 175 items not yet reviewed by a person.",
+      "contentNote": "Lessons, questions and flashcards drafted with AI; 250 of 425 items not yet reviewed by a person.",
       "counts": {
         "objectives": 25,
         "lessons": 25,
         "questions": 150,
+        "flashcards": 250,
         "resources": 88
       },
       "archive": {
-        "url": "packs/comptia-network-plus-n10-009-0.3.2.zip",
-        "sha256": "5bb7e748ce2aa884ca42879ca1aa1f00c91ca51456f088c19150683db7f3e6ba",
-        "bytes": 156601
+        "url": "packs/comptia-network-plus-n10-009-0.4.0.zip",
+        "sha256": "8cc7ec64711436fdcf772163fb2495b9417633fd9dc758b2148a8df48d6a4805",
+        "bytes": 185088
       }
     }
   ]

@@ -64,7 +64,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 ## Phase 3: Assessment and readiness ☐
 
 - ✅ Timed mock exams (domain-weighted selection, unseen-first, auto hand-in, resumable, feed readiness). A separate diagnostic exam is still ☐.
-- ☐ Flashcards with spaced repetition (FSRS)
+- ✅ Flashcards with spaced repetition (FSRS-7 via ts-fsrs): 250 pack cards (AI-drafted, AI fact-checked, not yet human-reviewed), your own cards, daily new-card limit, feeds the retention component of readiness
 - ☐ Readiness from real evidence, with snapshots and trend chart
 - ☐ Personal study plan from exam date, weights and weak areas
 

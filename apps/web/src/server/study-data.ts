@@ -1,6 +1,7 @@
 import "server-only";
 import { dailySeries, localDateKey } from "@certforge/core";
 import { db } from "./db";
+import { deckStats } from "./flashcards";
 import { getDashboard, type DashboardData, type ObjectiveView } from "./learner";
 
 /**
@@ -35,7 +36,7 @@ export async function getDailyActivity(userId: string, enrollmentId: string, tz:
 }
 
 export interface PlanItem {
-  kind: "lesson" | "resource" | "practice";
+  kind: "lesson" | "resource" | "practice" | "flashcards";
   title: string;
   detail: string;
   href: string;
@@ -154,6 +155,18 @@ export async function getHome(userId: string, now = new Date()): Promise<HomeDat
       detail: `${tried} of ${focusQuestions.length} questions tried`,
       href: `/practice?objective=${encodeURIComponent(focus.key)}`,
       done: tried === focusQuestions.length,
+    });
+  }
+
+  const cards = await deckStats(study, null, now);
+  if (cards.total > 0) {
+    const toDo = cards.due + cards.newLeft;
+    plan.push({
+      kind: "flashcards",
+      title: toDo ? `Review ${toDo} flashcard${toDo === 1 ? "" : "s"}` : "Flashcards: all caught up",
+      detail: toDo ? [cards.due ? `${cards.due} due` : null, cards.newLeft ? `${cards.newLeft} new` : null].filter(Boolean).join(" · ") : `${cards.reviewedToday} reviewed today`,
+      href: "/flashcards",
+      done: toDo === 0,
     });
   }
 

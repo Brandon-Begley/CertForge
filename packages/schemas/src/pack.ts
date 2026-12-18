@@ -232,6 +232,7 @@ export const flashcardSchema = z.object({
   back: z.string().min(1).max(4000),
   frontImage: z.object({ path: packPath, alt: z.string().min(1).max(500) }).optional(),
   reviewStatus,
+  origin: origin.default("original"),
   tags: z.array(z.string().max(40)).max(20).default([]),
 });
 

@@ -16,7 +16,7 @@ export const catalogEntrySchema = z.object({
   /** Honest one-line status of the content, e.g. "Lessons and questions drafted by AI, not yet reviewed". */
   contentNote: z.string().max(300).optional(),
   counts: z
-    .object({ objectives: z.number().int().min(0), lessons: z.number().int().min(0), questions: z.number().int().min(0), resources: z.number().int().min(0) })
+    .object({ objectives: z.number().int().min(0), lessons: z.number().int().min(0), questions: z.number().int().min(0), flashcards: z.number().int().min(0).optional(), resources: z.number().int().min(0) })
     .optional(),
   archive: z.object({
     url: z.string().min(1).max(500),

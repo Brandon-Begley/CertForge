@@ -63,6 +63,8 @@ export default async function LessonPage(p: Params) {
           {lesson.origin === "ai_generated" ? "Drafted by AI and not yet reviewed by a person." : "Not yet reviewed."} It may contain mistakes, so check anything
           surprising against the linked videos or official documentation.
         </Notice>
+      ) : lesson.origin === "ai_generated" || lesson.origin === "ai_assisted" ? (
+        <p className="mt-3 text-[13px] text-text-2">Drafted with AI and reviewed by a person.</p>
       ) : null}
 
       <div className="prose-cf mt-6 rounded-xl border bg-surface px-5 py-6 shadow-sm md:px-8" dangerouslySetInnerHTML={{ __html: html }} />

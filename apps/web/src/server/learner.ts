@@ -4,6 +4,7 @@ import type { LearningStatus } from "@certforge/database";
 import { computeReadiness, type ReadinessReport } from "@certforge/readiness-engine";
 import { cache } from "react";
 import { db } from "./db";
+import { reviewEvidence } from "./flashcards";
 import { mockEvidence } from "./mock";
 
 /** All functions here take the authenticated user's id; callers must obtain it from requireUser(). */
@@ -135,13 +136,13 @@ export async function getDashboard(userId: string, now = new Date()): Promise<Da
   const exam = study.enrollment.targetExamDate;
   const daysUntilExam = exam ? daysBetween(today, exam.toISOString().slice(0, 10)) : null;
 
-  // Evidence: practice answers and submitted mock exams (no flashcards yet).
+  // Evidence: practice answers, submitted mock exams and flashcard reviews.
   // Questions that are not human-reviewed count at the model's reduced weight.
   const attemptRows = await db().questionAttempt.findMany({
     where: { enrollmentId: study.enrollment.id },
     select: { score: true, answeredAt: true, question: { select: { key: true, difficulty: true, reviewStatus: true, objectives: { select: { objective: { select: { key: true } } } } } } },
   });
-  const mockExams = await mockEvidence(study.enrollment.id);
+  const [mockExams, reviews] = await Promise.all([mockEvidence(study.enrollment.id), reviewEvidence(study.enrollment.id)]);
   const readiness = computeReadiness({
     now,
     domains: study.domains.map((d) => ({ id: d.key, title: d.title, weight: d.weight, objectiveIds: d.objectives.map((o) => o.key) })),
@@ -154,7 +155,7 @@ export async function getDashboard(userId: string, now = new Date()): Promise<Da
       reviewed: a.question.reviewStatus === "reviewed",
     })),
     mockExams,
-    reviews: [],
+    reviews,
   });
 
   return {

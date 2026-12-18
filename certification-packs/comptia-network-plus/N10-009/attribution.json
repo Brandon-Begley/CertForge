@@ -11,7 +11,7 @@
       "subject": "Objective numbers and titles in objectives.json",
       "source": "CompTIA Network+ N10-009 exam objectives",
       "license": "© CompTIA, Inc. Objective titles reproduced for identification only; detailed sub-objective lists are not reproduced.",
-      "notes": "NOT YET VERIFIED against the official objectives document; each objective is marked unverified until checked."
+      "notes": "Checked word for word against CompTIA's official N10-009 exam objectives (V9, document version 6.0) on 2026-12-18."
     },
     {
       "subject": "All other pack content (lessons, questions, flashcards, glossary, labs)",

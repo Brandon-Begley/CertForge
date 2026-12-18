@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, BookOpen, CalendarDays, Check, CirclePlay, Clock, ListChecks, NotebookPen, Search } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, CalendarDays, Check, CirclePlay, Clock, Layers, ListChecks, NotebookPen, Search } from "lucide-react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { DomainThumb, NetworkArt } from "@/components/cfx/art";
@@ -11,7 +11,7 @@ import { getHome } from "@/server/study-data";
 import { requireUser } from "@/server/session";
 
 const DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-const PLAN_ICON = { lesson: BookOpen, resource: CirclePlay, practice: ListChecks } as const;
+const PLAN_ICON = { lesson: BookOpen, resource: CirclePlay, practice: ListChecks, flashcards: Layers } as const;
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Home" };

@@ -5,6 +5,15 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Flashcards** (sidebar → Flashcards, or Practice → Flashcards). Recall, reveal, then rate Again / Hard /
+  Good / Easy; FSRS spaced repetition decides when each card comes back, and each button shows that
+  interval. Keyboard: Space shows the answer, 1–4 rate it. Up to 20 new cards a day (Settings → Study
+  preferences), due cards first, then new ones from objectives you've started. Write your own private
+  cards, optionally tied to an objective. Reviews of cards seen a day or more earlier feed the retention
+  part of the readiness estimate (20%) once there are 20 of them. Home's study plan shows cards due.
+- **Network+ pack 0.4.0:** 250 flashcards (ten per objective), drafted by AI and fact-checked by a second AI
+  pass; not yet reviewed by a person, and labelled so. The 25 lessons and 150 questions are now marked
+  reviewed (the maintainer reviewed them on 2026-12-18) and count at full weight.
 - **Timed mock exams** (Practice → Mock exam). Short (30 questions) or full length (as long as the real
   exam), spread across domains by exam weight, questions you haven't seen first. The clock runs on the server:
   leave and come back to resume; at zero your answers are handed in. Results show by-domain scores and every

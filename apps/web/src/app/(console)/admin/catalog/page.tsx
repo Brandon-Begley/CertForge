@@ -77,7 +77,7 @@ function CatalogRow({ entry: p, current }: { entry: CatalogEntry; current: strin
         {p.description ? <p className="mt-1 max-w-2xl text-sm text-text-2">{p.description}</p> : null}
         {p.counts ? (
           <p className="mt-1 text-xs text-text-3">
-            {p.counts.objectives} objectives · {p.counts.lessons} lessons · {p.counts.questions} practice questions · {p.counts.resources} linked resources
+            {p.counts.objectives} objectives · {p.counts.lessons} lessons · {p.counts.questions} practice questions{p.counts.flashcards ? ` · ${p.counts.flashcards} flashcards` : ""} · {p.counts.resources} linked resources
           </p>
         ) : null}
         {p.contentNote ? (

@@ -271,7 +271,7 @@ export function PracticeSet({ objectives, initialObjective, certification, mock 
           </button>
         </div>
         <p className="text-[13px] text-text-3">
-          Untimed practice: the clock only shows how long you took. Questions are AI-drafted and not yet reviewed by a person, so they count at reduced weight towards readiness.
+          Untimed practice: the clock only shows how long you took. Questions not yet reviewed by a person are labelled and count at reduced weight towards readiness.
         </p>
       </div>
     );

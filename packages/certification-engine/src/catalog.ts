@@ -19,9 +19,10 @@ export function packArchive(files: PackFiles): Uint8Array {
 /** The catalog entry describing a validated pack and its archive. */
 export function catalogEntry(pack: ParsedPack, archive: Uint8Array, url: string): CatalogEntry {
   const m = pack.manifest;
-  const items = [...pack.lessons, ...pack.questions];
-  const ai = items.some((i) => "origin" in i && i.origin === "ai_generated");
+  const items = [...pack.lessons, ...pack.questions, ...pack.flashcards];
+  const ai = items.some((i) => i.origin === "ai_generated" || i.origin === "ai_assisted");
   const unreviewed = items.filter((i) => i.reviewStatus !== "reviewed").length;
+  const kinds = [pack.lessons.length && "lessons", pack.questions.length && "questions", pack.flashcards.length && "flashcards"].filter(Boolean).join(", ").replace(/, ([^,]*)$/, " and $1");
   return {
     id: m.id,
     examCode: m.exam.code,
@@ -30,9 +31,9 @@ export function catalogEntry(pack: ParsedPack, archive: Uint8Array, url: string)
     version: m.version,
     description: m.description ?? "",
     ...(items.length
-      ? { contentNote: unreviewed ? `${ai ? "Lessons and questions drafted by AI; " : ""}${unreviewed} of ${items.length} items not yet reviewed by a person.` : "All lessons and questions reviewed." }
+      ? { contentNote: `${ai ? `${kinds[0]!.toUpperCase()}${kinds.slice(1)} drafted with AI; ` : ""}${unreviewed ? `${unreviewed} of ${items.length} items not yet reviewed by a person.` : `all ${items.length} items reviewed by a person.`}` }
       : { contentNote: "Exam outline and links only; no lessons or questions yet." }),
-    counts: { objectives: pack.objectives.domains.reduce((n, d) => n + d.objectives.length, 0), lessons: pack.lessons.length, questions: pack.questions.length, resources: pack.resources.length },
+    counts: { objectives: pack.objectives.domains.reduce((n, d) => n + d.objectives.length, 0), lessons: pack.lessons.length, questions: pack.questions.length, flashcards: pack.flashcards.length, resources: pack.resources.length },
     archive: { url, sha256: createHash("sha256").update(archive).digest("hex"), bytes: archive.byteLength },
   };
 }

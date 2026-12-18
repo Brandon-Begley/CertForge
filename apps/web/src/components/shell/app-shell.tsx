@@ -7,6 +7,7 @@ import {
   ChevronsLeft,
   ChevronsRight,
   House,
+  Layers,
   Library,
   ListChecks,
   LogOut,
@@ -27,7 +28,7 @@ import { authClient } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
 
 /**
- * Only features that work are listed. Planned sections (flashcards) are
+ * Only features that work are listed. Planned sections are
  * added as they ship; see ROADMAP.md.
  */
 interface Item {
@@ -45,6 +46,7 @@ const SIDEBAR: Item[] = [
   { href: "/certifications", label: "Certifications", icon: Award, path: "/certifications" },
   { href: "/learn", label: "Study", icon: BookOpen, path: "/learn" },
   { href: "/practice", label: "Practice", icon: ListChecks, path: "/practice" },
+  { href: "/flashcards", label: "Flashcards", icon: Layers, path: "/flashcards" },
   { href: "/progress", label: "Progress", icon: ChartNoAxesColumn, path: "/progress" },
   { href: "/learn?tab=resources", label: "Resources", icon: Library, path: "/learn", tab: "resources" },
 ];
@@ -64,6 +66,7 @@ function titleFor(pathname: string) {
     ["/dashboard", "Home"],
     ["/learn", "Study"],
     ["/practice", "Practice"],
+    ["/flashcards", "Flashcards"],
     ["/progress", "Progress"],
     ["/search", "Search"],
     ["/certifications", "Certifications"],
@@ -241,6 +244,7 @@ export function AppShell({
             {[
               { href: "/settings", label: "Settings", icon: Settings },
               { href: "/settings/notifications", label: "Notification settings", icon: Bell },
+              { href: "/flashcards", label: "Flashcards", icon: Layers },
               { href: "/certifications", label: "Certifications", icon: Award },
               { href: "/learn?tab=resources", label: "Resources", icon: Library },
               ...(isAdmin ? [{ href: "/admin", label: "Admin", icon: Shield }] : []),

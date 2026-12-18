@@ -174,14 +174,15 @@ test("study material: each objective links verified resources and tracks what yo
   await expect(page.getByText("1/1 watched").first()).toBeVisible();
 });
 
-test("lessons: an objective links its lesson, which is labelled AI-drafted and can be marked read", async ({ page }) => {
+test("lessons: an objective links its lesson, which says it was drafted with AI and reviewed, and can be marked read", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/learn/1.1");
   await expect(page.getByRole("heading", { name: "Lesson" })).toBeVisible();
   await page.getByRole("link", { name: "The OSI model, layer by layer" }).click();
   await expect(page).toHaveURL(/\/learn\/1\.1\/lessons\/lesson-1-1$/);
   await expect(page.getByRole("heading", { level: 1, name: "The OSI model, layer by layer" })).toBeVisible();
-  await expect(page.getByText("Drafted by AI and not yet reviewed by a person.")).toBeVisible();
+  await expect(page.getByText("Drafted with AI and reviewed by a person.")).toBeVisible();
+  await expect(page.getByText("not yet reviewed", { exact: false })).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Exam tips" })).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/lesson.png`, fullPage: true });
   await page.getByRole("button", { name: "Mark as read" }).click();
@@ -206,7 +207,9 @@ test("practice: answer a question, get graded with an explanation, and it counts
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/practice?mode=quick&objective=1.2");
   await expect(page.getByRole("heading", { level: 1, name: "Check what you know" })).toBeVisible();
-  await expect(page.getByText("AI-drafted, not yet reviewed by a person")).toBeVisible();
+  // Pack questions are reviewed, so no "not yet reviewed" label.
+  await expect(page.getByText("Check answer")).toBeVisible();
+  await expect(page.getByText("AI-drafted, not yet reviewed by a person")).toHaveCount(0);
   const check = page.getByRole("button", { name: "Check answer" });
   await expect(check).toBeDisabled();
   await page.screenshot({ path: `${SHOTS}/practice-question.png`, fullPage: true });
@@ -317,6 +320,50 @@ test("mock exam: timed, resumable after a reload, handed in when time runs out, 
   await expect(row).toHaveCount(1);
   await expect(row).toContainText(/\d+ of 30/);
   await expect(page.getByText(/Recency-weighted average of your last 1 qualifying mock exam/)).toBeVisible();
+});
+
+test("flashcards: your own card comes first, ratings reschedule, keyboard works, and reviews persist", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/flashcards");
+  await expect(page.getByRole("heading", { name: "Flashcards", level: 1 })).toBeVisible();
+  await expect(page.getByText("250 cards, 250 not studied yet.", { exact: false })).toBeVisible();
+
+  await page.getByLabel("Front (the prompt)").fill("Which port does my lab syslog server listen on?");
+  await page.getByLabel("Back (the answer)").fill("UDP 514 in my lab.");
+  await page.getByLabel("Objective (optional)").selectOption("3.2");
+  await page.getByRole("button", { name: "Add card" }).click();
+  await expect(page.getByText("Card added.", { exact: false })).toBeVisible();
+
+  await page.getByRole("button", { name: "Review 20 cards" }).click();
+  const review = page.getByRole("region", { name: "Flashcard review" });
+  await expect(review.getByText("Which port does my lab syslog server listen on?")).toBeVisible();
+  await expect(review.getByText("Your card")).toBeVisible();
+  await review.getByRole("button", { name: "Show answer" }).click();
+  await expect(review.getByText("UDP 514 in my lab.")).toBeVisible();
+  await expect(review.getByRole("button", { name: /^Again again in 1 min$/ })).toBeVisible();
+  await review.getByRole("button", { name: /^Again/ }).click();
+
+  // A pack card next, labelled as not yet reviewed by a person; Space and 3 work from the keyboard.
+  await expect(review.getByText("19 left")).toBeVisible();
+  await expect(review.getByText("AI-drafted, not reviewed")).toBeVisible();
+  await page.keyboard.press("Space");
+  await expect(review.getByRole("button", { name: /^Good again in \d+ d$/ })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/app-desktop-flashcards.png` });
+  await page.keyboard.press("3");
+  await expect(review.getByText("18 left")).toBeVisible();
+  await review.getByRole("button", { name: "Stop" }).click();
+
+  await page.reload();
+  const reviewedToday = page.locator("dl div").filter({ hasText: "Reviewed today" });
+  await expect(reviewedToday.locator("dd")).toHaveText("2");
+  await expect(page.getByText("251 cards, 249 not studied yet.", { exact: false })).toBeVisible();
+
+  page.once("dialog", (d) => void d.accept());
+  await page.getByRole("button", { name: /^Delete card: Which port does my lab syslog/ }).click();
+  await expect(page.getByText("Which port does my lab syslog server listen on?")).toHaveCount(0);
+
+  await page.goto("/dashboard");
+  await expect(page.getByRole("link", { name: /Review 19 flashcards/ })).toBeVisible();
 });
 
 test("admin creates an invitation", async ({ page }) => {
@@ -625,6 +672,7 @@ test("new design: home, study, practice set, progress and sign-in at desktop and
     ["/dashboard", "home"],
     ["/learn?tab=curriculum", "study"],
     ["/progress", "progress"],
+    ["/flashcards", "flashcards"],
     ["/settings", "settings"],
     ["/settings/notifications", "notification-settings"],
     ["/notifications", "inbox"],

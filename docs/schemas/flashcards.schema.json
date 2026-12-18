@@ -74,6 +74,16 @@
               "retired"
             ]
           },
+          "origin": {
+            "default": "original",
+            "type": "string",
+            "enum": [
+              "original",
+              "ai_assisted",
+              "ai_generated",
+              "licensed"
+            ]
+          },
           "tags": {
             "default": [],
             "maxItems": 20,

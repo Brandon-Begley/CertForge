@@ -51,12 +51,13 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
           { href: `/practice${keep ? `?${keep}` : ""}`, label: "Practice set", on: !quick && !isMock },
           { href: `/practice?mode=quick${keep ? `&${keep}` : ""}`, label: "Quick practice", on: quick },
           { href: "/practice?mode=mock", label: "Mock exam", on: isMock },
+          { href: "/flashcards", label: "Flashcards", on: false },
         ].map((m) => (
           <Link
             key={m.label}
             href={m.href}
             aria-current={m.on ? "page" : undefined}
-            className={cn("flex min-h-10 flex-1 items-center justify-center rounded-full text-[14px] transition-colors", m.on ? "bg-brand font-medium text-white" : "text-text-2 hover:text-text")}
+            className={cn("flex min-h-10 flex-1 items-center justify-center rounded-full px-1 text-center text-[13px] leading-tight transition-colors sm:text-[14px]", m.on ? "bg-brand font-medium text-white" : "text-text-2 hover:text-text")}
           >
             {m.label}
           </Link>

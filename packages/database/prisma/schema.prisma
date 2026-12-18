@@ -171,6 +171,8 @@ model UserProfile {
   notificationPrefs     Json             @default("{}")
   /// Count time spent on lessons and practice automatically.
   autoTrackStudy        Boolean          @default(true)
+  /// New flashcards introduced per day (0 = reviews only).
+  newCardsPerDay        Int              @default(20)
   onboardingCompletedAt DateTime?
   activeEnrollmentId    String?          @unique
   activeEnrollment      Enrollment?      @relation("ActiveEnrollment", fields: [activeEnrollmentId], references: [id], onDelete: SetNull)
@@ -229,6 +231,7 @@ model CertificationPack {
   resources     PackResource[]
   lessons       PackLesson[]
   questions     PackQuestion[]
+  flashcards    PackFlashcard[]
 
   @@unique([packId, examCode])
   @@map("certification_pack")
@@ -274,6 +277,8 @@ model Objective {
   resources          ResourceObjective[]
   lessons            LessonObjective[]
   questions          QuestionObjective[]
+  flashcards         FlashcardObjective[]
+  personalCards      PersonalFlashcard[]
 
   @@unique([packRowId, key])
   @@index([domainId])
@@ -308,6 +313,9 @@ model Enrollment {
   lessonsRead    LessonProgress[]
   attempts       QuestionAttempt[]
   mockExams      MockExam[]
+  personalCards  PersonalFlashcard[]
+  cardStates     FlashcardState[]
+  cardReviews    FlashcardReview[]
 
   @@unique([userId, packRowId])
   @@map("enrollment")
@@ -610,4 +618,96 @@ model MockExam {
 
   @@index([enrollmentId, submittedAt])
   @@map("mock_exam")
+}
+
+/// A flashcard from a certification pack. Self-graded, so not secret like questions.
+model PackFlashcard {
+  id           String               @id @default(cuid())
+  packRowId    String
+  pack         CertificationPack    @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  key          String
+  revision     Int
+  front        String
+  back         String
+  reviewStatus String
+  origin       String
+  tags         String[]
+  sortOrder    Int
+  retiredAt    DateTime?
+  objectives   FlashcardObjective[]
+  states       FlashcardState[]
+
+  @@unique([packRowId, key])
+  @@map("pack_flashcard")
+}
+
+model FlashcardObjective {
+  flashcardId String
+  flashcard   PackFlashcard @relation(fields: [flashcardId], references: [id], onDelete: Cascade)
+  objectiveId String
+  objective   Objective     @relation(fields: [objectiveId], references: [id], onDelete: Cascade)
+
+  @@id([flashcardId, objectiveId])
+  @@index([objectiveId])
+  @@map("flashcard_objective")
+}
+
+/// A card the learner wrote. Private to them.
+model PersonalFlashcard {
+  id           String          @id @default(cuid())
+  enrollmentId String
+  enrollment   Enrollment      @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  objectiveId  String?
+  objective    Objective?      @relation(fields: [objectiveId], references: [id], onDelete: SetNull)
+  front        String
+  back         String
+  createdAt    DateTime        @default(now())
+  updatedAt    DateTime        @updatedAt
+  state        FlashcardState?
+
+  @@index([enrollmentId])
+  @@map("personal_flashcard")
+}
+
+/// A learner's FSRS memory state for one card, created on its first review.
+model FlashcardState {
+  id             String             @id @default(cuid())
+  enrollmentId   String
+  enrollment     Enrollment         @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  packCardId     String?
+  packCard       PackFlashcard?     @relation(fields: [packCardId], references: [id], onDelete: Cascade)
+  personalCardId String?            @unique
+  personalCard   PersonalFlashcard? @relation(fields: [personalCardId], references: [id], onDelete: Cascade)
+  /// The ts-fsrs card, as JSON.
+  card           Json
+  dueAt          DateTime
+  /// new | learning | review | relearning
+  status         String
+  reps           Int
+  lapses         Int
+  lastReviewAt   DateTime?
+  suspended      Boolean            @default(false)
+  createdAt      DateTime           @default(now())
+  reviews        FlashcardReview[]
+
+  @@unique([enrollmentId, packCardId])
+  @@index([enrollmentId, dueAt])
+  @@map("flashcard_state")
+}
+
+/// One flashcard rating. Reviews of a card seen a day or more earlier are retention evidence.
+model FlashcardReview {
+  id           String         @id @default(cuid())
+  enrollmentId String
+  enrollment   Enrollment     @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  stateId      String
+  state        FlashcardState @relation(fields: [stateId], references: [id], onDelete: Cascade)
+  /// 1 again, 2 hard, 3 good, 4 easy
+  rating       Int
+  /// Days since the previous review of this card (0 for a new card).
+  elapsedDays  Float
+  reviewedAt   DateTime       @default(now())
+
+  @@index([enrollmentId, reviewedAt])
+  @@map("flashcard_review")
 }

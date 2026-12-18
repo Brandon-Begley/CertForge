@@ -36,7 +36,7 @@
       "checkedAt": "2026-12-17"
     }
   },
-  "version": "0.3.2",
+  "version": "0.4.0",
   "publishedAt": "2026-12-17",
   "updatedAt": "2026-12-18",
   "minAppVersion": "0.1.0",
@@ -57,13 +57,16 @@
       "sha256": "30cb28964c031384f47d81b83202adc564fda4ee438c06161a66cdcca64b9282"
     },
     "README.md": {
-      "sha256": "be5ad986c9a66f135bda2f077e1ea4509cbf297511d384ade64928b9536536cb"
+      "sha256": "5f28b65e7d7e6ce3e497e66204703ae9cfc678b8f4b1b7f3f9bd0a2a3fc464f0"
     },
     "attribution.json": {
-      "sha256": "f35a50102b50706d8634caab40b11f51c39b66de3446c3e7608e9142d8740d49"
+      "sha256": "67f46d3e728710889d7173d72681b61e7c74cedb98140cca09d37eae43bdc3f8"
+    },
+    "flashcards.json": {
+      "sha256": "74cc0f0906db8291d83802fa83e301f70921ad0773a323e5f87d8928e3dc7673"
     },
     "lessons.json": {
-      "sha256": "794f405bcf4eacdae0825f5e6edf6e2dd425787f8eb0d58a2801b90db929aa47"
+      "sha256": "71c193ebc638c795920aa7aa37d23ddb23721e969a454701629f0c18f03f55dc"
     },
     "lessons/lesson-1-1.md": {
       "sha256": "c6647d3283c37a0ded48938604c58bb739291e0b772977f66a94e7064560079e"
@@ -144,7 +147,7 @@
       "sha256": "ca359259ecbe6a56c7762df6319897e43cbd35c0c8b9e8b99b6a586b2b25622c"
     },
     "questions.json": {
-      "sha256": "1ac1b914961b281f5d54c65dbc5d421f5cd69ebfc14c14c4eb7baa459676c076"
+      "sha256": "24753a7cda02b7a34773a740a6ad72848f0ae5dc3dd65eceec4271615d9c7439"
     },
     "resources.json": {
       "sha256": "3b174f2b40e5d3c579a03e2e21f3aadf99492c3e099c8ccb56ad1455e05208d9"

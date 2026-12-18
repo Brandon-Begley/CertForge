@@ -32,7 +32,7 @@ export default async function SettingsPage() {
         <Panel id="study-preferences">
           <PanelHeader title="Study preferences" description="Used for streaks, daily goals and plan ordering." />
           <PanelBody>
-            <StudyPrefsForm timezone={profile?.timezone ?? "UTC"} studyDays={profile?.studyDays ?? []} dailyStudyMinutes={profile?.dailyStudyMinutes ?? null} experienceLevel={profile?.experienceLevel ?? null} autoTrackStudy={profile?.autoTrackStudy ?? true} />
+            <StudyPrefsForm timezone={profile?.timezone ?? "UTC"} studyDays={profile?.studyDays ?? []} dailyStudyMinutes={profile?.dailyStudyMinutes ?? null} experienceLevel={profile?.experienceLevel ?? null} autoTrackStudy={profile?.autoTrackStudy ?? true} newCardsPerDay={profile?.newCardsPerDay ?? 20} />
           </PanelBody>
         </Panel>
         <Panel>

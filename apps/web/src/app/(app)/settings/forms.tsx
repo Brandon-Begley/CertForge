@@ -38,7 +38,21 @@ export function ProfileForm({ name, username, email }: { name: string; username:
 
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
-export function StudyPrefsForm({ timezone, studyDays, dailyStudyMinutes, experienceLevel, autoTrackStudy }: { timezone: string; studyDays: number[]; dailyStudyMinutes: number | null; experienceLevel: string | null; autoTrackStudy: boolean }) {
+export function StudyPrefsForm({
+  timezone,
+  studyDays,
+  dailyStudyMinutes,
+  experienceLevel,
+  autoTrackStudy,
+  newCardsPerDay,
+}: {
+  timezone: string;
+  studyDays: number[];
+  dailyStudyMinutes: number | null;
+  experienceLevel: string | null;
+  autoTrackStudy: boolean;
+  newCardsPerDay: number;
+}) {
   const [state, action] = useActionState(updateStudyPrefs, null);
   const zones = useMemo(() => (typeof Intl.supportedValuesOf === "function" ? Intl.supportedValuesOf("timeZone") : [timezone]), [timezone]);
   return (
@@ -70,6 +84,15 @@ export function StudyPrefsForm({ timezone, studyDays, dailyStudyMinutes, experie
             <option value="some_experience">Some experience</option>
             <option value="working_professional">Working IT professional</option>
             <option value="expert">Experienced specialist</option>
+          </Select>
+        </Field>
+        <Field label="New flashcards a day" htmlFor="newCardsPerDay">
+          <Select id="newCardsPerDay" name="newCardsPerDay" defaultValue={String(newCardsPerDay)}>
+            {[...new Set([0, 5, 10, 20, 30, 50, newCardsPerDay])].sort((a, b) => a - b).map((n) => (
+              <option key={n} value={n}>
+                {n === 0 ? "None (reviews only)" : `${n} cards`}
+              </option>
+            ))}
           </Select>
         </Field>
       </div>
