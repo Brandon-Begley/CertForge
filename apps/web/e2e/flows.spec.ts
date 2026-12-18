@@ -410,6 +410,10 @@ test("security headers and health endpoint", async ({ request }) => {
   const health = await request.get("/api/health");
   expect(health.status()).toBe(200);
   expect(await health.json()).toMatchObject({ status: "ok" });
+  // The push service worker, manifest and app icons are served (the image must copy public/).
+  for (const path of ["/sw.js", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/badge-96.png"]) {
+    expect((await request.get(path)).status(), path).toBe(200);
+  }
 });
 
 test("dark theme and mobile layout", async ({ browser }) => {
