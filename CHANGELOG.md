@@ -5,6 +5,14 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Study plan** (sidebar, or "Week-by-week plan" on Home): every week up to your exam date, with objectives
+  to learn (shared out by your study days), weak objectives to review, and mock exams mid-way and in the final
+  week. It says whether your study time covers the work left. No exam date: the next four weeks at your pace.
+- **Glossary** (sidebar): 204 terms and acronyms with definitions, filterable, linked to objectives; terms
+  appear in search and as "Key terms" on each objective page.
+- **Network+ pack 0.5.0:** the glossary, AI-drafted and AI fact-checked (six misleading aliases and one
+  definition corrected), not yet reviewed by a person and labelled so.
+- The sidebar fits on short windows.
 - **Readiness over time** on Progress: the estimate and practice mastery for each of the last 60 days, worked
   out again from the evidence you had on each day.
 - **Practice by domain** (the "Questions from" list, or tap a domain on Progress) and a **practice history**

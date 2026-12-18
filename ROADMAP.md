@@ -51,7 +51,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 ## Phase 2: Study content and practice ☐
 
 - ✅ Curated resource links per objective, with watched tracking (Network+: 88 free videos)
-- ✅ Lesson reader (sanitised Markdown) with "read" tracking; ☐ glossary
+- ✅ Lesson reader (sanitised Markdown) with "read" tracking; glossary (204 terms, in search and on each objective)
 - ✅ Question engine for all six question types, with explanations; answers never sent before submitting
 - ✅ Practice by objective or domain (missed questions first); attempts feed the readiness estimate; practice history page
 - ☐ Content review workflow (draft → in review → reviewed, with a named reviewer)
@@ -66,7 +66,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ✅ Timed mock exams (domain-weighted selection, unseen-first, auto hand-in, resumable, feed readiness). A separate diagnostic exam is still ☐.
 - ✅ Flashcards with spaced repetition (FSRS-7 via ts-fsrs): 250 pack cards (AI-drafted, AI fact-checked, reviewed by the maintainer), your own cards, daily new-card limit, feeds the retention component of readiness
 - ✅ Readiness from real evidence, with a trend chart (replayed from the evidence each day had, so no stored snapshots and no gaps)
-- ☐ Personal study plan from exam date, weights and weak areas
+- ✅ Personal study plan from exam date, study days, domain weights and weak areas, with a pace check
 
 ## Phase 4: Notifications ✅ (with the caveats below)
 

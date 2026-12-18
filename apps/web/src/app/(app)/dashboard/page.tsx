@@ -34,6 +34,7 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
     { href: continueHref, label: "Read lesson", icon: BookOpen },
     { href: "/practice", label: "Practice set", icon: ListChecks },
     { href: "/learn?tab=resources", label: "Videos", icon: CirclePlay },
+    { href: "/plan", label: "Study plan", icon: CalendarDays },
   ];
   const objectiveOptions = study.domains.flatMap((d) => d.objectives.map((o) => ({ id: o.id, key: o.key, title: o.title })));
 
@@ -135,7 +136,7 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
             />
           </nav>
 
-          <Section title="Today's study plan" action={focus ? { href: `/learn/${focus.key}`, label: "Open objective" } : undefined}>
+          <Section title="Today's study plan" action={{ href: "/plan", label: "Week-by-week plan" }}>
             {home.plan.length ? (
               <ol className="cfx-card divide-y divide-border overflow-hidden">
                 {home.plan.map((p, i) => {

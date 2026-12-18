@@ -1,4 +1,4 @@
-import { ArrowUpRight, BookOpen, Search, Target } from "lucide-react";
+import { ArrowUpRight, BookA, BookOpen, Search, Target } from "lucide-react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { db } from "@/server/db";
@@ -17,14 +17,21 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const has = q.length >= 2;
   const match = { contains: q, mode: "insensitive" as const };
   const packRowId = study.pack.id;
-  const [objectives, lessons, resources] = has
+  const [objectives, lessons, resources, glossaryAll] = has
     ? await Promise.all([
         db().objective.findMany({ where: { packRowId, retiredAt: null, OR: [{ title: match }, { key: { startsWith: q } }] }, orderBy: { sortOrder: "asc" }, take: 20, select: { key: true, title: true } }),
         db().packLesson.findMany({ where: { packRowId, retiredAt: null, title: match }, take: 20, select: { key: true, title: true, objectives: { select: { objective: { select: { key: true } } }, take: 1 } } }),
         db().packResource.findMany({ where: { packRowId, retiredAt: null, OR: [{ title: match }, { provider: match }] }, take: 20, select: { id: true, title: true, provider: true, url: true } }),
+        db().glossaryTerm.findMany({ where: { packRowId, retiredAt: null }, select: { key: true, term: true, aliases: true, definition: true } }),
       ])
-    : [[], [], []];
-  const total = objectives.length + lessons.length + resources.length;
+    : [[], [], [], []];
+  // Glossary: terms and aliases first, then definitions that mention the query.
+  const ql = q.toLowerCase();
+  const glossary = [
+    ...glossaryAll.filter((t) => t.term.toLowerCase().includes(ql) || t.aliases.some((a) => a.toLowerCase().includes(ql))),
+    ...glossaryAll.filter((t) => !t.term.toLowerCase().includes(ql) && !t.aliases.some((a) => a.toLowerCase().includes(ql)) && t.definition.toLowerCase().includes(ql)),
+  ].slice(0, 12);
+  const total = objectives.length + lessons.length + resources.length + glossary.length;
 
   return (
     <div className="mx-auto flex max-w-[860px] flex-col gap-6">
@@ -34,7 +41,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
         <label htmlFor="s-q" className="sr-only">
           Search
         </label>
-        <input id="s-q" name="q" defaultValue={q} autoFocus placeholder="Search objectives, lessons, resources" className="min-w-0 flex-1 bg-transparent text-[15px] outline-none placeholder:text-text-3" />
+        <input id="s-q" name="q" defaultValue={q} autoFocus placeholder="Search terms, objectives, lessons, resources" className="min-w-0 flex-1 bg-transparent text-[15px] outline-none placeholder:text-text-3" />
       </form>
       {!has ? (
         <p className="text-text-2">Type at least two characters, or an objective number such as 2.3.</p>
@@ -42,6 +49,26 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
         <p className="text-text-2">Nothing in {study.pack.name} matches “{q}”.</p>
       ) : (
         <div className="flex flex-col gap-6">
+          {glossary.length ? (
+            <Group title="Glossary">
+              {glossary.map((t) => (
+                <li key={t.key}>
+                  <Link href={`/glossary?q=${encodeURIComponent(t.term)}#${t.key}`} className="flex min-h-14 items-start gap-3 px-4 py-3 hover:bg-surface-2">
+                    <span className="mt-0.5 text-accent" aria-hidden="true">
+                      <BookA className="size-5" />
+                    </span>
+                    <span className="flex-1">
+                      <span className="block text-[15px] font-medium">
+                        {t.term}
+                        {t.aliases[0] ? <span className="font-normal text-text-2"> · {t.aliases[0]}</span> : null}
+                      </span>
+                      <span className="line-clamp-2 text-[13px] text-text-2">{t.definition}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </Group>
+          ) : null}
           {objectives.length ? (
             <Group title="Objectives">
               {objectives.map((o) => (

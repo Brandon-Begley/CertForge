@@ -410,6 +410,40 @@ test("practice by domain, practice history and the readiness trend", async ({ pa
   await expect(page.getByRole("link", { name: /^Practise / }).first()).toHaveAttribute("href", /\/practice\?domain=/);
 });
 
+test("study plan: weeks up to the exam date, with mock exams at the end; glossary and key terms", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+
+  // An exam five weeks out.
+  const exam = new Date(Date.now() + 35 * 86_400_000).toISOString().slice(0, 10);
+  await page.goto("/settings");
+  await page.getByLabel(/Target exam date/).fill(exam);
+  await page.getByRole("button", { name: "Save date" }).click();
+  await expect(page.getByText(/saved/i).first()).toBeVisible();
+
+  await page.goto("/dashboard");
+  await page.getByRole("link", { name: "Week-by-week plan" }).click();
+  await expect(page.getByRole("heading", { name: "Your study plan", level: 1 })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /^This week/ })).toBeVisible();
+  const weeks = page.locator("section h2");
+  expect(await weeks.count()).toBeGreaterThanOrEqual(5);
+  await expect(page.getByRole("link", { name: /^Learn \d\.\d/ }).first()).toBeVisible();
+  await expect(page.locator("section").last().getByRole("link", { name: /Take a full-length mock exam/ })).toBeVisible();
+  await expect(page.getByText(/objectives? left to learn/)).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/app-desktop-plan.png`, fullPage: true });
+
+  // Glossary: filter, and terms from search and objective pages.
+  await page.goto("/glossary");
+  await expect(page.getByRole("heading", { name: "Glossary", level: 1 })).toBeVisible();
+  await page.getByLabel("Filter terms").fill("dhcp");
+  await page.getByLabel("Filter terms").press("Enter");
+  await expect(page.locator("#g-dhcp dt")).toContainText("Dynamic Host Configuration Protocol");
+  expect(await page.locator("dl > div").count()).toBeGreaterThan(1);
+  await page.goto("/search?q=dhcp");
+  await expect(page.getByRole("heading", { name: "Glossary" })).toBeVisible();
+  await page.goto("/learn/1.4");
+  await expect(page.getByRole("link", { name: "DHCP", exact: true })).toBeVisible();
+});
+
 test("admin creates an invitation", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/admin/registration");
@@ -718,6 +752,8 @@ test("new design: home, study, practice set, progress and sign-in at desktop and
     ["/progress", "progress"],
     ["/flashcards", "flashcards"],
     ["/practice/history", "practice-history"],
+    ["/plan", "plan"],
+    ["/glossary", "glossary"],
     ["/settings", "settings"],
     ["/settings/notifications", "notification-settings"],
     ["/notifications", "inbox"],

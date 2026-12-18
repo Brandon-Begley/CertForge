@@ -259,6 +259,8 @@ export const glossaryTermSchema = z.object({
   aliases: z.array(z.string().min(1).max(120)).max(10).default([]),
   definition: z.string().min(1).max(4000),
   objectiveIds: z.array(stableId).max(20).default([]),
+  reviewStatus: reviewStatus.default("draft"),
+  origin: origin.default("original"),
 });
 
 export const lessonSchema = z.object({

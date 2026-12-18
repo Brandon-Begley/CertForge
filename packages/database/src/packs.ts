@@ -173,6 +173,15 @@ export async function installPack(db: Db, pack: ParsedPack, source: PackSourceKi
     }
     await tx.packFlashcard.updateMany({ where: { packRowId: row.id, key: { notIn: keptCards }, retiredAt: null }, data: { retiredAt: new Date() } });
 
+    // Glossary.
+    const keptTerms: string[] = [];
+    for (const g of pack.glossary) {
+      const data = { term: g.term, aliases: g.aliases, definition: g.definition, objectiveKeys: g.objectiveIds, reviewStatus: g.reviewStatus, origin: g.origin, retiredAt: g.reviewStatus === "retired" ? new Date() : null };
+      await tx.glossaryTerm.upsert({ where: { packRowId_key: { packRowId: row.id, key: g.id } }, create: { packRowId: row.id, key: g.id, ...data }, update: data });
+      keptTerms.push(g.id);
+    }
+    await tx.glossaryTerm.updateMany({ where: { packRowId: row.id, key: { notIn: keptTerms }, retiredAt: null }, data: { retiredAt: new Date() } });
+
     if (plan.action === "update") {
       const now = new Date();
       if (plan.domains.retired.length) {

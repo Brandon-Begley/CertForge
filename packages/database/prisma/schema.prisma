@@ -232,6 +232,7 @@ model CertificationPack {
   lessons       PackLesson[]
   questions     PackQuestion[]
   flashcards    PackFlashcard[]
+  glossary      GlossaryTerm[]
 
   @@unique([packId, examCode])
   @@map("certification_pack")
@@ -710,4 +711,24 @@ model FlashcardReview {
 
   @@index([enrollmentId, reviewedAt])
   @@map("flashcard_review")
+}
+
+/// A glossary entry from a certification pack.
+model GlossaryTerm {
+  id           String            @id @default(cuid())
+  packRowId    String
+  pack         CertificationPack @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  key          String
+  term         String
+  aliases      String[]
+  definition   String
+  /// Objective keys (e.g. "1.4"), for links.
+  objectiveKeys String[]
+  reviewStatus String
+  origin       String
+  retiredAt    DateTime?
+
+  @@unique([packRowId, key])
+  @@index([packRowId, term])
+  @@map("glossary_term")
 }

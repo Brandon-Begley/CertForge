@@ -5,3 +5,4 @@ export * from "./result";
 export * from "./time";
 export * from "./version";
 export * from "./activity";
+export * from "./study-plan";

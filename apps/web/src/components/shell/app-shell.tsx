@@ -1,7 +1,9 @@
 "use client";
 import {
   Award,
+  BookA,
   BookOpen,
+  CalendarDays,
   ChartNoAxesColumn,
   ChevronRight,
   ChevronsLeft,
@@ -48,7 +50,9 @@ const SIDEBAR: Item[] = [
   { href: "/practice", label: "Practice", icon: ListChecks, path: "/practice" },
   { href: "/flashcards", label: "Flashcards", icon: Layers, path: "/flashcards" },
   { href: "/progress", label: "Progress", icon: ChartNoAxesColumn, path: "/progress" },
+  { href: "/plan", label: "Study plan", icon: CalendarDays, path: "/plan" },
   { href: "/learn?tab=resources", label: "Resources", icon: Library, path: "/learn", tab: "resources" },
+  { href: "/glossary", label: "Glossary", icon: BookA, path: "/glossary" },
 ];
 const SECONDARY: Item[] = [
   { href: "/settings", label: "Settings", icon: Settings, path: "/settings" },
@@ -68,6 +72,8 @@ function titleFor(pathname: string) {
     ["/practice/history", "Practice history"],
     ["/practice", "Practice"],
     ["/flashcards", "Flashcards"],
+    ["/glossary", "Glossary"],
+    ["/plan", "Study plan"],
     ["/progress", "Progress"],
     ["/search", "Search"],
     ["/certifications", "Certifications"],
@@ -149,7 +155,7 @@ export function AppShell({
             </span>
           ) : null}
         </Link>
-        <nav aria-label="Main" className="flex flex-1 flex-col gap-1 overflow-y-auto px-3 pt-2">
+        <nav aria-label="Main" className="flex min-h-0 flex-1 flex-col gap-1 overflow-y-auto px-3 pt-2 [@media(max-height:820px)]:gap-0.5">
           {SIDEBAR.map((i) => (
             <NavLink key={i.label} item={i} active={isActive(i)} rail={rail} />
           ))}
@@ -158,7 +164,7 @@ export function AppShell({
             <NavLink key={i.label} item={i} active={isActive(i)} rail={rail} />
           ))}
         </nav>
-        <div className={cn("flex flex-col gap-1 p-3", rail && "items-center")}>
+        <div className={cn("flex shrink-0 flex-col gap-1 border-t border-border p-3", rail && "items-center")}>
           <Link href="/settings" className={cn("flex items-center gap-3 rounded-xl p-2 hover:bg-surface", rail && "justify-center")} title={rail ? user.name : undefined}>
             <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-violet text-[14px] font-semibold text-white">{initial}</span>
             {!rail ? (
@@ -190,7 +196,7 @@ export function AppShell({
             <label htmlFor="cf-search" className="sr-only">
               Search objectives, lessons and resources
             </label>
-            <input id="cf-search" name="q" placeholder="Search objectives, lessons, resources" className="min-w-0 flex-1 bg-transparent text-[14px] outline-none placeholder:text-text-3" />
+            <input id="cf-search" name="q" placeholder="Search terms, objectives, lessons" className="min-w-0 flex-1 bg-transparent text-[14px] outline-none placeholder:text-text-3" />
           </form>
           <CertSwitcher enrollments={enrollments} />
           <NotificationBell unread={unread} />
@@ -246,8 +252,10 @@ export function AppShell({
               { href: "/settings", label: "Settings", icon: Settings },
               { href: "/settings/notifications", label: "Notification settings", icon: Bell },
               { href: "/flashcards", label: "Flashcards", icon: Layers },
+              { href: "/plan", label: "Study plan", icon: CalendarDays },
               { href: "/certifications", label: "Certifications", icon: Award },
               { href: "/learn?tab=resources", label: "Resources", icon: Library },
+              { href: "/glossary", label: "Glossary", icon: BookA },
               ...(isAdmin ? [{ href: "/admin", label: "Admin", icon: Shield }] : []),
             ].map((l) => (
               <li key={l.href}>
@@ -288,7 +296,8 @@ function NavLink({ item, active, rail }: { item: Item; active: boolean; rail: bo
       aria-current={active ? "page" : undefined}
       title={rail ? item.label : undefined}
       className={cn(
-        "flex min-h-11 items-center gap-3 rounded-xl px-3 text-[15px] transition-colors duration-150",
+        // Shorter rows on short windows so every item fits without scrolling (still well above the 24px target minimum).
+        "flex min-h-11 items-center gap-3 rounded-xl px-3 text-[15px] transition-colors duration-150 [@media(max-height:820px)]:min-h-9 [@media(max-height:820px)]:text-[14px]",
         active ? "bg-brand font-medium text-white" : "text-text-2 hover:bg-surface hover:text-text",
         rail && "justify-center px-0",
       )}

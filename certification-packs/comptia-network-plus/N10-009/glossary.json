@@ -1,0 +1,2747 @@
+{
+  "$schema": "../../../docs/schemas/glossary.schema.json",
+  "items": [
+    {
+      "id": "g-802-1q",
+      "term": "802.1Q",
+      "aliases": [
+        "IEEE 802.1Q",
+        "dot1q",
+        "VLAN tagging"
+      ],
+      "definition": "The IEEE standard for VLAN tagging on Ethernet. It inserts a 4-byte tag containing a 12-bit VLAN ID into each frame on a trunk, so the receiving switch knows which VLAN the frame belongs to.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-802-1x",
+      "term": "802.1X",
+      "aliases": [
+        "IEEE 802.1X",
+        "Port-based network access control"
+      ],
+      "definition": "A standard that blocks a switch port or wireless association until the device authenticates. The supplicant (client) talks EAP to the authenticator (switch or AP), which checks credentials with an authentication server, usually RADIUS.",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-aaa",
+      "term": "AAA",
+      "aliases": [
+        "Authentication, authorization, and accounting"
+      ],
+      "definition": "A framework for controlling access: authentication proves who someone is, authorization decides what they may do, and accounting records what they did. RADIUS and TACACS+ are common AAA protocols.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-access-port",
+      "term": "Access port",
+      "aliases": [
+        "Untagged port"
+      ],
+      "definition": "A switch port assigned to a single data VLAN, sending and receiving untagged frames. End devices such as PCs and printers connect to access ports, optionally with a separate voice VLAN for an IP phone.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-acl",
+      "term": "ACL",
+      "aliases": [
+        "Access control list"
+      ],
+      "definition": "An ordered list of permit and deny rules that a router, firewall, or Layer 3 switch applies to traffic by address, protocol, and port. Rules are checked top to bottom, the first match wins, and unmatched traffic usually hits an implicit deny.",
+      "objectiveIds": [
+        "4.3",
+        "5.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-active-active",
+      "term": "Active-active",
+      "aliases": [
+        "Active/active"
+      ],
+      "definition": "A high-availability design in which all nodes carry traffic at the same time and share the load. If one fails, the others continue, but they need enough spare capacity to absorb the full load.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-active-passive",
+      "term": "Active-passive",
+      "aliases": [
+        "Active/passive",
+        "Active-standby"
+      ],
+      "definition": "A high-availability design in which one node handles traffic while another waits in standby and takes over on failure. It is simpler than active-active, but the standby's capacity sits idle during normal operation.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-administrative-distance",
+      "term": "Administrative distance",
+      "aliases": [
+        "AD",
+        "Route preference"
+      ],
+      "definition": "A value a router uses to rank how trustworthy a route source is when two sources offer the same prefix; lower wins. On Cisco devices, connected is 0, static is 1, eBGP is 20, internal EIGRP is 90, OSPF is 110, and RIP is 120.",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-anycast",
+      "term": "Anycast",
+      "aliases": [
+        "anycast addressing"
+      ],
+      "definition": "A traffic type where several hosts share one address and routing delivers each packet to the nearest of them. It is widely used for DNS and content delivery to cut latency and spread load. It sits alongside unicast (one-to-one), multicast (one-to-group), and broadcast (one-to-all on a segment).",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-apipa",
+      "term": "APIPA",
+      "aliases": [
+        "Automatic Private IP Addressing",
+        "IPv4 link-local address"
+      ],
+      "definition": "An address a host assigns itself from `169.254.0.0/16` when it is set for DHCP but gets no reply. It allows communication only with other link-local hosts on the same segment, so seeing a 169.254 address is a strong sign of a DHCP or connectivity problem.",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-arp-spoofing",
+      "term": "ARP spoofing",
+      "aliases": [
+        "ARP poisoning",
+        "ARP cache poisoning"
+      ],
+      "definition": "Sending forged ARP replies so victims map an IP address, often the default gateway, to the attacker's MAC address. Traffic then flows through the attacker, enabling an on-path attack; Dynamic ARP Inspection blocks it.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-attenuation",
+      "term": "Attenuation",
+      "aliases": [
+        "Signal loss"
+      ],
+      "definition": "The loss of signal strength as it travels through a medium. Long copper runs, many connections or splices, and dirty fiber connectors add attenuation, leading to errors or no link.",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-baseline",
+      "term": "Baseline",
+      "aliases": [
+        "Network baseline",
+        "Performance baseline"
+      ],
+      "definition": "A record of what normal looks like on a network, such as typical bandwidth, CPU, latency, and error rates over a representative period. Anomaly alerting only makes sense once a baseline exists to compare against.",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-bgp",
+      "term": "BGP",
+      "aliases": [
+        "Border Gateway Protocol",
+        "eBGP",
+        "iBGP"
+      ],
+      "definition": "The path-vector protocol that exchanges routes between autonomous systems and holds the internet together. It runs over TCP port 179 and chooses paths based on attributes and administrator policy rather than raw speed. Sessions between different AS numbers are eBGP; sessions within one AS are iBGP.",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-broadcast-storm",
+      "term": "Broadcast storm",
+      "aliases": [],
+      "definition": "A flood of broadcast frames, typically caused by a Layer 2 loop, that multiplies until links and switch CPUs are overwhelmed. Signs include MAC address flapping and a network-wide slowdown; STP and BPDU guard prevent it.",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-bssid",
+      "term": "BSSID",
+      "aliases": [
+        "Basic service set identifier"
+      ],
+      "definition": "The MAC address that identifies one basic service set: a single SSID served by a single access point radio. A radio advertising several SSIDs uses a different BSSID for each. When a client roams, the SSID stays the same but the BSSID changes, which helps show which AP a user is on.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-cable-tester",
+      "term": "Cable tester",
+      "aliases": [
+        "Cable certifier"
+      ],
+      "definition": "A tool that checks copper wiring for continuity, correct pinout, opens, shorts, and crossed or split pairs. A certifier goes further and proves the cable meets a category's performance limits for attenuation and crosstalk.",
+      "objectiveIds": [
+        "5.5",
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-captive-portal",
+      "term": "Captive portal",
+      "aliases": [],
+      "definition": "A web page a wireless or guest network shows before granting access, where users accept terms, enter a code, or sign in. It is common on guest SSIDs in hotels, cafes, and offices.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-cdn",
+      "term": "CDN",
+      "aliases": [
+        "Content Delivery Network",
+        "content distribution network"
+      ],
+      "definition": "A geographically distributed set of servers that cache and deliver content from locations close to users. Serving from the edge lowers latency, reduces load on the origin server, and helps absorb traffic spikes.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-change-management",
+      "term": "Change management",
+      "aliases": [
+        "Change control"
+      ],
+      "definition": "A formal process for proposing, reviewing, approving, scheduling, implementing, validating, and documenting changes to production systems. It reduces surprise outages and leaves a record of who changed what and why, with a rollback plan ready.",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-cia-triad",
+      "term": "CIA triad",
+      "aliases": [
+        "Confidentiality, integrity, availability"
+      ],
+      "definition": "The three goals most security controls aim to protect: keeping data readable only by authorized parties, keeping it unaltered, and keeping systems usable when needed. Mapping an attack or control to one of the three is a quick way to reason about security questions.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-cidr",
+      "term": "CIDR",
+      "aliases": [
+        "Classless Inter-Domain Routing",
+        "slash notation"
+      ],
+      "definition": "A classless addressing method that writes the network prefix length after a slash, such as `192.168.10.0/24`, instead of relying on Class A, B, or C boundaries. It allows networks of any size and lets routers summarize many routes into one.",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-client-to-site-vpn",
+      "term": "Client-to-site VPN",
+      "aliases": [
+        "Remote access VPN",
+        "Client VPN"
+      ],
+      "definition": "A VPN that connects an individual user's device to an organization's network, usually through installed client software and ideally with multifactor authentication. It is commonly built on TLS or IPsec.",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-clientless-vpn",
+      "term": "Clientless VPN",
+      "aliases": [
+        "SSL VPN portal",
+        "Web VPN"
+      ],
+      "definition": "Remote access through a web browser over HTTPS, with no installed VPN client. It suits unmanaged devices but usually reaches only specific web-based or portal-published applications rather than the whole network.",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-cold-site",
+      "term": "Cold site",
+      "aliases": [],
+      "definition": "A recovery site offering space, power, and connectivity but little or no equipment and no current data. It is the cheapest option and the slowest to bring online, often taking days or weeks.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-collapsed-core",
+      "term": "Collapsed core",
+      "aliases": [
+        "two-tier architecture"
+      ],
+      "definition": "A variation of the three-tier model that merges the core and distribution layers into one set of switches. It lowers cost and complexity for smaller campuses that do not need a separate core.",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-console-port",
+      "term": "Console port",
+      "aliases": [
+        "Console connection",
+        "Serial console"
+      ],
+      "definition": "A direct management port on a network device, reached with a serial, rollover, or USB cable. It works without any IP configuration, making it the tool for initial setup, password recovery, and recovering from lockouts.",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-content-filtering",
+      "term": "Content filtering",
+      "aliases": [],
+      "definition": "Inspecting what traffic contains, not just where it is going, to block file types, malware, or sensitive data leaving the network. Inspecting encrypted traffic may require TLS decryption, which raises privacy and policy questions.",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-crc-error",
+      "term": "CRC error",
+      "aliases": [
+        "Cyclic redundancy check error",
+        "FCS error"
+      ],
+      "definition": "A frame that arrives with a checksum that does not match its contents, meaning bits were corrupted. A rising CRC count points to bad cabling, EMI, poor termination, a failing transceiver, or a duplex mismatch.",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-crosstalk",
+      "term": "Crosstalk",
+      "aliases": [
+        "NEXT",
+        "FEXT",
+        "Near-end crosstalk",
+        "Far-end crosstalk"
+      ],
+      "definition": "Signal from one wire pair leaking into a neighboring pair. It usually comes from untwisting pairs too far at termination or low-quality cable, and cable certifiers measure it at the near and far ends.",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dac",
+      "term": "DAC",
+      "aliases": [
+        "Direct Attach Copper",
+        "twinax cable"
+      ],
+      "definition": "A short twinaxial copper cable with transceiver modules permanently fixed on each end, used to connect switches and servers within or between nearby racks. It is cheaper and lower power than fiber optics for short runs of a few meters.",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dai",
+      "term": "DAI",
+      "aliases": [
+        "Dynamic ARP Inspection"
+      ],
+      "definition": "A switch feature that checks ARP messages against a trusted IP-to-MAC binding table, often built by DHCP snooping, and drops forged ones. It defends against ARP spoofing.",
+      "objectiveIds": [
+        "4.3",
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ddos",
+      "term": "DDoS",
+      "aliases": [
+        "Distributed denial of service",
+        "DoS",
+        "Denial of service"
+      ],
+      "definition": "An attack that makes a service unavailable by exhausting bandwidth, connection tables, CPU, or memory; a DoS comes from one source, a DDoS from many at once, often a botnet of compromised devices. Blocking a single address does not help, so defenses rely on upstream scrubbing or ISP filtering, rate limiting, and spare capacity.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-device-hardening",
+      "term": "Device hardening",
+      "aliases": [
+        "Hardening"
+      ],
+      "definition": "Reducing a device's attack surface by changing default credentials, disabling unused ports and services, replacing cleartext management with SSH and HTTPS, patching firmware, and restricting management access.",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dfs",
+      "term": "DFS",
+      "aliases": [
+        "Dynamic frequency selection"
+      ],
+      "definition": "A mechanism, defined with 802.11h, that makes access points on certain 5 GHz channels listen for radar and move to another channel if radar is detected. Regulators in many countries require it on those shared channels.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dhcp",
+      "term": "DHCP",
+      "aliases": [
+        "Dynamic Host Configuration Protocol"
+      ],
+      "definition": "A protocol that automatically leases IP addresses, subnet masks, default gateways, DNS servers, and other settings to clients. Servers listen on UDP 67 and clients use UDP 68; the exchange follows Discover, Offer, Request, Acknowledge (DORA).",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dhcp-relay",
+      "term": "DHCP relay",
+      "aliases": [
+        "IP helper",
+        "ip helper-address",
+        "DHCP relay agent"
+      ],
+      "definition": "A router or Layer 3 switch function that receives DHCP broadcasts on a client subnet and forwards them as unicast to a DHCP server on another subnet, noting which subnet the request came from. Without it, clients on that subnet may fall back to APIPA addresses.",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dhcp-scope-exhaustion",
+      "term": "DHCP scope exhaustion",
+      "aliases": [
+        "Address pool exhaustion",
+        "DHCP pool exhaustion"
+      ],
+      "definition": "A condition where a DHCP server has no free addresses left to lease. New clients fail to get an address and often self-assign a 169.254.x.x link-local address; enlarging the scope or shortening lease times helps.",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dhcp-snooping",
+      "term": "DHCP snooping",
+      "aliases": [],
+      "definition": "A switch feature that trusts DHCP server messages only on designated ports and drops them elsewhere, blocking rogue DHCP servers. Its table of address leases is also used by Dynamic ARP Inspection.",
+      "objectiveIds": [
+        "4.3",
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dig",
+      "term": "dig",
+      "aliases": [
+        "Domain Information Groper"
+      ],
+      "definition": "A DNS query tool common on Linux and macOS that shows detailed answers, including record types, TTLs, and which server responded. It is useful for inspecting specific records such as MX or NS.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-divide-and-conquer",
+      "term": "Divide and conquer",
+      "aliases": [],
+      "definition": "A troubleshooting approach that starts in the middle of the OSI model, often with a Layer 3 test such as pinging the gateway, then moves up or down based on the result. It is the alternative to working top-to-bottom or bottom-to-top.",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dns",
+      "term": "DNS",
+      "aliases": [
+        "Domain Name System"
+      ],
+      "definition": "The hierarchical naming system that resolves host names such as `www.example.com` to IP addresses and other records. It uses port 53, normally over UDP for queries, with TCP for zone transfers and large responses.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dns-poisoning",
+      "term": "DNS poisoning",
+      "aliases": [
+        "DNS spoofing",
+        "DNS cache poisoning"
+      ],
+      "definition": "Supplying forged DNS answers, or getting a resolver to cache them, so users are sent to an attacker's address while the correct name is displayed. DNSSEC and hardened, patched resolvers reduce the risk.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dnssec",
+      "term": "DNSSEC",
+      "aliases": [
+        "Domain Name System Security Extensions"
+      ],
+      "definition": "Extensions that digitally sign DNS records so resolvers can verify an answer really came from the zone owner and was not altered. It protects integrity against DNS poisoning but does not encrypt queries.",
+      "objectiveIds": [
+        "3.4",
+        "4.3",
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-doh",
+      "term": "DoH",
+      "aliases": [
+        "DNS over HTTPS"
+      ],
+      "definition": "Sending DNS queries inside HTTPS on port 443 so they are encrypted and blend in with web traffic. It protects query privacy from eavesdroppers but can also bypass an organization's DNS filtering.",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dot",
+      "term": "DoT",
+      "aliases": [
+        "DNS over TLS"
+      ],
+      "definition": "Sending DNS queries inside a TLS session on TCP port 853 so they are encrypted in transit. Because it uses a dedicated port, it is easier for network teams to identify and manage than DNS over HTTPS.",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-dual-stack",
+      "term": "Dual stack",
+      "aliases": [
+        "dual-stack"
+      ],
+      "definition": "Running IPv4 and IPv6 side by side on the same devices and interfaces, so hosts can use whichever protocol the destination supports. It is the most common approach for migrating gradually to IPv6.",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-duplex-mismatch",
+      "term": "Duplex mismatch",
+      "aliases": [],
+      "definition": "A link where one side runs full duplex and the other half duplex, often because only one side was hard-coded. It causes slow transfers, CRC errors, runts, and late collisions; set both sides to auto-negotiate or configure them identically.",
+      "objectiveIds": [
+        "5.2",
+        "5.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-duplicate-ip-address",
+      "term": "Duplicate IP address",
+      "aliases": [
+        "IP address conflict"
+      ],
+      "definition": "Two devices configured with the same IP address, causing intermittent connectivity for both as other hosts' ARP caches switch between the two MAC addresses. ARP tables and switch MAC tables help locate the second device.",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-east-west-traffic",
+      "term": "East-west traffic",
+      "aliases": [
+        "east-west"
+      ],
+      "definition": "Traffic that flows between devices inside a data center or network, such as server-to-server communication. North-south traffic instead enters or leaves the network, such as client requests from the internet. Heavy east-west traffic favors spine and leaf designs.",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-eigrp",
+      "term": "EIGRP",
+      "aliases": [
+        "Enhanced Interior Gateway Routing Protocol"
+      ],
+      "definition": "An advanced distance-vector (often called hybrid) interior routing protocol developed by Cisco. By default its metric is based mainly on bandwidth and delay, and it can keep a precomputed loop-free backup path (a feasible successor) so it switches over almost instantly when the best route fails.",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-elasticity",
+      "term": "Elasticity",
+      "aliases": [
+        "cloud elasticity"
+      ],
+      "definition": "The ability of a cloud environment to add and remove resources automatically as demand rises and falls, so capacity tracks load and you pay only for what you use. Scalability means the system can grow; elasticity means it grows and shrinks on its own.",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-encapsulation",
+      "term": "Encapsulation",
+      "aliases": [
+        "Decapsulation"
+      ],
+      "definition": "The process of each layer wrapping the data from the layer above with its own header (and, at Layer 2, a trailer) on the way down the stack. The receiver reverses it, called decapsulation. Data becomes segments or datagrams at Layer 4, packets at Layer 3, frames at Layer 2, and bits at Layer 1.",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-enterprise-mode",
+      "term": "Enterprise mode",
+      "aliases": [
+        "WPA2-Enterprise",
+        "802.1X wireless authentication"
+      ],
+      "definition": "A wireless security mode that authenticates each user or device individually through 802.1X, an EAP method, and a RADIUS server. It allows per-user revocation and accountability, which is why organizations choose it over a shared passphrase.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-eos",
+      "term": "EOS",
+      "aliases": [
+        "End of support",
+        "End-of-support"
+      ],
+      "definition": "The point at which a vendor stops providing patches, fixes, and technical support for a product. Running equipment or software past this date is a security and operational risk because new vulnerabilities will not be fixed.",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-error-disabled",
+      "term": "Error-disabled",
+      "aliases": [
+        "Err-disabled",
+        "Error disabled port"
+      ],
+      "definition": "A port state where the switch has shut the interface automatically because a protection feature, such as port security or BPDU guard, was triggered. The cause must be fixed before the port is re-enabled, or it will shut down again.",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-evil-twin",
+      "term": "Evil twin",
+      "aliases": [],
+      "definition": "A malicious access point that copies the SSID of a legitimate network to lure users into connecting. It targets users rather than plugging into the network, and enables credential theft and traffic interception.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-fhrp",
+      "term": "FHRP",
+      "aliases": [
+        "First Hop Redundancy Protocol"
+      ],
+      "definition": "A family of protocols that let two or more routers share a virtual IP address used as hosts' default gateway. If the active router fails, another takes over the virtual address, so hosts keep reaching other subnets without any reconfiguration. VRRP is the open standard; HSRP is Cisco's.",
+      "objectiveIds": [
+        "2.1",
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-firewall",
+      "term": "Firewall",
+      "aliases": [
+        "stateful firewall",
+        "NGFW",
+        "next-generation firewall"
+      ],
+      "definition": "A device or software that permits or blocks traffic according to a rule set. A stateful firewall tracks connections so return traffic for an allowed session is let back in automatically; a next-generation firewall adds application awareness and deeper inspection beyond addresses and ports.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ftp",
+      "term": "FTP",
+      "aliases": [
+        "File Transfer Protocol"
+      ],
+      "definition": "A legacy file transfer protocol that uses TCP 21 for commands and TCP 20 for data in active mode. It sends credentials and data unencrypted, so SFTP or FTPS are preferred where security matters.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-giant",
+      "term": "Giant",
+      "aliases": [
+        "Oversized frame"
+      ],
+      "definition": "A frame larger than the maximum size an interface accepts. Giants usually indicate an MTU mismatch, such as jumbo frames enabled on one side of a link only.",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-golden-configuration",
+      "term": "Golden configuration",
+      "aliases": [
+        "Baseline configuration",
+        "Configuration baseline"
+      ],
+      "definition": "An approved standard configuration that devices of a given type should match. Comparing each device's running configuration against it reveals drift, such as unapproved changes, and speeds rebuilding a failed device.",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-gre",
+      "term": "GRE",
+      "aliases": [
+        "Generic Routing Encapsulation"
+      ],
+      "definition": "A tunneling protocol (IP protocol 47) that wraps one packet inside another so traffic, including multicast and routing protocol updates, can cross an intermediate network. GRE provides no encryption, so it is often paired with IPsec.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-honeypot",
+      "term": "Honeypot",
+      "aliases": [],
+      "definition": "A decoy system made to look valuable so attackers interact with it. Because no legitimate user should touch it, any activity is suspicious and helps defenders detect intrusions and study techniques; it must be isolated from real systems.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-hot-aisle-cold-aisle",
+      "term": "Hot aisle/cold aisle",
+      "aliases": [
+        "Hot aisle",
+        "Cold aisle"
+      ],
+      "definition": "A data center layout where rows of racks face each other so equipment draws cool air from shared cold aisles and exhausts warm air into hot aisles. Every device must match the airflow direction, such as port-side intake or exhaust, or it ends up breathing hot air.",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-hot-site",
+      "term": "Hot site",
+      "aliases": [],
+      "definition": "A fully equipped recovery site that is running and kept synchronized, or nearly so, with production. It allows recovery in minutes to hours and is the most expensive disaster recovery site option.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-https",
+      "term": "HTTPS",
+      "aliases": [
+        "Hypertext Transfer Protocol Secure",
+        "HTTP over TLS"
+      ],
+      "definition": "HTTP protected with TLS encryption, on TCP 443 (HTTP/3 uses UDP 443). It provides confidentiality, integrity, and server authentication for web traffic, unlike plain HTTP on TCP 80.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-hub-and-spoke",
+      "term": "Hub and spoke",
+      "aliases": [
+        "star topology",
+        "hub-and-spoke topology"
+      ],
+      "definition": "A topology in which every site or device connects to a central point, such as branches routing through headquarters. It is simple and inexpensive to manage, but the hub is a single point of failure and spoke-to-spoke traffic must pass through it.",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-iaas",
+      "term": "IaaS",
+      "aliases": [
+        "Infrastructure as a Service"
+      ],
+      "definition": "A cloud service model where the provider supplies virtualized compute, storage, and networking and the customer manages the operating systems, applications, and data on top. It offers the most control of the main service models, and the most customer responsibility.",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-iac",
+      "term": "IaC",
+      "aliases": [
+        "Infrastructure as Code"
+      ],
+      "definition": "Defining network and server configuration in machine-readable files that are kept in version control and applied by automation tools. It makes deployments repeatable, helps detect and fix configuration drift, and lets changes be reviewed and rolled back like software.",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-icmp",
+      "term": "ICMP",
+      "aliases": [
+        "Internet Control Message Protocol"
+      ],
+      "definition": "A Network layer protocol (IP protocol 1) that carries error and diagnostic messages rather than user data. `ping` uses echo request and echo reply, and `traceroute` relies on time exceeded messages returned when a packet's TTL runs out. It has no port numbers.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-idf",
+      "term": "IDF",
+      "aliases": [
+        "Intermediate distribution frame",
+        "Telecommunications closet"
+      ],
+      "definition": "A wiring closet that serves a floor or area and links back to the MDF, usually over fiber. It holds access switches and patch panels, and its placement keeps copper runs to desks within the 100-meter Ethernet limit.",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ids",
+      "term": "IDS",
+      "aliases": [
+        "Intrusion Detection System"
+      ],
+      "definition": "A system that watches a copy of network traffic for signs of attack, using signatures of known threats or anomalies from a normal baseline, and raises alerts. Because it sits out of band, it does not stop traffic itself and cannot slow the network down.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-internet-gateway",
+      "term": "Internet gateway",
+      "aliases": [
+        "IGW"
+      ],
+      "definition": "A cloud gateway attached to a VPC that allows two-way traffic between the internet and resources in public subnets that have public IP addresses. A subnet becomes public when its route table points internet-bound traffic at the internet gateway.",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ipam",
+      "term": "IPAM",
+      "aliases": [
+        "IP address management"
+      ],
+      "definition": "The practice, usually supported by a tool, of tracking subnets and which IP addresses are assigned, reserved, or free, along with related DHCP scopes and DNS records. It prevents the address conflicts and drift that come from spreadsheets.",
+      "objectiveIds": [
+        "3.1",
+        "3.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ipconfig",
+      "term": "ipconfig",
+      "aliases": [],
+      "definition": "The Windows command that displays IP settings and manages DHCP leases. `ipconfig /all` shows the address, mask, gateway, and DNS servers, while `/release` and `/renew` request a new lease.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ips",
+      "term": "IPS",
+      "aliases": [
+        "Intrusion Prevention System"
+      ],
+      "definition": "A system placed inline in the traffic path that detects attacks the same way an IDS does but can also drop or block the offending traffic in real time. Being inline means a failure or false positive can disrupt legitimate traffic.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ipsec",
+      "term": "IPsec",
+      "aliases": [
+        "IP Security",
+        "Internet Protocol Security"
+      ],
+      "definition": "A suite of protocols that authenticates and encrypts traffic at the network layer. It is widely used for site-to-site VPNs and some remote-access VPNs, protecting every application that crosses the tunnel without changing the applications.",
+      "objectiveIds": [
+        "1.4",
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ipv6",
+      "term": "IPv6",
+      "aliases": [
+        "Internet Protocol version 6"
+      ],
+      "definition": "The successor to IPv4, using 128-bit addresses written as eight groups of hex digits, which ends address exhaustion. Leading zeros can be dropped and one run of zero groups shortened to `::`. IPv6 has no broadcast, relying on multicast instead.",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-jitter",
+      "term": "Jitter",
+      "aliases": [
+        "Packet delay variation"
+      ],
+      "definition": "Variation in latency from one packet to the next. High jitter makes voice and video choppy even when average latency is acceptable; QoS and reducing congestion are the usual fixes.",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-jump-box",
+      "term": "Jump box",
+      "aliases": [
+        "Jump host",
+        "Jump server",
+        "Bastion host"
+      ],
+      "definition": "A hardened system administrators connect to first before reaching sensitive devices, which only accept management connections from it. It gives one controlled, logged entry point, so it must itself be tightly secured.",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-lacp",
+      "term": "LACP",
+      "aliases": [
+        "Link Aggregation Control Protocol",
+        "IEEE 802.3ad",
+        "IEEE 802.1AX"
+      ],
+      "definition": "The standards-based protocol switches and servers use to negotiate and monitor a link aggregation bundle. It was introduced in IEEE 802.3ad and now lives in IEEE 802.1AX, so it works between equipment from different vendors.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-latency",
+      "term": "Latency",
+      "aliases": [
+        "Delay",
+        "Round-trip time",
+        "RTT"
+      ],
+      "definition": "The time a packet takes to travel from source to destination, often measured as round-trip time in milliseconds. Distance, hop count, queuing, and processing all add to it, and real-time applications suffer first.",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ldap",
+      "term": "LDAP",
+      "aliases": [
+        "Lightweight Directory Access Protocol",
+        "LDAPS"
+      ],
+      "definition": "A protocol for querying and modifying directory services, such as looking up users, groups, and computers, on port 389. LDAPS is LDAP secured with TLS on TCP 636.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-least-privilege",
+      "term": "Least privilege",
+      "aliases": [
+        "Principle of least privilege"
+      ],
+      "definition": "Giving each user, device, or service only the access needed for its job and nothing more. If an account is compromised, the attacker inherits only those limited rights.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-leo",
+      "term": "LEO",
+      "aliases": [
+        "Low Earth Orbit",
+        "LEO satellite"
+      ],
+      "definition": "Satellite internet using large constellations of satellites orbiting relatively close to Earth. Because the signal travels a much shorter distance than to a geostationary (GEO) satellite about 35,786 km up, latency is far lower and suitable for interactive applications.",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-link-aggregation",
+      "term": "Link aggregation",
+      "aliases": [
+        "LAG",
+        "Port channel",
+        "EtherChannel",
+        "NIC teaming",
+        "Bonding"
+      ],
+      "definition": "Combining several physical links into one logical link for more total bandwidth and redundancy. If a member link fails, traffic continues on the others, but a single flow usually still travels over one member, so it does not speed up an individual transfer.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-lldp",
+      "term": "LLDP",
+      "aliases": [
+        "Link Layer Discovery Protocol"
+      ],
+      "definition": "A vendor-neutral IEEE discovery protocol in which directly connected devices advertise their name, model, port, and often management address. It answers what is plugged into a port without visiting the wiring closet.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-load-balancer",
+      "term": "Load balancer",
+      "aliases": [
+        "LB",
+        "application delivery controller"
+      ],
+      "definition": "An appliance or service that spreads incoming requests across a pool of servers using methods such as round robin or least connections. It runs health checks and stops sending traffic to servers that fail them, improving both capacity and availability.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-longest-prefix-match",
+      "term": "Longest prefix match",
+      "aliases": [
+        "Most specific route"
+      ],
+      "definition": "The first rule a router applies when choosing a route: the entry with the longest matching prefix wins, regardless of how it was learned. A `/24` route beats a `/16`, which beats the `/0` default route.",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-loopback-address",
+      "term": "Loopback address",
+      "aliases": [
+        "loopback",
+        "localhost",
+        "127.0.0.1"
+      ],
+      "definition": "The `127.0.0.0/8` block (and `::1` in IPv6) that a host uses to send traffic to itself without it ever leaving the machine. Pinging `127.0.0.1` checks that the local TCP/IP stack works, independent of the network card or cable.",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-mac-address",
+      "term": "MAC address",
+      "aliases": [
+        "Media Access Control address",
+        "hardware address",
+        "physical address"
+      ],
+      "definition": "A 48-bit Layer 2 address assigned to a network interface, usually written as 12 hex digits such as `00:1A:2B:3C:4D:5E`. The first half identifies the manufacturer. Switches forward frames using MAC addresses, and they only matter on the local segment; routers rewrite the Layer 2 header at every hop.",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-mac-filtering",
+      "term": "MAC filtering",
+      "aliases": [],
+      "definition": "Allowing or denying devices based on their MAC address. It is easy to bypass because MAC addresses are visible on the network and can be changed in software, so it is only a minor extra layer.",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-mac-flooding",
+      "term": "MAC flooding",
+      "aliases": [
+        "CAM table overflow"
+      ],
+      "definition": "An attack that sends frames with large numbers of fake source MAC addresses until a switch's MAC address table fills. The switch then floods unknown unicast frames out all ports in the VLAN, letting the attacker capture traffic; port security prevents it.",
+      "objectiveIds": [
+        "4.2",
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-malware",
+      "term": "Malware",
+      "aliases": [
+        "Malicious software"
+      ],
+      "definition": "Any software designed to harm, spy on, or take control of systems, including viruses, worms, trojans, ransomware, spyware, and rootkits. A worm spreads across a network on its own, while a virus needs its host file to be run.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-mdf",
+      "term": "MDF",
+      "aliases": [
+        "Main distribution frame"
+      ],
+      "definition": "The central telecommunications room where outside services and the provider demarcation enter a building, usually holding core switches, routers, and firewalls. Intermediate closets connect back to it over backbone cabling.",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-mfa",
+      "term": "MFA",
+      "aliases": [
+        "Multifactor authentication",
+        "Two-factor authentication",
+        "2FA"
+      ],
+      "definition": "Authentication that requires proof from two or more different factor categories, such as something you know, have, or are. Two items from the same category, like a password and a PIN, do not count as MFA.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-mtbf",
+      "term": "MTBF",
+      "aliases": [
+        "Mean time between failures"
+      ],
+      "definition": "The average operating time between failures of a repairable system. Higher is better, but it is a statistical average across many units and does not predict when one particular device will fail.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-mttr",
+      "term": "MTTR",
+      "aliases": [
+        "Mean time to repair",
+        "Mean time to restore"
+      ],
+      "definition": "The average time it takes to fix a failed component or restore a service. Lower is better, and it should fit comfortably within the recovery time objective.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-mtu",
+      "term": "MTU",
+      "aliases": [
+        "Maximum transmission unit",
+        "MTU mismatch"
+      ],
+      "definition": "The largest packet an interface will send without fragmenting, 1500 bytes by default on Ethernet. A mismatch, such as jumbo frames on only one side, causes giants, drops, or connections that hang on large transfers.",
+      "objectiveIds": [
+        "5.4",
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-multimode-fiber",
+      "term": "Multimode fiber",
+      "aliases": [
+        "MMF"
+      ],
+      "definition": "Optical fiber with a wider core that carries many light paths, usually driven by lower-cost light sources. Modal dispersion limits it to shorter distances, typically within a building or data center, but its optics are cheaper than single-mode optics.",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-multitenancy",
+      "term": "Multitenancy",
+      "aliases": [
+        "multi-tenancy"
+      ],
+      "definition": "An architecture in which many customers share the same physical infrastructure while being kept logically separate. It makes public cloud economical, but depends on strong isolation and can expose tenants to a noisy neighbor using a large share of resources.",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-nac",
+      "term": "NAC",
+      "aliases": [
+        "Network access control"
+      ],
+      "definition": "Controls that decide whether a device may join the network and what it can reach, based on identity, device type, or posture such as up-to-date antivirus. Port security, 802.1X, and MAC filtering are common building blocks.",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-nas",
+      "term": "NAS",
+      "aliases": [
+        "Network Attached Storage"
+      ],
+      "definition": "A storage appliance that shares files over an ordinary IP network using file-sharing protocols such as SMB or NFS. Clients see folders and files (file-level access), which makes NAS simple to deploy for shared departmental storage.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-nat",
+      "term": "NAT",
+      "aliases": [
+        "Network Address Translation"
+      ],
+      "definition": "Rewriting IP addresses as traffic passes through a router or firewall, most often so hosts with private addresses can share public ones. Port Address Translation (NAT overload) maps many inside hosts to a single public address by tracking source ports.",
+      "objectiveIds": [
+        "1.7",
+        "2.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-nat-gateway",
+      "term": "NAT gateway",
+      "aliases": [
+        "cloud NAT"
+      ],
+      "definition": "A managed cloud service that lets resources in private subnets start outbound connections to the internet, for example to download updates, while blocking connections that originate from the internet. It sits in a public subnet and private subnets route to it.",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-nat64",
+      "term": "NAT64",
+      "aliases": [],
+      "definition": "A translation method that lets IPv6-only clients reach IPv4-only servers by converting between the two protocols at a gateway. It is usually paired with DNS64, which creates synthetic IPv6 addresses for destinations that only have IPv4 records.",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-native-vlan",
+      "term": "Native VLAN",
+      "aliases": [
+        "Untagged VLAN"
+      ],
+      "definition": "The one VLAN whose frames cross an 802.1Q trunk without a tag; VLAN 1 by default. Both ends of a trunk must agree on it, and many organizations change it to an unused VLAN ID as a hardening step.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-netflow",
+      "term": "NetFlow",
+      "aliases": [
+        "Flow data",
+        "IPFIX"
+      ],
+      "definition": "Cisco's flow export format, standardized as IPFIX, which summarizes conversations instead of capturing full packets, recording addresses, ports, protocol, and byte and packet counts. Flow data answers who is talking to whom and how much, making it ideal for finding top talkers; sFlow is a similar sampling-based alternative.",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-netstat",
+      "term": "netstat",
+      "aliases": [
+        "ss"
+      ],
+      "definition": "A command that shows active connections, listening ports, and routing information, available on Windows, Linux, and macOS. On modern Linux, `ss` is the preferred replacement; both confirm whether a service is listening.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-network-segmentation",
+      "term": "Network segmentation",
+      "aliases": [
+        "Segmentation"
+      ],
+      "definition": "Dividing a network into separate zones, using VLANs, subnets, firewalls, and ACLs, so that a compromise or fault in one zone does not spread. IoT, OT/ICS, guest, and BYOD devices are common candidates for their own segments.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-network-tap",
+      "term": "Network tap",
+      "aliases": [
+        "TAP",
+        "Test access point"
+      ],
+      "definition": "A hardware device placed inline on a link that copies all traffic in both directions to a monitoring port. It gives more reliable full-duplex captures than a switch port mirror.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-nfv",
+      "term": "NFV",
+      "aliases": [
+        "Network Functions Virtualization"
+      ],
+      "definition": "Running network functions such as routers, firewalls, and load balancers as software on standard servers or cloud instances instead of dedicated hardware. Virtual appliances can be deployed, scaled, and moved far faster than physical boxes.",
+      "objectiveIds": [
+        "1.2",
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-nmap",
+      "term": "Nmap",
+      "aliases": [
+        "Network Mapper"
+      ],
+      "definition": "A network scanner that discovers live hosts, open ports, running services, and sometimes operating systems. It helps confirm a port is reachable through a firewall or find unknown devices, and should only be used on networks you are authorized to scan.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-non-overlapping-channels",
+      "term": "Non-overlapping channels",
+      "aliases": [
+        "Channels 1, 6, and 11"
+      ],
+      "definition": "Wi-Fi channels whose frequencies do not overlap, so neighboring APs on them do not corrupt each other's signals. In the 2.4 GHz band in North America, only channels 1, 6, and 11 are non-overlapping at 20 MHz; 5 GHz and 6 GHz offer many more.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-nslookup",
+      "term": "nslookup",
+      "aliases": [],
+      "definition": "A command available on Windows, Linux, and macOS for querying DNS servers. If a host is reachable by IP but not by name, nslookup checks whether name resolution is the problem.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ntp",
+      "term": "NTP",
+      "aliases": [
+        "Network Time Protocol"
+      ],
+      "definition": "A protocol that keeps device clocks synchronized over UDP 123, organizing sources into strata: reference clocks are stratum 0 and each server hop adds one. Accurate time matters for logs, certificates, and authentication.",
+      "objectiveIds": [
+        "1.4",
+        "3.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-on-path-attack",
+      "term": "On-path attack",
+      "aliases": [
+        "Man-in-the-middle",
+        "MITM",
+        "Adversary-in-the-middle"
+      ],
+      "definition": "An attack where the attacker sits between two parties so their traffic passes through the attacker, who can read, alter, or drop it. ARP poisoning, rogue DHCP, DNS poisoning, and evil twins are common ways to get on path; encryption with certificate validation limits the damage.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-osi-model",
+      "term": "OSI model",
+      "aliases": [
+        "Open Systems Interconnection reference model",
+        "OSI reference model"
+      ],
+      "definition": "An ISO framework that splits network communication into seven layers: Physical, Data Link, Network, Transport, Session, Presentation, and Application. Real networks run TCP/IP, but the OSI layers remain the common language for describing where a device, protocol, or fault sits.",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ospf",
+      "term": "OSPF",
+      "aliases": [
+        "Open Shortest Path First"
+      ],
+      "definition": "An open-standard link-state interior routing protocol. Routers flood link-state advertisements so each builds the same map of its area, then compute best paths with the shortest path first algorithm using a bandwidth-based cost. Large designs are split into areas that all connect to backbone area 0.",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-out-of-band-management",
+      "term": "Out-of-band management",
+      "aliases": [
+        "OOB management",
+        "OOBM"
+      ],
+      "definition": "Managing devices over a path separate from the production network, such as a console server reached through a dedicated network or cellular link. It still works when the production network is down, unlike in-band management.",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-paas",
+      "term": "PaaS",
+      "aliases": [
+        "Platform as a Service"
+      ],
+      "definition": "A cloud service model that provides a managed platform such as runtimes, databases, and development tools, so developers deploy code without maintaining servers or operating systems. The provider handles the underlying infrastructure and OS patching.",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-packet-loss",
+      "term": "Packet loss",
+      "aliases": [],
+      "definition": "The percentage of packets that never reach their destination. It forces TCP retransmissions and creates gaps in real-time media; congestion, physical errors, faulty hardware, and wireless interference are common causes.",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-pat",
+      "term": "PAT",
+      "aliases": [
+        "Port Address Translation",
+        "NAT overload",
+        "Many-to-one NAT"
+      ],
+      "definition": "A form of NAT that lets many inside hosts share one public IP address by giving each session a unique source port and tracking the mapping. It is what nearly every home router and small office firewall does for internet access.",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-pci-dss",
+      "term": "PCI DSS",
+      "aliases": [
+        "Payment Card Industry Data Security Standard"
+      ],
+      "definition": "A security standard that applies to organizations that store, process, or transmit payment card data. It requires controls such as encrypting cardholder data over public networks, and segmenting the cardholder environment reduces how much of the network is in scope.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-pdu",
+      "term": "PDU",
+      "aliases": [
+        "Power distribution unit",
+        "Rack PDU"
+      ],
+      "definition": "A rack-mounted power strip that distributes power to equipment. Metered PDUs report current draw, and switched or managed PDUs let staff power cycle individual outlets remotely, which helps when a device at a remote site freezes.",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-phishing",
+      "term": "Phishing",
+      "aliases": [
+        "Spear phishing",
+        "Vishing",
+        "Smishing"
+      ],
+      "definition": "A social engineering attack using fraudulent messages to make victims click links, open attachments, or reveal credentials. Variants include targeted spear phishing, voice-based vishing, and SMS-based smishing.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ping",
+      "term": "ping",
+      "aliases": [],
+      "definition": "A command that sends ICMP echo requests and reports replies and round-trip times. It tests basic reachability and latency, but a failure does not always mean a host is down because many firewalls block ICMP.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-pki",
+      "term": "PKI",
+      "aliases": [
+        "Public key infrastructure"
+      ],
+      "definition": "The combination of certificates, certificate authorities, policies, and revocation methods that lets systems trust that a public key belongs to a particular identity. HTTPS, many VPNs, and 802.1X with EAP-TLS rely on it.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-plenum-cable",
+      "term": "Plenum cable",
+      "aliases": [
+        "plenum-rated cable",
+        "CMP"
+      ],
+      "definition": "Cable with a fire-resistant jacket that produces little smoke and fewer toxic fumes when burned. Fire codes require it in plenum spaces, the air-handling areas above drop ceilings or below raised floors; non-plenum (PVC) cable is cheaper but not allowed there.",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-poe-budget",
+      "term": "PoE budget",
+      "aliases": [
+        "Power budget",
+        "PoE power budget"
+      ],
+      "definition": "The total power a switch can supply to Power over Ethernet devices across all ports. When it is used up, new devices may not power on or lower-priority ports may lose power.",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-port-mirroring",
+      "term": "Port mirroring",
+      "aliases": [
+        "SPAN",
+        "Switched Port Analyzer",
+        "Monitor port"
+      ],
+      "definition": "A switch feature that copies traffic from chosen ports or VLANs to another port where an analyzer or sensor is connected. It is needed because a switch normally forwards unicast traffic only to its destination port.",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-port-security",
+      "term": "Port security",
+      "aliases": [],
+      "definition": "A switch feature that limits which MAC addresses, or how many, may use a port, and drops traffic, logs, or shuts the port when the limit is violated. It stops MAC flooding and unauthorized devices plugged into wall jacks.",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-protocol-analyzer",
+      "term": "Protocol analyzer",
+      "aliases": [
+        "Packet analyzer",
+        "Packet sniffer",
+        "Wireshark"
+      ],
+      "definition": "Software that captures frames and decodes every header and field, showing exactly what was exchanged, such as whether a DHCP server replied. Wireshark is the best-known example; on switched networks it needs a port mirror or tap to see other hosts' traffic.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-proxy-server",
+      "term": "Proxy server",
+      "aliases": [
+        "forward proxy",
+        "reverse proxy",
+        "proxy"
+      ],
+      "definition": "An intermediary that makes requests on behalf of others. A forward proxy sits in front of clients and is used for content filtering, caching, and hiding internal addresses; a reverse proxy sits in front of servers, receiving requests from the internet and passing them to the right back-end system.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ptp",
+      "term": "PTP",
+      "aliases": [
+        "Precision Time Protocol",
+        "IEEE 1588"
+      ],
+      "definition": "A time synchronization protocol aimed at sub-microsecond accuracy, often using hardware timestamping in network cards and switches. It is used where NTP's millisecond accuracy is not enough, such as finance, industrial control, and telecom.",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-qos",
+      "term": "QoS",
+      "aliases": [
+        "Quality of Service"
+      ],
+      "definition": "Techniques that classify and prioritize traffic so time-sensitive flows such as voice and video get preference when links are congested. Traffic is marked with DSCP values in the IP header or 802.1p priority bits in an Ethernet tag, then queued according to those markings.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-rack-unit",
+      "term": "Rack unit",
+      "aliases": [
+        "U",
+        "RU"
+      ],
+      "definition": "The standard measure of vertical space in an equipment rack: 1U is 1.75 inches (44.45 mm). Devices are sized in U, and a common full-height 19-inch rack provides 42U.",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-radius",
+      "term": "RADIUS",
+      "aliases": [
+        "Remote Authentication Dial-In User Service"
+      ],
+      "definition": "An open-standard AAA protocol often used for network access, such as 802.1X Wi-Fi, wired port authentication, and VPN logins. It runs over UDP (commonly ports 1812 and 1813) and encrypts only the password field.",
+      "objectiveIds": [
+        "4.1",
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-rdp",
+      "term": "RDP",
+      "aliases": [
+        "Remote Desktop Protocol"
+      ],
+      "definition": "A Microsoft protocol for graphical remote control of a computer's desktop, on TCP 3389 (UDP 3389 is also used). It should be reached through a VPN or gateway rather than exposed directly to the internet.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-rfc-1918",
+      "term": "RFC 1918",
+      "aliases": [
+        "private IPv4 addresses",
+        "private address space"
+      ],
+      "definition": "The standard that reserves three IPv4 ranges for private use: `10.0.0.0/8`, `172.16.0.0/12`, and `192.168.0.0/16`. These addresses are not routed on the public internet, so hosts using them need NAT to reach it.",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-risk",
+      "term": "Risk",
+      "aliases": [],
+      "definition": "The combination of how likely a threat is to exploit a vulnerability and how much damage would result. Risk is lowered by removing vulnerabilities or reducing impact, for example through segmentation and backups.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-rogue-access-point",
+      "term": "Rogue access point",
+      "aliases": [
+        "Rogue AP"
+      ],
+      "definition": "A wireless access point connected to the network without authorization. It creates a back door that bypasses wired security controls and firewalls; wireless intrusion detection, site surveys, and 802.1X help find and block it.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-rogue-dhcp-server",
+      "term": "Rogue DHCP server",
+      "aliases": [],
+      "definition": "An unauthorized DHCP server that hands out addresses, often with a wrong or malicious gateway or DNS server. It may be an attacker or simply a consumer router plugged in by mistake; DHCP snooping stops it.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-router-on-a-stick",
+      "term": "Router on a stick",
+      "aliases": [
+        "Subinterface",
+        "Inter-VLAN routing with subinterfaces"
+      ],
+      "definition": "An inter-VLAN routing design in which one physical router interface connected to a switch trunk is split into logical subinterfaces, one per VLAN. Each subinterface uses 802.1Q tagging and holds the default gateway address for its VLAN.",
+      "objectiveIds": [
+        "2.1",
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-rpo",
+      "term": "RPO",
+      "aliases": [
+        "Recovery point objective"
+      ],
+      "definition": "The maximum amount of data loss, measured as time, that a business will accept after an incident. It looks backward to the last good copy and drives how often backups or replication must happen.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-rto",
+      "term": "RTO",
+      "aliases": [
+        "Recovery time objective"
+      ],
+      "definition": "The maximum time a service may be down before it must be restored. It looks forward from the outage and drives choices such as recovery site type, automation, and redundancy.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-runt",
+      "term": "Runt",
+      "aliases": [],
+      "definition": "An Ethernet frame smaller than the 64-byte minimum. Runts commonly result from collisions, such as those caused by a duplex mismatch, or from a faulty NIC.",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-saas",
+      "term": "SaaS",
+      "aliases": [
+        "Software as a Service"
+      ],
+      "definition": "A cloud service model that delivers a complete application over the internet, typically through a browser or subscription. The provider runs everything; the customer mainly manages users, settings, and its own data.",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-sae",
+      "term": "SAE",
+      "aliases": [
+        "Simultaneous Authentication of Equals",
+        "Dragonfly"
+      ],
+      "definition": "The password-based key exchange used by WPA3-Personal. Because each guess requires live interaction with the network, an attacker who captures a handshake cannot simply guess passwords offline, which was a weakness of WPA2-PSK.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-san",
+      "term": "SAN",
+      "aliases": [
+        "Storage Area Network"
+      ],
+      "definition": "A dedicated network that gives servers block-level access to shared storage, so the remote disks appear as if they were locally attached. SANs commonly use Fibre Channel or iSCSI and are built for high performance and low latency.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-sase",
+      "term": "SASE",
+      "aliases": [
+        "Secure Access Service Edge",
+        "SSE",
+        "Security Service Edge"
+      ],
+      "definition": "A cloud-delivered model that combines SD-WAN networking with security services such as secure web gateway, cloud access security broker, zero trust network access, and firewall as a service. The security-only portion is called SSE, so SASE is roughly SD-WAN plus SSE.",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-screened-subnet",
+      "term": "Screened subnet",
+      "aliases": [
+        "DMZ",
+        "Demilitarized zone",
+        "Perimeter network"
+      ],
+      "definition": "A network zone for public-facing servers, such as web or mail servers, that the internet can reach but that is separated from the internal network by firewall rules. A compromised server there does not give direct access to internal systems.",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-sd-wan",
+      "term": "SD-WAN",
+      "aliases": [
+        "Software-Defined Wide Area Network"
+      ],
+      "definition": "SDN principles applied to the WAN: a central controller manages branch connections over any mix of transports such as broadband, LTE, or MPLS. It is application aware, steering each application over the best available path, and supports zero-touch provisioning of new sites.",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-sdn",
+      "term": "SDN",
+      "aliases": [
+        "Software-Defined Networking"
+      ],
+      "definition": "An approach that separates the control plane (deciding where traffic goes) from the data plane (forwarding it) and centralizes control in a software controller. Administrators manage the network through the controller and its APIs instead of configuring each device by hand.",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-sfp",
+      "term": "SFP",
+      "aliases": [
+        "Small Form-factor Pluggable",
+        "SFP+",
+        "QSFP",
+        "QSFP+"
+      ],
+      "definition": "A family of hot-swappable transceiver modules that plug into switch and router ports so the same port can use different media and distances. SFP is designed for 1 Gbps and SFP+ for 10 Gbps; QSFP+ bundles four lanes for 40 Gbps. Both ends of a link must use compatible optics.",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-shielded-twisted-pair",
+      "term": "Shielded twisted pair",
+      "aliases": [
+        "STP",
+        "shielded twisted pair cable"
+      ],
+      "definition": "Twisted pair copper cable that adds foil or braided shielding around the pairs or the whole cable to resist electromagnetic interference. It suits electrically noisy environments but costs more and must be grounded properly to be effective.",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-siem",
+      "term": "SIEM",
+      "aliases": [
+        "Security information and event management"
+      ],
+      "definition": "A system that collects logs and events from many sources, normalizes them, correlates related events, and raises alerts. It is aimed at security monitoring and investigation, such as spotting failed logins across many devices.",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-single-mode-fiber",
+      "term": "Single-mode fiber",
+      "aliases": [
+        "SMF"
+      ],
+      "definition": "Optical fiber with a very narrow core that carries light in essentially one path from a laser source. Minimal dispersion lets it span many kilometers, making it the choice for long campus, metro, and carrier links.",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-sip",
+      "term": "SIP",
+      "aliases": [
+        "Session Initiation Protocol"
+      ],
+      "definition": "A signaling protocol that sets up, manages, and ends VoIP and video calls, using port 5060 (TCP or UDP) and TCP 5061 when secured with TLS. SIP handles call control only; the voice or video itself is carried separately, typically by RTP.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-site-survey",
+      "term": "Site survey",
+      "aliases": [
+        "Wireless site survey",
+        "Heat map"
+      ],
+      "definition": "A measurement of real Wi-Fi signal strength, interference, and coverage in a building, often presented as a heat map colored by signal strength over a floor plan. It is done to plan AP placement and to validate coverage after changes.",
+      "objectiveIds": [
+        "3.1",
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-site-to-site-vpn",
+      "term": "Site-to-site VPN",
+      "aliases": [
+        "Site-to-site tunnel"
+      ],
+      "definition": "A VPN that connects two networks, such as a branch and headquarters, through gateways at each end. Users need no VPN software because traffic is tunneled automatically, and IPsec is the most common technology.",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-sla",
+      "term": "SLA",
+      "aliases": [
+        "Service-level agreement"
+      ],
+      "definition": "A formal agreement in which a provider commits to measurable targets, such as uptime percentage, support response time, and restore time, and states the remedy, often service credits, if it misses them. It defines what a customer can actually hold a provider to.",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-slaac",
+      "term": "SLAAC",
+      "aliases": [
+        "Stateless address autoconfiguration"
+      ],
+      "definition": "The IPv6 method that lets hosts build their own addresses without a DHCP server. Routers advertise the network prefix in router advertisements, and each host adds its own interface ID, then checks for duplicates.",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-smb",
+      "term": "SMB",
+      "aliases": [
+        "Server Message Block",
+        "CIFS"
+      ],
+      "definition": "The protocol Windows uses for file and printer sharing, running directly over TCP 445. Because it is so widely used internally, SMB should not be exposed to the internet.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-smtp",
+      "term": "SMTP",
+      "aliases": [
+        "Simple Mail Transfer Protocol"
+      ],
+      "definition": "The protocol for sending and relaying email between mail servers, on TCP 25. Email clients submitting outgoing messages typically use TCP 587 secured with STARTTLS. Retrieving mail from a mailbox is handled by other protocols such as IMAP or POP3.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-snmp",
+      "term": "SNMP",
+      "aliases": [
+        "Simple Network Management Protocol"
+      ],
+      "definition": "A protocol for monitoring and managing network devices. A manager polls agents on devices over UDP 161 for values identified by OIDs, and agents send unsolicited trap messages to the manager over UDP 162 when events occur.",
+      "objectiveIds": [
+        "1.4",
+        "3.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-snmpv3",
+      "term": "SNMPv3",
+      "aliases": [
+        "SNMP version 3"
+      ],
+      "definition": "The version of SNMP that adds per-user authentication, message integrity, and optional encryption. Earlier versions 1 and 2c rely on community strings sent in cleartext, so SNMPv3 is the recommended choice.",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-spine-and-leaf",
+      "term": "Spine and leaf",
+      "aliases": [
+        "spine-leaf architecture",
+        "leaf-spine"
+      ],
+      "definition": "A data center design in which every leaf (access) switch connects to every spine switch, and servers connect only to leaves. Any server is the same small number of hops from any other, giving predictable latency for heavy east-west traffic and easy scaling by adding switches.",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-split-tunnel",
+      "term": "Split tunnel",
+      "aliases": [
+        "Split tunneling"
+      ],
+      "definition": "A VPN mode that sends only traffic for corporate networks through the tunnel while other internet traffic goes directly out. It saves headquarters bandwidth, but that internet traffic skips corporate inspection; a full tunnel sends everything through the VPN instead.",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ssh",
+      "term": "SSH",
+      "aliases": [
+        "Secure Shell"
+      ],
+      "definition": "An encrypted protocol on TCP 22 for remote command-line administration, replacing unencrypted Telnet on TCP 23. SFTP is a file transfer protocol that runs inside an SSH session on the same port; it is not the same thing as FTPS, which is FTP secured with TLS.",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ssid",
+      "term": "SSID",
+      "aliases": [
+        "Service set identifier",
+        "Network name"
+      ],
+      "definition": "The name a wireless network advertises and users select to connect, such as `Corp-WiFi`. The same SSID can be broadcast by many access points so clients can roam between them.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-stp",
+      "term": "STP",
+      "aliases": [
+        "Spanning Tree Protocol",
+        "IEEE 802.1D",
+        "Spanning tree"
+      ],
+      "definition": "A protocol that prevents Layer 2 loops by logically blocking redundant switch links until they are needed. Switches exchange BPDUs, elect a root bridge with the lowest bridge ID, and leave only one active path between any two points, which stops broadcast storms.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-subnet-mask",
+      "term": "Subnet mask",
+      "aliases": [
+        "netmask",
+        "network mask"
+      ],
+      "definition": "A 32-bit value that marks which bits of an IPv4 address identify the network and which identify the host, such as `255.255.255.0` (or `/24`). Hosts compare masked addresses to decide whether a destination is local or must go to the default gateway.",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-svi",
+      "term": "SVI",
+      "aliases": [
+        "Switch virtual interface",
+        "VLAN interface"
+      ],
+      "definition": "A logical Layer 3 interface for a VLAN on a switch, such as `interface vlan 10`. It gives a switch a management IP address and, on a multilayer switch, acts as the VLAN's default gateway so the switch can route between VLANs.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-syslog",
+      "term": "Syslog",
+      "aliases": [
+        "Syslog server",
+        "Syslog collector"
+      ],
+      "definition": "A standard for sending device log messages to a central collector, traditionally over UDP 514. Each message carries a facility and a severity from 0 (Emergency) to 7 (Debug), with lower numbers more severe.",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-tabletop-exercise",
+      "term": "Tabletop exercise",
+      "aliases": [
+        "Tabletop"
+      ],
+      "definition": "A discussion-based disaster recovery test in which staff walk through a scenario together without touching any systems. It is low-cost and good at exposing gaps in roles, communication, and documentation.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-tacacs",
+      "term": "TACACS+",
+      "aliases": [
+        "Terminal Access Controller Access-Control System Plus"
+      ],
+      "definition": "A Cisco-developed AAA protocol favored for administering routers and switches. It uses TCP port 49, encrypts the entire payload, and handles authentication, authorization, and accounting separately so individual commands can be authorized.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-tcp",
+      "term": "TCP",
+      "aliases": [
+        "Transmission Control Protocol"
+      ],
+      "definition": "A connection-oriented Layer 4 protocol (IP protocol 6) that sets up sessions with a three-way handshake (SYN, SYN-ACK, ACK) and provides sequencing, acknowledgments, retransmission, and windowed flow control. It is used where every byte must arrive intact, such as web, email, and file transfer.",
+      "objectiveIds": [
+        "1.4",
+        "1.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-tcpdump",
+      "term": "tcpdump",
+      "aliases": [],
+      "definition": "A command-line packet capture tool for Linux and other Unix-like systems. It captures traffic matching filters, such as a host or port, and can save it to a file for later analysis in a graphical tool.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-tdr",
+      "term": "TDR",
+      "aliases": [
+        "Time-domain reflectometer"
+      ],
+      "definition": "A copper cable tester that sends a pulse down the cable and times its reflection to estimate cable length and the distance to a break, short, or impedance change.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-three-tier-architecture",
+      "term": "Three-tier architecture",
+      "aliases": [
+        "three-tier hierarchical model",
+        "core-distribution-access"
+      ],
+      "definition": "A classic campus design with three layers: access switches connect end devices, distribution switches aggregate access switches and apply policy, and a high-speed core interconnects distribution blocks. It scales well for large campuses with many buildings.",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-toner-and-probe",
+      "term": "Toner and probe",
+      "aliases": [
+        "Tone generator",
+        "Fox and hound"
+      ],
+      "definition": "A two-part tool that places an audible signal on a cable so a probe can identify that cable at the other end. It is used to trace unlabeled runs through bundles and patch panels.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-traceroute",
+      "term": "traceroute",
+      "aliases": [
+        "tracert"
+      ],
+      "definition": "A command that lists each router hop toward a destination by sending probes with increasing TTL values and recording which routers report back. It is `tracert` on Windows and `traceroute` on Linux and macOS, and it shows where traffic stops or slows.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-troubleshooting-methodology",
+      "term": "Troubleshooting methodology",
+      "aliases": [
+        "CompTIA troubleshooting model"
+      ],
+      "definition": "A seven-step process: identify the problem; establish a theory of probable cause; test the theory; establish a plan of action and identify potential effects; implement or escalate; verify full functionality and add preventive measures; document findings. Following it avoids skipped evidence and repeat outages.",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-trunk-port",
+      "term": "Trunk port",
+      "aliases": [
+        "Trunk",
+        "Tagged port"
+      ],
+      "definition": "A switch port that carries traffic for multiple VLANs over one link, identifying each frame's VLAN with an 802.1Q tag (except the native VLAN). Trunks typically connect switches to each other, to routers, or to access points.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ttl",
+      "term": "TTL",
+      "aliases": [
+        "Time to Live",
+        "hop limit"
+      ],
+      "definition": "A counter that limits how long data lives. In IPv4 the TTL field is decremented by each router and the packet is discarded at zero, preventing endless routing loops (IPv6 calls it hop limit). In DNS, TTL is how long a resolver may cache a record before asking again.",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-tx-rx-transposed",
+      "term": "TX/RX transposed",
+      "aliases": [
+        "Transposed TX/RX",
+        "Reversed fiber strands"
+      ],
+      "definition": "A fault where the transmit and receive strands of a duplex link are swapped at one end, so each transmitter talks to the other transmitter and the link stays down. Swapping the strands at one end fixes it.",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-udp",
+      "term": "UDP",
+      "aliases": [
+        "User Datagram Protocol"
+      ],
+      "definition": "A connectionless Layer 4 protocol (IP protocol 17) that sends datagrams with no handshake, acknowledgments, or retransmission. Its low overhead suits real-time voice and video, DNS queries, DHCP, and other traffic where speed matters more than guaranteed delivery.",
+      "objectiveIds": [
+        "1.4",
+        "1.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-ups",
+      "term": "UPS",
+      "aliases": [
+        "Uninterruptible power supply"
+      ],
+      "definition": "A battery-backed device that keeps equipment running through brief outages, sags, and surges, and gives time for clean shutdown or a generator to start. Types range from standby to line-interactive to online double conversion, which has no transfer time.",
+      "objectiveIds": [
+        "2.4",
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-url-filtering",
+      "term": "URL filtering",
+      "aliases": [
+        "Web filtering"
+      ],
+      "definition": "Allowing or blocking web requests based on the site address or its category. It is often performed by a proxy, next-generation firewall, or cloud security service to keep users away from malicious or prohibited sites.",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-utp",
+      "term": "UTP",
+      "aliases": [
+        "Unshielded Twisted Pair"
+      ],
+      "definition": "Copper cable made of twisted wire pairs with no foil or braid shielding, terminated with RJ45 connectors for Ethernet. The twists cancel interference, and Ethernet runs are limited to 100 m. Higher categories such as Cat 6a support faster speeds, with Cat 6a carrying 10 Gbps over the full 100 m.",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-visual-fault-locator",
+      "term": "Visual fault locator",
+      "aliases": [
+        "VFL"
+      ],
+      "definition": "A tool that shines bright visible red light into a fiber so breaks, tight bends, and bad connectors glow where light escapes. It is useful for short runs and for confirming continuity.",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-vlan",
+      "term": "VLAN",
+      "aliases": [
+        "Virtual LAN",
+        "Virtual local area network"
+      ],
+      "definition": "A logical Layer 2 broadcast domain created on a switch, so one physical switch can host several separate networks. Devices in different VLANs cannot talk directly; their traffic must be routed, which helps with security, broadcast control, and grouping users by role.",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-vlan-hopping",
+      "term": "VLAN hopping",
+      "aliases": [
+        "Switch spoofing",
+        "Double tagging"
+      ],
+      "definition": "An attack that gets traffic into a VLAN the attacker should not reach, either by negotiating a trunk with the switch (switch spoofing) or by sending frames with two 802.1Q tags that abuse the native VLAN (double tagging). Disabling trunk negotiation and using an unused native VLAN defend against it.",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-vlsm",
+      "term": "VLSM",
+      "aliases": [
+        "Variable Length Subnet Mask"
+      ],
+      "definition": "Dividing one address block into subnets of different sizes, each with its own mask, so every segment gets only as many addresses as it needs. Allocating the largest subnets first avoids overlaps and wasted space.",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-vpc",
+      "term": "VPC",
+      "aliases": [
+        "Virtual Private Cloud",
+        "virtual network",
+        "VNet"
+      ],
+      "definition": "A logically isolated private network inside a public cloud provider. You define its IP address range, subnets, route tables, gateways, and security controls, much like designing an on-premises network.",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-vpn",
+      "term": "VPN",
+      "aliases": [
+        "Virtual Private Network"
+      ],
+      "definition": "An encrypted tunnel across an untrusted network such as the internet. Site-to-site VPNs link whole networks through gateways, while client-to-site (remote access) VPNs connect individual users. In split tunnel mode only corporate traffic uses the tunnel; in full tunnel mode all of it does.",
+      "objectiveIds": [
+        "1.2",
+        "1.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-vulnerability",
+      "term": "Vulnerability",
+      "aliases": [],
+      "definition": "A weakness in software, hardware, configuration, or process that could be exploited, such as unpatched firmware or a default password. Patching and hardening remove vulnerabilities.",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-vxlan",
+      "term": "VXLAN",
+      "aliases": [
+        "Virtual Extensible LAN"
+      ],
+      "definition": "An overlay technology that encapsulates Layer 2 Ethernet frames inside UDP packets (port 4789 by default) so they can cross a routed network. Its 24-bit VXLAN Network Identifier allows about 16 million segments, far beyond the 4094 usable VLANs, and it is commonly used for data center interconnect.",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-warm-site",
+      "term": "Warm site",
+      "aliases": [],
+      "definition": "A recovery site with some equipment and connectivity in place, where data must be restored and systems brought up to date before use. It balances cost against recovery time, typically hours to days.",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-wlc",
+      "term": "WLC",
+      "aliases": [
+        "Wireless LAN controller",
+        "Wireless controller"
+      ],
+      "definition": "A device or cloud service that centrally configures and coordinates many lightweight access points, handling settings, roaming, channel selection, and transmit power. It makes large deployments manageable compared with configuring each AP separately.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-wpa3",
+      "term": "WPA3",
+      "aliases": [
+        "Wi-Fi Protected Access 3",
+        "WPA3-Personal",
+        "WPA3-Enterprise"
+      ],
+      "definition": "The current Wi-Fi security standard. Personal mode replaces the pre-shared key handshake with SAE to resist offline password guessing, management frame protection is required, and Enterprise mode adds an optional 192-bit security suite.",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "g-zero-trust",
+      "term": "Zero trust",
+      "aliases": [
+        "Zero trust architecture",
+        "ZTA"
+      ],
+      "definition": "A security model that grants no implicit trust based on network location. Every access request is authenticated, authorized, and checked continuously, which limits how far an attacker can move after getting inside.",
+      "objectiveIds": [
+        "1.8",
+        "4.1"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

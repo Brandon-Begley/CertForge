@@ -1,13 +1,13 @@
 # CompTIA Network+ (N10-009) pack
 
-Status: **community content** (v0.4.1). Run `pnpm packs:validate` for the current coverage report.
+Status: **community content** (v0.5.0). Run `pnpm packs:validate` for the current coverage report.
 
 - Exam outline: 5 domains, 25 objectives, learning paths.
 - 88 links to Professor Messer's free N10-009 videos (linked, never copied; each checked on 2026-12-17).
 - 25 lessons (one per objective), 150 practice questions (six per objective, all six question types) and
-  250 flashcards (ten per objective).
+  250 flashcards (ten per objective), and a 204-term glossary.
 
-**How the content was made.** Lessons, questions and flashcards were drafted by an AI model (Claude) in
+**How the content was made.** Lessons, questions, flashcards and the glossary were drafted by an AI model (Claude) in
 December 2026 from general networking knowledge, in original wording, without copying any book, course,
 CompTIA text or question bank. They are marked `origin: ai_generated`.
 
@@ -17,6 +17,10 @@ CompTIA text or question bank. They are marked `origin: ai_generated`.
 - *Flashcards:* an independent AI pass fact-checked all 250 cards; it found two errors (rack-width and
   gigabit duplex wording), one card on the wrong objective and ten near-duplicates, all corrected. The
   project maintainer then reviewed all 250 cards on 2026-12-18, so they are `reviewStatus: reviewed`.
+
+- *Glossary:* drafted by AI on 2026-12-18 and fact-checked by an independent AI pass (no factual errors;
+  six misleading aliases and one imprecise definition corrected). **Not yet reviewed by a person**, so the
+  terms are `reviewStatus: draft` and labelled in the app.
 
 To review an item, check it against official documentation, edit it if needed, then set `reviewStatus` to
 `reviewed` (and `origin` to `ai_assisted` if you changed it).

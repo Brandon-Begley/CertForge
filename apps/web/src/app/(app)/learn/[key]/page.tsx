@@ -28,7 +28,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
   const prev = all[index - 1];
   const next = all[index + 1];
 
-  const [details, sessions, resourceRows, lessonRows, questionRows] = await Promise.all([
+  const [details, sessions, resourceRows, lessonRows, questionRows, terms] = await Promise.all([
     db().objective.findUnique({ where: { id: objective.id }, select: { summary: true, children: { where: { retiredAt: null }, orderBy: { sortOrder: "asc" }, select: { key: true, title: true } } } }),
     db().studyActivity.findMany({ where: { userId: user.id, objectiveId: objective.id }, orderBy: { occurredAt: "desc" }, take: 20 }),
     db().packResource.findMany({
@@ -45,6 +45,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
       where: { packRowId: study.pack.id, retiredAt: null, objectives: { some: { objectiveId: objective.id } } },
       select: { attempts: { where: { enrollmentId: study.enrollment.id }, orderBy: { answeredAt: "desc" }, take: 1, select: { correct: true } } },
     }),
+    db().glossaryTerm.findMany({ where: { packRowId: study.pack.id, retiredAt: null, objectiveKeys: { has: objective.key } }, orderBy: { term: "asc" }, select: { key: true, term: true, aliases: true } }),
   ]);
   const questionsTried = questionRows.filter((q) => q.attempts.length > 0);
   const questionsRight = questionsTried.filter((q) => q.attempts[0]!.correct).length;
@@ -160,6 +161,23 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
               {objective.lastActivityAt ? <span className="text-xs text-text-3">Last activity {objective.lastActivityAt.toLocaleDateString("en-US", { timeZone: study.profile.timezone, month: "short", day: "numeric" })}</span> : null}
             </PanelBody>
           </Panel>
+
+          {terms.length ? (
+            <Panel>
+              <PanelHeader title="Key terms" description={`${terms.length} glossary entries for this objective`} />
+              <PanelBody>
+                <ul className="flex flex-wrap gap-2">
+                  {terms.map((t) => (
+                    <li key={t.key}>
+                      <Link href={`/glossary?q=${encodeURIComponent(t.term)}#${t.key}`} className="inline-flex min-h-9 items-center rounded-full bg-surface-2 px-3 text-sm hover:bg-surface-3" title={t.aliases[0]}>
+                        {t.term}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </PanelBody>
+            </Panel>
+          ) : null}
 
           {details?.summary || (details?.children.length ?? 0) > 0 ? (
             <Panel>
