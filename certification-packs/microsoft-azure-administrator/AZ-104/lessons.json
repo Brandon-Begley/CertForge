@@ -1,0 +1,185 @@
+{
+  "$schema": "../../../docs/schemas/lessons.schema.json",
+  "items": [
+    {
+      "id": "lesson-1-1",
+      "revision": 1,
+      "title": "Microsoft Entra users, groups, licenses, guests, and SSPR",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "file": "lessons/lesson-1-1.md",
+      "estimatedMinutes": 10,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-2",
+      "revision": 1,
+      "title": "Azure RBAC: built-in roles, scopes, and effective access",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "file": "lessons/lesson-1-2.md",
+      "estimatedMinutes": 10,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-3",
+      "revision": 1,
+      "title": "Governance: management groups, policy, locks, tags, and costs",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "file": "lessons/lesson-1-3.md",
+      "estimatedMinutes": 11,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-1",
+      "revision": 1,
+      "title": "Securing storage: firewalls, SAS, keys, and Azure Files identity",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "file": "lessons/lesson-2-1.md",
+      "estimatedMinutes": 11,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-2",
+      "revision": 1,
+      "title": "Storage accounts: types, redundancy, replication, encryption, and AzCopy",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "file": "lessons/lesson-2-2.md",
+      "estimatedMinutes": 11,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-3",
+      "revision": 1,
+      "title": "Azure Files shares, Blob containers, tiers, and data protection",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "file": "lessons/lesson-2-3.md",
+      "estimatedMinutes": 11,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-1",
+      "revision": 1,
+      "title": "ARM templates and Bicep: read, modify, deploy, export",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "file": "lessons/lesson-3-1.md",
+      "estimatedMinutes": 11,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-2",
+      "revision": 1,
+      "title": "Creating and managing Azure virtual machines and scale sets",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "file": "lessons/lesson-3-2.md",
+      "estimatedMinutes": 12,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-3",
+      "revision": 1,
+      "title": "Container Registry, Container Instances, and Container Apps",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "file": "lessons/lesson-3-3.md",
+      "estimatedMinutes": 11,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-4",
+      "revision": 1,
+      "title": "App Service plans, TLS, domains, backup, networking, and slots",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "file": "lessons/lesson-3-4.md",
+      "estimatedMinutes": 12,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-1",
+      "revision": 1,
+      "title": "Virtual networks, peering, public IPs and user-defined routes",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "file": "lessons/lesson-4-1.md",
+      "estimatedMinutes": 12,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-2",
+      "revision": 1,
+      "title": "NSGs, ASGs, Azure Bastion, service endpoints and private endpoints",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "file": "lessons/lesson-4-2.md",
+      "estimatedMinutes": 13,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-3",
+      "revision": 1,
+      "title": "Azure DNS and Azure Load Balancer",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "file": "lessons/lesson-4-3.md",
+      "estimatedMinutes": 12,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-1",
+      "revision": 1,
+      "title": "Monitoring with Azure Monitor, Insights and Network Watcher",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "file": "lessons/lesson-5-1.md",
+      "estimatedMinutes": 13,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-2",
+      "revision": 1,
+      "title": "Azure Backup, Backup vaults and Azure Site Recovery",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "file": "lessons/lesson-5-2.md",
+      "estimatedMinutes": 13,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

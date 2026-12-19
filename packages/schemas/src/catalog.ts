@@ -11,6 +11,8 @@ export const catalogEntrySchema = z.object({
   examCode: z.string().min(1).max(40),
   name: z.string().min(1).max(200),
   vendor: z.string().min(1).max(120),
+  /** Certification the exam belongs to, e.g. "CompTIA A+" for both A+ exams. Used to group exams. */
+  certification: z.string().min(1).max(160).optional(),
   version: semver,
   description: z.string().max(1000).default(""),
   /** Honest one-line status of the content, e.g. "Lessons and questions drafted by AI, not yet reviewed". */

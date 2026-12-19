@@ -60,6 +60,12 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ◐ A+ Core 1 (220-1201), A+ Core 2 (220-1202) and Security+ (SY0-801) packs (2026-12-19): 90 lessons, 540
   questions, 900 flashcards, objective titles verified against the official PDFs, every answer key and fact
   checked by an independent AI pass, then reviewed by the maintainer (2026-12-19).
+- ◐ Cisco CCNA (200-301 v2.0), Microsoft AZ-900 and AZ-104, AWS CLF-C02 and SAA-C03 packs (2026-12-19): 88
+  lessons, 528 questions, 880 flashcards, 42 drills, 253 linked resources (143 videos play in the app: Jeremy's IT
+  Lab, John Savill, freeCodeCamp). Outlines copied from the official vendor documents; every answer key and fact
+  checked by an independent AI pass with web verification (docs/content-checks). **Not yet reviewed by a person.**
+- ✅ Certifications shelved by vendor (2026-12-19): a banner per vendor, one tile per certification with its exams
+  (A+ Core 1 and Core 2 together), entry-level first; vendor groups in onboarding, the switcher and the catalog
 
 - ✅ Pack catalog: "Add a certification" with one-click, checksum-verified installs (`pnpm packs:catalog`)
 
@@ -94,6 +100,8 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ✅ Network diagram drills (2026-12-19): drag or tap valid IP addresses onto PCs (with network, broadcast,
   gateway and out-of-range traps) or set switch-port VLANs to match addressing; generated, answers checked
   against the drawn diagram
+- ✅ Cisco command output drills (2026-12-19): generated show ip route (longest-prefix match), administrative
+  distance, show ip interface brief (Layer 1 vs Layer 2 faults) and show vlan brief / show interfaces trunk
 - ☐ Device-placement diagrams (which device goes where) as pack-authored drills
 
 ## Phase 6: Identity and operations ☐

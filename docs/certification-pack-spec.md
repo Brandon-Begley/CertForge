@@ -89,6 +89,10 @@ against that type when the pack is checked (`@certforge/drills`):
 | `subnetting` | `minPrefix`, `maxPrefix` (8–30), `tasks` (subset of network, broadcast, first-host, last-host, usable-hosts, mask, prefix-from-mask, same-subnet, subnets-for-hosts, subnet-count) | Generated problems; answers calculated |
 | `number-conversion` | `kinds` (dec-to-bin, bin-to-dec, dec-to-hex, hex-to-dec, bin-to-hex) | Generated |
 | `ipv6` | `tasks` (compress, expand, type) | Generated; RFC 5952 short form |
+| `cli-output` | `scenarios` (apipa, gateway-off-subnet, no-dns, upstream, gateway-down, tracert, nslookup-timeout, nxdomain) | Generated Windows ipconfig/ping/tracert/nslookup output with one fault to diagnose |
+| `firewall-rules` | none | Generated first-match rule set (firewall or ACL); which rule handles each packet |
+| `network-diagram` | `tasks` (addresses, vlans) | Generated router/switch/PC diagram; place addresses or VLANs on it (drag or tap) |
+| `ios-output` | `tasks` (route-lookup, admin-distance, interface-status, vlan-port) | Generated Cisco IOS show output: longest-prefix match, administrative distance, interface status, VLAN/trunk membership |
 | `recall` | `question` with `{prompt}`, optional `reverseQuestion` with `{answer}`, `items: [{prompt, answer, note?}]` (≥ 4 different answers) | Multiple choice; distractors are other items' answers, never a second correct one |
 | `sequence` | `sequences: [{question, steps (3–12, in order), note?}]` | Put in order |
 

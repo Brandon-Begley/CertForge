@@ -1,0 +1,2105 @@
+{
+  "$schema": "../../../docs/schemas/flashcards.schema.json",
+  "items": [
+    {
+      "revision": 1,
+      "id": "fc-1.1-01",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which user property must be set before a license can be assigned?",
+      "back": "Usage location (for direct assignment). License availability depends on the country; with group-based licensing, a user without one inherits the tenant's location.",
+      "tags": [
+        "licensing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-02",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which license level is required for dynamic group membership?",
+      "back": "Microsoft Entra ID P1 (or a plan that includes it).",
+      "tags": [
+        "groups"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-03",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Security group vs Microsoft 365 group",
+      "back": "Security groups grant access to resources and roles. Microsoft 365 groups add a shared mailbox, calendar, SharePoint site, and Teams, and contain users only.",
+      "tags": [
+        "groups"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-04",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Does group-based licensing apply to members of nested groups?",
+      "back": "No. Only direct members of the licensed group receive the license.",
+      "tags": [
+        "licensing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-05",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What User type does an invited B2B collaborator have?",
+      "back": "Guest. Their credentials stay in their home directory; you control their access in your tenant.",
+      "tags": [
+        "external-users"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-06",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Where do you restrict which domains can receive guest invitations?",
+      "back": "External Identities > External collaboration settings > Collaboration restrictions (allow list or deny list).",
+      "tags": [
+        "external-users"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-07",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What are the three SSPR scope options?",
+      "back": "None, Selected (a single group), and All.",
+      "tags": [
+        "sspr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-08",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What do hybrid users need for SSPR to change their on-premises password?",
+      "back": "Password writeback through Microsoft Entra Connect Sync or Cloud Sync, which requires Entra ID P1.",
+      "tags": [
+        "sspr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-09",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "How long can a deleted Microsoft Entra user be restored?",
+      "back": "30 days from deletion, from the Deleted users page.",
+      "tags": [
+        "users"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-10",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which PowerShell module replaces AzureAD and MSOnline for managing users?",
+      "back": "Microsoft Graph PowerShell (Microsoft.Graph), with cmdlets such as New-MgUser and New-MgGroup.",
+      "tags": [
+        "users"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-01",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Three parts of an Azure role assignment",
+      "back": "Security principal, role definition, and scope.",
+      "tags": [
+        "rbac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-02",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Four Azure RBAC scope levels, broadest first",
+      "back": "Management group, subscription, resource group, resource.",
+      "tags": [
+        "scope"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-03",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Contributor vs Owner",
+      "back": "Both manage all resources; only Owner can assign roles to others (and manage locks).",
+      "tags": [
+        "built-in-roles"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-04",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Which built-in roles manage access but not resources?",
+      "back": "User Access Administrator, and Role Based Access Control Administrator (which can be limited with conditions).",
+      "tags": [
+        "built-in-roles"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-05",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Is NotActions a deny?",
+      "back": "No. It only subtracts from that role's Actions. Another role can still grant the permission.",
+      "tags": [
+        "custom-roles"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-06",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Actions vs DataActions",
+      "back": "Actions are control-plane operations on resources; DataActions are data-plane operations such as reading blob contents.",
+      "tags": [
+        "custom-roles"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-07",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "How do multiple Azure role assignments combine?",
+      "back": "Additively. Effective access is the union of all assignments at the scope and its parents, including through groups.",
+      "tags": [
+        "effective-access"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-08",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "How does a Global Administrator gain access to Azure subscriptions they cannot see?",
+      "back": "Turn on Access management for Azure resources (elevate access) to get User Access Administrator at root scope.",
+      "tags": [
+        "entra-vs-azure"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-09",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Portal tool to see a user's effective role assignments at a scope",
+      "back": "Access control (IAM) > Check access.",
+      "tags": [
+        "effective-access"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-10",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What does Virtual Machine Contributor not allow?",
+      "back": "Managing the VNet or storage account the VM uses, signing in to the VM, or assigning roles.",
+      "tags": [
+        "built-in-roles"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-01",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Maximum depth of a management group hierarchy",
+      "back": "Six levels, not counting the root management group or the subscription level.",
+      "tags": [
+        "management-groups"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-02",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Policy definition vs initiative",
+      "back": "A definition is one rule; an initiative (policy set) groups several definitions to assign together.",
+      "tags": [
+        "policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-03",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What do Modify and DeployIfNotExists need to fix existing resources?",
+      "back": "A remediation task, and a managed identity on the assignment with suitable roles.",
+      "tags": [
+        "policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-04",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "The two resource lock types",
+      "back": "CanNotDelete (read and modify allowed, delete blocked) and ReadOnly (read only).",
+      "tags": [
+        "locks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-05",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Which built-in roles can create or delete locks?",
+      "back": "Owner and User Access Administrator (roles with Microsoft.Authorization/locks/*).",
+      "tags": [
+        "locks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-06",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Are tags inherited from resource groups?",
+      "back": "No. Use the Inherit a tag from the resource group policy (Modify) to copy them.",
+      "tags": [
+        "tags"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-07",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What happens to resources and RBAC when you move a resource between resource groups?",
+      "back": "The resource keeps running but its resource ID changes; source and target groups are locked for writes and deletes during the move. Role assignments made directly on the resource are not moved and must be re-created.",
+      "tags": [
+        "resource-groups"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-08",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Can a budget stop spending?",
+      "back": "Not by itself. It sends alerts at thresholds; attach an action group to run automation.",
+      "tags": [
+        "costs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-09",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Five Azure Advisor recommendation categories",
+      "back": "Cost, Security, Reliability, Operational excellence, Performance.",
+      "tags": [
+        "advisor"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-10",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is lost when a subscription is moved to a different Microsoft Entra directory?",
+      "back": "Azure role assignments and custom roles; managed identities and Key Vault access also need reconfiguring.",
+      "tags": [
+        "subscriptions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-01",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Three Public network access settings for a storage account",
+      "back": "Enabled from all networks; Enabled from selected virtual networks and IP addresses; Disabled.",
+      "tags": [
+        "firewall"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-02",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What must a subnet have before it can be added as a storage virtual network rule?",
+      "back": "A service endpoint for Microsoft.Storage.",
+      "tags": [
+        "firewall"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-03",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Three SAS types",
+      "back": "User delegation SAS (Entra credentials, blob only), service SAS (account key, one service), account SAS (account key, multiple services).",
+      "tags": [
+        "sas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-04",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "SAS parameters sp, se, and sip",
+      "back": "sp is permissions, se is expiry time, sip is the allowed client IP or range.",
+      "tags": [
+        "sas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-05",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Maximum stored access policies per container, share, queue, or table",
+      "back": "Five. They apply only to service SAS.",
+      "tags": [
+        "stored-access-policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-06",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "How do you revoke an ad hoc service SAS that does not use a stored access policy?",
+      "back": "Regenerate the account key that signed it, which also invalidates every other SAS signed with that key.",
+      "tags": [
+        "sas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-07",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Why does a storage account have two access keys?",
+      "back": "So you can rotate one while applications use the other, avoiding downtime.",
+      "tags": [
+        "access-keys"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-08",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Effect of disabling Allow storage account key access",
+      "back": "Shared Key requests, account SAS, and service SAS stop working; only Entra ID authorization and user delegation SAS remain.",
+      "tags": [
+        "access-keys"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-09",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Identity sources for Azure Files SMB authentication",
+      "back": "On-premises AD DS, Microsoft Entra Domain Services, or Microsoft Entra Kerberos (hybrid and cloud-only identities). Only one per storage account.",
+      "tags": [
+        "azure-files"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-10",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Two permission layers for identity-based Azure Files access",
+      "back": "Share-level Azure RBAC roles (Storage File Data SMB Share Reader/Contributor/Elevated Contributor) and NTFS ACLs on files and folders.",
+      "tags": [
+        "azure-files"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-01",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Storage account naming rules",
+      "back": "3 to 24 characters, lowercase letters and numbers only, globally unique.",
+      "tags": [
+        "accounts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-02",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which redundancy options do Premium storage accounts support?",
+      "back": "LRS and ZRS only.",
+      "tags": [
+        "redundancy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-03",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "GRS vs RA-GRS",
+      "back": "Both replicate to a secondary region; RA-GRS lets you read from the secondary at any time, GRS only after failover.",
+      "tags": [
+        "redundancy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-04",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does Last Sync Time show?",
+      "back": "The point up to which data has been replicated to the secondary region; writes after it may be lost in an unplanned failover.",
+      "tags": [
+        "redundancy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-05",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Object replication prerequisites",
+      "back": "Blob versioning on source and destination, and change feed on the source. Block blobs only.",
+      "tags": [
+        "object-replication"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-06",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Key Vault requirements for storage customer-managed keys",
+      "back": "Soft delete and purge protection enabled, and the storage account's managed identity granted wrap/unwrap key access.",
+      "tags": [
+        "encryption"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-07",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "When can infrastructure encryption be enabled?",
+      "back": "For the whole account, only when the storage account is created. An individual encryption scope can require it when the scope is created.",
+      "tags": [
+        "encryption"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-08",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Blob access tiers",
+      "back": "Hot, Cool, Cold, and Archive. Hot, Cool, or Cold can be the account default; Archive is set per blob, is offline, and must be rehydrated before reading.",
+      "tags": [
+        "accounts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-09",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "azcopy copy vs azcopy sync",
+      "back": "copy transfers the specified data; sync compares source and destination and transfers only differences, optionally deleting extras.",
+      "tags": [
+        "azcopy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-10",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "How does AzCopy authorize to Blob storage?",
+      "back": "With Microsoft Entra ID (azcopy login, managed identity, or service principal) or a SAS token on the URL.",
+      "tags": [
+        "azcopy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-01",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What protocols can Azure Files shares use?",
+      "back": "SMB on standard and premium accounts; NFS 4.1 only on premium (SSD) FileStorage accounts. Both are also reachable through the REST API.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-02",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What are the access tiers for standard Azure file shares?",
+      "back": "Transaction optimized, Hot, and Cool. Premium shares run on SSD and do not use these tiers.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-03",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Container anonymous access levels",
+      "back": "Private (no anonymous access), Blob (read blobs, no listing), and Container (read and list). They only apply if the account allows Blob anonymous access.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-04",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Minimum retention periods for Cool, Cold, and Archive tiers",
+      "back": "Cool 30 days, Cold 90 days, Archive 180 days. Removing a blob earlier incurs an early deletion charge.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-05",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "How do you read a blob in the Archive tier?",
+      "back": "Rehydrate it first by changing its tier to an online tier or copying it to an online blob. Standard priority can take up to 15 hours; High priority is faster.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-06",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Retention range for blob, container, and share soft delete",
+      "back": "1 to 365 days.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-07",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Does share soft delete recover a single deleted file?",
+      "back": "No. It recovers deleted shares. Use a share snapshot or Azure Backup to restore an individual file.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-08",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is required for point-in-time restore of block blobs?",
+      "back": "Blob versioning, change feed, and blob soft delete must all be enabled.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-09",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "How often does the lifecycle management engine run?",
+      "back": "About once a day, so new or changed rules can take up to 24 hours to take effect.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-10",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What protects a storage account itself from deletion?",
+      "back": "A CanNotDelete resource lock. Soft delete does not protect against deleting the account.",
+      "tags": [
+        "storage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-01",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Top-level sections of an ARM template",
+      "back": "$schema, contentVersion, parameters, variables, functions, resources, and outputs. Only $schema, contentVersion, and resources are required.",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-02",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does uniqueString(resourceGroup().id) produce?",
+      "back": "A deterministic 13-character hash, the same each time for the same resource group, used to build globally unique names.",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-03",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Bicep equivalent of ARM allowedValues",
+      "back": "The @allowed([...]) decorator on a param.",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-04",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does the @secure() decorator do in Bicep?",
+      "back": "Marks a string or object parameter as sensitive so its value is not logged or shown in deployment history.",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-05",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does the existing keyword do in Bicep?",
+      "back": "References a resource that is already deployed so you can read its properties without redeploying it.",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-06",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Incremental vs Complete deployment mode",
+      "back": "Incremental adds or updates the resources in the template and leaves others alone (default). Complete deletes resources in the resource group that are not in the template.",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-07",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Command to preview a resource group deployment",
+      "back": "az deployment group what-if (PowerShell: New-AzResourceGroupDeployment -WhatIf).",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-08",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Convert ARM JSON to Bicep",
+      "back": "az bicep decompile --file template.json. The result is best effort and may need cleanup.",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-09",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Compile Bicep to ARM JSON",
+      "back": "az bicep build --file main.bicep.",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-10",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Two ways to export templates from Azure",
+      "back": "Export template on a resource group or resource (current state), or open a deployment in deployment history (original template and parameters).",
+      "tags": [
+        "arm-bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-01",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What does encryption at host cover that server-side encryption does not?",
+      "back": "The temporary disk, ephemeral OS disks, and OS/data disk caches on the physical host.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-02",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Prerequisite for using encryption at host",
+      "back": "Register the EncryptionAtHost feature in the Microsoft.Compute namespace for the subscription, and use a supported VM size.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-03",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Why might a VM size be missing from the resize list?",
+      "back": "It is not available on the VM's current hardware cluster. Deallocate the VM to see all sizes in the region.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-04",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What changes when you move a VM to another resource group?",
+      "back": "Its resource ID changes; its region does not. Source and target groups are locked during the move.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-05",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Tool for moving VMs between regions",
+      "back": "Azure Resource Mover (Azure Site Recovery is another option).",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-06",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Managed disk types from lowest to highest performance",
+      "back": "Standard HDD, Standard SSD, Premium SSD, Premium SSD v2, Ultra Disk.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-07",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Can you shrink a managed disk?",
+      "back": "No. Managed disks can be expanded but not reduced in size.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-08",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Availability set fault and update domain limits",
+      "back": "Up to 3 fault domains and up to 20 update domains (5 by default).",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-09",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Can a VM use an availability zone and an availability set together?",
+      "back": "No. They are mutually exclusive, and availability set membership can only be chosen at creation.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-10",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "VMSS upgrade policy options",
+      "back": "Manual, Automatic, and Rolling. Rolling updates instances in batches and can use health probes.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-01",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Which ACR SKU supports geo-replication and private endpoints?",
+      "back": "Premium.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-02",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Roles for pulling and pushing images in ACR",
+      "back": "AcrPull to pull, AcrPush to push (and pull).",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-03",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Default state of the ACR admin user",
+      "back": "Disabled. It is a single shared credential meant only for testing.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-04",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does az acr build do?",
+      "back": "Uses ACR Tasks to build an image in Azure from a Dockerfile and push it to the registry, without local Docker.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-05",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is an ACI container group?",
+      "back": "One or more containers on the same host sharing lifecycle, network (localhost and IP/DNS label), and volumes.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-06",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "ACI restart policies",
+      "back": "Always (default), OnFailure, and Never.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-07",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Can ACI autoscale?",
+      "back": "No. Run more container groups yourself, or use Container Apps or AKS for automatic scaling.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-08",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is a Container Apps environment?",
+      "back": "A secure boundary for a group of container apps sharing a virtual network and Log Analytics logging.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-09",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What creates a new revision in Container Apps?",
+      "back": "Changes to revision-scope settings, such as the container image, resources, or scale rules. App-level changes like secrets or ingress do not.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-10",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Which Container Apps scale rules cannot scale to zero?",
+      "back": "CPU and memory rules. HTTP, TCP, and event-driven (KEDA) rules can, with min replicas set to 0.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-01",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Scale up vs scale out in App Service",
+      "back": "Scale up changes the pricing tier (bigger instances, more features). Scale out changes the number of instances in the plan.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-02",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Lowest tier for autoscale and deployment slots",
+      "back": "Standard.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-03",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Lowest tier for custom domain TLS bindings and VNet integration",
+      "back": "Basic.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-04",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Limitations of the free App Service managed certificate",
+      "back": "No wildcard domains, not exportable, and it requires a public custom domain that App Service can validate.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-05",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "DNS records for an apex domain on App Service",
+      "back": "An A record to the app's IP address plus a TXT record named asuid with the verification ID.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-06",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Automatic vs custom App Service backups",
+      "back": "Automatic backups are on by default for Basic and above (hourly, kept 30 days), need no storage account, and cannot be downloaded. Custom backups use your storage account, are configurable, and can be downloaded. Including linked databases is being phased out (no longer offered for new configurations) and ends on 3/31/2028.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-07",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Is VNet integration inbound or outbound?",
+      "back": "Outbound only. Use a private endpoint or access restrictions to control inbound traffic.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-08",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is a deployment slot setting?",
+      "back": "An app setting or connection string marked sticky so it stays with its slot instead of moving during a swap.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-09",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does swap with preview do?",
+      "back": "Applies the target slot's settings to the source slot and pauses, so you can validate before completing or cancelling the swap.",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-10",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Name four things that are not swapped between slots",
+      "back": "Custom domains, TLS bindings, scale settings, and managed identities (also VNet integration and slot-sticky settings).",
+      "tags": [
+        "app-service"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-01",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "How many IP addresses does Azure reserve in each subnet?",
+      "back": "Five: the network address, the first three host addresses (gateway and Azure DNS mapping) and the broadcast address.",
+      "tags": [
+        "subnets"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-02",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Smallest IPv4 subnet size in an Azure VNet",
+      "back": "/29, which leaves 3 usable addresses after Azure's 5 reserved addresses.",
+      "tags": [
+        "subnets"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-03",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Is VNet peering transitive?",
+      "back": "No. If A peers with B and B with C, A cannot reach C unless A and C peer directly or traffic is routed through an appliance in B with UDRs.",
+      "tags": [
+        "peering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-04",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Allow gateway transit vs Use remote gateways",
+      "back": "Allow gateway transit is set on the peering of the VNet that owns the gateway (hub). Use remote gateways is set on the peering of the VNet without a gateway (spoke).",
+      "tags": [
+        "peering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-05",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What must be true of address spaces for two VNets to peer?",
+      "back": "They must not overlap.",
+      "tags": [
+        "peering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-06",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Allocation method and default inbound behavior of a Standard public IP",
+      "back": "Always static, and secure by default: inbound traffic is blocked unless an NSG allows it.",
+      "tags": [
+        "public-ip"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-07",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Route selection order in Azure",
+      "back": "Longest prefix match first. For identical prefixes: user-defined route, then BGP route, then system route.",
+      "tags": [
+        "udr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-08",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What NIC setting does a VM-based network virtual appliance need?",
+      "back": "IP forwarding enabled, so Azure delivers packets not addressed to the NIC's own IP.",
+      "tags": [
+        "udr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-09",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "How many route tables can be associated with one subnet?",
+      "back": "One. A single route table can be associated with many subnets in the same region and subscription.",
+      "tags": [
+        "udr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-10",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Simplest way to give VMs in a private subnet reliable outbound internet access",
+      "back": "Attach a NAT gateway with a Standard public IP or prefix to the subnet.",
+      "tags": [
+        "outbound"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-01",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "NSG custom rule priority range and which wins",
+      "back": "100 to 4096. The lowest number is processed first and evaluation stops at the first match.",
+      "tags": [
+        "nsg"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-02",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Three default inbound NSG rules",
+      "back": "AllowVnetInBound (65000), AllowAzureLoadBalancerInBound (65001), DenyAllInBound (65500).",
+      "tags": [
+        "nsg"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-03",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Order of NSG evaluation for inbound and outbound traffic",
+      "back": "Inbound: subnet NSG, then NIC NSG. Outbound: NIC NSG, then subnet NSG. Both must allow.",
+      "tags": [
+        "nsg"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-04",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What does 'stateful' mean for NSGs?",
+      "back": "Return traffic for an allowed connection is permitted automatically; you do not need a matching rule in the other direction.",
+      "tags": [
+        "nsg"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-05",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Application security group constraint",
+      "back": "All NICs in an ASG must be in the same virtual network. ASGs are used as sources or destinations in NSG rules.",
+      "tags": [
+        "asg"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-06",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Where do you see the combined NSG rules applied to a VM?",
+      "back": "Effective security rules on the VM's NIC (VM must be running), or test a specific flow with Network Watcher IP flow verify or NSG diagnostics.",
+      "tags": [
+        "nsg"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-07",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Azure Bastion subnet requirements (Basic and above)",
+      "back": "A subnet named exactly AzureBastionSubnet with a prefix of /26 or larger.",
+      "tags": [
+        "bastion"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-08",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Minimum Bastion SKU for native client (az network bastion ssh/rdp) and shareable links",
+      "back": "Standard. Premium adds session recording and private-only deployment.",
+      "tags": [
+        "bastion"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-09",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Two steps to secure a storage account with a service endpoint",
+      "back": "Enable the Microsoft.Storage service endpoint on the subnet, then add a virtual network rule for that subnet on the storage account firewall.",
+      "tags": [
+        "service-endpoint"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-10",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Private endpoint vs service endpoint: which works from on-premises?",
+      "back": "Private endpoint. It gives the PaaS resource a private IP reachable over VPN or ExpressRoute, but requires private DNS (privatelink zone) to resolve correctly.",
+      "tags": [
+        "private-endpoint"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-01",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "IP address of Azure-provided DNS inside a VNet",
+      "back": "168.63.129.16.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-02",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "How do you make an Azure DNS public zone authoritative on the internet?",
+      "back": "Delegate the domain by setting its NS records at the registrar to the four Azure name servers assigned to the zone.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-03",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Alias record set",
+      "back": "An A, AAAA or CNAME record set that references an Azure resource (public IP, Traffic Manager, Front Door, another record set). It tracks the resource and can be used at the zone apex.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-04",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Private DNS autoregistration limit",
+      "back": "A VNet can have autoregistration enabled on only one private DNS zone, but can be linked to many zones for resolution.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-05",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Does VNet peering share private DNS zone links?",
+      "back": "No. Each VNet that needs to resolve the zone must have its own virtual network link.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-06",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "OSI layer of Azure Load Balancer",
+      "back": "Layer 4 (TCP and UDP). For HTTP routing or TLS termination, use Application Gateway or Azure Front Door.",
+      "tags": [
+        "load-balancer"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-07",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Load balancer distribution modes",
+      "back": "None (5-tuple hash, default), Client IP (2-tuple), and Client IP and protocol (3-tuple).",
+      "tags": [
+        "load-balancer"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-08",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Why can't internet clients reach VMs behind a new Standard public load balancer even though probes succeed?",
+      "back": "Standard Load Balancer is secure by default; the back-end NSG must explicitly allow the client traffic.",
+      "tags": [
+        "load-balancer"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-09",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Source IP of load balancer health probes and its service tag",
+      "back": "168.63.129.16, represented by the AzureLoadBalancer service tag.",
+      "tags": [
+        "load-balancer"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-10",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Health probe status 0% but Data path availability 100% means...",
+      "back": "The platform path is fine; the problem is on the back ends (app not listening, wrong probe path, guest firewall or NSG blocking probes).",
+      "tags": [
+        "load-balancer"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-01",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "How long are Azure platform metrics retained?",
+      "back": "93 days in the Azure Monitor metrics store.",
+      "tags": [
+        "metrics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-02",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Metric dimensions: filter vs split",
+      "back": "Filtering limits the chart to certain dimension values; splitting draws a separate line per value, such as one per back-end IP.",
+      "tags": [
+        "metrics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-03",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "How are resource logs collected?",
+      "back": "Only after you create a diagnostic setting on the resource that sends chosen categories to Log Analytics, storage, Event Hubs or a partner.",
+      "tags": [
+        "logs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-04",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Activity log retention and how to keep it longer",
+      "back": "90 days by default. Create a subscription diagnostic setting to send it to a Log Analytics workspace (AzureActivity table) or storage.",
+      "tags": [
+        "logs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-05",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What collects guest OS logs and counters from VMs?",
+      "back": "The Azure Monitor agent, configured by data collection rules (DCRs) associated with the machines.",
+      "tags": [
+        "logs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-06",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "KQL operator to aggregate rows by a column",
+      "back": "summarize, for example: summarize avg(CounterValue) by Computer, bin(TimeGenerated, 5m).",
+      "tags": [
+        "kql"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-07",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Azure Monitor alert severity range",
+      "back": "Sev 0 (critical) to Sev 4 (verbose).",
+      "tags": [
+        "alerts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-08",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Action group vs alert processing rule",
+      "back": "An action group defines who to notify and what to run. An alert processing rule acts on fired alerts at scale, for example suppressing notifications during maintenance or adding action groups.",
+      "tags": [
+        "alerts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-09",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Which VM insights feature shows processes and connections between servers?",
+      "back": "Map, which relies on the Dependency agent.",
+      "tags": [
+        "insights"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-10",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Connection monitor building blocks",
+      "back": "Sources, destinations, test configurations (protocol, port, frequency, thresholds for checks failed % and round-trip time) combined in test groups.",
+      "tags": [
+        "network-watcher"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-01",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Workloads protected by a Recovery Services vault",
+      "back": "Azure VMs, SQL Server and SAP HANA in VMs, Azure Files, MARS agent and MABS/DPM backups, plus Azure Site Recovery.",
+      "tags": [
+        "vaults"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-02",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Workloads protected by a Backup vault",
+      "back": "Azure managed disks, Azure Blobs, Azure Database for PostgreSQL and AKS, among others.",
+      "tags": [
+        "vaults"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-03",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "When must you set a vault's storage redundancy?",
+      "back": "Before protecting the first item. It cannot be changed once items are protected.",
+      "tags": [
+        "vaults"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-04",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Requirement for Cross Region Restore",
+      "back": "The vault must use geo-redundant storage (GRS) with Cross Region Restore enabled.",
+      "tags": [
+        "vaults"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-05",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "When is the Enhanced VM backup policy required?",
+      "back": "For Trusted Launch VMs (and some disk types such as Premium SSD v2 and Ultra), or when you need multiple backups per day.",
+      "tags": [
+        "policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-06",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Restore option to recover a few files without changing the VM",
+      "back": "File recovery: download a script that mounts the recovery point's disks, then copy the files.",
+      "tags": [
+        "restore"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-07",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Default soft delete retention for deleted backup data",
+      "back": "14 days, configurable to a longer period.",
+      "tags": [
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-08",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "In which region do you create the Recovery Services vault for Azure-to-Azure Site Recovery?",
+      "back": "The target (recovery) region, not the source region.",
+      "tags": [
+        "site-recovery"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-09",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What does a Site Recovery test failover do to production replication?",
+      "back": "Nothing; replication continues. Test VMs are created in an isolated network and removed with Cleanup test failover.",
+      "tags": [
+        "site-recovery"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-10",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Prerequisite for Backup reports",
+      "back": "Diagnostic settings on the vaults sending backup data to a Log Analytics workspace in resource-specific mode.",
+      "tags": [
+        "reports"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

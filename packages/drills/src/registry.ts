@@ -3,6 +3,7 @@ import { CONVERSION_KINDS, conversionProblem, SUBNET_TASKS, subnetProblem } from
 import { IPV6_TASKS, ipv6Problem } from "./ipv6";
 import { shuffle, shuffleChanged } from "./rng";
 import { CLI_SCENARIOS, cliProblem, firewallProblem } from "./troubleshoot";
+import { IOS_TASKS, iosProblem } from "./ios";
 import { TOPOLOGY_TASKS, topologyProblem } from "./topology";
 import type { Problem, Rng } from "./types";
 
@@ -24,6 +25,8 @@ export const ipv6Params = z.object({ tasks: z.array(z.enum(IPV6_TASKS)).min(1).d
 export const cliParams = z.object({ scenarios: z.array(z.enum(CLI_SCENARIOS)).min(1).default([...CLI_SCENARIOS]) }).strict();
 
 export const firewallParams = z.object({}).strict();
+
+export const iosParams = z.object({ tasks: z.array(z.enum(IOS_TASKS)).min(1).default([...IOS_TASKS]) }).strict();
 
 export const topologyParams = z.object({ tasks: z.array(z.enum(TOPOLOGY_TASKS)).min(1).default([...TOPOLOGY_TASKS]) }).strict();
 
@@ -121,6 +124,12 @@ export const LAB_TYPES = {
     computed: true,
     params: topologyParams,
     generate: (rng, p, count) => repeat(count, (id) => topologyProblem(rng, p.tasks, id)),
+  }),
+  "ios-output": define({
+    title: "Cisco command output",
+    computed: true,
+    params: iosParams,
+    generate: (rng, p, count) => repeat(count, (id) => iosProblem(rng, p.tasks, id)),
   }),
   recall: define({
     title: "Fact drill",

@@ -1,14 +1,20 @@
 # CertForge
 
 A self-hosted, open-source study platform for IT certifications. You run it on your own hardware for
-yourself, your household or a small team. Certifications come as **packs** of declarative data. Four ship with it:
-CompTIA Network+ (N10-009), A+ Core 1 (220-1201), A+ Core 2 (220-1202) and Security+ (SY0-801).
+yourself, your household or a small team. Certifications come as **packs** of declarative data. Nine ship with it,
+shelved by vendor:
+
+- **CompTIA:** Network+ (N10-009), A+ Core 1 (220-1201), A+ Core 2 (220-1202), Security+ (SY0-801)
+- **Cisco:** CCNA (200-301 v2.0, the version that launches 2027-02-03)
+- **Microsoft:** Azure Fundamentals (AZ-900), Azure Administrator (AZ-104)
+- **AWS:** Cloud Practitioner (CLF-C02), Solutions Architect – Associate (SAA-C03)
 
 > **Project status: early (v0.1.0, unreleased).** Accounts, onboarding, study tracking, lessons, practice,
 > mock exams, flashcards, drills, study plans, progress, notifications, administration and the pack system
-> work and are tested. All pack content was **drafted by AI, checked by a second AI pass and then reviewed
-> by the maintainer**. Objective titles are verified word for word against
-> CompTIA's official objectives. See [ROADMAP.md](ROADMAP.md) for exactly what exists.
+> work and are tested. Pack content is **drafted by AI and checked by a second AI pass** (reports in
+> [docs/content-checks](docs/content-checks)). The CompTIA packs have also been **reviewed by the maintainer**;
+> the Cisco, Microsoft and AWS packs (added 2026-12-19) have **not yet been reviewed by a person** and say so in
+> the app. Objective titles are copied word for word from each vendor's official outline. See [ROADMAP.md](ROADMAP.md) for exactly what exists.
 
 CertForge is independent and not affiliated with or endorsed by CompTIA or any certification vendor.
 

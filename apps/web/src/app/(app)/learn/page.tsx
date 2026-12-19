@@ -60,7 +60,7 @@ export default async function StudyPage({ searchParams }: { searchParams: Promis
       <div className="cfx-card overflow-hidden">
         <div className="grid gap-6 p-5 sm:grid-cols-[180px_minmax(0,1fr)] sm:p-6 lg:grid-cols-[220px_minmax(0,1fr)_auto] lg:items-center">
           <div className="cfx-feature flex aspect-[4/3] items-center justify-center rounded-2xl p-4 sm:aspect-square">
-            <CertBadge name={study.pack.name} vendor={study.pack.vendorName} size="xl" />
+            <CertBadge name={study.pack.name} vendor={study.pack.vendorName} code={study.pack.examCode} size="xl" />
           </div>
           <div className="flex min-w-0 flex-col gap-3">
             <div className="flex flex-wrap items-center gap-2">

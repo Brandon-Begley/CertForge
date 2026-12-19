@@ -1,0 +1,1316 @@
+{
+  "$schema": "../../../docs/schemas/resources.schema.json",
+  "items": [
+    {
+      "id": "jitl-ccna-full-course-playlist",
+      "title": "Free CCNA v1.1 200-301 | Complete Course 2026 (full playlist)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ",
+      "format": "playlist",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "126 videos (lectures + Packet Tracer labs). Built for v1.1; covers most v2.0 topics but not the new AI prompting / agentic-AI items in depth."
+    },
+    {
+      "id": "cisco-ccna-v2-exam-topics",
+      "title": "Implementing and Administering Cisco Solutions (200-301 CCNA) v2.0 - Exam Topics (PDF)",
+      "provider": "Cisco",
+      "url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+      "format": "pdf",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Official blueprint for the exam live from 2027-02-03."
+    },
+    {
+      "id": "cisco-ccna-v1-1-exam-topics",
+      "title": "CCNA v1.1 Exam Topics (Cisco Learning Network)",
+      "provider": "Cisco",
+      "url": "https://learningnetwork.cisco.com/s/ccna-v1-1-exam-topics",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Blueprint for the exam live until 2027-02-02; useful only if sitting the exam before then."
+    },
+    {
+      "id": "cisco-ccna-exam-page",
+      "title": "CCNA 200-301 exam page",
+      "provider": "Cisco",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Exam logistics: 120 min, US$300, English/Japanese."
+    },
+    {
+      "id": "cisco-ai-led-certification-updates-blog",
+      "title": "Real-World Skills for Real World Challenges: AI-Led Updates Across Cisco Certification Portfolio",
+      "provider": "Cisco Learning blog",
+      "url": "https://blogs.cisco.com/learning/ai-updates-ccna-ccie-automation",
+      "format": "article",
+      "cost": "free",
+      "objectiveIds": [
+        "5.1",
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "Announcement of CCNA v2.0 (2026-05-20); explains the AI emphasis."
+    },
+    {
+      "id": "cisco-ccna-prep-learning-network",
+      "title": "CCNA Prep (Cisco Learning Network)",
+      "provider": "Cisco",
+      "url": "https://learningnetwork.cisco.com/s/ccna-live-stream",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free learning plans, downloadable labs, webinars; free Cisco account required."
+    },
+    {
+      "id": "cisco-u-ccna-tutorials",
+      "title": "Cisco U. free tutorials (CCNA search)",
+      "provider": "Cisco U.",
+      "url": "https://u.cisco.com/search/tutorial?query=ccna",
+      "format": "course",
+      "cost": "freemium",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free self-paced tutorials; full CCNA learning path is in paid Cisco U. tiers."
+    },
+    {
+      "id": "cisco-packet-tracer",
+      "title": "Cisco Packet Tracer (download and free training via NetAcad)",
+      "provider": "Cisco Networking Academy",
+      "url": "https://www.netacad.com/cisco-packet-tracer",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "2.5",
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free network simulator; requires a free NetAcad account."
+    },
+    {
+      "id": "cisco-cml-free",
+      "title": "Cisco Modeling Labs - Free (CML Free)",
+      "provider": "Cisco",
+      "url": "https://learnwith.cisco.com/cml-free.html",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free tier of CML with real IOS images; sign-up required, runs locally."
+    },
+    {
+      "id": "flackbox-ccna-lab-guide",
+      "title": "Cisco CCNA Lab Guide (free PDF workbook)",
+      "provider": "Flackbox (Neil Anderson)",
+      "url": "https://www.flackbox.com/cisco-ccna-lab-guide",
+      "format": "pdf",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "3.3",
+        "4.3",
+        "4.6"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "~300-page lab workbook with solutions; email sign-up required. Written for 200-301 (v1.x)."
+    },
+    {
+      "id": "practical-networking-ccna-index",
+      "title": "CCNA -- Index",
+      "provider": "Practical Networking",
+      "url": "https://www.practicalnetworking.net/index/ccna/",
+      "format": "article",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free articles on CCNA fundamentals (packet flow, subnetting)."
+    },
+    {
+      "id": "jitl-ccna-day-1-network-devices",
+      "title": "Free CCNA | Network Devices | Day 1 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=H8W9oMNSuwo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "H8W9oMNSuwo"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-2-interfaces-and-cables",
+      "title": "Free CCNA | Interfaces and Cables | Day 2 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=ieTH5lVhNaY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "ieTH5lVhNaY"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-3-how-the-tcp-ip-model-actually-works",
+      "title": "How the TCP/IP Model Actually Works | CCNA Day 3",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=yM-XNq9ADlI",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "yM-XNq9ADlI"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-4-intro-to-the-cli",
+      "title": "Free CCNA | Intro to the CLI | Day 4 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=IYbtai7Nu2g",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "IYbtai7Nu2g"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-5-ethernet-lan-switching-part-1",
+      "title": "Free CCNA | Ethernet LAN Switching (Part 1) | Day 5 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=u2n762WG0Vo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "u2n762WG0Vo"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-6-ethernet-lan-switching-part-2",
+      "title": "Free CCNA | Ethernet LAN Switching (Part 2) | Day 6 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=5q1pqdmdPjo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "5q1pqdmdPjo"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-7-ipv4-addressing-part-1",
+      "title": "Free CCNA | IPv4 Addressing (Part 1) | Day 7 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=3ROdsfEUuhs",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "3ROdsfEUuhs"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-8-ipv4-addressing-part-2",
+      "title": "Free CCNA | IPv4 Addressing (Part 2) | Day 8 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=FiAatRd84XI",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "FiAatRd84XI"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-9-switch-interfaces",
+      "title": "Free CCNA | Switch Interfaces | Day 9 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=cCqluocfQe0",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "cCqluocfQe0"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-10-ipv4-header",
+      "title": "Free CCNA | IPv4 Header | Day 10 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=aQB22y4liXA",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "aQB22y4liXA"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-11-part-1-routing-fundamentals",
+      "title": "Free CCNA | Routing Fundamentals | Day 11 (part 1) | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=aHwAm8GYbn8",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "aHwAm8GYbn8"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-11-part-2-static-routing",
+      "title": "Free CCNA | Static Routing | Day 11 (part 2) | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=YCv4-_sMvYE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "YCv4-_sMvYE"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-12-the-life-of-a-packet",
+      "title": "Free CCNA | The Life of a Packet | Day 12 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=4YrYV2io3as",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "4YrYV2io3as"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-13-subnetting-part-1",
+      "title": "Free CCNA | Subnetting (Part 1) | Day 13 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=bQ8sdpGQu8c",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "bQ8sdpGQu8c"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-14-subnetting-part-2",
+      "title": "Free CCNA | Subnetting (Part 2) | Day 14 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=IGhd-0di0Qo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "IGhd-0di0Qo"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-15-subnetting-part-3-vlsm",
+      "title": "Free CCNA | Subnetting (Part 3 - VLSM) | Day 15 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=z-JqCedc9EI",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "z-JqCedc9EI"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-16-vlans-part-1",
+      "title": "Free CCNA | VLANs (Part 1) | Day 16 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=cjFzOnm6u1g",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "cjFzOnm6u1g"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-17-vlans-part-2",
+      "title": "Free CCNA | VLANs (Part 2) | Day 17 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=Jl9OOzNaBDU",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "Jl9OOzNaBDU"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-18-vlans-part-3",
+      "title": "Free CCNA | VLANs (Part 3) | Day 18 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=OkPB028l2eE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "OkPB028l2eE"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-19-dtp-vtp",
+      "title": "Free CCNA | DTP/VTP | Day 19 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=JtQV_0Sjszg",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "JtQV_0Sjszg"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-20-spanning-tree-protocol-part-1",
+      "title": "Free CCNA | Spanning Tree Protocol (Part 1) | Day 20 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=j-bK-EFt9cY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "j-bK-EFt9cY"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-21-spanning-tree-protocol-part-2",
+      "title": "Free CCNA | Spanning Tree Protocol (Part 2) | Day 21 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=nWpldCc8msY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "nWpldCc8msY"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-21-part-1-portfast-stp-toolkit",
+      "title": "PortFast (STP Toolkit) | CCNA 200-301 Day 21 (part 1)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=zqzppl4LOwk",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "zqzppl4LOwk"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-21-part-2-bpdu-guard-bpdu-filter-stp-toolkit",
+      "title": "BPDU Guard & BPDU Filter (STP Toolkit) | CCNA 200-301 Day 21 (part 2)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=jfC_AeJnuhY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "jfC_AeJnuhY"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-21-part-3-root-guard-stp-toolkit",
+      "title": "Root Guard (STP Toolkit) | CCNA 200-301 Day 21 (part 3)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=2XE_PgkvSic",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "2XE_PgkvSic"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-21-part-4-loop-guard-stp-toolkit",
+      "title": "Loop Guard (STP Toolkit) | CCNA 200-301 Day 21 (part 4)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=uJ5_Klha0ig",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "uJ5_Klha0ig"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-22-rapid-spanning-tree-protocol",
+      "title": "Free CCNA | Rapid Spanning Tree Protocol | Day 22 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=EpazNsLlPps",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "EpazNsLlPps"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-23-etherchannel",
+      "title": "Free CCNA | EtherChannel | Day 23 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=xuo69Joy_Nc",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "xuo69Joy_Nc"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-24-dynamic-routing",
+      "title": "Free CCNA | Dynamic Routing | Day 24 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=xSTgb8JLkvs",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "xSTgb8JLkvs"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-25-rip-eigrp",
+      "title": "Free CCNA | RIP & EIGRP | Day 25 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=N8PiZDld6Zc",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "N8PiZDld6Zc"
+      },
+      "notes": "RIP/EIGRP are not on the v2.0 blueprint; background only."
+    },
+    {
+      "id": "jitl-ccna-day-26-ospf-part-1",
+      "title": "Free CCNA | OSPF Part 1 | Day 26 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=pvuaoJ9YzoI",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "pvuaoJ9YzoI"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-27-ospf-part-2",
+      "title": "Free CCNA | OSPF Part 2 | Day 27 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=VtzfTA21ht0",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "VtzfTA21ht0"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-28-ospf-part-3",
+      "title": "Free CCNA | OSPF Part 3 | Day 28 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=3ew26ujkiDI",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "3ew26ujkiDI"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-29-first-hop-redundancy-protocols",
+      "title": "Free CCNA | First Hop Redundancy Protocols | Day 29 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=43WnpwQMolo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "43WnpwQMolo"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-30-tcp-udp",
+      "title": "Free CCNA | TCP & UDP | Day 30 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=LIEACBqlntY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "LIEACBqlntY"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-31-ipv6-part-1",
+      "title": "Free CCNA | IPv6 Part 1 | Day 31 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=ZNuXyOXae5U",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "ZNuXyOXae5U"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-32-ipv6-part-2",
+      "title": "Free CCNA | IPv6 Part 2 | Day 32 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=BrTMMOXFhDU",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "BrTMMOXFhDU"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-33-ipv6-part-3",
+      "title": "Free CCNA | IPv6 Part 3 | Day 33 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=rwkHfsWQwy8",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4",
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "rwkHfsWQwy8"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-34-standard-acls",
+      "title": "Free CCNA | Standard ACLs | Day 34 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=z023_eRUtSo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "z023_eRUtSo"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-35-extended-acls",
+      "title": "Free CCNA | Extended ACLs | Day 35 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=dUttKY_CNXE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "dUttKY_CNXE"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-36-cdp-lldp",
+      "title": "Free CCNA | CDP & LLDP | Day 36 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=_hnMZBzXRRk",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "_hnMZBzXRRk"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-37-ntp",
+      "title": "Free CCNA | NTP | Day 37 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=qGJaJx7OfUo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "qGJaJx7OfUo"
+      },
+      "notes": "NTP is not on the v2.0 blueprint."
+    },
+    {
+      "id": "jitl-ccna-day-38-dns",
+      "title": "Free CCNA | DNS | Day 38 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=4C6eeQes4cs",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "4C6eeQes4cs"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-39-dhcp",
+      "title": "Free CCNA | DHCP | Day 39 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=hzkleGAC2_Y",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "hzkleGAC2_Y"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-40-snmp",
+      "title": "Free CCNA | SNMP | Day 40 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=HXu0Ifj0oWU",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "HXu0Ifj0oWU"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-41-syslog",
+      "title": "Free CCNA | Syslog | Day 41 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=RaQPSKQ4J5A",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "RaQPSKQ4J5A"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-42-ssh",
+      "title": "Free CCNA | SSH | Day 42 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=AvgYqI2qSD4",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "AvgYqI2qSD4"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-43-ftp-tftp",
+      "title": "Free CCNA | FTP & TFTP | Day 43 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=50hcfsoBf4Q",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "50hcfsoBf4Q"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-44-nat-part-1",
+      "title": "Free CCNA | NAT (Part 1) | Day 44 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=2TZCfTgopeg",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "2TZCfTgopeg"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-45-nat-part-2",
+      "title": "Free CCNA | NAT (part 2) | Day 45 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=kILDNs4KjYE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "kILDNs4KjYE"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-46-qos-part-1",
+      "title": "Free CCNA | QoS (Part 1) | Day 46 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=H6FKJMiiL6E",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "H6FKJMiiL6E"
+      },
+      "notes": "Covers IP phones, voice VLANs and PoE (2.2.c); QoS itself is not on v2.0."
+    },
+    {
+      "id": "jitl-ccna-day-47-qos-part-2",
+      "title": "Free CCNA | QoS (Part 2) | Day 47 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=4vurfhVjcMM",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "4vurfhVjcMM"
+      },
+      "notes": "QoS is not on the v2.0 blueprint."
+    },
+    {
+      "id": "jitl-ccna-day-48-security-fundamentals",
+      "title": "Free CCNA | Security Fundamentals | Day 48 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=VvFuieyTTSw",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "VvFuieyTTSw"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-49-port-security",
+      "title": "Free CCNA | Port Security | Day 49 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=sHN3jOJIido",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "sHN3jOJIido"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-50-dhcp-snooping",
+      "title": "Free CCNA | DHCP Snooping | Day 50 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=qYYeg2kz1yE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "qYYeg2kz1yE"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-51-dynamic-arp-inspection",
+      "title": "Free CCNA | Dynamic ARP Inspection | Day 51 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=HwbTKaIvL6s",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "HwbTKaIvL6s"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-52-lan-architectures",
+      "title": "Free CCNA | LAN Architectures | Day 52 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=PvyEcLhmNBk",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "PvyEcLhmNBk"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-53-wan-architectures",
+      "title": "Free CCNA | WAN Architectures | Day 53 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=BW3fQgdf4-w",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "BW3fQgdf4-w"
+      },
+      "notes": "Includes site-to-site and remote-access IPsec VPN overview."
+    },
+    {
+      "id": "jitl-ccna-day-54-part-1-virtualization-cloud",
+      "title": "Free CCNA | Virtualization & Cloud | Day 54 (part 1) | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=_S3greGajJA",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "_S3greGajJA"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-54-part-2-containers",
+      "title": "Free CCNA | Containers | Day 54 (part 2) | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=K731pAS22Aw",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "K731pAS22Aw"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-54-part-3-vrf",
+      "title": "Free CCNA | VRF | Day 54 (part 3) | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=Ge4644KUvh4",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "Ge4644KUvh4"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-55-wireless-fundamentals",
+      "title": "Free CCNA | Wireless Fundamentals | Day 55 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=zuYiktLqNYQ",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "zuYiktLqNYQ"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-56-wireless-architectures",
+      "title": "Free CCNA | Wireless Architectures | Day 56 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=uX1h0F6wpBY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "uX1h0F6wpBY"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-57-wireless-security",
+      "title": "Free CCNA | Wireless Security | Day 57 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=wHXKo9So5y8",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5",
+        "1.6"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "wHXKo9So5y8"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-58-wireless-configuration",
+      "title": "Free CCNA | Wireless Configuration | Day 58 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=r9o6GFI87go",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "r9o6GFI87go"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-59-part-1-intro-to-network-automation",
+      "title": "Intro to Network Automation | CCNA 200-301 Day 59 (part 1)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=4tsBgMCPVuc",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "4tsBgMCPVuc"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-59-part-2-ai-machine-learning",
+      "title": "AI & Machine Learning | CCNA 200-301 Day 59 (part 2)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=Fn_kAv35W5A",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "Fn_kAv35W5A"
+      },
+      "notes": "General AI/ML intro; does not cover agentic AI or prompt selection (5.2) specifically."
+    },
+    {
+      "id": "jitl-ccna-day-60-json-xml-yaml",
+      "title": "Free CCNA | JSON, XML, & YAML | Day 60 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=nohde2-QNJ4",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "nohde2-QNJ4"
+      },
+      "notes": "Data formats were v1.1 topics; not named in v2.0."
+    },
+    {
+      "id": "jitl-ccna-day-61-rest-apis",
+      "title": "Free CCNA | REST APIs | Day 61 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=Luei0p-2h10",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "Luei0p-2h10"
+      },
+      "notes": "REST APIs were v1.1 topics; not named in v2.0."
+    },
+    {
+      "id": "jitl-ccna-day-61-part-2-rest-api-authentication",
+      "title": "REST API Authentication | CCNA 200-301 Day 61 (part 2)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=bmqr_xpt6sc",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "bmqr_xpt6sc"
+      },
+      "notes": "REST APIs were v1.1 topics; not named in v2.0."
+    },
+    {
+      "id": "jitl-ccna-day-62-software-defined-networking",
+      "title": "Free CCNA | Software-Defined Networking | Day 62 | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=7HhWCeXDTpA",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "7HhWCeXDTpA"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-63-part-1-ansible-puppet-chef",
+      "title": "Free CCNA | Ansible, Puppet, & Chef | Day 63 (part 1) | CCNA 200-301 Complete Course",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=Kog9gHTjALI",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.5",
+        "5.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "Kog9gHTjALI"
+      }
+    },
+    {
+      "id": "jitl-ccna-day-63-part-2-terraform",
+      "title": "Terraform | CCNA 200-301 Day 63 (part 2)",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=VAwUaffejWU",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "VAwUaffejWU"
+      }
+    },
+    {
+      "id": "jitl-ccna-mega-lab-complete-network-configuration-ccna-mega-lab-ospf-v-9dd9a4",
+      "title": "Complete Network Configuration // CCNA Mega Lab! / OSPF, VLANs, STP, DHCP, Security, Wireless + more",
+      "provider": "Jeremy's IT Lab",
+      "url": "https://www.youtube.com/watch?v=2p7-MluKAgE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "3.3",
+        "4.7"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "2p7-MluKAgE"
+      },
+      "notes": "Hands-on capstone lab (Packet Tracer)."
+    }
+  ]
+}

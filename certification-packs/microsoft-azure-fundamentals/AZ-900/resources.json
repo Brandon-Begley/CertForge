@@ -1,0 +1,1114 @@
+{
+  "$schema": "../../../docs/schemas/resources.schema.json",
+  "items": [
+    {
+      "id": "az-900-study-guide",
+      "title": "Study guide for Exam AZ-900",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Official skills measured, change log and study links."
+    },
+    {
+      "id": "az-900-practice-assessment",
+      "title": "Microsoft AZ-900 Practice Assessment (AI Skills Navigator)",
+      "provider": "Microsoft",
+      "url": "https://aka.ms/AZ900-PA",
+      "format": "practice_test",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free official practice assessment; sign-in required. Microsoft recommends this new experience."
+    },
+    {
+      "id": "az-900-practice-assessment-legacy",
+      "title": "Microsoft AZ-900 Practice Assessment (legacy, Microsoft Learn)",
+      "provider": "Microsoft Learn",
+      "url": "https://aka.ms/AZ900-LearnPA",
+      "format": "practice_test",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free; Microsoft says the legacy Learn assessments are no longer being updated."
+    },
+    {
+      "id": "az-900-exam-sandbox",
+      "title": "Microsoft certification exam sandbox",
+      "provider": "Microsoft",
+      "url": "https://aka.ms/examdemo",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Demo of the exam UI and item types (not exam content)."
+    },
+    {
+      "id": "az-900-instructor-led-course",
+      "title": "Course AZ-900T00-A: Introduction to Cloud Infrastructure",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/courses/az-900t00",
+      "format": "course",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Instructor-led course outline; delivered by Microsoft training partners. The same content is free as self-paced learning paths."
+    },
+    {
+      "id": "az-900-path-cloud-concepts",
+      "title": "Introduction to Cloud Infrastructure: Describe cloud concepts",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 56,
+      "notes": "Official learning path, part 1 of 3."
+    },
+    {
+      "id": "az-900-mod-cloud-compute",
+      "title": "Describe cloud computing",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 24
+    },
+    {
+      "id": "az-900-mod-cloud-benefits",
+      "title": "Describe the benefits of using cloud services",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 19
+    },
+    {
+      "id": "az-900-mod-cloud-service-types",
+      "title": "Describe cloud service types",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 13
+    },
+    {
+      "id": "az-900-path-architecture-services",
+      "title": "Introduction to Cloud Infrastructure: Describe Azure architecture and services",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 168,
+      "notes": "Official learning path, part 2 of 3."
+    },
+    {
+      "id": "az-900-mod-core-architecture",
+      "title": "Describe the core architectural components of Azure",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 28
+    },
+    {
+      "id": "az-900-mod-compute",
+      "title": "Describe Azure compute services",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 33
+    },
+    {
+      "id": "az-900-mod-networking",
+      "title": "Describe Azure networking services",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-networking-services/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 24
+    },
+    {
+      "id": "az-900-mod-storage",
+      "title": "Describe Azure storage services",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-storage-services/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 36
+    },
+    {
+      "id": "az-900-mod-identity-security",
+      "title": "Describe Azure identity, access, and security",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 47
+    },
+    {
+      "id": "az-900-path-management-governance",
+      "title": "Introduction to Cloud Infrastructure: Describe Azure management and governance",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 81,
+      "notes": "Official learning path, part 3 of 3."
+    },
+    {
+      "id": "az-900-mod-cost-management",
+      "title": "Describe cost management in Azure",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 27
+    },
+    {
+      "id": "az-900-mod-governance-compliance",
+      "title": "Describe features and tools in Azure for governance and compliance",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-azure-for-governance-compliance/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 19
+    },
+    {
+      "id": "az-900-mod-manage-deploy",
+      "title": "Describe features and tools for managing and deploying Azure resources",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-manage-deploy-azure-resources/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 22
+    },
+    {
+      "id": "az-900-mod-monitoring",
+      "title": "Describe monitoring tools in Azure",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-monitoring-tools-azure/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 13
+    },
+    {
+      "id": "az-900-savill-study-cram-2027",
+      "title": "AZ-900 (Azure Fundamentals) Study Cram - 2027 Edition",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=ukzA54oxToc",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "ukzA54oxToc"
+      },
+      "estimatedMinutes": 142,
+      "notes": "Full-exam review. The '2027 Edition' label is Savill's; the exam itself is the July 20, 2026 skills outline."
+    },
+    {
+      "id": "az-900-savill-course-playlist",
+      "title": "AZ-900 Azure Fundamentals Certification Course (playlist)",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/playlist?list=PLlVtbbG169nED0_vMEniWBQjSoxTsBYS3",
+      "format": "playlist",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "65 videos; playlist title says last updated Apr 2025, and some videos predate the current outline. Per-topic videos are listed separately below."
+    },
+    {
+      "id": "az-900-savill-introduction",
+      "title": "Introduction - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=IUCEFBmYIog",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "IUCEFBmYIog"
+      },
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "az-900-savill-differences-between-types-of-cloud-computing",
+      "title": "Differences Between Types of Cloud Computing - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=7dlCrF2wmXU",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "7dlCrF2wmXU"
+      },
+      "estimatedMinutes": 13
+    },
+    {
+      "id": "az-900-savill-capex-opex-and-consumption-based",
+      "title": "CapEx, OpEx and Consumption-based - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=WiwV9wb0GMo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "WiwV9wb0GMo"
+      },
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-serverless-technologies",
+      "title": "Benefits and Usage of Serverless Technologies - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=-xeJGiMw5OE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "-xeJGiMw5OE"
+      },
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "az-900-savill-benefits-of-high-availability-and-scalability-in-the-cloud",
+      "title": "Benefits of High Availability and Scalability in the Cloud - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=JRbhGzGzoOA",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "JRbhGzGzoOA"
+      },
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "az-900-savill-reliability-and-predictability",
+      "title": "Reliability and Predictability - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=kD2YqdDaO1w",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "kD2YqdDaO1w"
+      },
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "az-900-savill-differences-between-cloud-service-categories",
+      "title": "Differences Between Cloud Service Categories - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=IqQC1EOQqeU",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "IqQC1EOQqeU"
+      },
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "az-900-savill-identify-the-right-service-type",
+      "title": "Identify the Right Service Type - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=KH8NH76h2vc",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "KH8NH76h2vc"
+      },
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-regions-and-region-pairs",
+      "title": "Benefits and Usage of Regions and Region Pairs - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=4RjPOAN54AE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "4RjPOAN54AE"
+      },
+      "estimatedMinutes": 13
+    },
+    {
+      "id": "az-900-savill-purpose-of-azure-sovereign-regions",
+      "title": "Purpose of Azure Sovereign Regions - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=PdAEPAnT2uI",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "PdAEPAnT2uI"
+      },
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-availability-zones",
+      "title": "Benefits and Usage of Availability Zones - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=h0enGb17lnw",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "h0enGb17lnw"
+      },
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-resource-groups",
+      "title": "Benefits and Usage of Resource Groups - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=g6thrYZhPZY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "g6thrYZhPZY"
+      },
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-subscriptions",
+      "title": "Benefits and Usage of Subscriptions - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=9vKAYW_WkLo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "9vKAYW_WkLo"
+      },
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-management-groups",
+      "title": "Benefits and Usage of Management Groups - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=bPdDiEtCVhM",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "bPdDiEtCVhM"
+      },
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "az-900-savill-governance-hierarchy-constructs",
+      "title": "Governance Hierarchy Constructs - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=ge8r_Z0LKxM",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "ge8r_Z0LKxM"
+      },
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-core-compute-resources",
+      "title": "Benefits and Usage of Core Compute Resources - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=yKDSAYDLGrI",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "yKDSAYDLGrI"
+      },
+      "estimatedMinutes": 35
+    },
+    {
+      "id": "az-900-savill-describe-the-resources-required-for-virtual-machines",
+      "title": "Describe the Resources Required for Virtual Machines - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=PP5BWZ0cAJo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "PP5BWZ0cAJo"
+      },
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-core-network-resources",
+      "title": "Benefits and Usage of Core Network Resources - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=aNK0C9Oj2sg",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "aNK0C9Oj2sg"
+      },
+      "estimatedMinutes": 22
+    },
+    {
+      "id": "az-900-savill-describe-public-and-private-endpoints",
+      "title": "Describe Public and Private Endpoints - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=bPNkXwRFsek",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "bPNkXwRFsek"
+      },
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-storage-account-resources",
+      "title": "Benefits and Usage of Storage Account Resources - AZ-900 Certification Course - December 2024 Update",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=AI2XoRFwqYE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "AI2XoRFwqYE"
+      },
+      "estimatedMinutes": 35
+    },
+    {
+      "id": "az-900-savill-data-movement-and-migration-options",
+      "title": "Data Movement and Migration Options - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=jNBcXnMTo9s",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "jNBcXnMTo9s"
+      },
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "az-900-savill-microsoft-entra-overview",
+      "title": "Microsoft Entra Overview - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=bSIF_GjaCmo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "bSIF_GjaCmo"
+      },
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "az-900-savill-describe-azure-directory-services",
+      "title": "Describe Azure Directory Services - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=E4__JBVE25I",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "E4__JBVE25I"
+      },
+      "estimatedMinutes": 14
+    },
+    {
+      "id": "az-900-savill-functionality-of-conditional-access-mfa-and-sso",
+      "title": "Functionality of Conditional Access, MFA and SSO - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=DFwERh9Xxk0",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "DFwERh9Xxk0"
+      },
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "az-900-savill-describe-azure-external-identities",
+      "title": "Describe Azure External Identities - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=G5_z4PFgn2o",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "G5_z4PFgn2o"
+      },
+      "estimatedMinutes": 11
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-rbac",
+      "title": "Functionality and Usage of RBAC - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=0iVyJBG06fM",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "0iVyJBG06fM"
+      },
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "az-900-savill-describe-the-concept-of-zero-trust",
+      "title": "Describe the Concept of Zero Trust - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=JX3w4to-qgo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "JX3w4to-qgo"
+      },
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "az-900-savill-concept-of-defense-in-depth",
+      "title": "Concept of Defense in Depth - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=CHKS2FcEMek",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "CHKS2FcEMek"
+      },
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "az-900-savill-functionality-of-microsoft-defender-for-cloud",
+      "title": "Functionality of Microsoft Defender for Cloud - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=eWcoMi_nQt4",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "eWcoMi_nQt4"
+      },
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "az-900-savill-factors-that-affect-costs",
+      "title": "Factors That Affect Costs - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=fMShW_RGcxY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "fMShW_RGcxY"
+      },
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "az-900-savill-factors-to-reduce-cost",
+      "title": "Factors to Reduce Cost - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=B5yiKE2DLH8",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "B5yiKE2DLH8"
+      },
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-pricing-and-tco-calculators",
+      "title": "Functionality and Usage of Pricing and TCO Calculators - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=pE-bf8i5blU",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "pE-bf8i5blU"
+      },
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-azure-cost-management",
+      "title": "Functionality and Usage of Azure Cost Management - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=FoBjC9CAF08",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "FoBjC9CAF08"
+      },
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-tags",
+      "title": "Functionality and Usage of Tags - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=eaf63hE_6SQ",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "eaf63hE_6SQ"
+      },
+      "estimatedMinutes": 5
+    },
+    {
+      "id": "az-900-savill-microsoft-purview-overview",
+      "title": "Microsoft Purview Overview - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=nfP7t8jy0aE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "nfP7t8jy0aE"
+      },
+      "estimatedMinutes": 11
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-azure-policy",
+      "title": "Functionality and Usage of Azure Policy - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=z7WMqHE3R8g",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "z7WMqHE3R8g"
+      },
+      "estimatedMinutes": 11
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-resource-locks",
+      "title": "Functionality and Usage of Resource Locks - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=eF_KilJRxbE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "eF_KilJRxbE"
+      },
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "az-900-savill-functionality-of-azure-management-solutions",
+      "title": "Functionality of Azure Management Solutions - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=6xp-K60ChAk",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "6xp-K60ChAk"
+      },
+      "estimatedMinutes": 9
+    },
+    {
+      "id": "az-900-savill-describe-the-purpose-of-azure-arc",
+      "title": "Describe the Purpose of Azure Arc - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=cW6_rvDYSHg",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "cW6_rvDYSHg"
+      },
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "az-900-savill-benefits-and-usage-of-azure-resource-manager",
+      "title": "Benefits and Usage of Azure Resource Manager - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=g4u0NL2-3XM",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "g4u0NL2-3XM"
+      },
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-arm-templates",
+      "title": "Functionality and Usage of ARM Templates - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=loxcA5MUf-I",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "loxcA5MUf-I"
+      },
+      "estimatedMinutes": 7
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-azure-advisor",
+      "title": "Functionality and Usage of Azure Advisor - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=nqH4NboyEl0",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "nqH4NboyEl0"
+      },
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-azure-service-health",
+      "title": "Functionality and Usage of Azure Service Health - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=M1xPK4T4Vls",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "M1xPK4T4Vls"
+      },
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "az-900-savill-functionality-and-usage-of-azure-monitor",
+      "title": "Functionality and Usage of Azure Monitor - AZ-900 Certification Course",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=v68jL-l9Fww",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "v68jL-l9Fww"
+      },
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "az-900-fcc-full-course-8h",
+      "title": "Microsoft Azure Fundamentals Certification Course (AZ-900) UPDATED - Pass the exam in 8 hours!",
+      "provider": "freeCodeCamp.org",
+      "url": "https://www.youtube.com/watch?v=5abffC-K40c",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "5abffC-K40c"
+      },
+      "estimatedMinutes": 502,
+      "notes": "Andrew Brown (ExamPro) full course; check against the July 2026 outline."
+    },
+    {
+      "id": "az-900-dion-full-course",
+      "title": "Microsoft Azure Fundamentals (AZ-900) Full Course & Exams",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/az-900-microsoft-azure-fundamentals",
+      "format": "course",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "USD 149.99 list price on 2026-12-19."
+    },
+    {
+      "id": "az-900-dion-practice-exams",
+      "title": "Microsoft Azure Fundamentals (AZ-900) Practice Exam Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/microsoft-azure-fundamentals-az-900-practice-exam-pack",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "From USD 29.99 on 2026-12-19."
+    }
+  ]
+}

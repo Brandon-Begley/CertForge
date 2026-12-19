@@ -5,6 +5,16 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Five new packs (draft, AI-drafted and AI-checked, not yet reviewed by a person):** Cisco CCNA 200-301 v2.0,
+  Microsoft AZ-900 and AZ-104, AWS CLF-C02 and SAA-C03, each with lessons, practice questions, flashcards, drills
+  and linked free courses (in-app video for Jeremy's IT Lab, John Savill and freeCodeCamp). Check reports are in
+  docs/content-checks.
+- **Certifications by vendor:** the Certifications page shows a banner per vendor and one tile per certification
+  holding its exams; onboarding, the certification switcher and the admin catalog group by vendor too. Badges are
+  CertForge's own (no vendor logos); Microsoft-style codes show as "AZ" with "900".
+- **Cisco command output drill** (`ios-output`): routing-table lookups, administrative distance, interface status
+  and VLAN/trunk membership, generated with calculated answers.
+- Catalog entries carry the certification name so exams of one certification are grouped.
 - **Network diagram drills** (Network+ 0.9.0, A+ Core 1 0.5.0): a generated router, switch and PCs. Drag or
   tap a valid address onto each PC, or put each switch port in the right VLAN; wrong places are marked with
   the right answer and a reason per PC.

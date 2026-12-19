@@ -1,0 +1,2033 @@
+{
+  "$schema": "../../../docs/schemas/flashcards.schema.json",
+  "items": [
+    {
+      "revision": 1,
+      "id": "fc-1.1-01",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Under the shared responsibility model, who configures IAM policies and S3 bucket policies?",
+      "back": "The customer. AWS secures the infrastructure; identity, access, and data configuration are always the customer's job.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-02",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Best practices for the AWS account root user",
+      "back": "Enable strong MFA, do not create root access keys, use root only for tasks that require it, and in Organizations remove member-account root credentials with centralized root access management.",
+      "tags": [
+        "root-user",
+        "mfa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-03",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "IAM policy evaluation: what wins between an explicit Allow and an explicit Deny?",
+      "back": "An explicit Deny always wins. Without any Allow, the request is implicitly denied.",
+      "tags": [
+        "iam",
+        "policy-evaluation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-04",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What do service control policies (SCPs) do?",
+      "back": "They set the maximum permissions for IAM users and roles (including root) in member accounts of an organization. They never grant permissions and do not affect the management account.",
+      "tags": [
+        "scp",
+        "organizations"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-05",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is an IAM role's trust policy?",
+      "back": "A resource policy on the role that names which principals (accounts, services, federated users) may assume it. The permissions policy says what the role can do.",
+      "tags": [
+        "iam-role",
+        "sts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-06",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Why require an external ID when a third party assumes a role in your account?",
+      "back": "It prevents the confused-deputy problem, where another customer of the same vendor tricks the vendor into using your role.",
+      "tags": [
+        "cross-account",
+        "sts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-07",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is a permissions boundary used for?",
+      "back": "To cap the maximum permissions an IAM user or role can have, often so developers can create roles without exceeding an approved set.",
+      "tags": [
+        "iam",
+        "least-privilege"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-08",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "IAM Identity Center: what is a permission set?",
+      "back": "A template of policies that Identity Center deploys as an IAM role into each account where a user or group is assigned it.",
+      "tags": [
+        "identity-center"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-09",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "AWS Control Tower control behaviours",
+      "back": "Preventive (SCPs or RCPs block actions), detective (AWS Config rules find non-compliance), and proactive (CloudFormation hooks check resources before creation).",
+      "tags": [
+        "control-tower"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-10",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "AD Connector vs AWS Managed Microsoft AD",
+      "back": "AD Connector proxies authentication to on-premises AD and stores nothing in AWS. AWS Managed Microsoft AD is a full AD in AWS that can trust on-premises domains and supports AD-aware workloads.",
+      "tags": [
+        "directory-service",
+        "federation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-01",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Security group vs network ACL: statefulness and rule types",
+      "back": "Security groups are stateful and allow-only at the network interface. Network ACLs are stateless, support allow and deny, are evaluated in number order, and apply to subnets.",
+      "tags": [
+        "vpc",
+        "security-groups",
+        "nacl"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-02",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What makes a subnet public?",
+      "back": "Its route table has a route for 0.0.0.0/0 (or ::/0) to an internet gateway.",
+      "tags": [
+        "vpc",
+        "route-tables"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-03",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Gateway vs interface VPC endpoints",
+      "back": "Gateway endpoints (S3, DynamoDB only) use route table entries and have no hourly charge. Interface endpoints use PrivateLink network interfaces, support most services, cost hourly plus per GB, and are reachable from on premises.",
+      "tags": [
+        "vpc-endpoints",
+        "privatelink"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-04",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Secrets Manager vs Parameter Store",
+      "back": "Secrets Manager provides built-in automatic rotation and cross-Region replication of secrets. Parameter Store SecureString is lower cost for configuration and secrets that do not need managed rotation.",
+      "tags": [
+        "secrets"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-05",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Amazon GuardDuty",
+      "back": "Managed threat detection that analyses CloudTrail, VPC Flow Logs, DNS logs, and service-specific data to find compromised resources and malicious activity. It detects; it does not block.",
+      "tags": [
+        "guardduty",
+        "detection"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-06",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Amazon Macie",
+      "back": "Discovers and classifies sensitive data such as PII in Amazon S3 using machine learning and pattern matching.",
+      "tags": [
+        "macie",
+        "data-discovery"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-07",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Shield Standard vs Shield Advanced",
+      "back": "Standard is automatic and free, protecting against common layer 3/4 DDoS. Advanced adds enhanced detection, the Shield Response Team, and cost protection for resources such as CloudFront, Route 53, Global Accelerator, ALB, and Elastic IPs.",
+      "tags": [
+        "shield",
+        "ddos"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-08",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Which service blocks SQL injection and cross-site scripting?",
+      "back": "AWS WAF, using managed or custom rules in a web ACL attached to CloudFront, ALB, API Gateway, AppSync, or similar services.",
+      "tags": [
+        "waf"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-09",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Is AWS Direct Connect traffic encrypted by default?",
+      "back": "No. Add MACsec on supported dedicated connections or run an IPsec Site-to-Site VPN over Direct Connect.",
+      "tags": [
+        "direct-connect",
+        "vpn"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-10",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Cognito user pool vs identity pool",
+      "back": "A user pool is a user directory that signs users in and issues JWTs. An identity pool exchanges tokens for temporary AWS credentials so apps can call AWS services directly.",
+      "tags": [
+        "cognito"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-01",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "When must you use a KMS customer managed key instead of an AWS managed key?",
+      "back": "When you need to edit the key policy, share the key with another account, disable it, control rotation, or separate key administrators from key users.",
+      "tags": [
+        "kms"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-02",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is envelope encryption?",
+      "back": "Data is encrypted with a data key, and the data key is encrypted with a KMS key. Only the small data key is sent to KMS.",
+      "tags": [
+        "kms",
+        "encryption"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-03",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Can keys with imported key material rotate automatically?",
+      "back": "No. You can rotate them on demand after importing new key material (symmetric keys), or manually by creating a new key and updating aliases or applications, but never on an automatic schedule.",
+      "tags": [
+        "kms",
+        "rotation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-04",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "S3 Object Lock compliance mode vs governance mode",
+      "back": "Compliance mode cannot be shortened or removed by any user, including root, until retention ends. Governance mode can be bypassed by users with s3:BypassGovernanceRetention.",
+      "tags": [
+        "s3",
+        "object-lock",
+        "retention"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-05",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "How do you encrypt an existing unencrypted RDS DB instance?",
+      "back": "Take a snapshot, copy the snapshot with encryption enabled, then restore a new instance from the encrypted copy.",
+      "tags": [
+        "rds",
+        "encryption"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-06",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Which ACM certificates renew automatically?",
+      "back": "Certificates issued by ACM with validation still in place (DNS validation is fully automatic). Imported certificates do not renew automatically.",
+      "tags": [
+        "acm",
+        "certificates"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-07",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Which Region must hold an ACM certificate used by CloudFront?",
+      "back": "US East (N. Virginia), us-east-1.",
+      "tags": [
+        "acm",
+        "cloudfront"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-08",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "How do you force HTTPS for all requests to an S3 bucket?",
+      "back": "Add a bucket policy that denies any request where the condition aws:SecureTransport is false.",
+      "tags": [
+        "s3",
+        "in-transit"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-09",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What does S3 Cross-Region Replication require?",
+      "back": "Versioning enabled on both source and destination buckets, plus an IAM role that S3 uses to replicate objects.",
+      "tags": [
+        "s3",
+        "replication"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-10",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What does AWS Backup Vault Lock provide?",
+      "back": "Write-once-read-many protection for backups in a vault so that recovery points cannot be deleted or have retention shortened, even by privileged users in compliance mode.",
+      "tags": [
+        "aws-backup",
+        "immutability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-01",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "SQS standard vs SQS FIFO",
+      "back": "Standard: nearly unlimited throughput, at-least-once delivery, best-effort ordering. FIFO: strict ordering per message group and exactly-once processing, with lower throughput.",
+      "tags": [
+        "sqs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-02",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is the SQS visibility timeout?",
+      "back": "The time a received message stays hidden from other consumers. If processing takes longer, the message reappears and may be processed twice.",
+      "tags": [
+        "sqs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-03",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "SNS fan-out pattern",
+      "back": "Publish once to an SNS topic that has several SQS queues subscribed, so each consumer receives its own durable copy of every message.",
+      "tags": [
+        "sns",
+        "pub-sub"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-04",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Maximum run time of one AWS Lambda invocation",
+      "back": "15 minutes. Longer work belongs in Fargate, AWS Batch, or a Step Functions workflow that splits the job.",
+      "tags": [
+        "lambda",
+        "serverless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-05",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Step Functions Standard vs Express workflows",
+      "back": "Standard: up to one year, exactly-once, full history, suited to long business processes. Express: up to five minutes, at-least-once, high-volume event processing.",
+      "tags": [
+        "step-functions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-06",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "ALB vs NLB",
+      "back": "ALB is layer 7 (HTTP/HTTPS) with path and host routing, authentication, and WAF. NLB is layer 4 (TCP/UDP/TLS) with very high performance and static IPs.",
+      "tags": [
+        "load-balancing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-07",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "CloudFront vs Global Accelerator",
+      "back": "CloudFront caches HTTP(S) content at edge locations. Global Accelerator gives static anycast IPs and routes TCP/UDP traffic over the AWS backbone to healthy Regional endpoints without caching.",
+      "tags": [
+        "edge",
+        "cdn"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-08",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Lazy loading vs write-through caching",
+      "back": "Lazy loading fills the cache on a miss and can serve stale data. Write-through updates the cache on every write, keeping it fresh but caching data that may never be read.",
+      "tags": [
+        "caching",
+        "elasticache"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-09",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Which AWS storage service gives a shared NFS file system to many Linux instances across AZs?",
+      "back": "Amazon EFS. (FSx for Windows File Server is the SMB equivalent for Windows.)",
+      "tags": [
+        "storage",
+        "efs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-10",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "How do you make a web tier stateless so it can scale horizontally?",
+      "back": "Move session data to ElastiCache or DynamoDB, store files in S3 or EFS, and keep nothing important on the instance.",
+      "tags": [
+        "scaling",
+        "stateless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-01",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Define RPO and RTO",
+      "back": "RPO (recovery point objective) is the maximum acceptable data loss measured in time. RTO (recovery time objective) is the maximum acceptable downtime.",
+      "tags": [
+        "dr",
+        "rpo-rto"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-02",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Four DR strategies from cheapest to most expensive",
+      "back": "Backup and restore, pilot light, warm standby, multi-site active-active.",
+      "tags": [
+        "dr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-03",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Pilot light vs warm standby",
+      "back": "Pilot light keeps only core data (such as a database replica) live; the rest is started during recovery. Warm standby runs a scaled-down but fully working copy of the whole stack.",
+      "tags": [
+        "dr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-04",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "RDS Multi-AZ instance deployment vs read replica",
+      "back": "Multi-AZ: synchronous standby with automatic failover for availability; the standby is not readable. Read replica: asynchronous copy for scaling reads, promoted manually.",
+      "tags": [
+        "rds",
+        "ha"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-05",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What problem does Amazon RDS Proxy solve?",
+      "back": "It pools and reuses database connections, protecting the database from connection storms (for example, from Lambda) and reducing failover time seen by applications.",
+      "tags": [
+        "rds-proxy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-06",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Route 53 failover routing",
+      "back": "Returns the primary record while its health check passes and the secondary record when it fails; used for active-passive designs.",
+      "tags": [
+        "route53",
+        "failover"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-07",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is AWS Elastic Disaster Recovery used for?",
+      "back": "Continuous block-level replication of servers into a low-cost staging area in AWS, launching recovery instances in minutes without changing the application.",
+      "tags": [
+        "drs",
+        "legacy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-08",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Why check service quotas in a DR Region?",
+      "back": "Quotas are per Region and per account. Without increases requested in advance, the DR Region may not be able to launch production-sized capacity.",
+      "tags": [
+        "service-quotas",
+        "dr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-09",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does AWS X-Ray provide?",
+      "back": "Distributed tracing that follows requests across services and shows a service map with latency and errors for each component.",
+      "tags": [
+        "x-ray",
+        "observability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-10",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is immutable infrastructure?",
+      "back": "Servers are never changed in place; you build a new image, deploy new resources, and replace the old ones, which prevents drift and simplifies rollback.",
+      "tags": [
+        "immutable",
+        "automation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-01",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Object vs file vs block storage on AWS: one service each?",
+      "back": "Object: Amazon S3. File: Amazon EFS or Amazon FSx. Block: Amazon EBS (or EC2 instance store).",
+      "tags": [
+        "storage-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-02",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "S3 request rate per prefix",
+      "back": "At least 3,500 PUT/COPY/POST/DELETE and 5,500 GET/HEAD requests per second per prefix, with unlimited prefixes per bucket.",
+      "tags": [
+        "s3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-03",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "When is S3 multipart upload required?",
+      "back": "For objects larger than 5 GB (single PUT limit). AWS recommends it from about 100 MB. Max object size is 50 TB (raised from 5 TB in December 2025).",
+      "tags": [
+        "s3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-04",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does S3 Transfer Acceleration do?",
+      "back": "Routes uploads and downloads through CloudFront edge locations onto the AWS backbone to speed long-distance transfers.",
+      "tags": [
+        "s3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-05",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "gp3 vs gp2",
+      "back": "gp3 gives a 3,000 IOPS / 125 MiB/s baseline at any size and lets you raise IOPS and throughput independently; gp2 IOPS scale with size and use burst credits.",
+      "tags": [
+        "ebs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-06",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "When choose io2 Block Express?",
+      "back": "Mission-critical databases needing the highest sustained IOPS, sub-millisecond latency, high durability, or Multi-Attach.",
+      "tags": [
+        "ebs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-07",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Can st1 or sc1 be a boot volume?",
+      "back": "No. HDD volumes (st1, sc1) cannot be boot volumes and suit sequential throughput or cold data.",
+      "tags": [
+        "ebs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-08",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Main risk of EC2 instance store",
+      "back": "Data is lost when the instance stops, hibernates, terminates, or the disk fails. Use for caches, scratch, or replicated data.",
+      "tags": [
+        "instance-store"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-09",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Windows SMB shares with Active Directory: which service?",
+      "back": "Amazon FSx for Windows File Server.",
+      "tags": [
+        "fsx"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-10",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Storage Gateway vs DataSync",
+      "back": "Storage Gateway gives on-premises apps ongoing access to cloud-backed storage; DataSync moves or syncs data between locations.",
+      "tags": [
+        "hybrid"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-01",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Lambda maximum run time and memory",
+      "back": "15 minutes per invocation; 128 MB to 10,240 MB of memory, with CPU allocated in proportion to memory.",
+      "tags": [
+        "lambda"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-02",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Provisioned concurrency vs reserved concurrency",
+      "back": "Provisioned keeps pre-initialised environments ready to remove cold starts; reserved caps and guarantees a function's concurrent executions.",
+      "tags": [
+        "lambda"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-03",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "When choose AWS Batch?",
+      "back": "Large numbers of queued batch jobs, including long-running ones, with automatic provisioning of EC2, Spot, or Fargate capacity.",
+      "tags": [
+        "batch"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-04",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "ECS vs EKS",
+      "back": "ECS is AWS-native and simpler; EKS is managed Kubernetes for teams needing Kubernetes APIs, tools, or portability.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-05",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What does Fargate remove?",
+      "back": "The need to provision, patch, and scale EC2 hosts for ECS or EKS containers.",
+      "tags": [
+        "fargate"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-06",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "SNS vs SQS",
+      "back": "SNS pushes each message to all subscribers (pub/sub); SQS stores messages for consumers to poll, each message processed by one consumer.",
+      "tags": [
+        "messaging"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-07",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Fan-out pattern",
+      "back": "Publish once to an SNS topic subscribed by several SQS queues so each downstream service processes every message independently.",
+      "tags": [
+        "messaging"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-08",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Best scaling metric for SQS workers",
+      "back": "Backlog per instance: visible messages divided by running instances, used with target tracking.",
+      "tags": [
+        "auto-scaling"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-09",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Scheduled vs predictive scaling",
+      "back": "Scheduled acts at times you set for known events; predictive uses ML on history to scale ahead of recurring cycles.",
+      "tags": [
+        "auto-scaling"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-10",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Cluster vs spread vs partition placement group",
+      "back": "Cluster: low latency in one AZ for HPC. Spread: each instance on distinct hardware (max 7 per AZ). Partition: rack-isolated groups for HDFS, Cassandra, Kafka.",
+      "tags": [
+        "placement"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-01",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "1 DynamoDB RCU equals",
+      "back": "One strongly consistent read per second (or two eventually consistent) of an item up to 4 KB.",
+      "tags": [
+        "dynamodb"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-02",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "1 DynamoDB WCU equals",
+      "back": "One standard write per second of an item up to 1 KB. Transactional writes cost twice.",
+      "tags": [
+        "dynamodb"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-03",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "On-demand vs provisioned DynamoDB",
+      "back": "On-demand for unknown or spiky traffic with no planning; provisioned (with auto scaling) for steady, predictable traffic at lower cost.",
+      "tags": [
+        "dynamodb"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-04",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is DAX?",
+      "back": "DynamoDB Accelerator: an API-compatible in-memory cache giving microsecond reads for DynamoDB with minimal code change.",
+      "tags": [
+        "caching"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-05",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Lazy loading vs write-through",
+      "back": "Lazy loading caches data on a read miss (can be stale); write-through updates the cache on every write (always current, caches unused data).",
+      "tags": [
+        "caching"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-06",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What problem does RDS Proxy solve?",
+      "back": "Connection exhaustion from many short-lived clients such as Lambda; it pools connections and speeds failover.",
+      "tags": [
+        "connections"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-07",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Read replica vs Multi-AZ standby",
+      "back": "Read replicas scale reads with asynchronous replication; a Multi-AZ standby provides synchronous failover and cannot serve reads (except Multi-AZ DB clusters).",
+      "tags": [
+        "replication"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-08",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Aurora storage design",
+      "back": "Six copies of data across three AZs in a shared, auto-growing volume; up to 15 replicas share it.",
+      "tags": [
+        "aurora"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-09",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Heterogeneous migration tools",
+      "back": "DMS Schema Conversion (or AWS SCT) to convert schema and code, then AWS DMS for data with CDC.",
+      "tags": [
+        "migration"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-10",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Global multi-writer key-value database",
+      "back": "DynamoDB global tables (multi-Region, multi-active replication).",
+      "tags": [
+        "dynamodb"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-01",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "CloudFront vs Global Accelerator",
+      "back": "CloudFront caches HTTP(S) content at the edge; Global Accelerator gives static anycast IPs and routes TCP/UDP to the nearest healthy endpoint without caching.",
+      "tags": [
+        "edge"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-02",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "ALB vs NLB",
+      "back": "ALB: layer 7 routing by path, host, header. NLB: layer 4 TCP/UDP/TLS, ultra-low latency, static IP per AZ.",
+      "tags": [
+        "load-balancing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-03",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Gateway Load Balancer use",
+      "back": "Transparently insert and scale third-party virtual appliances such as firewalls and IDS/IPS.",
+      "tags": [
+        "load-balancing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-04",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "How many IPs does AWS reserve per subnet?",
+      "back": "Five: the first four and the last address. A /24 gives 251 usable addresses.",
+      "tags": [
+        "vpc"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-05",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Why one NAT gateway per AZ?",
+      "back": "So an AZ failure does not break outbound access for other AZs and to avoid cross-AZ data charges.",
+      "tags": [
+        "vpc"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-06",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Gateway VPC endpoints support which services?",
+      "back": "Amazon S3 and DynamoDB; they are free and added as route table entries.",
+      "tags": [
+        "vpc"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-07",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Is VPC peering transitive?",
+      "back": "No. Use Transit Gateway for transitive hub-and-spoke routing between many VPCs and on-premises.",
+      "tags": [
+        "connectivity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-08",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "When choose AWS PrivateLink?",
+      "back": "To expose one service privately to many VPCs or accounts, including when CIDRs overlap.",
+      "tags": [
+        "connectivity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-09",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Is Direct Connect encrypted?",
+      "back": "Not by default. Add MACsec on supported ports or run a Site-to-Site VPN over it.",
+      "tags": [
+        "connectivity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-10",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Route 53 routing for lowest-latency Region",
+      "back": "Latency-based routing.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-01",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Kinesis Data Streams vs Amazon Data Firehose",
+      "back": "Data Streams: real-time, multiple consumers, replay within retention. Firehose: managed buffered delivery to destinations, no replay.",
+      "tags": [
+        "streaming"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-02",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Kinesis provisioned shard capacity",
+      "back": "1 MB/s or 1,000 records/s in, and 2 MB/s out per shard. On-demand mode scales automatically.",
+      "tags": [
+        "streaming"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-03",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Managed Service for Apache Flink",
+      "back": "Real-time stream processing (formerly Kinesis Data Analytics), such as windowed aggregations and anomaly detection.",
+      "tags": [
+        "streaming"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-04",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Why convert CSV to Parquet?",
+      "back": "Columnar, compressed format lets Athena and Redshift Spectrum read only needed columns, reducing scan time and cost.",
+      "tags": [
+        "formats"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-05",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What does a Glue crawler do?",
+      "back": "Scans data stores, infers schemas, and creates or updates tables in the AWS Glue Data Catalog.",
+      "tags": [
+        "glue"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-06",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What does Lake Formation add to an S3 data lake?",
+      "back": "Central fine-grained permissions (database, table, column, row, cell), LF-Tags, and cross-account sharing.",
+      "tags": [
+        "data-lake"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-07",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Managed SFTP into S3",
+      "back": "AWS Transfer Family.",
+      "tags": [
+        "transfer"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-08",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "SaaS data such as Salesforce into AWS",
+      "back": "Amazon AppFlow.",
+      "tags": [
+        "ingestion"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-09",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Approximate daily transfer at 1 Gbps",
+      "back": "About 10.8 TB per day at full utilisation (about 125 MB/s).",
+      "tags": [
+        "transfer"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-10",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Serverless BI dashboards on AWS",
+      "back": "AWS Quick Sight, the BI feature of AWS Quick (formerly Amazon QuickSight).",
+      "tags": [
+        "visualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-01",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Which S3 storage class suits data with unknown or changing access patterns?",
+      "back": "S3 Intelligent-Tiering. It moves objects between tiers automatically, charges no retrieval fees, and adds a small per-object monitoring fee.",
+      "tags": [
+        "s3",
+        "storage-class"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-02",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Minimum storage durations for S3 Standard-IA, Glacier Instant/Flexible Retrieval and Glacier Deep Archive",
+      "back": "30 days for Standard-IA (and One Zone-IA), 90 days for Glacier Instant and Flexible Retrieval, and 180 days for Deep Archive. Deleting or transitioning early still bills the minimum.",
+      "tags": [
+        "s3",
+        "storage-class"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-03",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does S3 Requester Pays change?",
+      "back": "The requester pays for requests and data transfer, and the bucket owner still pays for storage. Requesters must be authenticated, so anonymous access is not allowed.",
+      "tags": [
+        "s3",
+        "requester-pays"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-04",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why migrate EBS gp2 volumes to gp3?",
+      "back": "gp3 is cheaper per GB and includes a 3,000 IOPS / 125 MiB/s baseline at any size. You provision IOPS and throughput separately, so you no longer oversize volumes to get IOPS.",
+      "tags": [
+        "ebs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-05",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "When are st1 and sc1 EBS volumes appropriate?",
+      "back": "st1 suits throughput-heavy sequential workloads such as logs and big data. sc1 suits cold, rarely accessed sequential data. Neither can be a boot volume.",
+      "tags": [
+        "ebs",
+        "hdd"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-06",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Which S3 lifecycle rules stop hidden storage growth in versioned buckets?",
+      "back": "Noncurrent version expiration (or transition), removing expired delete markers, and aborting incomplete multipart uploads after a few days.",
+      "tags": [
+        "s3",
+        "lifecycle"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-07",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "DataSync vs Storage Gateway vs Transfer Family",
+      "back": "DataSync moves or syncs data sets online to S3, EFS or FSx. Storage Gateway gives on-premises applications ongoing access to cloud storage. Transfer Family provides managed SFTP, FTPS, FTP and AS2 endpoints into S3 or EFS.",
+      "tags": [
+        "hybrid",
+        "migration"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-08",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What is the cost of transferring data into AWS over the internet?",
+      "back": "AWS does not charge for inbound data transfer. The cheapest migration is often the existing link with DataSync or multipart uploads, if the time window allows.",
+      "tags": [
+        "data-transfer",
+        "migration"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-09",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why batch many small records into larger S3 objects?",
+      "back": "S3 charges per request, and the IA classes bill each object as at least 128 KB. Batching (for example, Firehose writing Parquet) cuts request costs and makes tiering and analytics cheaper.",
+      "tags": [
+        "s3",
+        "upload-strategy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-10",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Which cost allocation tag step is often forgotten?",
+      "back": "User-defined tags must be activated in the Billing console of the management account before they appear in Cost Explorer or the CUR. They are not applied retroactively.",
+      "tags": [
+        "cost-management",
+        "tags"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-01",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Compute Savings Plans vs EC2 Instance Savings Plans",
+      "back": "Compute Savings Plans apply to any EC2 family, size or Region, plus Fargate and Lambda. EC2 Instance Savings Plans give a bigger discount but are locked to one instance family in one Region.",
+      "tags": [
+        "purchasing",
+        "savings-plans"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-02",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "How much warning does a Spot Instance interruption give?",
+      "back": "Two minutes, delivered through instance metadata and EventBridge. A rebalance recommendation may arrive earlier.",
+      "tags": [
+        "spot"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-03",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Which purchase options guarantee EC2 capacity?",
+      "back": "Zonal Reserved Instances and On-Demand Capacity Reservations. Regional RIs and Savings Plans give a discount but do not reserve capacity.",
+      "tags": [
+        "purchasing",
+        "capacity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-04",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What does EC2 hibernation do and cost?",
+      "back": "It saves RAM contents to the encrypted EBS root volume and stops the instance. You pay for EBS storage, not instance hours, and on resume the application continues with memory intact.",
+      "tags": [
+        "scaling",
+        "hibernation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-05",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "ALB vs NLB vs GWLB in one line each",
+      "back": "ALB: Layer 7 HTTP routing by host or path. NLB: Layer 4 TCP/UDP/TLS, static IPs, extreme performance. GWLB: Layer 3 insertion of third-party appliances using GENEVE.",
+      "tags": [
+        "load-balancing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-06",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What do the instance family letters C, R, I and P/G mean?",
+      "back": "C is compute optimized. R is memory optimized. I is storage optimized (local NVMe). P and G are accelerated (GPU).",
+      "tags": [
+        "instance-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-07",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What does a 'g' in an instance type such as m7g mean?",
+      "back": "AWS Graviton (Arm) processor. It usually offers better price-performance for workloads that run on Arm.",
+      "tags": [
+        "instance-types",
+        "graviton"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-08",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "When is Lambda a poor cost choice?",
+      "back": "For jobs longer than 15 minutes (not possible), or very high, steady, always-on load, where containers or EC2 with Savings Plans cost less per unit of work.",
+      "tags": [
+        "serverless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-09",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "When is AWS Outposts the right answer?",
+      "back": "When workloads need AWS services on premises for low latency to local systems, local data processing or data residency. It is not a general cost-saving measure.",
+      "tags": [
+        "hybrid",
+        "outposts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-10",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What tool recommends right-sized EC2 instance types from usage metrics?",
+      "back": "AWS Compute Optimizer, which uses CloudWatch metrics. Install the CloudWatch agent so memory utilization is included.",
+      "tags": [
+        "right-sizing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-01",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "When should you choose Aurora Serverless v2 over provisioned Aurora?",
+      "back": "For variable, intermittent or unpredictable load, and for dev/test, where it scales ACUs with demand. Steady 24/7 load is usually cheaper on provisioned instances with Reserved Instances.",
+      "tags": [
+        "aurora",
+        "serverless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-02",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "DynamoDB on-demand vs provisioned capacity",
+      "back": "On-demand charges per request and suits spiky or unknown traffic. Provisioned capacity with auto scaling (plus reserved capacity) is cheaper for steady, predictable traffic.",
+      "tags": [
+        "dynamodb",
+        "capacity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-03",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Define one RCU and one WCU",
+      "back": "One RCU is one strongly consistent read per second (or two eventually consistent reads) of up to 4 KB. One WCU is one write per second of up to 1 KB. Transactional operations cost double.",
+      "tags": [
+        "dynamodb",
+        "capacity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-04",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What problem does RDS Proxy solve cheaply?",
+      "back": "Connection storms, such as Lambda opening thousands of connections. It pools and reuses connections, so you do not need a bigger instance just to raise the connection limit.",
+      "tags": [
+        "rds",
+        "proxy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-05",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Lazy loading vs write-through caching",
+      "back": "Lazy loading caches only data that is actually requested (cheaper, but can be stale). Write-through updates the cache on every write (fresh, but caches data that may never be read).",
+      "tags": [
+        "caching"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-06",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What is the retention range for RDS automated backups?",
+      "back": "1 to 35 days, which enables point-in-time restore. Manual snapshots are kept until you delete them. Use AWS Backup or a snapshot export to S3 for longer retention.",
+      "tags": [
+        "backup",
+        "rds"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-07",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Homogeneous vs heterogeneous database migration",
+      "back": "Homogeneous (same engine) uses native tools or DMS without schema conversion. Heterogeneous needs DMS Schema Conversion or AWS SCT first, then AWS DMS, often with CDC.",
+      "tags": [
+        "migration",
+        "dms"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-08",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "How does DynamoDB TTL save money?",
+      "back": "It deletes expired items in the background without consuming write capacity, which replaces scan-and-delete jobs and keeps the table small.",
+      "tags": [
+        "dynamodb",
+        "retention"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-09",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "When should you choose Aurora I/O-Optimized?",
+      "back": "When I/O charges are a large share of the Aurora bill (about a quarter or more, at the time of writing). It removes per-request I/O charges in exchange for higher instance and storage prices.",
+      "tags": [
+        "aurora",
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-10",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Why store analytics data as Parquet or ORC?",
+      "back": "Columnar, compressed formats let Athena and Redshift Spectrum read only the needed columns. Since Athena bills per byte scanned, this cuts query cost sharply.",
+      "tags": [
+        "analytics",
+        "columnar"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-01",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Which VPC endpoints are free, and for which services?",
+      "back": "Gateway VPC endpoints, available for Amazon S3 and Amazon DynamoDB. They have no hourly or per-GB charge and keep that traffic out of NAT gateways.",
+      "tags": [
+        "vpc-endpoints"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-02",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "How is a NAT gateway billed?",
+      "back": "An hourly charge per gateway plus a per-GB data processing charge, on top of any normal data transfer charges.",
+      "tags": [
+        "nat"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-03",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Single shared NAT gateway vs one per AZ",
+      "back": "A shared gateway saves hourly fees but adds cross-AZ charges and an AZ single point of failure. One per AZ suits production. A shared gateway suits light dev/test traffic.",
+      "tags": [
+        "nat",
+        "availability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-04",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "VPC peering vs Transit Gateway cost shape",
+      "back": "Peering has no hourly or processing fee, only normal data transfer, but it is non-transitive. Transit Gateway charges per attachment-hour and per GB processed, and scales to many VPCs.",
+      "tags": [
+        "peering",
+        "transit-gateway"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-05",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Approximate bandwidth of one Site-to-Site VPN tunnel, and how to get more",
+      "back": "Up to 1.25 Gbps per standard tunnel, or up to 5 Gbps with Large Bandwidth Tunnels (Transit Gateway or Cloud WAN attachments only). For more, use multiple VPN connections with ECMP on a Transit Gateway, or move to Direct Connect.",
+      "tags": [
+        "vpn",
+        "bandwidth"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-06",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Dedicated vs hosted Direct Connect",
+      "back": "Dedicated connections are physical ports of 1, 10, 100 or 400 Gbps. Hosted connections come through a partner at smaller or intermediate speeds. Choose the speed that fits sustained demand.",
+      "tags": [
+        "direct-connect",
+        "bandwidth"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-07",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Which data transfer paths are free?",
+      "back": "Inbound from the internet, traffic within one AZ over private IPs, and transfer from AWS origins to CloudFront.",
+      "tags": [
+        "data-transfer"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-08",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "CloudFront vs Global Accelerator",
+      "back": "CloudFront caches HTTP content at the edge and lowers egress and origin load. Global Accelerator gives static anycast IPs and fast failover over the AWS backbone, with no caching and an extra fee.",
+      "tags": [
+        "cdn",
+        "edge"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-09",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "How do you set per-client throttling and quotas on Amazon API Gateway?",
+      "back": "Use usage plans with API keys, which set rate, burst and quota limits per client. Stage and method throttles apply to all callers.",
+      "tags": [
+        "throttling",
+        "api-gateway"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-10",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Why are Route 53 alias records cost-friendly?",
+      "back": "Queries for alias records that point to AWS resources such as ELB, CloudFront and S3 websites are free, and alias records work at the zone apex.",
+      "tags": [
+        "dns",
+        "route53"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "cisco-ccna",
+  "name": "Cisco CCNA",
+  "description": "Study pack for the Cisco CCNA 200-301 v2.0 exam: network infrastructure and connectivity, switching and network access, IP routing, network services and security, and AI with network operations and management. Original, community-maintained content mapped to the published exam topics.",
+  "vendor": {
+    "name": "Cisco",
+    "url": "https://www.cisco.com/"
+  },
+  "certification": {
+    "name": "Cisco CCNA",
+    "level": "Associate"
+  },
+  "exam": {
+    "code": "200-301",
+    "revision": "v2.0",
+    "status": "upcoming",
+    "launchDate": "2027-02-03",
+    "retirementNote": "v2.0 replaces CCNA 200-301 v1.1 (exam code unchanged). Cisco: exam topics published 2026-05-20, refreshed exam available 2027-02-03; the current v1.1 exam 'will remain live until the new exam goes int",
+    "durationMinutes": 120,
+    "questionFormats": [
+      "multiple choice (single answer)",
+      "multiple choice (multiple answer)",
+      "drag and drop",
+      "fill in the blank",
+      "testlet",
+      "simlet",
+      "simulation"
+    ],
+    "officialUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
+    "verification": {
+      "status": "verified",
+      "source": "Domains/topics/weights transcribed from Cisco's official PDF '200-301_CCNA_v2.0_Exam_Topics_PDF.pdf' (title 'Implementing and Administering Cisco Solutions (200-301 CCNA) v2.0', 3 pages, (c)2026 Cisco Public). Dates from Cisco Learning blog 'Real-World Skills for Real World Chall",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "version": "0.1.0",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by Cisco Systems, Inc. Cisco and CCNA are trademarks of Cisco Systems, Inc. Practice content in this pack is original and is not taken from any Cisco exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "d13499edd236bcfd61fcfe981f46df82e6856e230ee2babfc682feabf38fd8bc"
+    },
+    "README.md": {
+      "sha256": "3714d908f0685bc95eb549124b4135bb796ec980be910c46866ce845cf31c1f0"
+    },
+    "attribution.json": {
+      "sha256": "fa83292b336bdc8b50ae24df0a1d57425dcfaad1544e24c20b5b4c177287338f"
+    },
+    "flashcards.json": {
+      "sha256": "65c0db76a1e3fa7edc78cbd5d93920a19fc278bab45bb36828b6d8869c2035f4"
+    },
+    "labs.json": {
+      "sha256": "38373de02d22b4e5f38f7d995390d1773a292ab7fb875f859dbe7d82f24ba4ea"
+    },
+    "lessons.json": {
+      "sha256": "a6137be0799804c9b79bfe44375302ecbb5bfe9665bd0d12818f6e8a27aefae7"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "6aa221cdda20c252c4dd4ff8e4f2deaae766cd4c1291c48e94f3bafe6864425e"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "32d054ba89b19e86490f0692484fbe5236067dfb5a488ec8477776669fdb39b6"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "8f8a7f37b78d8b2bb248016dc7c601be9c5196995d49dacc7d1e20f0ebbdeff9"
+    },
+    "lessons/lesson-1-4.md": {
+      "sha256": "1f610742685631c3ba4aa487791bec2ccae4040fe38f619c04ed8ac0ad8eacff"
+    },
+    "lessons/lesson-1-5.md": {
+      "sha256": "fedd3faa5bfcd77a18a9019484654c38ce8ff098795f5b7b7c949c2de407ed73"
+    },
+    "lessons/lesson-1-6.md": {
+      "sha256": "802b2987b2b3ae0b6404ff06dc215a0e9c811c9353c7559c0aaedbe1931fd23f"
+    },
+    "lessons/lesson-1-7.md": {
+      "sha256": "31aa95d3abb89cb49f6196ef0fbd305a62a4fdbb04fcb2d66e65058f6e70babf"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "f69ac2d05da5a840966ff0a48b0c3c01202f4b90236128527856f871747fe4a5"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "06e77b609cec47e9b6e986df08d66d8fd9ebb128ca6dd0ac34392aaefaa795fb"
+    },
+    "lessons/lesson-2-3.md": {
+      "sha256": "4606424a831d15f3cfefd026ea9401b59d28e6cb82027941af0a8fb7519bdae2"
+    },
+    "lessons/lesson-2-4.md": {
+      "sha256": "74eece128c18e0634de4ab336eb35291b8335600d93186f88ca0dd05e6aa677f"
+    },
+    "lessons/lesson-2-5.md": {
+      "sha256": "6b288b04f013c6717b01f3be781f1b225fe9afc23a833e7e30642182c0b09bf6"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "0f0a88464ab655b245dad64fa6e1c8413616da869459fda8f5c09afbb3fbd68f"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "5733be4fb14dd5d2138b941186ed70b468c4b10357cefb63f33dd3dd26774422"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "74ede9e3477cf512e07eb56328d7f17d59f0e2e3665c2bdfb673918a8a8975b6"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "8879006595a8d9743a3545c4b48e864061a2aacc02ce50a05136ca11a1f2dee2"
+    },
+    "lessons/lesson-4-1.md": {
+      "sha256": "862429f450c984b47874c2c206742f5838899bf1bf88efeb1f124bb0ddc535e8"
+    },
+    "lessons/lesson-4-2.md": {
+      "sha256": "299942d4dd3a74f49e3f17739035df02a0259c351fd5a38748423abdc9088aae"
+    },
+    "lessons/lesson-4-3.md": {
+      "sha256": "2dad2fe5d1a93e83d29ada929f2bfe8cf69a8d5538c887e06c94e2bb68a99e2c"
+    },
+    "lessons/lesson-4-4.md": {
+      "sha256": "8d85d1933ecaf3ec4bc522aa38a202bb8cfdcd0286f3f9ba8690e73d2d2a30a3"
+    },
+    "lessons/lesson-4-5.md": {
+      "sha256": "89dae1e41392cd1a59d7eb7007b1940cdf7344142af421cb5316e23f609b3f11"
+    },
+    "lessons/lesson-4-6.md": {
+      "sha256": "d5da64dbb72fcd5ce48e513da1bdfbae08c771757b36e1ad96dc37f715f07cca"
+    },
+    "lessons/lesson-4-7.md": {
+      "sha256": "086933ef970feb5e79febddc0ecd8b801af2e3bd788239fed1e2a8d3fde0500f"
+    },
+    "lessons/lesson-5-1.md": {
+      "sha256": "bfbf13127fdbd46c69739b7c97fa2dc430a8cda64375d1957d32e5e46189ac92"
+    },
+    "lessons/lesson-5-2.md": {
+      "sha256": "6af26923e9a0e67b0b72c0e183859a6a28eda48f8f6cb6e11db1a8f1993767a4"
+    },
+    "lessons/lesson-5-3.md": {
+      "sha256": "227db74f2f4277d545c90d13b861c8e9e12dc8b2181831aafc7c2a69d36679e2"
+    },
+    "lessons/lesson-5-4.md": {
+      "sha256": "2413bbd57aa0d910dcb9954aa92188a998c7d9827e7f9c4619e972577a07993a"
+    },
+    "lessons/lesson-5-5.md": {
+      "sha256": "aca6e6da533963069d0abfe4fde6a2e4dfd564224357ac308f178935324ef86f"
+    },
+    "lessons/lesson-5-6.md": {
+      "sha256": "f9dbe6f7e53565a2c6dfea98cc9ac984f96600574a86f6467c7539722a92f4c1"
+    },
+    "objectives.json": {
+      "sha256": "51142ba501ce80587324326344b3edf0d3fe6938fddf36309cc7328421e72c4f"
+    },
+    "questions.json": {
+      "sha256": "d7195f4a984a5e1a9bddcc5e6d00658bf6892facf61197d3eb055baabd8dc41b"
+    },
+    "resources.json": {
+      "sha256": "eb94bf69f6a60c83b18dff0b76c21b499be7dd544f0b5fec28ace615b2f73077"
+    }
+  }
+}

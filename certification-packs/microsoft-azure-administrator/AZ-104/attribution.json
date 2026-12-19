@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../docs/schemas/attribution.schema.json",
+  "entries": [
+    {
+      "subject": "Exam code, format, duration, passing score, domain names and domain weights",
+      "source": "Microsoft Corporation, official exam page",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+      "license": "Factual information (c) Microsoft Corporation; used for identification and study organization only",
+      "notes": "Checked 2026-12-19."
+    },
+    {
+      "subject": "Objective numbers and titles in objectives.json",
+      "source": "Microsoft Corporation, official exam outline",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "license": "(c) Microsoft Corporation. Objective titles reproduced for identification only; detailed sub-bullets are not reproduced.",
+      "notes": "Copied word for word on 2026-12-19. Microsoft does not number its skill groups; the numbers are ours, in Microsoft's order, and domain weights are the midpoints of Microsoft's ranges scaled to 100."
+    },
+    {
+      "subject": "Links in resources.json",
+      "source": "Dion Training, John Savill's Technical Training, Microsoft, Microsoft Learn, freeCodeCamp.org",
+      "license": "Linked only; videos play from the provider's own YouTube embed where they allow it, never copied or re-hosted"
+    },
+    {
+      "subject": "All other pack content (lessons, questions, flashcards, labs)",
+      "source": "CertForge contributors (original work)",
+      "license": "CC-BY-SA-4.0"
+    }
+  ]
+}

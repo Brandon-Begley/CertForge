@@ -1,0 +1,353 @@
+{
+  "$schema": "../../../docs/schemas/lessons.schema.json",
+  "items": [
+    {
+      "id": "lesson-1-1",
+      "revision": 1,
+      "title": "Diagnosing interface and cable problems",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "file": "lessons/lesson-1-1.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-2",
+      "revision": 1,
+      "title": "Hypervisors, virtual machines, and containers",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "file": "lessons/lesson-1-2.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-3",
+      "revision": 1,
+      "title": "Troubleshooting IPv4 addressing and subnetting",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "file": "lessons/lesson-1-3.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-4",
+      "revision": 1,
+      "title": "Troubleshooting IPv6 addressing and modified EUI-64",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "file": "lessons/lesson-1-4.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-5",
+      "revision": 1,
+      "title": "Wireless principles: bands, RF behaviour, security and interference",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "file": "lessons/lesson-1-5.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-6",
+      "revision": 1,
+      "title": "Troubleshooting wired and wireless client connectivity",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "file": "lessons/lesson-1-6.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-7",
+      "revision": 1,
+      "title": "Troubleshooting DHCPv4 server, relay and client on IOS XE",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "file": "lessons/lesson-1-7.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-1",
+      "revision": 1,
+      "title": "Physical interfaces, 802.1Q trunks, LACP EtherChannel and SVIs",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "file": "lessons/lesson-2-1.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-2",
+      "revision": 1,
+      "title": "Edge port configuration: VLANs, voice, PoE, APs, and EtherChannel",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "file": "lessons/lesson-2-2.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-3",
+      "revision": 1,
+      "title": "Validating network documentation with CDP and LLDP",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "file": "lessons/lesson-2-3.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-4",
+      "revision": 1,
+      "title": "Troubleshooting with show commands, logs, ping, traceroute, and captures",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "file": "lessons/lesson-2-4.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-5",
+      "revision": 1,
+      "title": "Rapid PVST+: root election, port roles, PortFast, and STP guards",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "file": "lessons/lesson-2-5.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-1",
+      "revision": 1,
+      "title": "Reading the routing table: longest match, AD, metric and default route",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "file": "lessons/lesson-3-1.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-2",
+      "revision": 1,
+      "title": "Troubleshooting IPv4 and IPv6 static routes",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "file": "lessons/lesson-3-2.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-3",
+      "revision": 1,
+      "title": "Single-area OSPFv2 and OSPFv3: neighbors, network types, DR/BDR and router ID",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "file": "lessons/lesson-3-3.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-4",
+      "revision": 1,
+      "title": "Interpreting HSRP and VRRP status",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "file": "lessons/lesson-3-4.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-1",
+      "revision": 1,
+      "title": "Local users and AAA with TACACS+ and RADIUS",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "file": "lessons/lesson-4-1.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-2",
+      "revision": 1,
+      "title": "Secure file transfer with SCP and SFTP",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "file": "lessons/lesson-4-2.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-3",
+      "revision": 1,
+      "title": "Configuring NAT and PAT on IOS XE",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "file": "lessons/lesson-4-3.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-4",
+      "revision": 1,
+      "title": "Diagnosing DNS record problems",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "file": "lessons/lesson-4-4.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-5",
+      "revision": 1,
+      "title": "IPsec VPNs: site-to-site, remote access, protocols and modes",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "file": "lessons/lesson-4-5.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-6",
+      "revision": 1,
+      "title": "Configuring standard, extended, numbered and named IPv4 ACLs",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "file": "lessons/lesson-4-6.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-7",
+      "revision": 1,
+      "title": "Layer 2 security: DHCP snooping, DAI, storm control, RA guard and port security",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "file": "lessons/lesson-4-7.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-1",
+      "revision": 1,
+      "title": "Agentic AI in network operations",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "file": "lessons/lesson-5-1.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-2",
+      "revision": 1,
+      "title": "Writing safe, effective prompts for generative AI in network operations",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "file": "lessons/lesson-5-2.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-3",
+      "revision": 1,
+      "title": "Network management approaches: device, cloud, controller, automation, and IaC",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "file": "lessons/lesson-5-3.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-4",
+      "revision": 1,
+      "title": "SNMP in network operations",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "file": "lessons/lesson-5-4.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-5",
+      "revision": 1,
+      "title": "Running commands with Ansible and configuration management tools",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "file": "lessons/lesson-5-5.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-6",
+      "revision": 1,
+      "title": "Interpreting syslog messages, severity levels, and facilities",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "file": "lessons/lesson-5-6.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

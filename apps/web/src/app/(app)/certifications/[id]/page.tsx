@@ -68,7 +68,7 @@ export default async function CertificationDetail({ params }: { params: Promise<
       <PageHeader
         title={
           <span className="flex items-center gap-3">
-            <CertBadge name={pack.name} vendor={pack.vendorName} size="lg" />
+            <CertBadge name={pack.name} vendor={pack.vendorName} code={pack.examCode} size="lg" />
             <span>
               {pack.name} {pack.examCode}
             </span>

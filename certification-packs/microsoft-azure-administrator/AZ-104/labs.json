@@ -1,0 +1,255 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-az104-builtin-roles",
+      "title": "Pick the built-in Azure role",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the least-privileged built-in Azure role for each need.",
+      "params": {
+        "question": "Which built-in role fits this need: {prompt}?",
+        "reverseQuestion": "What need does the {answer} role fit?",
+        "items": [
+          {
+            "prompt": "Manage everything and grant access to others",
+            "answer": "Owner"
+          },
+          {
+            "prompt": "Manage all resources but not grant access",
+            "answer": "Contributor"
+          },
+          {
+            "prompt": "View resources without changing them",
+            "answer": "Reader"
+          },
+          {
+            "prompt": "Manage role assignments only, no resource changes",
+            "answer": "User Access Administrator"
+          },
+          {
+            "prompt": "Manage VMs but not their networks",
+            "answer": "Virtual Machine Contributor"
+          },
+          {
+            "prompt": "Manage virtual networks and NSGs",
+            "answer": "Network Contributor"
+          },
+          {
+            "prompt": "Read blob contents with an Entra identity",
+            "answer": "Storage Blob Data Reader"
+          },
+          {
+            "prompt": "Write files on an Azure Files share over SMB",
+            "answer": "Storage File Data SMB Share Contributor",
+            "note": "NTFS permissions must also allow it"
+          },
+          {
+            "prompt": "Sign in to a VM as an administrator with Entra ID",
+            "answer": "Virtual Machine Administrator Login"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-az104-cmk-setup",
+      "title": "Configure customer-managed keys for storage",
+      "labType": "sequence",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 3,
+      "instructions": "Put the configuration steps in the correct order.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the steps of enabling customer-managed keys on a storage account in order.",
+            "steps": [
+              "Create a Key Vault with soft delete and purge protection",
+              "Create an RSA key in the vault",
+              "Grant the storage account's managed identity Key Vault Crypto Service Encryption User on the key",
+              "Select customer-managed keys and the key on the storage account's Encryption page"
+            ],
+            "note": "The storage account must already have a managed identity (system- or user-assigned). Without vault access for the identity, the encryption change fails."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-az104-appservice-min-tier",
+      "title": "Minimum App Service tier per feature",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the lowest App Service plan tier that provides each feature.",
+      "params": {
+        "question": "Which is the lowest App Service tier that offers {prompt}?",
+        "items": [
+          {
+            "prompt": "rule-based autoscale",
+            "answer": "Standard"
+          },
+          {
+            "prompt": "deployment slots",
+            "answer": "Standard"
+          },
+          {
+            "prompt": "a TLS binding for a custom domain",
+            "answer": "Basic"
+          },
+          {
+            "prompt": "regional VNet integration",
+            "answer": "Basic"
+          },
+          {
+            "prompt": "a private endpoint",
+            "answer": "Basic"
+          },
+          {
+            "prompt": "Always On",
+            "answer": "Basic"
+          },
+          {
+            "prompt": "a custom domain without TLS",
+            "answer": "Shared"
+          },
+          {
+            "prompt": "automatic (platform-managed) scaling",
+            "answer": "Premium v2"
+          },
+          {
+            "prompt": "single-tenant hosting in an App Service Environment v3",
+            "answer": "Isolated v2"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-az104-encryption-at-host",
+      "title": "Enable encryption at host on an existing VM",
+      "labType": "sequence",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "difficulty": 2,
+      "instructions": "Put the steps in the order you would perform them.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the steps for enabling encryption at host on an existing VM in order.",
+            "steps": [
+              "Register the EncryptionAtHost feature for the subscription",
+              "Confirm the feature registration state is Registered",
+              "Stop and deallocate the VM",
+              "Set securityProfile.encryptionAtHost to true on the VM",
+              "Start the VM and verify the setting"
+            ],
+            "note": "The VM size must support encryption at host."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-az104-network-watcher-tools",
+      "title": "Pick the Network Watcher tool",
+      "labType": "recall",
+      "objectiveIds": [
+        "4.1",
+        "5.1"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the Network Watcher tool that answers each question.",
+      "params": {
+        "question": "Which Network Watcher tool answers: {prompt}?",
+        "reverseQuestion": "What question does {answer} answer?",
+        "items": [
+          {
+            "prompt": "Which route and next hop will this packet use",
+            "answer": "Next hop"
+          },
+          {
+            "prompt": "Is this one flow allowed or denied by NSG rules",
+            "answer": "IP flow verify"
+          },
+          {
+            "prompt": "Can this VM reach that endpoint right now, hop by hop",
+            "answer": "Connection troubleshoot"
+          },
+          {
+            "prompt": "Is reachability and latency staying within thresholds over time",
+            "answer": "Connection monitor"
+          },
+          {
+            "prompt": "What exactly is on the wire for this VM",
+            "answer": "Packet capture"
+          },
+          {
+            "prompt": "What traffic flowed through this VNet last week",
+            "answer": "Virtual network flow logs"
+          },
+          {
+            "prompt": "How are the resources in this VNet connected",
+            "answer": "Topology"
+          },
+          {
+            "prompt": "Why is this site-to-site VPN tunnel down",
+            "answer": "VPN troubleshoot"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-az104-site-recovery-steps",
+      "title": "Azure Site Recovery sequences",
+      "labType": "sequence",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "difficulty": 2,
+      "instructions": "Put the Site Recovery steps in the correct order.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the steps to enable Azure-to-Azure replication in order.",
+            "steps": [
+              "Create a Recovery Services vault in the target region",
+              "Select the source region and VMs",
+              "Choose target resource group, network and availability settings",
+              "Select or create a replication policy",
+              "Enable replication and wait for initial sync to reach Protected"
+            ]
+          },
+          {
+            "question": "Put the steps of a validated failover and failback cycle in order.",
+            "steps": [
+              "Test failover into an isolated VNet",
+              "Clean up the test failover",
+              "Fail over to the secondary region",
+              "Commit the failover",
+              "Re-protect to replicate back to the primary",
+              "Fail back when the primary region is healthy"
+            ],
+            "note": "Until you commit, you can still change the recovery point."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

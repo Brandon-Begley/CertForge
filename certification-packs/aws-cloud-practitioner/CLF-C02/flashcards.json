@@ -1,0 +1,2674 @@
+{
+  "$schema": "../../../docs/schemas/flashcards.schema.json",
+  "items": [
+    {
+      "revision": 1,
+      "id": "fc-1.1-01",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is cloud computing as AWS defines it?",
+      "back": "On-demand delivery of IT resources over the internet with pay-as-you-go pricing.",
+      "tags": [
+        "definitions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-02",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Trade fixed expense for variable expense",
+      "back": "Pay for IT resources as you consume them rather than investing in data centers and servers up front.",
+      "tags": [
+        "benefits"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-03",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Stop guessing capacity",
+      "back": "Provision for current demand and scale up or down as needed instead of buying for a forecasted peak.",
+      "tags": [
+        "benefits"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-04",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Go global in minutes",
+      "back": "Deploy applications in multiple AWS Regions worldwide quickly to reduce latency for users.",
+      "tags": [
+        "benefits",
+        "global-infrastructure"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-05",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "AWS Region",
+      "back": "A separate geographic area containing multiple isolated Availability Zones.",
+      "tags": [
+        "global-infrastructure"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-06",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Availability Zone (AZ)",
+      "back": "One or more discrete data centers with redundant power, networking, and connectivity, isolated from other AZs in the same Region.",
+      "tags": [
+        "global-infrastructure"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-07",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Edge location",
+      "back": "A point of presence used by services such as Amazon CloudFront and Route 53 to serve users with low latency.",
+      "tags": [
+        "global-infrastructure"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-08",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "High availability",
+      "back": "A system keeps working with minimal downtime when components fail, usually by running across multiple Availability Zones.",
+      "tags": [
+        "availability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-09",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Elasticity",
+      "back": "Automatically adding resources when demand rises and removing them when demand falls.",
+      "tags": [
+        "elasticity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-10",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Agility",
+      "back": "The ability to experiment and deliver quickly because resources are available in minutes and failed experiments cost little.",
+      "tags": [
+        "agility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-01",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "AWS Well-Architected Framework",
+      "back": "AWS's collection of best practices and review questions for designing and operating cloud workloads, organized into six pillars.",
+      "tags": [
+        "well-architected"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-02",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Name the six Well-Architected pillars.",
+      "back": "Operational excellence, security, reliability, performance efficiency, cost optimization, and sustainability.",
+      "tags": [
+        "well-architected",
+        "pillars"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-03",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Operational excellence pillar",
+      "back": "Running and monitoring systems and continually improving processes, for example operations as code and small reversible changes.",
+      "tags": [
+        "pillars"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-04",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Security pillar",
+      "back": "Protecting data, systems, and assets through least privilege, traceability, encryption, and preparing for security events.",
+      "tags": [
+        "pillars"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-05",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Reliability pillar",
+      "back": "Ensuring a workload performs correctly and recovers from failures, for example automatic recovery and tested backups.",
+      "tags": [
+        "pillars"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-06",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Performance efficiency pillar",
+      "back": "Using computing resources efficiently and choosing the right resource types as demand and technology change.",
+      "tags": [
+        "pillars"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-07",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Cost optimization pillar",
+      "back": "Delivering business value at the lowest price point by avoiding unnecessary cost.",
+      "tags": [
+        "pillars"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-08",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Sustainability pillar",
+      "back": "Minimizing the environmental impact of running cloud workloads, such as maximizing utilization and using efficient hardware.",
+      "tags": [
+        "pillars"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-09",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "AWS Well-Architected Tool",
+      "back": "A no-cost console service to review a workload against the framework and get high- and medium-risk issues with improvement plans.",
+      "tags": [
+        "well-architected",
+        "tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-10",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Well-Architected lens",
+      "back": "An additional set of questions and guidance for a specific technology or industry, such as serverless or SaaS.",
+      "tags": [
+        "well-architected"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-01",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "AWS Cloud Adoption Framework (AWS CAF)",
+      "back": "AWS guidance that organizes cloud transformation into six perspectives to help organizations plan and accelerate adoption.",
+      "tags": [
+        "caf"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-02",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Six AWS CAF perspectives",
+      "back": "Business, People, Governance (business capabilities) and Platform, Security, Operations (technical capabilities).",
+      "tags": [
+        "caf"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-03",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Four AWS CAF business outcomes",
+      "back": "Reduced business risk, improved ESG performance, increased revenue, and increased operational efficiency.",
+      "tags": [
+        "caf"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-04",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Rehost",
+      "back": "Lift and shift: move an application to AWS without changes, often onto EC2 with AWS Application Migration Service.",
+      "tags": [
+        "7rs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-05",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Replatform",
+      "back": "Lift, tinker, and shift: make a few optimizations, such as moving to Amazon RDS, without changing the core architecture.",
+      "tags": [
+        "7rs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-06",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Refactor (re-architect)",
+      "back": "Redesign an application using cloud-native features such as containers or serverless; most effort, most cloud benefit.",
+      "tags": [
+        "7rs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-07",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Retire and Retain",
+      "back": "Retire turns off applications no longer needed; Retain keeps an application on premises for now.",
+      "tags": [
+        "7rs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-08",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "AWS Database Migration Service (AWS DMS)",
+      "back": "Migrates databases to AWS while the source stays operational, using ongoing replication to minimize downtime.",
+      "tags": [
+        "migration-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-09",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "AWS Application Migration Service (AWS MGN)",
+      "back": "The primary AWS service for rehosting servers through continuous replication and low-downtime cutover.",
+      "tags": [
+        "migration-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-10",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "AWS Snowball Edge",
+      "back": "A physical device shipped to a customer site to move large amounts of data offline when bandwidth is limited. Since November 7, 2025 it is available only to existing customers; new customers use AWS DataSync (online) or AWS Data Transfer Terminal (physical).",
+      "tags": [
+        "migration-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-01",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Fixed cost versus variable cost in IT",
+      "back": "Fixed costs are paid regardless of usage, such as purchased servers; variable costs rise and fall with usage, such as pay-as-you-go cloud resources.",
+      "tags": [
+        "economics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-02",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "CapEx versus OpEx",
+      "back": "Capital expenditure is upfront investment in assets like hardware; operational expenditure is ongoing spending as resources are consumed.",
+      "tags": [
+        "economics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-03",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Total cost of ownership (TCO)",
+      "back": "A complete cost comparison including hardware, software, facilities, power, cooling, labor, and idle capacity.",
+      "tags": [
+        "economics",
+        "tco"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-04",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Name four on-premises costs often missed in comparisons.",
+      "back": "Power, cooling, data center space, and staff time for hardware maintenance (also disaster recovery sites and idle capacity).",
+      "tags": [
+        "tco"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-05",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "License included",
+      "back": "The software license cost is part of the hourly price of the AWS resource, and AWS handles license compliance for it.",
+      "tags": [
+        "licensing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-06",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Bring Your Own License (BYOL)",
+      "back": "Using licenses you already own on AWS under the vendor's terms; you remain responsible for license compliance.",
+      "tags": [
+        "licensing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-07",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Why might BYOL require Dedicated Hosts?",
+      "back": "Some licenses are tied to physical cores or sockets, and Dedicated Hosts give visibility and control over that hardware.",
+      "tags": [
+        "licensing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-08",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Rightsizing",
+      "back": "Matching the type and size of resources to actual workload needs to avoid paying for unused capacity.",
+      "tags": [
+        "rightsizing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-09",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "AWS Compute Optimizer",
+      "back": "A service that analyzes utilization and recommends better-sized EC2 instances, Auto Scaling groups, EBS volumes, and Lambda functions.",
+      "tags": [
+        "rightsizing",
+        "tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-10",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Economies of scale (cloud)",
+      "back": "AWS's large aggregated usage lowers its unit costs, which customers benefit from through lower prices.",
+      "tags": [
+        "economics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-01",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Security OF the cloud",
+      "back": "AWS's responsibility: protecting the infrastructure that runs AWS services, including facilities, hardware, network, and virtualization.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-02",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Security IN the cloud",
+      "back": "The customer's responsibility: data, identity and access, configuration of services, and anything the customer deploys.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-03",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Who patches the guest OS on Amazon EC2?",
+      "back": "The customer.",
+      "tags": [
+        "shared-responsibility",
+        "ec2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-04",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Who patches the OS and database engine on Amazon RDS?",
+      "back": "AWS, during a maintenance window the customer chooses.",
+      "tags": [
+        "shared-responsibility",
+        "rds"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-05",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "On AWS Lambda, what is the customer responsible for?",
+      "back": "Function code, packaged libraries, the IAM execution role, secrets handling, and the data the function processes.",
+      "tags": [
+        "shared-responsibility",
+        "lambda"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-06",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Name the three shared controls.",
+      "back": "Patch management, configuration management, and awareness and training.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-07",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Inherited controls",
+      "back": "Controls the customer receives entirely from AWS, such as physical and environmental controls.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-08",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is always the customer's responsibility regardless of service?",
+      "back": "Its data, its identities and access permissions, and how it configures the services it uses.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-09",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "How does the shared responsibility line move with managed services?",
+      "back": "The more managed the service, the more AWS takes on (OS, runtime, patching), and the less the customer must manage.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-10",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Where can customers get audit reports showing AWS meets its responsibilities?",
+      "back": "AWS Artifact, which provides reports such as SOC and ISO certifications.",
+      "tags": [
+        "shared-responsibility",
+        "compliance"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-01",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is AWS Artifact used for?",
+      "back": "A self-service portal for downloading AWS compliance reports (SOC, PCI, ISO) and reviewing and accepting agreements such as the HIPAA BAA.",
+      "tags": [
+        "artifact"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-02",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "CloudTrail vs. Config vs. CloudWatch",
+      "back": "CloudTrail records who made which API call; Config records resource configuration and compliance; CloudWatch collects metrics, logs, and alarms.",
+      "tags": [
+        "logging"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-03",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "How long does CloudTrail Event history keep management events without a trail?",
+      "back": "90 days. Create a trail to S3 or use CloudTrail Lake for longer retention.",
+      "tags": [
+        "cloudtrail"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-04",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Encryption in transit vs. encryption at rest",
+      "back": "In transit protects data moving over a network (TLS, VPN). At rest protects stored data (S3, EBS, RDS), usually with AWS KMS keys.",
+      "tags": [
+        "encryption"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-05",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does Amazon Inspector do?",
+      "back": "Automatically scans EC2 instances, ECR container images, and Lambda functions for software vulnerabilities and unintended network exposure.",
+      "tags": [
+        "inspector"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-06",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does Amazon GuardDuty do?",
+      "back": "Continuous threat detection that analyzes sources such as CloudTrail events, VPC Flow Logs, and DNS logs to find malicious or unauthorized activity.",
+      "tags": [
+        "guardduty"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-07",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is AWS Security Hub?",
+      "back": "A central service that correlates and prioritizes security findings from GuardDuty, Inspector, Macie, partners and Security Hub CSPM. Security Hub CSPM (the original Security Hub, renamed in 2025) checks accounts against security best-practice standards.",
+      "tags": [
+        "security-hub"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-08",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Does using a compliant AWS service make your workload compliant?",
+      "back": "No. AWS is responsible for compliance of the cloud; you remain responsible for configuring and using services compliantly. Coverage also varies by service.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-09",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is an IAM credential report?",
+      "back": "An account-level report listing all IAM users and the status of their passwords, access keys, and MFA devices.",
+      "tags": [
+        "access-reports"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-10",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does IAM last accessed information (access advisor) show?",
+      "back": "Which services an IAM identity actually used and when, helping you remove unused permissions.",
+      "tags": [
+        "access-reports"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-01",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is the AWS account root user?",
+      "back": "The identity created with the account, signed in with the account email address, with complete unrestricted access to all resources in the account.",
+      "tags": [
+        "root"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-02",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Name three tasks only the root user can perform.",
+      "back": "Examples: change a standalone account's root email or root password, close a standalone account, activate IAM access to the Billing console, enable MFA delete on an S3 bucket, restore permissions for a locked-out sole admin.",
+      "tags": [
+        "root"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-03",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "How should the root user be protected?",
+      "back": "Enable MFA, do not create root access keys, use a strong unique password, and use root only for root-only tasks.",
+      "tags": [
+        "root"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-04",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Principle of least privilege",
+      "back": "Grant only the permissions needed to perform a task, and remove permissions that are not used.",
+      "tags": [
+        "least-privilege"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-05",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "IAM user vs. IAM role",
+      "back": "A user has long-term credentials for one person or app. A role is assumed and provides temporary credentials, with no long-term password or keys.",
+      "tags": [
+        "iam"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-06",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "AWS managed vs. customer managed policy",
+      "back": "AWS managed policies are created and maintained by AWS. Customer managed policies are written by you, reusable, and can be scoped tightly.",
+      "tags": [
+        "policies"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-07",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is AWS IAM Identity Center?",
+      "back": "The recommended service for workforce single sign-on to multiple AWS accounts and apps, using permission sets and an internal or external identity provider.",
+      "tags": [
+        "identity-center"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-08",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Secrets Manager vs. Parameter Store",
+      "back": "Both store secrets securely. Secrets Manager adds built-in automatic rotation; Parameter Store is simpler and often cheaper.",
+      "tags": [
+        "credentials"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-09",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is federated identity?",
+      "back": "Users sign in with an existing identity provider (such as a corporate directory) and receive temporary AWS access through roles instead of separate AWS passwords.",
+      "tags": [
+        "federation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-10",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is a cross-account IAM role?",
+      "back": "A role in one account that trusted identities in another account can assume to get temporary access, without creating users in both accounts.",
+      "tags": [
+        "roles"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-01",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is AWS WAF?",
+      "back": "A web application firewall that inspects HTTP(S) requests and blocks threats such as SQL injection, XSS, and bad IPs, using rules in a web ACL.",
+      "tags": [
+        "waf"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-02",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Shield Standard vs. Shield Advanced",
+      "back": "Standard is free and automatic layer 3/4 DDoS protection. Advanced is paid and adds enhanced protection, the Shield Response Team, and cost protection.",
+      "tags": [
+        "shield"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-03",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does AWS Firewall Manager do?",
+      "back": "Centrally configures and enforces WAF rules, Shield Advanced, security group, and Network Firewall policies across accounts in AWS Organizations.",
+      "tags": [
+        "firewall-manager"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-04",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is Amazon GuardDuty?",
+      "back": "A managed threat detection service that analyzes logs such as CloudTrail, VPC Flow Logs, and DNS logs to identify malicious or unauthorized activity.",
+      "tags": [
+        "guardduty"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-05",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Which AWS support plans unlock the full set of Trusted Advisor checks?",
+      "back": "Business Support+, Enterprise Support, and Unified Operations. (The legacy Business and Enterprise On-Ramp plans, which retire on January 1, 2027, also include them.)",
+      "tags": [
+        "trusted-advisor"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-06",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Name the Trusted Advisor check categories.",
+      "back": "Cost optimization, performance, security, fault tolerance, service limits (quotas), and operational excellence.",
+      "tags": [
+        "trusted-advisor"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-07",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Where do you find third-party security software for AWS?",
+      "back": "AWS Marketplace, a curated catalog of vendor software that can be deployed and billed through your AWS account.",
+      "tags": [
+        "marketplace"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-08",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is the AWS Knowledge Center?",
+      "back": "A collection, now part of AWS re:Post, of answers to the questions and requests AWS Support receives most often.",
+      "tags": [
+        "resources"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-09",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is the AWS Security Center?",
+      "back": "The AWS security web hub (aws.amazon.com/security) with information on security services, compliance, best practices, and security bulletins.",
+      "tags": [
+        "resources"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-10",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is the AWS Security Blog for?",
+      "back": "Articles from AWS about new security features, best practices, and how-to guides.",
+      "tags": [
+        "resources"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-01",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What do the console, CLI, and SDKs have in common?",
+      "back": "They all make calls to the same AWS service APIs and are governed by the same IAM permissions.",
+      "tags": [
+        "access"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-02",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is AWS CloudShell?",
+      "back": "A browser-based shell launched from the console with the AWS CLI preinstalled and already authenticated.",
+      "tags": [
+        "cloudshell"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-03",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is infrastructure as code (IaC)?",
+      "back": "Describing infrastructure in templates or code that can be version-controlled, reviewed, and deployed repeatedly and consistently.",
+      "tags": [
+        "iac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-04",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is AWS CloudFormation?",
+      "back": "An IaC service that deploys resources from JSON or YAML templates as stacks, handling ordering, updates, and rollback.",
+      "tags": [
+        "cloudformation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-05",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is the AWS CDK?",
+      "back": "The AWS Cloud Development Kit lets you define infrastructure in programming languages; it generates CloudFormation templates.",
+      "tags": [
+        "iac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-06",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "When is the Management Console the right choice?",
+      "back": "For learning, exploring, viewing dashboards, and one-time tasks that do not need to be repeated identically.",
+      "tags": [
+        "access"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-07",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Name the three deployment models.",
+      "back": "Cloud (all in the cloud), hybrid (cloud connected to on-premises), and on-premises (private cloud in your own data center).",
+      "tags": [
+        "deployment-models"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-08",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is AWS Outposts?",
+      "back": "AWS-managed racks or servers installed in your data center that run AWS services locally with the same APIs and tools.",
+      "tags": [
+        "hybrid"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-09",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does AWS Elastic Beanstalk do?",
+      "back": "Deploys and manages application code by automatically provisioning capacity, load balancing, and scaling, while you keep control of the resources.",
+      "tags": [
+        "provisioning"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-10",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Which services connect on-premises networks to AWS?",
+      "back": "AWS Direct Connect (dedicated private connection) and AWS Site-to-Site VPN (encrypted tunnel over the internet).",
+      "tags": [
+        "hybrid"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-01",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is an AWS Region?",
+      "back": "A separate geographic area containing multiple isolated Availability Zones; most services and your data are scoped to a Region.",
+      "tags": [
+        "regions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-02",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is an Availability Zone?",
+      "back": "One or more discrete data centers with redundant power, networking, and connectivity, isolated from failures in other AZs in the Region.",
+      "tags": [
+        "azs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-03",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is an edge location?",
+      "back": "A point of presence near end users used by services such as CloudFront and Route 53 to cache content and answer DNS with low latency.",
+      "tags": [
+        "edge"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-04",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "How do you achieve high availability within a Region?",
+      "back": "Deploy across multiple Availability Zones, for example EC2 instances behind a load balancer with Auto Scaling, or RDS Multi-AZ.",
+      "tags": [
+        "high-availability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-05",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Do Availability Zones share single points of failure?",
+      "back": "No. They are physically separate with independent power and networking, but linked by low-latency private connections.",
+      "tags": [
+        "azs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-06",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Four reasons to use multiple Regions",
+      "back": "Disaster recovery, business continuity, low latency for distant users, and data sovereignty.",
+      "tags": [
+        "multi-region"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-07",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Four factors for choosing a Region",
+      "back": "Compliance and data residency, proximity to users (latency), service and feature availability, and pricing.",
+      "tags": [
+        "regions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-08",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Does AWS move your data between Regions automatically?",
+      "back": "No. Data stays in the Region where you put it unless you copy or replicate it.",
+      "tags": [
+        "sovereignty"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-09",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Name three AWS services that are global rather than Regional.",
+      "back": "AWS IAM, Amazon Route 53, and Amazon CloudFront (also AWS Organizations).",
+      "tags": [
+        "regions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-10",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What are Local Zones?",
+      "back": "Extensions of a Region placed in large metro areas to run latency-sensitive workloads closer to users.",
+      "tags": [
+        "infrastructure"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-01",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Which EC2 instance category suits CPU-heavy work such as batch processing or media transcoding?",
+      "back": "Compute optimized (C family), which has a high ratio of CPU to memory.",
+      "tags": [
+        "ec2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-02",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Which EC2 instance category suits in-memory databases and real-time big data analytics?",
+      "back": "Memory optimized (R, X and z families), which provide large amounts of RAM.",
+      "tags": [
+        "ec2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-03",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Which EC2 instance category suits high, low-latency local disk I/O such as data warehousing?",
+      "back": "Storage optimized (I, D and H families).",
+      "tags": [
+        "ec2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-04",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Which EC2 instance category provides GPUs or ML chips?",
+      "back": "Accelerated computing (for example P, G, Inf and Trn families), used for ML training and inference and graphics.",
+      "tags": [
+        "ec2"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-05",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Amazon ECS vs. Amazon EKS",
+      "back": "ECS is AWS's own container orchestrator. EKS is managed Kubernetes, chosen when a team uses or needs Kubernetes.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-06",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is AWS Fargate?",
+      "back": "A serverless compute engine for containers that works with ECS and EKS, so you do not manage the underlying EC2 hosts.",
+      "tags": [
+        "serverless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-07",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is the maximum run time of a single AWS Lambda invocation?",
+      "back": "15 minutes. Longer jobs belong on EC2, Fargate or AWS Batch.",
+      "tags": [
+        "serverless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-08",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does Amazon EC2 Auto Scaling provide?",
+      "back": "Elasticity: it adds or removes instances automatically to match demand within minimum and maximum limits, and replaces unhealthy instances.",
+      "tags": [
+        "scaling"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-09",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What are the main purposes of Elastic Load Balancing?",
+      "back": "Distribute incoming traffic across multiple targets and AZs, run health checks to avoid unhealthy targets, and provide a single endpoint.",
+      "tags": [
+        "elb"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-10",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Application Load Balancer vs. Network Load Balancer",
+      "back": "ALB works at layer 7 for HTTP/HTTPS with path and host routing. NLB works at layer 4 for TCP/UDP with very high performance and static IPs.",
+      "tags": [
+        "elb"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-01",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is Amazon RDS?",
+      "back": "A managed relational database service for engines such as MySQL, PostgreSQL, MariaDB, Oracle, SQL Server and Db2. AWS handles patching, backups and hardware.",
+      "tags": [
+        "relational"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-02",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is Amazon Aurora?",
+      "back": "An AWS-built relational database compatible with MySQL and PostgreSQL, storing six copies of data across three AZs for performance and availability.",
+      "tags": [
+        "relational"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-03",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "RDS Multi-AZ vs. read replicas",
+      "back": "Multi-AZ keeps a standby for automatic failover (availability). Read replicas serve read-only queries (read scaling).",
+      "tags": [
+        "relational"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-04",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is Amazon DynamoDB?",
+      "back": "A serverless NoSQL key-value and document database with a flexible schema and single-digit millisecond performance at any scale.",
+      "tags": [
+        "nosql"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-05",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is Amazon ElastiCache used for?",
+      "back": "A managed in-memory cache (Valkey, Redis OSS, Memcached) that speeds up repeated reads and reduces load on a database.",
+      "tags": [
+        "in-memory"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-06",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is Amazon MemoryDB?",
+      "back": "A durable, in-memory primary database compatible with Valkey and Redis OSS, for in-memory speed without a separate backing database.",
+      "tags": [
+        "in-memory"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-07",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does AWS Database Migration Service (AWS DMS) do?",
+      "back": "Moves data from a source database to a target with the source still running, and can replicate ongoing changes to minimize downtime.",
+      "tags": [
+        "migration"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-08",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does the AWS Schema Conversion Tool (AWS SCT) do?",
+      "back": "Converts database schema and code from one engine to another for heterogeneous migrations, such as Oracle to Aurora PostgreSQL.",
+      "tags": [
+        "migration"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-09",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "When would you run a database on EC2 instead of a managed service?",
+      "back": "When you need operating system access, an engine or version the managed service does not support, or full control over configuration.",
+      "tags": [
+        "ec2-vs-managed"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-10",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Which AWS database is a graph database?",
+      "back": "Amazon Neptune, used for highly connected data such as social networks, recommendations and fraud detection.",
+      "tags": [
+        "nosql"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-01",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What is an Amazon VPC?",
+      "back": "A logically isolated virtual network in one AWS Region where you define IP ranges, subnets, route tables and gateways.",
+      "tags": [
+        "vpc"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-02",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What makes a subnet public?",
+      "back": "Its route table has a route to an internet gateway.",
+      "tags": [
+        "vpc"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-03",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Internet gateway vs. NAT gateway",
+      "back": "An internet gateway allows two-way internet traffic for public subnets. A NAT gateway lets private subnets make outbound-only connections.",
+      "tags": [
+        "vpc"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-04",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Security group: level, state and rule types",
+      "back": "Instance (network interface) level, stateful, allow rules only.",
+      "tags": [
+        "vpc-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-05",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Network ACL: level, state and rule types",
+      "back": "Subnet level, stateless, allow and deny rules evaluated in number order.",
+      "tags": [
+        "vpc-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-06",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What does Amazon Inspector do?",
+      "back": "Automatically scans EC2 instances, ECR container images and Lambda functions for software vulnerabilities and unintended network exposure.",
+      "tags": [
+        "vpc-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-07",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What is Amazon Route 53?",
+      "back": "AWS's scalable DNS service, offering domain registration, DNS resolution, health checks and routing policies.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-08",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "Which Route 53 routing policy sends traffic to a standby site when the primary is unhealthy?",
+      "back": "Failover routing, used with health checks.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-09",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What is AWS Direct Connect?",
+      "back": "A dedicated private network connection from on premises to AWS that bypasses the public internet for consistent performance.",
+      "tags": [
+        "connectivity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.5-10",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "front": "What is AWS Site-to-Site VPN?",
+      "back": "Encrypted IPsec tunnels over the internet between an on-premises network and AWS; fast and inexpensive to set up.",
+      "tags": [
+        "connectivity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-01",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "Object vs. block vs. file storage on AWS",
+      "back": "Object: Amazon S3. Block: Amazon EBS and instance store. File: Amazon EFS and Amazon FSx.",
+      "tags": [
+        "storage-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-02",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "When should you use S3 Intelligent-Tiering?",
+      "back": "When access patterns are unknown or change; it moves objects between tiers automatically with no retrieval fees.",
+      "tags": [
+        "s3-classes"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-03",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "What is the trade-off of S3 One Zone-IA?",
+      "back": "Lower cost, but data is stored in a single Availability Zone, so use it only for data you can re-create.",
+      "tags": [
+        "s3-classes"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-04",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "Which S3 storage class has the lowest storage cost?",
+      "back": "S3 Glacier Deep Archive, for long-term retention with retrieval in hours.",
+      "tags": [
+        "s3-classes"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-05",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "Amazon EBS vs. instance store",
+      "back": "EBS is persistent network-attached block storage in one AZ. Instance store is fast, temporary disk on the host that loses data when the instance stops or terminates.",
+      "tags": [
+        "block"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-06",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "What is Amazon EFS?",
+      "back": "A managed, elastic NFS file system for Linux that many instances across multiple AZs can mount at the same time.",
+      "tags": [
+        "file"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-07",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "Which FSx option suits Windows SMB shares, and which suits HPC?",
+      "back": "FSx for Windows File Server for SMB and Active Directory; FSx for Lustre for high-performance computing and ML.",
+      "tags": [
+        "file"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-08",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "What is AWS Storage Gateway?",
+      "back": "A hybrid service that gives on-premises apps access to cloud storage with a local cache; types include S3 File Gateway, Volume Gateway and Tape Gateway.",
+      "tags": [
+        "hybrid"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-09",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "What can an S3 Lifecycle rule do?",
+      "back": "Transition objects to cheaper storage classes as they age and expire (delete) them after a set period.",
+      "tags": [
+        "lifecycle"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.6-10",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "front": "What is AWS Backup?",
+      "back": "A managed service that centralizes and automates backups across AWS services with backup plans, cross-Region and cross-account copies, and Vault Lock.",
+      "tags": [
+        "backup"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-01",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "What is Amazon SageMaker AI?",
+      "back": "A fully managed service to build, train, deploy and monitor custom machine learning models.",
+      "tags": [
+        "ml"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-02",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "What is Amazon Lex?",
+      "back": "A service for building conversational interfaces (chatbots and voice bots) with speech recognition and language understanding.",
+      "tags": [
+        "ai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-03",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "Amazon Transcribe vs. Amazon Polly",
+      "back": "Transcribe converts speech to text. Polly converts text to lifelike speech.",
+      "tags": [
+        "ai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-04",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "What does Amazon Comprehend do?",
+      "back": "Natural language processing: finds sentiment, key phrases, entities and language in text.",
+      "tags": [
+        "ai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-05",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "Amazon Rekognition vs. Amazon Textract",
+      "back": "Rekognition analyzes images and video (objects, faces, unsafe content). Textract extracts text, forms and tables from documents.",
+      "tags": [
+        "ai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-06",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "What is Amazon Bedrock?",
+      "back": "A fully managed service that provides API access to foundation models from multiple providers for building generative AI applications.",
+      "tags": [
+        "genai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-07",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "What is Amazon Athena?",
+      "back": "A serverless interactive query service that runs SQL directly on data in Amazon S3, charged by data scanned.",
+      "tags": [
+        "analytics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-08",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "What is Amazon Kinesis used for?",
+      "back": "Collecting and processing real-time streaming data such as clickstreams, logs and IoT telemetry.",
+      "tags": [
+        "analytics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-09",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "What is AWS Glue?",
+      "back": "A serverless data integration service with crawlers, a Data Catalog for schemas, and ETL jobs to transform data.",
+      "tags": [
+        "analytics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.7-10",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "front": "What is AWS Quick (Amazon Quick in the exam guide) used for in analytics?",
+      "back": "AI-powered business intelligence: its Quick Sight capability (formerly Amazon QuickSight) builds interactive dashboards and answers natural-language questions about data.",
+      "tags": [
+        "analytics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-01",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "Amazon SQS",
+      "back": "A fully managed message queue. Producers add messages and consumers pull them when ready, decoupling components and buffering bursts.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-02",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "Amazon SNS",
+      "back": "A publish/subscribe service that pushes a message to all subscribers of a topic, such as email, SMS, mobile push, HTTPS, Lambda, or SQS.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-03",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "Amazon EventBridge",
+      "back": "A serverless event bus that routes events from AWS services, your apps, and SaaS partners to targets using rules; also runs scheduled tasks.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-04",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "Amazon Connect",
+      "back": "A cloud contact center service for voice and chat customer service with routing, queues, and agent tools.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-05",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "Amazon SES vs Amazon SNS for email",
+      "back": "SES sends formatted transactional and bulk/marketing email from applications. SNS can only send simple notification messages to subscribed email addresses.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-06",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "AWS CodeBuild vs AWS CodePipeline",
+      "back": "CodeBuild compiles source and runs tests. CodePipeline orchestrates the whole CI/CD release flow (source, build, test, deploy).",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-07",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "AWS X-Ray",
+      "back": "A distributed tracing service that follows requests through an application to find performance bottlenecks and errors.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-08",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "WorkSpaces vs AppStream 2.0 vs WorkSpaces Secure Browser",
+      "back": "WorkSpaces streams a full virtual desktop; AppStream 2.0 (renamed Amazon WorkSpaces Applications) streams individual applications; WorkSpaces Secure Browser provides an isolated browser for web apps.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-09",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "AWS Amplify",
+      "back": "A set of tools and hosting for front-end and mobile developers to build, connect, and deploy full-stack web and mobile apps.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.8-10",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "front": "AWS IoT Core",
+      "back": "A managed service that securely connects IoT devices to AWS, handles their messages, and routes data to other services.",
+      "tags": [
+        "other-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-01",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "On-Demand Instances",
+      "back": "Pay per second or hour with no commitment. Best for short-term, unpredictable, or new workloads.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-02",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Spot Instances",
+      "back": "Spare EC2 capacity at the deepest discount; AWS can reclaim them with a two-minute warning. Use for fault-tolerant, interruptible work.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-03",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Reserved Instances",
+      "back": "A 1- or 3-year commitment to an instance configuration in exchange for a large discount; a billing benefit, not a physical server.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-04",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Standard vs Convertible Reserved Instances",
+      "back": "Standard gives the larger discount but cannot change instance family. Convertible gives a smaller discount but can be exchanged for other families, OS, or tenancy.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-05",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Compute Savings Plans",
+      "back": "A 1- or 3-year dollar-per-hour commitment that applies across EC2 families, sizes, and Regions, plus AWS Fargate and AWS Lambda.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-06",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Dedicated Host vs Dedicated Instance",
+      "back": "Both are single-tenant. Only a Dedicated Host gives visibility into physical sockets and cores for per-core licensing.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-07",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "On-Demand Capacity Reservation",
+      "back": "Reserves EC2 capacity in a specific Availability Zone, billed at On-Demand rates whether used or not. Guarantees capacity, not a discount.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-08",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "RI sharing in AWS Organizations",
+      "back": "With consolidated billing, RI and Savings Plans discounts apply to matching usage in any member account unless sharing is turned off.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-09",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Free vs charged data transfer",
+      "back": "Inbound from the internet and within one AZ over private IPs are free. Outbound to the internet, between Regions, and between AZs are charged.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-10",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "EBS vs EFS billing",
+      "back": "EBS is billed for provisioned size whether used or not. EFS is billed for the storage actually consumed.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-01",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "AWS Pricing Calculator",
+      "back": "A free web tool for estimating the cost of a planned AWS architecture before building it.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-02",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "AWS Budgets",
+      "back": "Sets cost, usage, or RI/Savings Plans budgets and alerts (or takes actions) when actual or forecasted values exceed thresholds.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-03",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "AWS Cost Explorer",
+      "back": "Visualizes and analyzes historical cost and usage, forecasts future spending, and shows RI, Savings Plans, and rightsizing recommendations.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-04",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "AWS Cost and Usage Report (CUR)",
+      "back": "The most detailed billing data, with line items per resource and hour, delivered to Amazon S3; CUR 2.0 is set up through AWS Data Exports.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-05",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Consolidated billing",
+      "back": "An AWS Organizations feature giving one bill for all accounts, combined usage for volume tiers, and shared RI and Savings Plans discounts at no extra cost.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-06",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Cost allocation tags",
+      "back": "Key-value tags activated in the Billing console so that costs can be grouped by them in Cost Explorer, Budgets, and CUR.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-07",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "AWS-generated vs user-defined cost allocation tags",
+      "back": "AWS-generated tags (such as aws:createdBy) are created by AWS; user-defined tags are created by you. Both must be activated to appear in billing data.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-08",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Are cost allocation tags retroactive?",
+      "back": "No. A tag appears in billing data only from the time it is activated forward.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-09",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Budget actions",
+      "back": "Automatic responses when a budget threshold is crossed, such as applying an IAM policy or SCP, or stopping EC2 or RDS instances.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-10",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "AWS Cost Categories",
+      "back": "Rules that group costs by account, tag, service, or other dimensions into business-meaningful categories for reporting and chargeback.",
+      "tags": [
+        "cost-tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-01",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "AWS Basic Support",
+      "back": "Free for all accounts: account and billing customer service, documentation, re:Post, AWS Health Dashboard, and core Trusted Advisor checks. No technical cases.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-02",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Which Support plans include a Technical Account Manager?",
+      "back": "AWS Enterprise Support and AWS Unified Operations.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-03",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "AWS Business Support+",
+      "back": "A paid plan for production workloads with 24/7 technical support, full Trusted Advisor checks, and AWS Health API access, but no designated TAM.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-04",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "AWS Unified Operations",
+      "back": "The highest Support tier, with the fastest response times and a dedicated team of AWS experts working with the customer's operations.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-05",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "AWS re:Post and the Knowledge Center",
+      "back": "re:Post is AWS's community Q&A site; its Knowledge Center has articles answering the most common customer questions.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-06",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "AWS Trusted Advisor",
+      "back": "Checks your account and recommends improvements in cost optimization, performance, security, fault tolerance, service limits, and operational excellence.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-07",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "AWS Health Dashboard vs AWS Health API",
+      "back": "The dashboard shows service events and events affecting your account; the API gives programmatic access to the same data (paid Support plan required).",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-08",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "AWS Trust and Safety team",
+      "back": "Handles reports of abusive or illegal use of AWS resources, such as spam, port scanning, DDoS, or phishing. Anyone can report.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-09",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "ISV vs system integrator",
+      "back": "An independent software vendor builds software products on or for AWS; a system integrator provides consulting and implementation services.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-10",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "AWS Marketplace",
+      "back": "A curated catalog of third-party software, data, and services billed through your AWS account, with private offers, Private Marketplace governance, and entitlement tracking.",
+      "tags": [
+        "support"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

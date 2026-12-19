@@ -1,0 +1,137 @@
+{
+  "$schema": "../../../docs/schemas/lessons.schema.json",
+  "items": [
+    {
+      "id": "lesson-1-1",
+      "revision": 1,
+      "title": "Cloud computing, shared responsibility, cloud models, and pricing",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "file": "lessons/lesson-1-1.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-2",
+      "revision": 1,
+      "title": "Benefits of the cloud: availability, scalability, reliability, governance",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "file": "lessons/lesson-1-2.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-3",
+      "revision": 1,
+      "title": "IaaS, PaaS, and SaaS",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "file": "lessons/lesson-1-3.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-1",
+      "revision": 1,
+      "title": "Azure regions, zones, and the management hierarchy",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "file": "lessons/lesson-2-1.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-2",
+      "revision": 1,
+      "title": "Azure compute and networking services",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "file": "lessons/lesson-2-2.md",
+      "estimatedMinutes": 10,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-3",
+      "revision": 1,
+      "title": "Azure Storage services, tiers, redundancy, and migration",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "file": "lessons/lesson-2-3.md",
+      "estimatedMinutes": 10,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-4",
+      "revision": 1,
+      "title": "Azure identity, access, and security",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "file": "lessons/lesson-2-4.md",
+      "estimatedMinutes": 9,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-1",
+      "revision": 1,
+      "title": "Cost management in Azure",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "file": "lessons/lesson-3-1.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-2",
+      "revision": 1,
+      "title": "Governance and compliance: Purview, Azure Policy, and resource locks",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "file": "lessons/lesson-3-2.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-3",
+      "revision": 1,
+      "title": "Managing and deploying Azure resources: portal, CLI, Arc, IaC, and ARM",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "file": "lessons/lesson-3-3.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-4",
+      "revision": 1,
+      "title": "Monitoring in Azure: Advisor, Service Health, and Azure Monitor",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "file": "lessons/lesson-3-4.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

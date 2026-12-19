@@ -668,6 +668,32 @@ test("admin adds a certification from the catalog; a tampered archive is refused
 
   await page.goto("/certifications");
   await expect(page.getByText("Catalog Example Certification")).toBeVisible();
+  // Exams are shelved by vendor, and both A+ exams sit on one CompTIA A+ tile.
+  const vendors = page.getByRole("navigation", { name: "Vendors" });
+  await expect(vendors.getByRole("link", { name: /CompTIA/ })).toBeVisible();
+  await expect(vendors.getByRole("link", { name: /Cisco/ })).toBeVisible();
+  const comptia = page.getByRole("region", { name: "CompTIA" });
+  await expect(comptia.getByRole("heading", { name: "CompTIA A+", exact: true })).toBeVisible();
+  await expect(comptia.getByRole("link", { name: "Core 1 220-1201" })).toBeVisible();
+  await expect(comptia.getByRole("link", { name: "Core 2 220-1202" })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/certifications-by-vendor.png`, fullPage: true });
+
+  // The Cisco pack's IOS drill: switch to CCNA, run one problem, switch back.
+  await page.getByRole("button", { name: /^(Study|Switch to) Cisco CCNA 200-301$/ }).click();
+  await page.goto("/drills");
+  await page.getByRole("link", { name: /Cisco command output/ }).click();
+  await page.getByRole("button", { name: "Start drill" }).click();
+  await expect(page.getByLabel("Exhibit")).toContainText(/(R1|SW1)# show (ip route|ip interface brief|vlan brief)|offered to R1/);
+  await page.locator("label").filter({ has: page.locator('input[name="choice"]') }).first().click();
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.getByRole("status").filter({ hasText: /Correct|Not quite/ })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/app-desktop-drill-ios.png`, fullPage: true });
+  await page.goto("/certifications");
+  await page.getByRole("button", { name: "Switch to CompTIA Network+ N10-009" }).click();
+  await expect(page).toHaveURL(/\/dashboard$/);
+  await page.goto("/certifications");
+  await expect(page.getByRole("region", { name: "CompTIA" }).getByText("Studying")).toBeVisible();
+
   await page.goto("/admin/audit");
   await expect(page.getByText("packs.catalog_installed")).toBeVisible();
   await expect(page.getByText("packs.catalog_failed")).toBeVisible();

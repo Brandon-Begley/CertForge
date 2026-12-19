@@ -1,0 +1,301 @@
+{
+  "$schema": "../../../docs/schemas/objectives.schema.json",
+  "domains": [
+    {
+      "id": "1.0",
+      "title": "Network Infrastructure and Connectivity",
+      "weight": 25,
+      "objectives": [
+        {
+          "id": "1.1",
+          "title": "Diagnose interface and cable (copper and fiber) issues such as collisions, errors, mismatched duplex, speed, distance, interface, signal levels, pin out, and cable types",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "1.2",
+          "title": "Describe the role and function of hypervisors, virtual machines, and containers",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Troubleshoot IPv4 address configuration, assignment, and subnetting (public and private)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "1.4",
+          "title": "Troubleshoot IPv6 address configuration, assignment, and prefix sizing (unicast and modified EUI 64)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "1.5",
+          "title": "Describe wireless principles",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "1.6",
+          "title": "Troubleshoot wired and wireless client connectivity (IP configuration, network reachability, and wireless security parameters on Windows, MacOS, and Linux)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "1.7",
+          "title": "Troubleshoot DHCPv4 client, server, and relay on IOS devices",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.0",
+      "title": "Switching and Network Access",
+      "weight": 25,
+      "objectives": [
+        {
+          "id": "2.1",
+          "title": "Configure network infrastructure connectivity (switch-to-switch and switch-to-router)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "2.2",
+          "title": "Configure Layer 2 switch port attributes for edge-host connectivity (VLAN, PoE, port channel, and LACP)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "2.3",
+          "title": "Validate the accuracy of network documentation using CDP and LLDP",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "2.4",
+          "title": "Troubleshoot basic Layer 2/Layer 3 connectivity and device operations using show commands (including show logs), ping, extended ping, trace route, and packet capture output",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "2.5",
+          "title": "Configure operations of the Rapid Per VLAN Spanning Tree Protocol (Rapid PVST+)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.0",
+      "title": "IP Routing",
+      "weight": 20,
+      "objectives": [
+        {
+          "id": "3.1",
+          "title": "Interpret a routing table to identify the next hop for a packet (routing protocol, prefix/mask, administrative distance, metric, and default route)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "3.2",
+          "title": "Troubleshoot IPv4 and IPv6 static routing",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "3.3",
+          "title": "Configure single area OSPFv2 for IPv4 and OSPFv3 for IPv6",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "3.4",
+          "title": "Interpret the operational status of First Hop Redundancy Protocols (HSRP and VRRP)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.0",
+      "title": "Network Services and Security",
+      "weight": 20,
+      "objectives": [
+        {
+          "id": "4.1",
+          "title": "Configure network devices with local usernames and as an AAA client (TACACS+ and RADIUS) for management",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "4.2",
+          "title": "Manage device configuration and software files using secure file transfer operations with SFTP/SCP",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "4.3",
+          "title": "Configure NAT/PAT on IOS XE routers",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "4.4",
+          "title": "Diagnose issues with DNS records (A, AAAA, CNAME, MX, NS, and PTR) to support host, web application, and mail server access by name",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "4.5",
+          "title": "Describe IPsec remote access and site-to-site VPNs (protocols and transport modes)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "4.6",
+          "title": "Configure IPv4 access control lists (standard, extended, numbered, and named ACLs)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "4.7",
+          "title": "Configure Layer 2 security features",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.0",
+      "title": "AI, and Network Operations and Management",
+      "weight": 10,
+      "objectives": [
+        {
+          "id": "5.1",
+          "title": "Describe the role of agentic AI in network operations",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "5.2",
+          "title": "Select a prompt to send to a generative AI system to support network operations considering prompt components such as data classification, output format, persona, and instructions",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "5.3",
+          "title": "Describe network management approaches (device-based, cloud-based, controller-based, automation-based, and infrastructure as code)",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "5.4",
+          "title": "Describe the function of SNMP in network operations",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "5.5",
+          "title": "Use configuration management mechanisms such as Ansible to execute commands",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "5.6",
+          "title": "Interpret syslog message content, severity levels, and facilities",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    }
+  ]
+}

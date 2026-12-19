@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import { useActionState, useEffect, useMemo, useRef, useState } from "react";
 import { ActionForm } from "@/components/ui/action-form";
 import { Button } from "@/components/ui/button";
+import { groupByVendor } from "@/lib/vendor-groups";
 import { Checkbox, Field, Input, Select } from "@/components/ui/field";
 import { FormMessage } from "@/components/ui/form-message";
 import { SubmitButton } from "@/components/ui/submit-button";
@@ -47,7 +48,8 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
   const [step, setStep] = useState(0);
   const [localError, setLocalError] = useState<string | null>(null);
 
-  const [pack, setPack] = useState(packs[0]?.id ?? "");
+  const packGroups = useMemo(() => groupByVendor(packs, (p) => p.vendor, () => ""), [packs]);
+  const [pack, setPack] = useState(packGroups[0]?.certifications[0]?.exams[0]?.id ?? "");
   const [experience, setExperience] = useState("some_experience");
   const [none, setNone] = useState(false);
   const [selected, setSelected] = useState<Set<string>>(new Set());
@@ -154,10 +156,18 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
           <fieldset hidden={step !== 0}>
             <legend className="sr-only">Certification</legend>
             <div className="grid gap-2.5" role="radiogroup" aria-label="Certification">
-              {packs.map((p) => (
+              {packGroups.map((g) => (
+                <div key={g.slug} className="grid gap-2.5">
+                  {packGroups.length > 1 ? (
+                    <p className="eyebrow mt-2 flex items-center gap-1.5 first:mt-0">
+                      <VendorBadge vendor={g.vendor} />
+                      {g.vendor}
+                    </p>
+                  ) : null}
+                  {g.certifications.flatMap((c) => c.exams).map((p) => (
                 <label key={p.id} className={cn("flex min-h-14 cursor-pointer items-start gap-3 rounded-2xl border px-4 py-4 transition-colors", pack === p.id ? "border-brand bg-brand text-white [&_.opt-sub]:text-white" : "border-border bg-surface-2 hover:border-border-strong")}>
                   <input type="radio" name="packRowId" value={p.id} checked={pack === p.id} onChange={() => setPack(p.id)} className="mt-1 size-4 accent-white" />
-                  <CertBadge name={p.name} vendor={p.vendor} size="sm" />
+                  <CertBadge name={p.name} vendor={p.vendor} code={p.examCode} size="sm" />
                   <span className="min-w-0">
                     <span className="block font-medium">
                       {p.name} <span className="opt-sub ml-1 rounded-full bg-black/20 px-2 py-0.5 text-xs font-medium text-text-2">{p.examCode}</span>
@@ -170,6 +180,8 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
                     </span>
                   </span>
                 </label>
+                  ))}
+                </div>
               ))}
             </div>
             {err("packRowId") ? <p className="mt-2 text-xs text-danger">{err("packRowId")}</p> : null}

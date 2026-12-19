@@ -31,6 +31,7 @@ export function catalogEntry(pack: ParsedPack, archive: Uint8Array, url: string)
     examCode: m.exam.code,
     name: m.name,
     vendor: m.vendor.name,
+    certification: m.certification.name,
     version: m.version,
     description: m.description ?? "",
     ...(items.length

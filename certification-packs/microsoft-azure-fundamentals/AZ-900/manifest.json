@@ -1,0 +1,121 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "microsoft-azure-fundamentals",
+  "name": "Microsoft Azure Fundamentals",
+  "description": "Study pack for the Microsoft AZ-900 Azure Fundamentals exam: cloud concepts, Azure architecture and services, and Azure management and governance. Original, community-maintained content mapped to the published skills measured.",
+  "vendor": {
+    "name": "Microsoft",
+    "url": "https://learn.microsoft.com/"
+  },
+  "certification": {
+    "name": "Microsoft Certified: Azure Fundamentals",
+    "level": "Fundamentals"
+  },
+  "exam": {
+    "code": "AZ-900",
+    "revision": "Skills measured as of July 20, 2026",
+    "status": "current",
+    "retirementNote": "No retirement announced. AZ-900 is not on Microsoft's 'Exam and assessment lab retirement' page as of 2026-12-19, and the study guide shows no upcoming skills update. Fundamentals certifications do no",
+    "durationMinutes": 45,
+    "questionFormats": [
+      "multiple choice",
+      "multiple response",
+      "drag and drop",
+      "build list",
+      "hot area",
+      "active screen",
+      "case study",
+      "lab (some associate exams)"
+    ],
+    "passingScore": {
+      "score": 700,
+      "scaleMin": 1,
+      "scaleMax": 1000
+    },
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+    "verification": {
+      "status": "verified",
+      "source": "Domains, sub-groups and bullets copied word for word from the official Microsoft Learn study guide (page updated 2026-11-30), retrieved 2026-12-19. Sub-group ids (1.1, 1.2, ...) are CertForge numbering, not Microsoft's. Passing score 700 per the study guide and 'Exam scoring and ",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "version": "0.1.0",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by Microsoft Corporation. Microsoft, Azure and the Microsoft certification names are trademarks of the Microsoft group of companies. Practice content in this pack is original and is not taken from any Microsoft exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "2354348d532f4ae6557f6319d8cb314c88f73877d25b0bfbcaa0414c8acb0228"
+    },
+    "README.md": {
+      "sha256": "15015c24d17020dc1309a780bb5e7a211c9224c99489c02585681973d3fb09cc"
+    },
+    "attribution.json": {
+      "sha256": "4ecf2c6fe40949aedeef49c55c428e7a50659a4fca693a892750a5d37ee483db"
+    },
+    "flashcards.json": {
+      "sha256": "eda40587612939e018e912320f11652ecf6475ae0a059b2a85d40520173b6ee0"
+    },
+    "labs.json": {
+      "sha256": "ec3dca2752233c74940b8aeab48fa260098a05ecaaeb0cfc876e6768eb81abbb"
+    },
+    "lessons.json": {
+      "sha256": "9a9f13482889f3b3e0bf71b14a5aa0e9d3b033aa2218d09b1afbddfb22e0bcc8"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "7462cb4ed94451a39811bd621566c7a6e6618205f9fbe0d25f22644b2f61599a"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "d33ebd2b215ed1fb0af7d0f7dacde302b234868c6b21ab2d69e04e0676f60d2a"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "e2b3cee3bcab840884697a4f4639033c242c055e72af13b9cfb1731d7ee9a186"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "932c59262a331bac0aea2d3e3fb81b50aaadca68dc6e5890c1ba97e17ed0787e"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "1c29c106eaa7fa5245d9ba17f070612f2598e51b5724494f5ef03eaeef7f2d31"
+    },
+    "lessons/lesson-2-3.md": {
+      "sha256": "24d987bf62c1b5b065b651ccf4b6d7d6ac725ffb063199d0a2a5d7ec4fab23ae"
+    },
+    "lessons/lesson-2-4.md": {
+      "sha256": "d1006f9d6d711acce77280fc49de0236bcab06d45526838553d0c54012813b0a"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "561e95863b4b58bcb9f389b2f8ba5d409de07cc88811341d2696d36b3739b75c"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "cc89e127d001385ad6d251e9536edd1b4e1d785b90e9a2561650ceefd25f33be"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "dfd98c2d2c5ec9f23d313a29d56b4b3faf55f0e3ee2ef782f753269e58da8a44"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "7b92f755468a4d4946af83ecc078b241c06deec720ab30200134cad465e4d1a8"
+    },
+    "objectives.json": {
+      "sha256": "996bd44ecda452c9cd7de6bd3a672a2e9f17e31ad0355767c6643380a8dedeaa"
+    },
+    "questions.json": {
+      "sha256": "2482246aa38e84f219777d27b2cc085ac534c922d2c9b207facd9daff352fab4"
+    },
+    "resources.json": {
+      "sha256": "f86f0c79c9e2ee3bf4a4fc675dd671c41d4209bd18e5952a90bde5ddfbe1ac06"
+    }
+  }
+}

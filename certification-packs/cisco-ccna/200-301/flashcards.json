@@ -1,0 +1,4111 @@
+{
+  "$schema": "../../../docs/schemas/flashcards.schema.json",
+  "items": [
+    {
+      "revision": 1,
+      "id": "fc-1.1-01",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What does the interface status err-disabled mean?",
+      "back": "The switch shut the port because it detected an error condition, such as a port security violation, BPDU guard trigger or UDLD failure.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-02",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What happens when one end is hard-coded to 100/full and the other end autonegotiates?",
+      "back": "The auto side detects 100 Mbps but cannot learn duplex, so it falls back to half duplex, creating a duplex mismatch.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-03",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which errors appear on each side of a duplex mismatch?",
+      "back": "The half-duplex side sees collisions and late collisions; the full-duplex side sees runts and CRC errors.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-04",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is a runt?",
+      "back": "A frame smaller than the 64-byte Ethernet minimum, often caused by collisions or a duplex mismatch.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-05",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What does a rising giants counter usually indicate?",
+      "back": "Frames larger than the configured MTU are arriving, usually an MTU or jumbo frame mismatch between neighbours.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-06",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is the maximum channel length for twisted-pair Ethernet?",
+      "back": "100 metres (90 m permanent link plus patch cords).",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-07",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What does Auto-MDIX do?",
+      "back": "It detects whether a straight-through or crossover cable is attached and swaps transmit and receive pairs internally so the link works with either.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-08",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which fiber type uses a roughly 9 micron core and lasers for long distances?",
+      "back": "Single-mode fiber, used with optics such as 1000BASE-LX and 10GBASE-LR.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-09",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which command shows optical Tx and Rx power on a Catalyst switch?",
+      "back": "show interfaces <interface> transceiver (add detail for thresholds).",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-10",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Why does a gigabit link sometimes negotiate only 100 Mbps?",
+      "back": "1000BASE-T needs all four pairs; if a pair used only by gigabit is damaged, the link falls back to 100BASE-TX, which uses two pairs.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-01",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is a hypervisor?",
+      "back": "Software that creates and runs virtual machines, dividing physical CPU, memory, storage and network resources between them.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-02",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Type 1 versus Type 2 hypervisor?",
+      "back": "Type 1 runs directly on hardware (ESXi, Hyper-V, KVM). Type 2 runs as an application on a host OS (VirtualBox, VMware Workstation).",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-03",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What does each virtual machine include?",
+      "back": "A guest operating system with its own kernel plus virtual hardware: vCPUs, memory, virtual disks and vNICs.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-04",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is the key architectural difference between a VM and a container?",
+      "back": "A VM runs its own guest OS kernel; a container shares the host OS kernel.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-05",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Name two advantages of containers over VMs.",
+      "back": "Smaller size (megabytes) and faster start-up (seconds or less), so more instances fit on the same hardware.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-06",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Name an advantage of VMs over containers.",
+      "back": "Stronger isolation, and the ability to run different operating systems on the same host.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-07",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is Kubernetes?",
+      "back": "A container orchestrator that schedules, scales, heals and networks containers across a cluster of hosts.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-08",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is a virtual switch?",
+      "back": "Software inside the hypervisor that forwards frames between VM vNICs and connects them to the physical network through the host's NIC uplinks.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-09",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "How should a physical switch port facing a virtualisation host with VMs in several VLANs be configured?",
+      "back": "As an 802.1Q trunk that allows all the VLANs used by the host's VMs.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-10",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is NFV?",
+      "back": "Network Functions Virtualisation: running network functions such as routers, firewalls and load balancers as software on VMs or containers instead of dedicated appliances.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-01",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "List the three RFC 1918 private IPv4 ranges.",
+      "back": "10.0.0.0/8, 172.16.0.0/12 (172.16.0.0 to 172.31.255.255) and 192.168.0.0/16.",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-02",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What does a 169.254.x.x address on a host indicate?",
+      "back": "The host is using APIPA link-local addressing because it asked for DHCP and got no response.",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-03",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "How many usable hosts are in a /27?",
+      "back": "30 (2^5 - 2).",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-04",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What are the network and broadcast addresses for 172.16.45.200/27?",
+      "back": "Network 172.16.45.192, broadcast 172.16.45.223.",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-05",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is the block size of a /22, and in which octet?",
+      "back": "4, in the third octet (255.255.252.0).",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-06",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Where is ip helper-address configured?",
+      "back": "On the router interface or subinterface facing the DHCP clients, pointing to the DHCP server's address.",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-07",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What are the four DHCP messages in order?",
+      "back": "Discover, Offer, Request, Acknowledge (DORA).",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-08",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What symptom does a missing or wrong default gateway cause?",
+      "back": "The host can reach devices in its own subnet but nothing on remote networks.",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-09",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is 100.64.0.0/10 used for?",
+      "back": "Shared address space for carrier-grade NAT between a provider and customers; it is not RFC 1918.",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-10",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Why does IOS XE reject an interface address with an 'overlaps with' message?",
+      "back": "The new subnet overlaps a subnet already configured on another interface of the same router.",
+      "tags": [
+        "ipv4"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-01",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What are the two IPv6 address compression rules?",
+      "back": "Drop leading zeros in any hextet, and replace one run of consecutive all-zero hextets with :: (only once per address).",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-02",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which prefix identifies IPv6 global unicast addresses?",
+      "back": "2000::/3, so addresses beginning with 2 or 3.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-03",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which prefix identifies IPv6 unique local addresses?",
+      "back": "fc00::/7, used in practice as fd00::/8.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-04",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which prefix identifies IPv6 link-local addresses?",
+      "back": "fe80::/10. Every IPv6-enabled interface has one.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-05",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "List the three steps of modified EUI-64.",
+      "back": "Split the MAC in half, insert FFFE in the middle, and invert the seventh bit of the first byte.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-06",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What prefix length should IPv6 LAN subnets use?",
+      "back": "/64, which SLAAC and modified EUI-64 require.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-07",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "How many /64 subnets fit in a /48?",
+      "back": "65,536 (16 subnet bits).",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-08",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What global command lets a Cisco router route IPv6 and send Router Advertisements?",
+      "back": "ipv6 unicast-routing",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-09",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What do the M and O flags in a Router Advertisement signal?",
+      "back": "M=1 tells hosts to use stateful DHCPv6 for addresses; O=1 tells hosts to get other information such as DNS from stateless DHCPv6.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.4-10",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What does [DUP] beside an IPv6 address in show ipv6 interface mean?",
+      "back": "Duplicate Address Detection found another device using the address, so it is not used.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-01",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "Which 2.4 GHz channels do not overlap in North America?",
+      "back": "Channels 1, 6 and 11 at 20 MHz width.",
+      "tags": [
+        "channels"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-02",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What is DFS and where does it apply?",
+      "back": "Dynamic Frequency Selection. On many 5 GHz channels an AP must check for radar and move off the channel if it detects radar.",
+      "tags": [
+        "channels",
+        "dfs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-03",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "How is SNR calculated?",
+      "back": "Signal level minus noise floor, in dB. For example, -65 dBm signal and -92 dBm noise gives 27 dB.",
+      "tags": [
+        "rf"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-04",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does a 3 dB increase or decrease do to power?",
+      "back": "+3 dB roughly doubles power; -3 dB roughly halves it. 10 dB is a factor of ten.",
+      "tags": [
+        "rf",
+        "decibels"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-05",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "How does frequency relate to wavelength and range?",
+      "back": "Higher frequency means shorter wavelength, more absorption by obstacles and, at the same power, shorter range.",
+      "tags": [
+        "rf"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-06",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What authentication does WPA3-Personal use?",
+      "back": "SAE (Simultaneous Authentication of Equals), which resists offline dictionary attacks and provides forward secrecy.",
+      "tags": [
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-07",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "In WPA2/WPA3-Enterprise, what are the three 802.1X roles?",
+      "back": "Supplicant (client), authenticator (AP or WLC) and authentication server (RADIUS, such as Cisco ISE).",
+      "tags": [
+        "security",
+        "802.1x"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-08",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What is Enhanced Open (OWE)?",
+      "back": "Opportunistic Wireless Encryption: encrypts traffic on open SSIDs without a password, so guests cannot sniff each other.",
+      "tags": [
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-09",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "Co-channel vs adjacent channel interference?",
+      "back": "Co-channel: APs on the same channel share airtime through CSMA/CA. Adjacent channel: partly overlapping channels corrupt each other's frames like noise.",
+      "tags": [
+        "interference"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.5-10",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "Name three common non-Wi-Fi interference sources in 2.4 GHz.",
+      "back": "Microwave ovens, Bluetooth devices, and cordless phones or wireless cameras.",
+      "tags": [
+        "interference"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-01",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What does a 169.254.x.x address on a client indicate?",
+      "back": "The client failed to get a DHCP lease and self-assigned a link-local (APIPA) address.",
+      "tags": [
+        "ip-config"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-02",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Windows command to show full IP settings including DNS and DHCP server",
+      "back": "ipconfig /all",
+      "tags": [
+        "windows"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-03",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Linux commands to show IP addresses and routes",
+      "back": "ip address show (ip a) and ip route show.",
+      "tags": [
+        "linux"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-04",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Windows command to show the current SSID, signal and security type",
+      "back": "netsh wlan show interfaces",
+      "tags": [
+        "windows",
+        "wireless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-05",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "How do you view Wi-Fi details from the macOS command line?",
+      "back": "sudo wdutil info. The older airport utility has been removed from current macOS.",
+      "tags": [
+        "macos",
+        "wireless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-06",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Ping by IP works but ping by name fails. Where is the fault?",
+      "back": "Name resolution (DNS): wrong or unreachable DNS server, or a missing record.",
+      "tags": [
+        "dns"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-07",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What symptom does a too-short subnet mask (for example /16 instead of /24) cause?",
+      "back": "The host treats some remote addresses as local and ARPs for them, so those destinations fail while others via the gateway work.",
+      "tags": [
+        "ip-config"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-08",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "How do you release and renew a DHCP lease on Windows?",
+      "back": "ipconfig /release then ipconfig /renew.",
+      "tags": [
+        "windows",
+        "dhcp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-09",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Why might an older laptop be unable to join an SSID that new devices join?",
+      "back": "The SSID is WPA3-only or 6 GHz-only and the adapter or driver supports only WPA2 or lower bands.",
+      "tags": [
+        "wireless",
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.6-10",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What does traceroute use to discover each hop?",
+      "back": "Probes with increasing TTL values; each router that decrements TTL to zero returns an ICMP Time Exceeded message.",
+      "tags": [
+        "reachability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-01",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What are the four DHCPv4 messages in order?",
+      "back": "Discover, Offer, Request, Acknowledge (DORA).",
+      "tags": [
+        "dhcp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-02",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Which UDP ports does DHCPv4 use?",
+      "back": "Server listens on UDP 67; client listens on UDP 68.",
+      "tags": [
+        "dhcp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-03",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Where do you configure ip helper-address?",
+      "back": "On the Layer 3 interface that receives the client broadcasts, which is the clients' default gateway (SVI or subinterface).",
+      "tags": [
+        "relay"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-04",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What is giaddr and why does it matter?",
+      "back": "The gateway address field set by the relay to its receiving interface IP. The server uses it to select the pool and to send its reply back.",
+      "tags": [
+        "relay"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-05",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Command that keeps static addresses out of IOS DHCP pools",
+      "back": "ip dhcp excluded-address <low> [high], entered in global configuration mode.",
+      "tags": [
+        "server"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-06",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "How do you list active leases on an IOS DHCP server?",
+      "back": "show ip dhcp binding",
+      "tags": [
+        "server",
+        "verification"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-07",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What puts an address in show ip dhcp conflict?",
+      "back": "The server pinged the address before offering it and got a reply, so the address is already in use and is withheld.",
+      "tags": [
+        "server"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-08",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Clients get an IP address but cannot leave their subnet. What is missing in the pool?",
+      "back": "The default-router option (DHCP option 3).",
+      "tags": [
+        "server"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-09",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "How do you make an IOS XE interface a DHCP client, and how do you check its lease?",
+      "back": "ip address dhcp on the interface; verify with show dhcp lease.",
+      "tags": [
+        "client"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.7-10",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What administrative distance does an IOS DHCP-learned default route have?",
+      "back": "254, so a configured static default route (AD 1) takes precedence.",
+      "tags": [
+        "client"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-01",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Which command turns a Catalyst switch port into a routed port?",
+      "back": "no switchport, followed by an ip address on the interface.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-02",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Symptoms of a duplex mismatch",
+      "back": "Late collisions on the half-duplex side, CRC and runt errors on the full-duplex side, and poor throughput.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-03",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "How do you add VLAN 30 to an existing trunk allowed list without removing others?",
+      "back": "switchport trunk allowed vlan add 30",
+      "tags": [
+        "trunk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-04",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What happens to native VLAN frames on an 802.1Q trunk?",
+      "back": "They are sent untagged. The native VLAN must match on both ends or traffic leaks between VLANs.",
+      "tags": [
+        "trunk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-05",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Do two ports in DTP dynamic auto form a trunk?",
+      "back": "No. At least one side must be desirable or trunk. Best practice is mode trunk with switchport nonegotiate.",
+      "tags": [
+        "trunk",
+        "dtp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-06",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Router-on-a-stick subinterface command that ties it to VLAN 10",
+      "back": "encapsulation dot1Q 10 (add native for the native VLAN).",
+      "tags": [
+        "trunk",
+        "router"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-07",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Which LACP mode combinations form a channel?",
+      "back": "active-active and active-passive. passive-passive does not form, and on does not negotiate with LACP.",
+      "tags": [
+        "etherchannel"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-08",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "In show etherchannel summary, what do the flags P, s and I mean?",
+      "back": "P: bundled in the port-channel. s: suspended (usually config mismatch). I: stand-alone (no LACP partner).",
+      "tags": [
+        "etherchannel"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-09",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Where does the IP address go in a Layer 3 EtherChannel?",
+      "back": "On the Port-channel interface. Members are configured with no switchport and channel-group, without IP addresses.",
+      "tags": [
+        "etherchannel"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-10",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Three conditions for an SVI to be up/up",
+      "back": "The VLAN exists and is active, the SVI is not shut down, and at least one port carrying that VLAN is up and forwarding (autostate).",
+      "tags": [
+        "svi"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-01",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does `switchport voice vlan 120` do on an access port?",
+      "back": "It adds a tagged voice VLAN for an IP phone while the PC behind the phone stays untagged in the access VLAN.",
+      "tags": [
+        "voice-vlan"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-02",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Maximum power at the switch port for 802.3af, 802.3at, and 802.3bt Type 3/Type 4?",
+      "back": "15.4 W, 30 W, 60 W, and 90 W respectively.",
+      "tags": [
+        "poe"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-03",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which command disables PoE on an interface?",
+      "back": "`power inline never`.",
+      "tags": [
+        "poe"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-04",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "How should a switch port for a local-mode lightweight AP be configured?",
+      "back": "As an access port in the AP management VLAN, because client traffic is tunneled to the WLC in CAPWAP.",
+      "tags": [
+        "wireless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-05",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "When does an AP port need to be a trunk?",
+      "back": "When the AP switches client traffic locally onto VLANs, as with FlexConnect local switching or an autonomous AP.",
+      "tags": [
+        "wireless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-06",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which LACP mode combinations form a channel?",
+      "back": "active/active and active/passive. passive/passive does not.",
+      "tags": [
+        "lacp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-07",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which PAgP modes form a channel?",
+      "back": "desirable/desirable and desirable/auto. auto/auto does not.",
+      "tags": [
+        "pagp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-08",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does `(s)` mean next to a member in `show etherchannel summary`?",
+      "back": "The member is suspended, usually because its settings do not match the port channel.",
+      "tags": [
+        "etherchannel"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-09",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Why is a hypervisor uplink usually a trunk?",
+      "back": "The host carries many VM VLANs plus management, migration, and storage VLANs over the same physical NICs.",
+      "tags": [
+        "virtualization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-10",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Why use `switchport nonegotiate` on edge ports?",
+      "back": "It disables DTP so the port does not send trunk negotiation frames to end hosts.",
+      "tags": [
+        "dtp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-01",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Is CDP or LLDP enabled by default on Cisco IOS XE?",
+      "back": "CDP is enabled by default; LLDP must be enabled with `lldp run`.",
+      "tags": [
+        "defaults"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-02",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Which standard defines LLDP?",
+      "back": "IEEE 802.1AB.",
+      "tags": [
+        "lldp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-03",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Default CDP timer and holdtime?",
+      "back": "60-second advertisements and a 180-second holdtime.",
+      "tags": [
+        "cdp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-04",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Default LLDP timer and holdtime?",
+      "back": "30-second advertisements and a 120-second holdtime.",
+      "tags": [
+        "lldp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-05",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "In `show cdp neighbors`, which column is on the local switch?",
+      "back": "Local Intrfce. Port ID is the neighbor's interface.",
+      "tags": [
+        "cdp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-06",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Which command shows a CDP neighbor's IP address and software version?",
+      "back": "`show cdp neighbors detail` or `show cdp entry <name>`.",
+      "tags": [
+        "cdp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-07",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "How do you stop LLDP from sending on one interface while still receiving?",
+      "back": "`no lldp transmit` on that interface.",
+      "tags": [
+        "lldp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-08",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What does capability code B mean in LLDP output?",
+      "back": "Bridge, which is a switch.",
+      "tags": [
+        "lldp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-09",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Why disable CDP and LLDP on untrusted or internet-facing ports?",
+      "back": "They reveal device model, software version, and addresses that help an attacker.",
+      "tags": [
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-10",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Can CDP or LLDP discover devices two hops away?",
+      "back": "No. Advertisements are not forwarded, so only directly connected neighbors are learned.",
+      "tags": [
+        "scope"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-01",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does `administratively down` mean in `show ip interface brief`?",
+      "back": "The interface has the `shutdown` command applied.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-02",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What usually causes an interface to be down/down?",
+      "back": "A Layer 1 problem: no cable, bad optic or cable, or the far end powered off or shut.",
+      "tags": [
+        "interfaces"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-03",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Which counters indicate a duplex mismatch?",
+      "back": "CRC and input errors or runts on the full-duplex side and late collisions on the half-duplex side.",
+      "tags": [
+        "duplex"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-04",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does `U` mean in Cisco ping output?",
+      "back": "A router returned an ICMP destination unreachable message.",
+      "tags": [
+        "ping"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-05",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does `M` mean in Cisco ping output?",
+      "back": "The packet could not be fragmented (DF bit set and the packet exceeds a link's MTU).",
+      "tags": [
+        "ping"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-06",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Why use extended ping with a source interface?",
+      "back": "To test that the far end has a route back to a specific LAN, not just to the router's exit interface.",
+      "tags": [
+        "ping"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-07",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What do `* * *` lines in traceroute show?",
+      "back": "No reply for that hop within the timeout: a routing problem, a filter, or a device that does not send ICMP.",
+      "tags": [
+        "traceroute"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-08",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Log message format on Cisco IOS XE?",
+      "back": "%FACILITY-SEVERITY-MNEMONIC, with severity 0 (emergency) to 7 (debugging).",
+      "tags": [
+        "logging"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-09",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Which commands start and view an IOS XE Embedded Packet Capture?",
+      "back": "`monitor capture <name> start`, then `show monitor capture <name> buffer brief`.",
+      "tags": [
+        "capture"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-10",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does a TCP SYN answered by an RST indicate?",
+      "back": "The server is reachable but no service is listening on that port.",
+      "tags": [
+        "capture"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-01",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is the default Rapid PVST+ bridge priority, and in what increments can it change?",
+      "back": "32768, in increments of 4096. The displayed value adds the VLAN number (system ID extension).",
+      "tags": [
+        "bridge-id"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-02",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "How is the root bridge chosen?",
+      "back": "Lowest bridge ID: lowest priority first, then lowest MAC address.",
+      "tags": [
+        "root"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-03",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What priority does `spanning-tree vlan 10 root secondary` set?",
+      "back": "28672.",
+      "tags": [
+        "root"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-04",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What priority does `root primary` set?",
+      "back": "24576, or lower if needed to beat the current root.",
+      "tags": [
+        "root"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-05",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "Short-method STP costs for 100 Mbps, 1 Gbps, and 10 Gbps?",
+      "back": "19, 4, and 2.",
+      "tags": [
+        "cost"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-06",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What are the RSTP port roles?",
+      "back": "Root, designated, alternate, backup, and disabled.",
+      "tags": [
+        "roles"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-07",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What are the Rapid PVST+ port states?",
+      "back": "Discarding, learning, and forwarding.",
+      "tags": [
+        "states"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-08",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What does PortFast do?",
+      "back": "Puts an edge port straight into forwarding and stops its link changes from triggering topology changes.",
+      "tags": [
+        "portfast"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-09",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "Difference between BPDU guard and root guard actions?",
+      "back": "BPDU guard err-disables the port on any BPDU. Root guard puts it root-inconsistent on a superior BPDU and recovers automatically.",
+      "tags": [
+        "guards"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.5-10",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "Where is loop guard applied and what does it prevent?",
+      "back": "On root and alternate ports between switches; it stops a port that loses BPDUs from becoming designated and forwarding into a loop.",
+      "tags": [
+        "guards"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-01",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is the first rule a router applies when several routing table entries match a destination?",
+      "back": "Longest prefix match: the entry with the most matching network bits (longest prefix length) is used, regardless of AD or metric.",
+      "tags": [
+        "longest-match"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-02",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "In `[110/65]`, what do the two numbers mean?",
+      "back": "110 is the administrative distance and 65 is the metric (OSPF cost in this case).",
+      "tags": [
+        "ad",
+        "metric"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-03",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "When is administrative distance used?",
+      "back": "Only to choose between routes to the exact same prefix and length learned from different sources. Lower AD wins.",
+      "tags": [
+        "ad"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-04",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Default AD of connected, static, EIGRP internal, OSPF and RIP?",
+      "back": "Connected 0, static 1, EIGRP 90, OSPF 110, RIP 120.",
+      "tags": [
+        "ad"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-05",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Default AD of eBGP, IS-IS, EIGRP external and iBGP?",
+      "back": "eBGP 20, IS-IS 115, EIGRP external 170, iBGP 200. AD 255 means the route is never used.",
+      "tags": [
+        "ad"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-06",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does an `L` route with a /32 mask represent?",
+      "back": "A local route for the router's own interface address, telling it that packets to that address are for itself.",
+      "tags": [
+        "local-route"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-07",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does 'Gateway of last resort is not set' mean?",
+      "back": "There is no default route; packets that match no entry are dropped.",
+      "tags": [
+        "default-route"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-08",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does the asterisk in `S*` or `O*E2` indicate?",
+      "back": "The route is a candidate default route (0.0.0.0/0).",
+      "tags": [
+        "default-route"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-09",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Why do OSPFv3 routes in `show ipv6 route` point to FE80:: addresses?",
+      "back": "IPv6 routing protocols use the neighbor's link-local address as next hop, always paired with an exit interface.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-10",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Which command shows which route a router would use for one specific destination?",
+      "back": "`show ip route <address>` (or `show ipv6 route <address>`), which performs the longest-match lookup.",
+      "tags": [
+        "verification"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-01",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Syntax of an IPv4 default static route?",
+      "back": "`ip route 0.0.0.0 0.0.0.0 <next-hop or exit-interface>`",
+      "tags": [
+        "default-route"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-02",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Syntax of an IPv6 default static route?",
+      "back": "`ipv6 route ::/0 <next-hop or exit-interface>`",
+      "tags": [
+        "default-route",
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-03",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What mask or prefix length does a host route use?",
+      "back": "/32 (255.255.255.255) for IPv4 and /128 for IPv6.",
+      "tags": [
+        "host-route"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-04",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is a floating static route?",
+      "back": "A backup static route configured with an AD higher than the primary route, so it is only installed when the primary disappears.",
+      "tags": [
+        "floating-static"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-05",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "A floating static route backs up an OSPF route. What AD range works?",
+      "back": "Any AD above 110 and below 255, for example 120 or 130.",
+      "tags": [
+        "floating-static"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-06",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Why might a configured static route not appear in the routing table?",
+      "back": "Its next hop cannot be resolved or its exit interface is down.",
+      "tags": [
+        "troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-07",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What must be included when an IPv6 static route uses a link-local next hop?",
+      "back": "The exit interface, for example `ipv6 route 2001:DB8:20::/64 Gi0/0/1 FE80::2`.",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-08",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What global command is required before an IOS XE router forwards IPv6 packets?",
+      "back": "`ipv6 unicast-routing`",
+      "tags": [
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-09",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is a fully specified static route?",
+      "back": "One that lists both the exit interface and the next-hop address, avoiding recursive lookup and reliance on proxy ARP.",
+      "tags": [
+        "syntax"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-10",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "A ping fails although the local router has a correct route to the destination. What should you check next?",
+      "back": "Whether the remote router has a route back to the source subnet.",
+      "tags": [
+        "troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-01",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "List the OSPF router ID selection order.",
+      "back": "1) Manual `router-id`; 2) highest IPv4 address on an up loopback; 3) highest IPv4 address on another up interface.",
+      "tags": [
+        "router-id"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-02",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "How do you apply a new OSPF router ID on a running router?",
+      "back": "Run `clear ip ospf process` (or reload); the ID is chosen only when the process starts.",
+      "tags": [
+        "router-id"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-03",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Which parameters must match for OSPF neighbors to form an adjacency?",
+      "back": "Area ID, subnet and mask, hello and dead timers, stub flag, and authentication; router IDs must be unique.",
+      "tags": [
+        "adjacency"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-04",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "OSPF neighbors stuck in EXSTART or EXCHANGE usually indicate what?",
+      "back": "An MTU mismatch between the two interfaces.",
+      "tags": [
+        "adjacency"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-05",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "How is the OSPF DR elected?",
+      "back": "Highest interface priority (default 1), then highest router ID. Priority 0 means never DR or BDR. The election is non-preemptive.",
+      "tags": [
+        "dr-bdr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-06",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Is it a problem if two DROTHERs show 2WAY?",
+      "back": "No. DROTHERs form full adjacencies only with the DR and BDR and stay 2-Way with each other.",
+      "tags": [
+        "dr-bdr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-07",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does `ip ospf network point-to-point` do on an Ethernet link?",
+      "back": "Removes DR/BDR election and the wait timer so the two routers form an adjacency faster.",
+      "tags": [
+        "point-to-point"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-08",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Default OSPF hello and dead timers on broadcast and point-to-point networks?",
+      "back": "Hello 10 seconds, dead 40 seconds.",
+      "tags": [
+        "timers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-09",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "How do you enable OSPFv3 on an interface using classic syntax?",
+      "back": "`ipv6 ospf <process-id> area <area-id>` in interface configuration (after `ipv6 router ospf <id>` and `ipv6 unicast-routing`).",
+      "tags": [
+        "ospfv3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-10",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What multicast addresses does OSPF use?",
+      "back": "All OSPF routers: 224.0.0.5 / FF02::5. DR and BDR: 224.0.0.6 / FF02::6.",
+      "tags": [
+        "multicast"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-01",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What problem does a First Hop Redundancy Protocol solve?",
+      "back": "It lets several routers share a virtual gateway IP and MAC so hosts keep a working default gateway if one router fails.",
+      "tags": [
+        "fhrp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-02",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "HSRP role names vs VRRP role names?",
+      "back": "HSRP: Active and Standby (others Listen). VRRP: Master and Backup.",
+      "tags": [
+        "roles"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-03",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Is preemption enabled by default in HSRP and VRRP?",
+      "back": "HSRP: disabled. VRRP: enabled.",
+      "tags": [
+        "preempt"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-04",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Default priority in HSRP and VRRP, and the tie-breaker?",
+      "back": "100 for both. On a tie, the highest interface IP address wins.",
+      "tags": [
+        "priority"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-05",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "HSRP version 1 and version 2 virtual MAC formats?",
+      "back": "v1: 0000.0C07.ACxx (groups 0-255). v2: 0000.0C9F.Fxxx (groups 0-4095).",
+      "tags": [
+        "mac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-06",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "VRRP IPv4 virtual MAC format?",
+      "back": "0000.5E00.01xx, where xx is the group (VRID) in hex.",
+      "tags": [
+        "mac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-07",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Default HSRP hello and hold timers?",
+      "back": "Hello 3 seconds, hold 10 seconds.",
+      "tags": [
+        "timers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-08",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does it mean when both routers show HSRP Active for the same group?",
+      "back": "They are not receiving each other's hellos (for example VLAN mismatch, trunk issue, or ACL), so each assumes it is alone.",
+      "tags": [
+        "troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-09",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does `standby 10 track 1 decrement 20` do?",
+      "back": "Lowers the router's group 10 priority by 20 when tracked object 1 goes down, letting a preempting peer take over.",
+      "tags": [
+        "tracking"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-10",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "When does a VRRP router get priority 255?",
+      "back": "When it owns the virtual IP, meaning the VIP is the same as its real interface address.",
+      "tags": [
+        "vrrp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-01",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does aaa new-model do?",
+      "back": "It enables the AAA framework. From then on, login on all lines is controlled by AAA method lists (default local if none is defined).",
+      "tags": [
+        "aaa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-02",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "When does a method list such as 'group TACACS local' use the local database?",
+      "back": "Only when the TACACS+ group returns an error, typically because no server responds. A reject from the server ends the login attempt.",
+      "tags": [
+        "fallback"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-03",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "TACACS+ transport and port?",
+      "back": "TCP port 49.",
+      "tags": [
+        "tacacs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-04",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "RADIUS authentication and accounting ports?",
+      "back": "UDP 1812 for authentication and UDP 1813 for accounting (legacy 1645/1646).",
+      "tags": [
+        "radius"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-05",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "How much of the packet does RADIUS encrypt?",
+      "back": "Only the user password attribute. TACACS+ encrypts the whole packet body.",
+      "tags": [
+        "radius"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-06",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why is TACACS+ preferred for device administration?",
+      "back": "It separates authentication, authorization and accounting, so it can authorize and log each command, and it encrypts the full payload.",
+      "tags": [
+        "tacacs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-07",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Difference between 'login' and 'login local' on a line?",
+      "back": "login uses a line password; login local prompts for a username and checks the local user database.",
+      "tags": [
+        "local"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-08",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why use 'username X secret' instead of 'username X password'?",
+      "back": "secret stores a one-way hash (type 8 or 9 on current IOS XE); password is cleartext or easily reversed type 7.",
+      "tags": [
+        "local"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-09",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Users authenticate via RADIUS but land at privilege 1. Likely missing command?",
+      "back": "aaa authorization exec default group <group> local, so the device applies the privilege level returned by the server.",
+      "tags": [
+        "troubleshoot"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.1-10",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why set ip tacacs/radius source-interface?",
+      "back": "The AAA server identifies clients by source IP; a consistent source such as a loopback must match the client entry on the server.",
+      "tags": [
+        "aaa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-01",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Which port do SCP and SFTP use?",
+      "back": "TCP 22, because both run inside an SSH session.",
+      "tags": [
+        "ports"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-02",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Prerequisites for SSH on IOS XE?",
+      "back": "Non-default hostname, a domain name (for the default key label), an RSA key pair (2048 bits or more), and ip ssh version 2.",
+      "tags": [
+        "ssh"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-03",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Command to let IOS XE act as an SCP server?",
+      "back": "ip scp server enable, plus AAA with exec authorization so the user lands at privilege 15.",
+      "tags": [
+        "scp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-04",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Example of backing up the running config with SCP?",
+      "back": "copy running-config scp://user@10.10.60.5/configs/R1.cfg",
+      "tags": [
+        "backup"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-05",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What happens when you copy a file into running-config?",
+      "back": "It merges: commands in the file are added or overwritten, but existing commands not in the file stay.",
+      "tags": [
+        "restore"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-06",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Command that makes running config exactly match a saved file?",
+      "back": "configure replace <url-or-flash-file>",
+      "tags": [
+        "restore"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-07",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "How do you check an image's integrity after copying it?",
+      "back": "verify /md5 or verify /sha512 flash:<file>, then compare with the hash published by Cisco.",
+      "tags": [
+        "image"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-08",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "How is an image installed on install-mode IOS XE?",
+      "back": "install add file flash:<image>.bin activate commit",
+      "tags": [
+        "image"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-09",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Why avoid TFTP and FTP for config backups?",
+      "back": "They send data (and FTP credentials) in cleartext; configs contain secrets like keys and hashes.",
+      "tags": [
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.2-10",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "SCP versus SFTP?",
+      "back": "Both are SSH-based and encrypted. SCP only copies files; SFTP adds directory listing, rename, delete and resume.",
+      "tags": [
+        "sftp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-01",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Inside local address?",
+      "back": "The real, usually private, address configured on an internal host.",
+      "tags": [
+        "terms"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-02",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Inside global address?",
+      "back": "The public address that represents an internal host to outside networks.",
+      "tags": [
+        "terms"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-03",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Which interface commands are required for NAT?",
+      "back": "ip nat inside on the internal interface and ip nat outside on the external interface.",
+      "tags": [
+        "config"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-04",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Static NAT command example?",
+      "back": "ip nat inside source static 192.168.10.20 203.0.113.3",
+      "tags": [
+        "static"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-05",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What keyword turns dynamic NAT into PAT?",
+      "back": "overload",
+      "tags": [
+        "pat"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-06",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "PAT using the outside interface address?",
+      "back": "ip nat inside source list <acl> interface <outside-if> overload",
+      "tags": [
+        "pat"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-07",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Static PAT (port forwarding) syntax?",
+      "back": "ip nat inside source static tcp <local-ip> <port> interface <outside-if> <port> (or a global IP instead of interface).",
+      "tags": [
+        "static"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-08",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Symptom of a dynamic NAT pool without overload being exhausted?",
+      "back": "Only as many hosts as pool addresses can connect; extra hosts fail until translations time out.",
+      "tags": [
+        "troubleshoot"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-09",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Command to view active translations and to clear dynamic ones?",
+      "back": "show ip nat translations; clear ip nat translation *",
+      "tags": [
+        "verify"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.3-10",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What is the role of the ACL in ip nat inside source list?",
+      "back": "It selects which inside source addresses are eligible for translation; it is not a security filter.",
+      "tags": [
+        "config"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-01",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "A record?",
+      "back": "Maps a host name to an IPv4 address.",
+      "tags": [
+        "records"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-02",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "AAAA record?",
+      "back": "Maps a host name to an IPv6 address.",
+      "tags": [
+        "records"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-03",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "CNAME record and its main restriction?",
+      "back": "An alias pointing to a canonical name; no other records may exist at the same name, so not at the zone apex.",
+      "tags": [
+        "records"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-04",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "MX record and how preference works?",
+      "back": "Names the mail servers for a domain; the lowest preference value is tried first. Targets must be host names.",
+      "tags": [
+        "mail"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-05",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "NS record?",
+      "back": "Lists the authoritative name servers for a zone and is used for delegation from the parent zone.",
+      "tags": [
+        "records"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-06",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "PTR record for 203.0.113.25 is written as?",
+      "back": "25.113.0.203.in-addr.arpa pointing to a host name.",
+      "tags": [
+        "reverse"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-07",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Why might users still reach an old IP after a DNS change?",
+      "back": "Resolvers and clients cache the old record until its TTL expires.",
+      "tags": [
+        "ttl"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-08",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Ping by IP works, by name fails. First suspicion?",
+      "back": "A DNS problem: resolver settings, reachability of the DNS server, or a missing record.",
+      "tags": [
+        "troubleshoot"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-09",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "IOS XE commands for a router to resolve names?",
+      "back": "ip domain lookup, ip domain name <suffix>, ip name-server <address>.",
+      "tags": [
+        "ios"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.4-10",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Why do mail servers care about PTR records?",
+      "back": "Many receivers reject or flag mail when the sending IP has no PTR or the PTR name does not resolve back to that IP.",
+      "tags": [
+        "mail"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-01",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Site-to-site VPN vs. remote-access VPN",
+      "back": "Site-to-site connects two networks gateway to gateway, and hosts need no client. Remote access connects a single user device to a headend using client software or a browser.",
+      "tags": [
+        "vpn"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-02",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "ESP: IP protocol number and services",
+      "back": "IP protocol 50. Provides encryption, integrity, authentication, and anti-replay for the payload.",
+      "tags": [
+        "ipsec",
+        "esp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-03",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "AH: IP protocol number and limitation",
+      "back": "IP protocol 51. Provides integrity and authentication including the IP header, but no encryption, and it breaks when NAT changes the header.",
+      "tags": [
+        "ipsec",
+        "ah"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-04",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What port does IKE use, and what port does NAT-T use?",
+      "back": "IKE uses UDP 500. NAT traversal moves IKE and ESP into UDP 4500 when NAT is detected.",
+      "tags": [
+        "ike",
+        "nat-t"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-05",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "IPsec tunnel mode",
+      "back": "Encrypts the entire original packet including its IP header and adds a new outer IP header between the gateways. Default for site-to-site and remote-access VPNs.",
+      "tags": [
+        "ipsec",
+        "modes"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-06",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "IPsec transport mode",
+      "back": "Keeps the original IP header and protects only the payload. Used host to host or inside another tunnel such as GRE over IPsec.",
+      "tags": [
+        "ipsec",
+        "modes"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-07",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "IKEv1 Phase 1 vs. Phase 2",
+      "back": "Phase 1 authenticates the peers and builds the IKE (ISAKMP) SA, a secure management channel. Phase 2 (quick mode) negotiates the IPsec SAs that protect user data.",
+      "tags": [
+        "ike"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-08",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Is an IPsec security association one-way or two-way?",
+      "back": "One-way. Bidirectional traffic needs a pair of IPsec SAs, each identified by its own SPI.",
+      "tags": [
+        "ipsec",
+        "sa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-09",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Why use GRE over IPsec?",
+      "back": "Plain IPsec carries only unicast IP. GRE carries multicast such as routing protocol hellos and provides a tunnel interface, while IPsec encrypts it.",
+      "tags": [
+        "gre",
+        "vpn"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.5-10",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Why are TLS-based remote-access VPNs popular?",
+      "back": "They run over port 443, which is rarely blocked on public networks, and can offer clientless browser access to web applications.",
+      "tags": [
+        "vpn",
+        "tls"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-01",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Standard IPv4 ACL number ranges",
+      "back": "1-99 and 1300-1999. Standard ACLs match only the source IPv4 address.",
+      "tags": [
+        "acl"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-02",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Extended IPv4 ACL number ranges",
+      "back": "100-199 and 2000-2699. They can match protocol, source and destination addresses, and ports.",
+      "tags": [
+        "acl"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-03",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Where should standard and extended ACLs be placed?",
+      "back": "Standard ACLs as close to the destination as possible; extended ACLs as close to the source as possible.",
+      "tags": [
+        "acl",
+        "placement"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-04",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What happens to a packet that matches no ACL entry?",
+      "back": "It is dropped by the implicit deny any at the end of every ACL.",
+      "tags": [
+        "acl"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-05",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Wildcard mask for 172.16.32.0/20",
+      "back": "0.0.15.255 (255.255.255.255 minus 255.255.240.0).",
+      "tags": [
+        "wildcard"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-06",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What do the keywords host and any mean in an ACL?",
+      "back": "host x.x.x.x equals that address with wildcard 0.0.0.0. any equals 0.0.0.0 255.255.255.255.",
+      "tags": [
+        "wildcard"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-07",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Command to apply an ACL to an interface",
+      "back": "ip access-group <name|number> {in|out} in interface configuration mode.",
+      "tags": [
+        "acl",
+        "config"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-08",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Command to restrict SSH/Telnet access to the router itself",
+      "back": "access-class <acl> in under line vty configuration.",
+      "tags": [
+        "acl",
+        "vty"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-09",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "How many ACLs can be applied to one interface?",
+      "back": "One per interface, per direction, per protocol: for example one inbound and one outbound IPv4 ACL.",
+      "tags": [
+        "acl"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.6-10",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "How do you insert an entry in the middle of a named ACL?",
+      "back": "Enter the ACL submode and give the new entry an unused sequence number between existing ones, such as 15. Remove one entry with no <seq>.",
+      "tags": [
+        "acl",
+        "named"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-01",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What does DHCP snooping drop on untrusted ports?",
+      "back": "DHCP server messages such as OFFER, ACK, and NAK, which prevents rogue DHCP servers.",
+      "tags": [
+        "dhcp-snooping"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-02",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Two places DHCP snooping must be enabled",
+      "back": "Globally (ip dhcp snooping) and per VLAN (ip dhcp snooping vlan <list>).",
+      "tags": [
+        "dhcp-snooping"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-03",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What is the DHCP snooping binding table used for?",
+      "back": "It records MAC, IP, VLAN, port, and lease for DHCP clients. DAI and IP Source Guard use it to validate traffic.",
+      "tags": [
+        "dhcp-snooping",
+        "dai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-04",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What does Dynamic ARP Inspection protect against?",
+      "back": "ARP spoofing or poisoning. It drops ARP packets on untrusted ports whose IP-to-MAC pair does not match a binding or ARP ACL.",
+      "tags": [
+        "dai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-05",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Default DAI rate limit on untrusted ports",
+      "back": "15 ARP packets per second; exceeding it err-disables the port.",
+      "tags": [
+        "dai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-06",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Storm control threshold types and default action",
+      "back": "Thresholds can be percent of bandwidth, bps, or pps. By default excess traffic is dropped; shutdown or trap are optional actions.",
+      "tags": [
+        "storm-control"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-07",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What does IPv6 RA guard do?",
+      "back": "Blocks IPv6 Router Advertisements on ports whose policy role is host, preventing rogue default gateways.",
+      "tags": [
+        "ra-guard",
+        "ipv6"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-08",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Port security defaults",
+      "back": "Maximum 1 MAC address and violation mode shutdown. The port must be statically access or trunk.",
+      "tags": [
+        "port-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-09",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Port security violation modes: protect, restrict, shutdown",
+      "back": "Protect drops silently. Restrict drops, logs, and increments the counter. Shutdown err-disables the port and increments the counter.",
+      "tags": [
+        "port-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-4.7-10",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What does switchport port-security mac-address sticky do?",
+      "back": "Converts dynamically learned MAC addresses into secure entries in the running configuration; save the config to keep them.",
+      "tags": [
+        "port-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-01",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Agentic AI",
+      "back": "AI that pursues a goal by planning steps, calling tools, observing results, and repeating, rather than only answering in text.",
+      "tags": [
+        "ai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-02",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "The agent loop",
+      "back": "Perceive (gather context), reason and plan, act (call a tool), observe the result, then repeat until done, blocked, or needing human input.",
+      "tags": [
+        "ai"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-03",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What is a tool in agentic AI?",
+      "back": "A defined function the agent may call, such as running a read-only show command or querying a controller API. The tool set limits what the agent can do.",
+      "tags": [
+        "ai",
+        "tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-04",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Human-in-the-loop",
+      "back": "A person must approve each agent action before it is executed.",
+      "tags": [
+        "ai",
+        "autonomy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-05",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Human-on-the-loop",
+      "back": "The agent acts within pre-approved limits while a person supervises and can intervene or roll back.",
+      "tags": [
+        "ai",
+        "autonomy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-06",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Name four guardrails for a network AI agent",
+      "back": "Least-privilege dedicated account, approval gates for changes, scope and blast-radius limits, and full audit logging. Dry runs and rollback plans also help.",
+      "tags": [
+        "ai",
+        "guardrails"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-07",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Hallucination",
+      "back": "A confident but incorrect output from an LLM, such as an invented command or wrong root cause.",
+      "tags": [
+        "ai",
+        "risk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-08",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Prompt injection",
+      "back": "Text the agent reads (log line, interface description, ticket comment) that contains instructions trying to change its behavior.",
+      "tags": [
+        "ai",
+        "risk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-09",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "How should an engineer validate an agent's diagnosis?",
+      "back": "Check that each claim is backed by real tool output and re-run key show commands before acting.",
+      "tags": [
+        "ai",
+        "verification"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.1-10",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "How does an agent differ from a traditional automation script?",
+      "back": "A script runs a fixed, predefined sequence. An agent chooses its next step based on what it finds, which adds flexibility but also the chance of a wrong choice.",
+      "tags": [
+        "ai",
+        "automation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-01",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What are the four prompt components covered by the CCNA?",
+      "back": "Data classification, persona, instructions, and output format.",
+      "tags": [
+        "genai-prompts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-02",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Data classification (in prompting)",
+      "back": "Deciding which data may be sent to a given AI tool based on its sensitivity label and company policy, before writing the prompt.",
+      "tags": [
+        "genai-prompts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-03",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Name four kinds of secrets that must never be pasted into a prompt.",
+      "back": "Passwords and enable secrets, SNMP community strings, pre-shared or TACACS+/RADIUS keys, and private keys or API tokens.",
+      "tags": [
+        "genai-prompts",
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-04",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What does redaction mean when preparing data for an AI prompt?",
+      "back": "Removing secrets and replacing identifying details (IPs, hostnames, customer names) with placeholders while keeping the data's structure.",
+      "tags": [
+        "genai-prompts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-05",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Persona (in prompting)",
+      "back": "The role the model is asked to play, such as a senior network engineer, which sets expertise level and audience for the answer.",
+      "tags": [
+        "genai-prompts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-06",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What makes prompt instructions effective?",
+      "back": "A specific goal, relevant context (platform, version, symptoms, steps tried), and constraints on what the model should not do.",
+      "tags": [
+        "genai-prompts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-07",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Why specify an output format in a prompt?",
+      "back": "So the answer is directly usable, for example a table for a ticket, a code block of commands, or valid YAML, and errors are easier to spot.",
+      "tags": [
+        "genai-prompts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-08",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Where should internal (non-public) network data be sent for AI analysis?",
+      "back": "Only to an AI tool the organization has approved for that classification, and only the minimum needed.",
+      "tags": [
+        "genai-prompts",
+        "policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-09",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Can AI-generated configuration be applied straight to production?",
+      "back": "No. It can be wrong or use invalid syntax; a human must review and test it, ideally in a lab, first.",
+      "tags": [
+        "genai-prompts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.2-10",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Why does a vague prompt like \"Fix my OSPF\" give poor results?",
+      "back": "The model has no context about your network, so it can only return generic advice. Context, constraints, and format focus the answer.",
+      "tags": [
+        "genai-prompts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-01",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Device-based management",
+      "back": "Configuring and monitoring each device individually, usually through CLI over console or SSH. Simple but does not scale and drifts easily.",
+      "tags": [
+        "mgmt-approaches"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-02",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Cloud-based management",
+      "back": "The management plane is a vendor-hosted service; devices connect outbound to a dashboard and get their configuration (for example Meraki).",
+      "tags": [
+        "mgmt-approaches"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-03",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Controller-based management",
+      "back": "A central controller (such as Catalyst Center) manages many devices, applying policy through southbound protocols and exposing northbound APIs.",
+      "tags": [
+        "mgmt-approaches"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-04",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Northbound interface (NBI)",
+      "back": "The controller's interface toward applications and administrators, typically a REST API using JSON over HTTPS.",
+      "tags": [
+        "mgmt-approaches",
+        "sdn"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-05",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Southbound interface (SBI) examples",
+      "back": "NETCONF, RESTCONF, OpenFlow, SSH/CLI, and SNMP: protocols a controller uses to talk to network devices.",
+      "tags": [
+        "mgmt-approaches",
+        "sdn"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-06",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Automation-based management",
+      "back": "Using scripts and tools (Python, Netmiko, Ansible) to push changes and gather state consistently across many devices.",
+      "tags": [
+        "mgmt-approaches"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-07",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Infrastructure as code (IaC)",
+      "back": "Defining desired network state in version-controlled files that act as the source of truth, with review, testing, and automated deployment.",
+      "tags": [
+        "mgmt-approaches",
+        "iac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-08",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Idempotent",
+      "back": "An operation that produces the same result however many times it runs; a second run makes no further changes.",
+      "tags": [
+        "iac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-09",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "What happens to forwarding if a cloud-managed site loses internet access?",
+      "back": "Forwarding continues because the data plane is local; only management through the cloud dashboard is lost.",
+      "tags": [
+        "mgmt-approaches"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.3-10",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Intent-based networking",
+      "back": "The administrator states a desired business outcome and the controller translates it into device configuration and verifies it.",
+      "tags": [
+        "mgmt-approaches",
+        "sdn"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-01",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "SNMP ports",
+      "back": "Agents listen on UDP 161 for requests; managers receive traps and informs on UDP 162.",
+      "tags": [
+        "snmp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-02",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "SNMP manager vs agent",
+      "back": "The manager (NMS) polls and receives notifications; the agent runs on the managed device and answers requests and sends notifications.",
+      "tags": [
+        "snmp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-03",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "MIB",
+      "back": "Management Information Base: a hierarchical database of variables an SNMP agent exposes.",
+      "tags": [
+        "snmp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-04",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "OID",
+      "back": "Object Identifier: a dotted numeric path that identifies one variable in the MIB tree, such as 1.3.6.1.2.1.1.5.0.",
+      "tags": [
+        "snmp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-05",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "Trap vs Inform",
+      "back": "Both are agent-to-manager notifications. Traps are not acknowledged; informs are acknowledged and resent if needed.",
+      "tags": [
+        "snmp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-06",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "Which SNMP version supports encryption?",
+      "back": "Only SNMPv3, at the authPriv security level.",
+      "tags": [
+        "snmp",
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-07",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "SNMPv3 security levels",
+      "back": "noAuthNoPriv (no auth, no encryption), authNoPriv (auth only), authPriv (auth and encryption).",
+      "tags": [
+        "snmp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-08",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What did SNMPv2c add over SNMPv1?",
+      "back": "GetBulk, Inform messages, and 64-bit counters. Security is still a clear-text community string.",
+      "tags": [
+        "snmp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-09",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "How do you verify SNMPv3 users on IOS XE?",
+      "back": "show snmp user (and show snmp group); v3 users do not appear in the running-config.",
+      "tags": [
+        "snmp",
+        "ios-xe"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.4-10",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "RO vs RW community string",
+      "back": "RO allows read operations (Get, GetNext, GetBulk); RW also allows Set to change values on the device.",
+      "tags": [
+        "snmp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-01",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Is Ansible agent-based or agentless?",
+      "back": "Agentless. It pushes from a control node over SSH, NETCONF, or HTTPS APIs.",
+      "tags": [
+        "ansible"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-02",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Which file format do Ansible playbooks use?",
+      "back": "YAML, which is indentation-sensitive and uses spaces, not tabs.",
+      "tags": [
+        "ansible"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-03",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Ansible inventory",
+      "back": "A file listing the managed nodes, grouped, with connection and other variables.",
+      "tags": [
+        "ansible"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-04",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "cisco.ios.ios_command",
+      "back": "Ansible module that runs EXEC-mode commands (such as show commands) on IOS/IOS XE and returns the output.",
+      "tags": [
+        "ansible",
+        "ios-xe"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-05",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "cisco.ios.ios_config",
+      "back": "Ansible module that sends configuration-mode lines, pushing only lines missing from the running-config.",
+      "tags": [
+        "ansible",
+        "ios-xe"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-06",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Which connection plugin does Ansible use for IOS XE CLI over SSH?",
+      "back": "ansible.netcommon.network_cli, with ansible_network_os set to cisco.ios.ios.",
+      "tags": [
+        "ansible"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-07",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What does 'register' do in an Ansible task?",
+      "back": "Saves the task's result (such as command output) into a variable for use in later tasks.",
+      "tags": [
+        "ansible"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-08",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "ansible-playbook --check",
+      "back": "Runs in check mode: a dry run that reports what would change without changing devices. Add --diff to see the lines.",
+      "tags": [
+        "ansible"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-09",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Puppet and Chef: push or pull?",
+      "back": "Traditionally pull, with an agent on each node checking in to a server. Ansible is push-based and agentless.",
+      "tags": [
+        "config-mgmt"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.5-10",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "How should Ansible store device credentials?",
+      "back": "Encrypted with Ansible Vault or retrieved from an external secrets manager, never in plain text in Git.",
+      "tags": [
+        "ansible",
+        "security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-01",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Cisco syslog message format",
+      "back": "%FACILITY-SEVERITY-MNEMONIC: description, usually preceded by a timestamp and optional sequence number.",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-02",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Syslog severity levels 0 to 7",
+      "back": "0 emergencies, 1 alerts, 2 critical, 3 errors, 4 warnings, 5 notifications, 6 informational, 7 debugging.",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-03",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Which messages does 'logging trap 4' send?",
+      "back": "Severity levels 0 through 4 (warnings and everything more severe).",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-04",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Default port for remote syslog",
+      "back": "UDP 514.",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-05",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Default syslog facility used by Cisco devices toward a server",
+      "back": "local7, changeable with logging facility.",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-06",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "What does a leading asterisk on a log timestamp mean?",
+      "back": "The device clock is not authoritative (not synchronized), so configure NTP.",
+      "tags": [
+        "syslog",
+        "ntp"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-07",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "How do you see log messages in an SSH session?",
+      "back": "Configure logging monitor at the desired level and enter terminal monitor in the session.",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-08",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Severity of %LINK-3-UPDOWN vs %LINEPROTO-5-UPDOWN",
+      "back": "LINK (physical state) is 3, errors; LINEPROTO (line protocol) is 5, notifications.",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-09",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Where are buffered log messages viewed, and are they kept after a reload?",
+      "back": "With show logging; they are in RAM and are lost on reload.",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-5.6-10",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Purpose of logging source-interface",
+      "back": "Sends all syslog messages from a stable source address, such as a loopback, so the server identifies the device consistently.",
+      "tags": [
+        "syslog"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

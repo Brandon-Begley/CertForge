@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../docs/schemas/attribution.schema.json",
+  "entries": [
+    {
+      "subject": "Exam code, format, duration, passing score, domain names and domain weights",
+      "source": "Amazon Web Services, Inc., official exam page",
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "license": "Factual information (c) Amazon Web Services, Inc.; used for identification and study organization only",
+      "notes": "Checked 2026-12-19."
+    },
+    {
+      "subject": "Objective numbers and titles in objectives.json",
+      "source": "Amazon Web Services, Inc., official exam outline",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+      "license": "(c) Amazon Web Services, Inc.. Objective titles reproduced for identification only; detailed sub-bullets are not reproduced.",
+      "notes": "Copied word for word on 2026-12-19."
+    },
+    {
+      "subject": "Links in resources.json",
+      "source": "AWS, AWS Skill Builder, freeCodeCamp.org (Andrew Brown, ExamPro)",
+      "license": "Linked only; videos play from the provider's own YouTube embed where they allow it, never copied or re-hosted"
+    },
+    {
+      "subject": "All other pack content (lessons, questions, flashcards, labs)",
+      "source": "CertForge contributors (original work)",
+      "license": "CC-BY-SA-4.0"
+    }
+  ]
+}

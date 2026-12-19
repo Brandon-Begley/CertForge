@@ -1,5 +1,5 @@
 import { LAB_TYPES, isLabType } from "@certforge/drills";
-import { ArrowRight, Calculator, ListOrdered, Network, ShieldCheck, Sparkles, SquareTerminal } from "lucide-react";
+import { ArrowRight, Calculator, ListOrdered, Network, Router, ShieldCheck, Sparkles, SquareTerminal } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -61,7 +61,7 @@ export default async function DrillsPage() {
           {usable.map((l) => {
             const type = LAB_TYPES[l.labType as keyof typeof LAB_TYPES];
             const s = byLab.get(l.id);
-            const Icon = l.labType === "network-diagram" ? Network : l.labType === "cli-output" ? SquareTerminal : l.labType === "firewall-rules" ? ShieldCheck : type.computed ? Calculator : l.labType === "sequence" ? ListOrdered : Sparkles;
+            const Icon = l.labType === "network-diagram" ? Network : l.labType === "cli-output" ? SquareTerminal : l.labType === "ios-output" ? Router : l.labType === "firewall-rules" ? ShieldCheck : type.computed ? Calculator : l.labType === "sequence" ? ListOrdered : Sparkles;
             return (
               <li key={l.id}>
                 <Link

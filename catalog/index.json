@@ -4,10 +4,77 @@
   "updatedAt": "2026-12-19",
   "packs": [
     {
+      "id": "aws-cloud-practitioner",
+      "examCode": "CLF-C02",
+      "name": "AWS Cloud Practitioner",
+      "vendor": "Amazon Web Services",
+      "certification": "AWS Certified Cloud Practitioner",
+      "version": "0.1.0",
+      "description": "Study pack for the AWS Certified Cloud Practitioner (CLF-C02) exam: cloud concepts, security and compliance, cloud technology and services, and billing, pricing and support. Original, community-maintained content mapped to the published exam guide.",
+      "contentNote": "Lessons, questions, flashcards and drills drafted with AI; 328 of 328 items not yet reviewed by a person.",
+      "counts": {
+        "objectives": 19,
+        "lessons": 19,
+        "questions": 114,
+        "flashcards": 190,
+        "resources": 20
+      },
+      "archive": {
+        "url": "packs/aws-cloud-practitioner-clf-c02-0.1.0.zip",
+        "sha256": "4ed704f7ae155a3c590a97cade12ea9052db9943414a49dc02168db8835f4a6b",
+        "bytes": 128856
+      }
+    },
+    {
+      "id": "aws-solutions-architect-associate",
+      "examCode": "SAA-C03",
+      "name": "AWS Solutions Architect Associate",
+      "vendor": "Amazon Web Services",
+      "certification": "AWS Certified Solutions Architect - Associate",
+      "version": "0.1.0",
+      "description": "Study pack for the AWS Certified Solutions Architect - Associate (SAA-C03) exam: secure, resilient, high-performing and cost-optimized architectures. Original, community-maintained content mapped to the published exam guide.",
+      "contentNote": "Lessons, questions, flashcards and drills drafted with AI; 242 of 242 items not yet reviewed by a person.",
+      "counts": {
+        "objectives": 14,
+        "lessons": 14,
+        "questions": 84,
+        "flashcards": 140,
+        "resources": 17
+      },
+      "archive": {
+        "url": "packs/aws-solutions-architect-associate-saa-c03-0.1.0.zip",
+        "sha256": "6c911cf6763a48d94074ed3b492b17fa7429c7edfd6935c5b0110ebc0d75b0b9",
+        "bytes": 133303
+      }
+    },
+    {
+      "id": "cisco-ccna",
+      "examCode": "200-301",
+      "name": "Cisco CCNA",
+      "vendor": "Cisco",
+      "certification": "Cisco CCNA",
+      "version": "0.1.0",
+      "description": "Study pack for the Cisco CCNA 200-301 v2.0 exam: network infrastructure and connectivity, switching and network access, IP routing, network services and security, and AI with network operations and management. Original, community-maintained content mapped to the published exam topics.",
+      "contentNote": "Lessons, questions, flashcards and drills drafted with AI; 507 of 507 items not yet reviewed by a person.",
+      "counts": {
+        "objectives": 29,
+        "lessons": 29,
+        "questions": 174,
+        "flashcards": 290,
+        "resources": 85
+      },
+      "archive": {
+        "url": "packs/cisco-ccna-200-301-0.1.0.zip",
+        "sha256": "36943d0fef9cb642f65b198bd5e6df3d708bf5c06249cdb20cde8e26d319adee",
+        "bytes": 201801
+      }
+    },
+    {
       "id": "comptia-a-plus-core-1",
       "examCode": "220-1201",
       "name": "CompTIA A+ Core 1",
       "vendor": "CompTIA",
+      "certification": "CompTIA A+",
       "version": "0.5.0",
       "description": "Study pack for the CompTIA A+ Core 1 (220-1201) exam: mobile devices, networking, hardware, virtualization and cloud, and hardware and network troubleshooting. Original, community-maintained content mapped to the published exam objectives.",
       "contentNote": "Lessons, questions, flashcards and drills drafted with AI; all 466 items reviewed by a person.",
@@ -29,6 +96,7 @@
       "examCode": "220-1202",
       "name": "CompTIA A+ Core 2",
       "vendor": "CompTIA",
+      "certification": "CompTIA A+",
       "version": "0.3.0",
       "description": "Study pack for the CompTIA A+ Core 2 (220-1202) exam: operating systems, security, software troubleshooting and operational procedures. Original, community-maintained content mapped to the published exam objectives.",
       "contentNote": "Lessons, questions, flashcards and drills drafted with AI; all 618 items reviewed by a person.",
@@ -50,6 +118,7 @@
       "examCode": "N10-009",
       "name": "CompTIA Network+",
       "vendor": "CompTIA",
+      "certification": "CompTIA Network+",
       "version": "0.9.0",
       "description": "Study pack for the CompTIA Network+ N10-009 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
       "contentNote": "Lessons, questions, flashcards, glossary and drills drafted with AI; all 635 items reviewed by a person.",
@@ -71,6 +140,7 @@
       "examCode": "SY0-801",
       "name": "CompTIA Security+",
       "vendor": "CompTIA",
+      "certification": "CompTIA Security+",
       "version": "0.4.0",
       "description": "Study pack for the CompTIA Security+ SY0-801 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
       "contentNote": "Lessons, questions, flashcards and drills drafted with AI; all 462 items reviewed by a person.",
@@ -85,6 +155,50 @@
         "url": "packs/comptia-security-plus-sy0-801-0.4.0.zip",
         "sha256": "ae2455319922ef6b44409f87541685f2d0df751935f51d826d8ccc562bcd7e17",
         "bytes": 182666
+      }
+    },
+    {
+      "id": "microsoft-azure-administrator",
+      "examCode": "AZ-104",
+      "name": "Microsoft Azure Administrator",
+      "vendor": "Microsoft",
+      "certification": "Microsoft Certified: Azure Administrator Associate",
+      "version": "0.1.0",
+      "description": "Study pack for the Microsoft AZ-104 Azure Administrator exam: identities and governance, storage, compute, virtual networking, and monitoring and maintenance. Original, community-maintained content mapped to the published skills measured.",
+      "contentNote": "Lessons, questions, flashcards and drills drafted with AI; 261 of 261 items not yet reviewed by a person.",
+      "counts": {
+        "objectives": 15,
+        "lessons": 15,
+        "questions": 90,
+        "flashcards": 150,
+        "resources": 62
+      },
+      "archive": {
+        "url": "packs/microsoft-azure-administrator-az-104-0.1.0.zip",
+        "sha256": "5e60785465df441a42edeb25bd6f572566cb243f135edd62031ba8a08f064e54",
+        "bytes": 124721
+      }
+    },
+    {
+      "id": "microsoft-azure-fundamentals",
+      "examCode": "AZ-900",
+      "name": "Microsoft Azure Fundamentals",
+      "vendor": "Microsoft",
+      "certification": "Microsoft Certified: Azure Fundamentals",
+      "version": "0.1.0",
+      "description": "Study pack for the Microsoft AZ-900 Azure Fundamentals exam: cloud concepts, Azure architecture and services, and Azure management and governance. Original, community-maintained content mapped to the published skills measured.",
+      "contentNote": "Lessons, questions, flashcards and drills drafted with AI; 191 of 191 items not yet reviewed by a person.",
+      "counts": {
+        "objectives": 11,
+        "lessons": 11,
+        "questions": 66,
+        "flashcards": 110,
+        "resources": 69
+      },
+      "archive": {
+        "url": "packs/microsoft-azure-fundamentals-az-900-0.1.0.zip",
+        "sha256": "0f15031f4437dd1e6de73c8145222e26b0efa0264829a643d0427acbbb255931",
+        "bytes": 83292
       }
     }
   ]

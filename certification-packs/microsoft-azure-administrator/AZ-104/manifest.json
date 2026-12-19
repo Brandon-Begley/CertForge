@@ -1,0 +1,133 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "microsoft-azure-administrator",
+  "name": "Microsoft Azure Administrator",
+  "description": "Study pack for the Microsoft AZ-104 Azure Administrator exam: identities and governance, storage, compute, virtual networking, and monitoring and maintenance. Original, community-maintained content mapped to the published skills measured.",
+  "vendor": {
+    "name": "Microsoft",
+    "url": "https://learn.microsoft.com/"
+  },
+  "certification": {
+    "name": "Microsoft Certified: Azure Administrator Associate",
+    "level": "Associate"
+  },
+  "exam": {
+    "code": "AZ-104",
+    "revision": "Skills measured as of April 17, 2026",
+    "status": "current",
+    "retirementNote": "No retirement announced. AZ-104 is not on Microsoft's 'Exam and assessment lab retirement' page as of 2026-12-19, and the study guide shows no upcoming skills update (its intro text still says two ver",
+    "durationMinutes": 100,
+    "questionFormats": [
+      "multiple choice",
+      "multiple response",
+      "drag and drop",
+      "build list",
+      "hot area",
+      "active screen",
+      "case study",
+      "lab (some associate exams)"
+    ],
+    "passingScore": {
+      "score": 700,
+      "scaleMin": 1,
+      "scaleMax": 1000
+    },
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+    "verification": {
+      "status": "verified",
+      "source": "Domains, sub-groups and bullets copied word for word from the official Microsoft Learn study guide (page updated 2026-11-30), retrieved 2026-12-19. Sub-group ids are CertForge numbering, not Microsoft's. Passing score 700 per the study guide; the 1-1000 scale is Microsoft's stand",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "version": "0.1.0",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by Microsoft Corporation. Microsoft, Azure and the Microsoft certification names are trademarks of the Microsoft group of companies. Practice content in this pack is original and is not taken from any Microsoft exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "2354348d532f4ae6557f6319d8cb314c88f73877d25b0bfbcaa0414c8acb0228"
+    },
+    "README.md": {
+      "sha256": "92841e291c3e2de46fbef2c6a3f07588c0157a0f5ace85791187b98f3779367a"
+    },
+    "attribution.json": {
+      "sha256": "edd7a27342b9d670b802d17c39aaab6f00d1dd72e862dbb0ede37090d8b3ac95"
+    },
+    "flashcards.json": {
+      "sha256": "4156d09f3e8db066473e552ff3e0df125259adab5d2c2e55700591e0fa3c09ce"
+    },
+    "labs.json": {
+      "sha256": "359f0737c9a2daddb63aa57a3db7b9a3fb6d30addb3dac428925c19cc9189867"
+    },
+    "lessons.json": {
+      "sha256": "c9ef5f0aa4f4fb62e42e82eda0dc13f8b30a5530093668244f5aad15a5732bc4"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "d39d6875fecc32b684ad7e3d6bf36d9b26a097fb357e8d9842683656019a75eb"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "8569d58ec7f43547219b3f93588eb0f04317a4fa34f1f4744984b0cca282d075"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "dd25f1b03a6828330b91cb10af1295218f686d46983b0a8131435a04bd7d1904"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "ce20eec26f30082c585e844b49d3d33fb4012212622e8592fd6ea95af2e75a01"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "327078d53f9fb27a11070dd50f0ed0383baa5091b869c57502783aa8d1862104"
+    },
+    "lessons/lesson-2-3.md": {
+      "sha256": "7a6e63773fa528743ea0fec3bbff1ef50022e5f25e78dc96ae1405cc0576dcec"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "a2f494c83821bbabf6121212f46aaa352f8d85077ffb03c08261593ec71a0ac7"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "d4b17a8ca6018e96a0e94dbd0a25df621c8a63fb3cbc35f54bf36f0c851abce7"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "e8c8b3b262004af9db0306cf6063113ea54537ce3d1700328d7efa56a04ae317"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "3cf014a9e9c8c4c666fe3ce437a2bb585ad7b00870d6443ca269c1f3395b15a1"
+    },
+    "lessons/lesson-4-1.md": {
+      "sha256": "bf13c66c8c9c5ed3eb47c893823a3486568c96c4230606ea52ded226105258f1"
+    },
+    "lessons/lesson-4-2.md": {
+      "sha256": "aff0bd470f1123c5c4e03d74f585411a4a587eb7308def44ddc8a41b1682034d"
+    },
+    "lessons/lesson-4-3.md": {
+      "sha256": "0e3c8124c6853552206a2f3bc0afb25ca05c02aa4d7cf46b6097633c49e9eeac"
+    },
+    "lessons/lesson-5-1.md": {
+      "sha256": "2fe03547fe8ba95592df2214e422629fd447b8612ff48387f88fe2bf87afe6e2"
+    },
+    "lessons/lesson-5-2.md": {
+      "sha256": "91e51b1bb9250b381ff21e69b0cfa1ee185fbe5776aea462cb936fdac286f755"
+    },
+    "objectives.json": {
+      "sha256": "247bde9064827a38c879f8b931dac793cb239dec7e527892f38acef8e4d256e1"
+    },
+    "questions.json": {
+      "sha256": "4fea2840c8fbbd059d961db2ffcc5ed59dd3e0c99f6aec7201d938310c34c88b"
+    },
+    "resources.json": {
+      "sha256": "850b9b99ec39083dba75a12c419e0fa97b42312e20720e1a0d925c86dff68669"
+    }
+  }
+}

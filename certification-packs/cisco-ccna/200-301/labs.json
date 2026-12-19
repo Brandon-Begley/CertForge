@@ -1,0 +1,813 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-cli-output",
+      "title": "Client troubleshooting: ipconfig, ping, tracert, nslookup",
+      "labType": "cli-output",
+      "objectiveIds": [
+        "1.6",
+        "4.4"
+      ],
+      "difficulty": 3,
+      "instructions": "Generated Windows command output with one problem in it (no DHCP lease, a gateway on the wrong subnet, missing DNS, a failing name). Find the clue and pick the diagnosis.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-acl",
+      "title": "ACLs: which entry matches?",
+      "labType": "firewall-rules",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "difficulty": 3,
+      "instructions": "An ACL is read from the top, the first matching entry wins and anything unmatched hits the implicit deny. Work out which entry handles each packet. Rule sets are generated.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-ipv6",
+      "title": "IPv6 addresses",
+      "labType": "ipv6",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Shorten and expand IPv6 addresses and recognise address types by their prefix.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-binary-hex",
+      "title": "Binary and hex conversion",
+      "labType": "number-conversion",
+      "objectiveIds": [
+        "1.3",
+        "1.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Convert octets between decimal, binary and hexadecimal: the skill underneath subnetting and IPv6.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-subnet-design",
+      "title": "Subnet design",
+      "labType": "subnetting",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 3,
+      "instructions": "Pick a prefix for a host count, count subnets, and decide whether two hosts share a subnet.",
+      "params": {
+        "minPrefix": 16,
+        "maxPrefix": 30,
+        "tasks": [
+          "subnets-for-hosts",
+          "subnet-count",
+          "same-subnet"
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-subnet-full",
+      "title": "Subnetting, /16 to /30",
+      "labType": "subnetting",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 4,
+      "instructions": "Network, broadcast, host range, host counts and masks across the second, third and fourth octets. Answers are calculated and show the working.",
+      "params": {
+        "minPrefix": 16,
+        "maxPrefix": 30
+      },
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-network-diagram",
+      "title": "Network diagram: addresses and VLANs",
+      "labType": "network-diagram",
+      "objectiveIds": [
+        "1.3",
+        "2.2"
+      ],
+      "difficulty": 3,
+      "instructions": "A router serves two or three VLANs through one switch. Drag a valid IP address onto each PC, or put each PC's switch port in the VLAN that matches its address. Every diagram is generated.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-ios-output",
+      "title": "Cisco command output: routes, interfaces, VLANs",
+      "labType": "ios-output",
+      "objectiveIds": [
+        "3.1",
+        "2.4",
+        "2.1",
+        "3.2"
+      ],
+      "difficulty": 3,
+      "instructions": "Generated show ip route, show ip interface brief, show vlan brief and show interfaces trunk output. Find the route a packet takes (longest match), which source wins (administrative distance), which interface is down and why, and which VLAN a port is in.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-ccna-address-ranges",
+      "title": "IPv4 and IPv6 special address ranges",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.3",
+        "1.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the address type for each prefix.",
+      "params": {
+        "question": "What type of address does {prompt} identify?",
+        "reverseQuestion": "Which prefix is used for {answer}?",
+        "items": [
+          {
+            "prompt": "10.0.0.0/8",
+            "answer": "IPv4 private Class A-sized block (RFC 1918)"
+          },
+          {
+            "prompt": "172.16.0.0/12",
+            "answer": "IPv4 private block of 16 Class B networks (RFC 1918)",
+            "note": "Ends at 172.31.255.255"
+          },
+          {
+            "prompt": "169.254.0.0/16",
+            "answer": "IPv4 link-local (APIPA)"
+          },
+          {
+            "prompt": "127.0.0.0/8",
+            "answer": "IPv4 loopback"
+          },
+          {
+            "prompt": "100.64.0.0/10",
+            "answer": "Shared address space (CGNAT)"
+          },
+          {
+            "prompt": "2000::/3",
+            "answer": "IPv6 global unicast"
+          },
+          {
+            "prompt": "fc00::/7",
+            "answer": "IPv6 unique local"
+          },
+          {
+            "prompt": "fe80::/10",
+            "answer": "IPv6 link-local"
+          },
+          {
+            "prompt": "ff00::/8",
+            "answer": "IPv6 multicast"
+          },
+          {
+            "prompt": "::1/128",
+            "answer": "IPv6 loopback"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ccna-eui64-dhcp-steps",
+      "title": "EUI-64 and DHCP step order",
+      "labType": "sequence",
+      "objectiveIds": [
+        "1.3",
+        "1.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Put each set of steps in the correct order.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the steps of building a modified EUI-64 interface ID in order.",
+            "steps": [
+              "Take the 48-bit MAC address",
+              "Split it into two 24-bit halves",
+              "Insert FFFE between the halves",
+              "Invert the seventh bit of the first byte",
+              "Append the 64-bit result to the /64 prefix"
+            ]
+          },
+          {
+            "question": "Put the DHCPv4 lease process in order.",
+            "steps": [
+              "Client broadcasts DHCPDISCOVER",
+              "Server sends DHCPOFFER",
+              "Client sends DHCPREQUEST",
+              "Server sends DHCPACK"
+            ],
+            "note": "Remembered as DORA"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ccna-link-modes",
+      "title": "Trunk and EtherChannel modes by protocol",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the protocol each interface mode belongs to.",
+      "params": {
+        "question": "Which protocol uses the mode {prompt}?",
+        "items": [
+          {
+            "prompt": "channel-group mode active",
+            "answer": "LACP"
+          },
+          {
+            "prompt": "channel-group mode passive",
+            "answer": "LACP"
+          },
+          {
+            "prompt": "channel-group mode desirable",
+            "answer": "PAgP"
+          },
+          {
+            "prompt": "channel-group mode auto",
+            "answer": "PAgP"
+          },
+          {
+            "prompt": "channel-group mode on",
+            "answer": "None (static EtherChannel)"
+          },
+          {
+            "prompt": "switchport mode dynamic desirable",
+            "answer": "DTP"
+          },
+          {
+            "prompt": "switchport mode dynamic auto",
+            "answer": "DTP"
+          },
+          {
+            "prompt": "switchport nonegotiate",
+            "answer": "DTP",
+            "note": "Disables DTP frames"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ccna-dhcp-relay",
+      "title": "DHCP relay sequence",
+      "labType": "sequence",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "difficulty": 2,
+      "instructions": "Put each DHCP process in the correct order.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the steps of a relayed DHCP Discover in order.",
+            "steps": [
+              "Client broadcasts DHCPDISCOVER from 0.0.0.0",
+              "Gateway SVI with ip helper-address receives the broadcast",
+              "Relay sets giaddr to its interface address",
+              "Relay unicasts the request to the DHCP server",
+              "Server selects the pool that matches giaddr",
+              "Server sends DHCPOFFER to the relay",
+              "Relay forwards the offer to the client"
+            ]
+          },
+          {
+            "question": "Put the DHCPv4 lease messages in order.",
+            "steps": [
+              "DHCPDISCOVER",
+              "DHCPOFFER",
+              "DHCPREQUEST",
+              "DHCPACK"
+            ],
+            "note": "DORA"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-cisco-ping-traceroute-codes",
+      "title": "Cisco ping and traceroute result codes",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Recall what each Cisco ping or traceroute result character means.",
+      "params": {
+        "question": "What does {prompt} mean in Cisco ping or traceroute output?",
+        "reverseQuestion": "Which output character means: {answer}?",
+        "items": [
+          {
+            "prompt": "!",
+            "answer": "Echo reply received",
+            "note": "ping"
+          },
+          {
+            "prompt": ".",
+            "answer": "Ping: timed out waiting for a reply",
+            "note": "ping"
+          },
+          {
+            "prompt": "U",
+            "answer": "Ping: destination unreachable message received",
+            "note": "ping"
+          },
+          {
+            "prompt": "M",
+            "answer": "Could not fragment",
+            "note": "ping"
+          },
+          {
+            "prompt": "Q",
+            "answer": "Source quench",
+            "note": "ping"
+          },
+          {
+            "prompt": "&",
+            "answer": "Packet lifetime exceeded",
+            "note": "ping"
+          },
+          {
+            "prompt": "?",
+            "answer": "Unknown packet type",
+            "note": "ping"
+          },
+          {
+            "prompt": "!H",
+            "answer": "Traceroute: host unreachable",
+            "note": "traceroute"
+          },
+          {
+            "prompt": "!N",
+            "answer": "Traceroute: network unreachable",
+            "note": "traceroute"
+          },
+          {
+            "prompt": "!A",
+            "answer": "Administratively prohibited",
+            "note": "traceroute"
+          },
+          {
+            "prompt": "*",
+            "answer": "Traceroute: probe timed out",
+            "note": "traceroute"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-stp-tiebreakers",
+      "title": "Spanning-tree root port tie-breakers",
+      "labType": "sequence",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "difficulty": 3,
+      "instructions": "Put the spanning-tree comparison criteria in the order a switch applies them.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the criteria a non-root switch uses to choose its root port in order.",
+            "steps": [
+              "Lowest root bridge ID",
+              "Lowest root path cost",
+              "Lowest sender bridge ID",
+              "Lowest sender port priority",
+              "Lowest sender port number"
+            ],
+            "note": "Root bridge ID matters when BPDUs disagree about which switch is root."
+          },
+          {
+            "question": "Put the steps of building a Rapid PVST+ topology in order.",
+            "steps": [
+              "Elect the root bridge",
+              "Each non-root switch picks one root port",
+              "Each segment picks a designated port",
+              "Remaining ports become alternate or backup and discard"
+            ]
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ccna-admin-distance",
+      "title": "Default administrative distances",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "difficulty": 2,
+      "instructions": "Recall the default administrative distance for each route source on a Cisco router.",
+      "params": {
+        "question": "What is the default administrative distance of {prompt}?",
+        "reverseQuestion": "Which route source has a default administrative distance of {answer}?",
+        "items": [
+          {
+            "prompt": "a directly connected route",
+            "answer": "0"
+          },
+          {
+            "prompt": "a static route",
+            "answer": "1"
+          },
+          {
+            "prompt": "an eBGP route",
+            "answer": "20"
+          },
+          {
+            "prompt": "an internal EIGRP route",
+            "answer": "90"
+          },
+          {
+            "prompt": "an OSPF route",
+            "answer": "110"
+          },
+          {
+            "prompt": "an IS-IS route",
+            "answer": "115"
+          },
+          {
+            "prompt": "a RIP route",
+            "answer": "120"
+          },
+          {
+            "prompt": "an external EIGRP route",
+            "answer": "170"
+          },
+          {
+            "prompt": "an iBGP route",
+            "answer": "200"
+          },
+          {
+            "prompt": "an unusable route",
+            "answer": "255",
+            "note": "Never installed"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ccna-ospf-sequences",
+      "title": "OSPF neighbor states and router ID selection",
+      "labType": "sequence",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "difficulty": 2,
+      "instructions": "Put each set of OSPF steps in the correct order.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the OSPF neighbor states in order, from first to last.",
+            "steps": [
+              "Down",
+              "Init",
+              "2-Way",
+              "ExStart",
+              "Exchange",
+              "Loading",
+              "Full"
+            ],
+            "note": "DR/BDR election happens at 2-Way."
+          },
+          {
+            "question": "Put the OSPF router ID selection sources in order of preference.",
+            "steps": [
+              "Manually configured router-id",
+              "Highest IPv4 address on an up loopback",
+              "Highest IPv4 address on any other up interface"
+            ],
+            "note": "Chosen when the OSPF process starts."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ccna-mgmt-ports",
+      "title": "Management and service ports",
+      "labType": "recall",
+      "objectiveIds": [
+        "4.1",
+        "4.2",
+        "4.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Give the transport protocol and port used by each service.",
+      "params": {
+        "question": "Which transport and port does {prompt} use?",
+        "reverseQuestion": "Which service uses {answer}?",
+        "items": [
+          {
+            "prompt": "TACACS+",
+            "answer": "TCP 49"
+          },
+          {
+            "prompt": "RADIUS authentication",
+            "answer": "UDP 1812"
+          },
+          {
+            "prompt": "RADIUS accounting",
+            "answer": "UDP 1813"
+          },
+          {
+            "prompt": "SCP",
+            "answer": "TCP 22",
+            "note": "Runs over SSH"
+          },
+          {
+            "prompt": "SFTP",
+            "answer": "TCP 22",
+            "note": "Runs over SSH"
+          },
+          {
+            "prompt": "TFTP",
+            "answer": "UDP 69"
+          },
+          {
+            "prompt": "FTP control",
+            "answer": "TCP 21"
+          },
+          {
+            "prompt": "DNS queries (typical)",
+            "answer": "UDP 53",
+            "note": "TCP 53 for large responses and zone transfers"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ccna-dns-records",
+      "title": "DNS record types",
+      "labType": "recall",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "difficulty": 1,
+      "instructions": "Name the DNS record type that does each job.",
+      "params": {
+        "question": "Which DNS record type {prompt}?",
+        "items": [
+          {
+            "prompt": "maps a name to an IPv4 address",
+            "answer": "A"
+          },
+          {
+            "prompt": "maps a name to an IPv6 address",
+            "answer": "AAAA"
+          },
+          {
+            "prompt": "makes a name an alias of another",
+            "answer": "CNAME"
+          },
+          {
+            "prompt": "lists a domain's mail servers",
+            "answer": "MX"
+          },
+          {
+            "prompt": "lists a zone's authoritative servers",
+            "answer": "NS"
+          },
+          {
+            "prompt": "maps an IP address to a name",
+            "answer": "PTR"
+          },
+          {
+            "prompt": "lives under in-addr.arpa or ip6.arpa",
+            "answer": "PTR"
+          },
+          {
+            "prompt": "carries a preference value for mail",
+            "answer": "MX"
+          },
+          {
+            "prompt": "cannot coexist with other records at a name",
+            "answer": "CNAME"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-l2-security-features",
+      "title": "Layer 2 security feature recall",
+      "labType": "recall",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the Catalyst switch feature that performs each task.",
+      "params": {
+        "question": "Which Layer 2 security feature would you use to {prompt}?",
+        "reverseQuestion": "Name one task performed by {answer}.",
+        "items": [
+          {
+            "prompt": "drop DHCP OFFER messages on untrusted ports",
+            "answer": "DHCP snooping"
+          },
+          {
+            "prompt": "build a MAC-IP-VLAN-port binding table",
+            "answer": "DHCP snooping"
+          },
+          {
+            "prompt": "validate ARP packets against known bindings",
+            "answer": "Dynamic ARP Inspection"
+          },
+          {
+            "prompt": "err-disable a port sending over 15 ARP packets per second",
+            "answer": "Dynamic ARP Inspection"
+          },
+          {
+            "prompt": "limit broadcast traffic to a percentage of bandwidth",
+            "answer": "Storm control"
+          },
+          {
+            "prompt": "drop unknown unicast floods above a pps threshold",
+            "answer": "Storm control"
+          },
+          {
+            "prompt": "block IPv6 Router Advertisements on host ports",
+            "answer": "RA guard"
+          },
+          {
+            "prompt": "limit the number of MAC addresses on a port",
+            "answer": "Port security"
+          },
+          {
+            "prompt": "learn MAC addresses into the running config with sticky",
+            "answer": "Port security"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ipsec-tunnel-setup",
+      "title": "Site-to-site IPsec tunnel establishment",
+      "labType": "sequence",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "difficulty": 2,
+      "instructions": "Arrange the events of bringing up an IKEv1 site-to-site tunnel in order.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the steps of establishing an IKEv1 site-to-site IPsec tunnel in order.",
+            "steps": [
+              "Interesting traffic arrives at the local gateway",
+              "IKE Phase 1 authenticates the peers and builds the IKE SA",
+              "IKE Phase 2 negotiates a pair of IPsec SAs",
+              "User data is encrypted with ESP and sent to the peer",
+              "SAs are rekeyed or expire when their lifetime ends"
+            ],
+            "note": "IKEv2 combines the first exchanges, creating the IKE SA and first child SA in four messages."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-syslog-severity-levels",
+      "title": "Syslog severity levels",
+      "labType": "recall",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "difficulty": 2,
+      "instructions": "Give the keyword for each syslog severity number.",
+      "params": {
+        "question": "Which syslog keyword corresponds to severity level {prompt}?",
+        "reverseQuestion": "What is the severity number for '{answer}'?",
+        "items": [
+          {
+            "prompt": "0",
+            "answer": "emergencies",
+            "note": "System unusable"
+          },
+          {
+            "prompt": "1",
+            "answer": "alerts",
+            "note": "Immediate action needed"
+          },
+          {
+            "prompt": "2",
+            "answer": "critical"
+          },
+          {
+            "prompt": "3",
+            "answer": "errors",
+            "note": "%LINK-3-UPDOWN"
+          },
+          {
+            "prompt": "4",
+            "answer": "warnings"
+          },
+          {
+            "prompt": "5",
+            "answer": "notifications",
+            "note": "%LINEPROTO-5-UPDOWN"
+          },
+          {
+            "prompt": "6",
+            "answer": "informational"
+          },
+          {
+            "prompt": "7",
+            "answer": "debugging"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-snmp-facts",
+      "title": "SNMP quick facts",
+      "labType": "recall",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Recall the SNMP fact for each prompt.",
+      "params": {
+        "question": "{prompt}?",
+        "items": [
+          {
+            "prompt": "Port the agent listens on",
+            "answer": "UDP 161"
+          },
+          {
+            "prompt": "Port the manager receives traps on",
+            "answer": "UDP 162"
+          },
+          {
+            "prompt": "Acknowledged notification type",
+            "answer": "Inform"
+          },
+          {
+            "prompt": "Unacknowledged notification type",
+            "answer": "Trap"
+          },
+          {
+            "prompt": "Only version with encryption",
+            "answer": "SNMPv3"
+          },
+          {
+            "prompt": "SNMPv3 level with auth and encryption",
+            "answer": "authPriv"
+          },
+          {
+            "prompt": "Message used to change a value",
+            "answer": "Set"
+          },
+          {
+            "prompt": "Database of manageable variables",
+            "answer": "MIB"
+          },
+          {
+            "prompt": "Numeric identifier of one variable",
+            "answer": "OID"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

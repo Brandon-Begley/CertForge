@@ -1,0 +1,4497 @@
+{
+  "$schema": "../../../docs/schemas/questions.schema.json",
+  "items": [
+    {
+      "revision": 1,
+      "id": "q-1.1-01",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A startup wants to launch a new application but does not want to buy servers before it knows how many customers it will have. Which benefit of the AWS Cloud addresses this concern most directly?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Go global in minutes",
+          "explanation": "Global reach is about deploying in many Regions, not avoiding upfront hardware purchases."
+        },
+        {
+          "id": "b",
+          "text": "Trade fixed expense for variable expense",
+          "explanation": "Correct. The startup pays only for resources as it uses them instead of investing in hardware up front."
+        },
+        {
+          "id": "c",
+          "text": "Benefit from AWS edge locations",
+          "explanation": "Edge locations reduce latency for content delivery; they do not address upfront spending."
+        },
+        {
+          "id": "d",
+          "text": "Increase fault tolerance",
+          "explanation": "Fault tolerance is about surviving component failures, not about how costs are paid."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Avoiding large upfront purchases and paying as you go is the trade of fixed (capital) expense for variable expense.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.1-02",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "An online retailer's traffic is ten times higher during a two-week holiday sale than the rest of the year. The company wants capacity to grow during the sale and shrink afterward automatically. Which cloud concept does this describe?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "High availability",
+          "explanation": "High availability keeps a system running through failures; it does not describe matching capacity to demand."
+        },
+        {
+          "id": "b",
+          "text": "Economies of scale",
+          "explanation": "Economies of scale describe AWS's lower unit costs, not automatic capacity changes."
+        },
+        {
+          "id": "c",
+          "text": "Agility",
+          "explanation": "Agility is about speed of experimentation and delivery, not automatic scaling with load."
+        },
+        {
+          "id": "d",
+          "text": "Elasticity",
+          "explanation": "Correct. Elasticity is the ability to add and remove resources automatically as demand changes."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Elasticity means capacity follows demand in both directions, for example with Amazon EC2 Auto Scaling.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.1-03",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company runs its web application on Amazon EC2 instances in a single Availability Zone. Which change would most improve the application's availability?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Deploy instances across multiple Availability Zones behind a load balancer",
+          "explanation": "Correct. Spreading instances across isolated AZs lets the application survive the loss of one AZ."
+        },
+        {
+          "id": "b",
+          "text": "Move the instances to a larger instance type",
+          "explanation": "A larger instance may improve performance but is still a single point of failure in one AZ."
+        },
+        {
+          "id": "c",
+          "text": "Cache the website at edge locations only",
+          "explanation": "Caching helps static content delivery but does not keep the application servers running if their AZ fails."
+        },
+        {
+          "id": "d",
+          "text": "Purchase a Savings Plan for the instances",
+          "explanation": "Savings Plans reduce cost; they do not change availability."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "On AWS, high availability is usually achieved by running redundant resources in more than one Availability Zone.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.1-04",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "Which component of the AWS global infrastructure consists of one or more discrete data centers with redundant power and networking, physically separated from others in the same geographic area?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Region",
+          "explanation": "A Region is a geographic area that contains multiple Availability Zones."
+        },
+        {
+          "id": "b",
+          "text": "Edge location",
+          "explanation": "Edge locations are points of presence used for content delivery and DNS, not the main compute data centers."
+        },
+        {
+          "id": "c",
+          "text": "Availability Zone",
+          "explanation": "Correct. An AZ is one or more discrete data centers within a Region, isolated from the other AZs."
+        },
+        {
+          "id": "d",
+          "text": "AWS Outposts",
+          "explanation": "Outposts places AWS infrastructure in a customer's own facility."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Regions contain multiple Availability Zones; each AZ is one or more isolated data centers linked by low-latency networking.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.1-05",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "stem": "A software company based in the United States wants to offer its application to customers in Europe and Asia with low latency, and it wants to do so within weeks. Which TWO AWS capabilities support this goal? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Deploying the application in additional AWS Regions close to those customers",
+          "explanation": "Correct. Regions let the company run the application near users and launch quickly because capacity already exists."
+        },
+        {
+          "id": "b",
+          "text": "Signing a three-year Reserved Instance commitment",
+          "explanation": "A pricing commitment does not reduce latency or speed up expansion."
+        },
+        {
+          "id": "c",
+          "text": "Using Amazon CloudFront to cache content at edge locations",
+          "explanation": "Correct. CloudFront delivers content from edge locations near users, lowering latency worldwide."
+        },
+        {
+          "id": "d",
+          "text": "Running all workloads in one Availability Zone",
+          "explanation": "Concentrating in one AZ reduces resilience and does nothing for distant users' latency."
+        },
+        {
+          "id": "e",
+          "text": "Increasing the size of the existing EC2 instances in the US Region",
+          "explanation": "Bigger instances in one Region do not remove the network distance to users in other continents."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Global reach comes from deploying in multiple Regions and from edge locations used by CloudFront. Both are available on demand, so expansion takes days, not months.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.1-06",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A development team wants to test a new machine learning feature for one week. If the feature is unsuccessful, the team will delete the environment and stop paying for it. Which benefit of the AWS Cloud does this best illustrate?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Economies of scale",
+          "explanation": "Economies of scale lower AWS prices but do not describe low-cost experimentation."
+        },
+        {
+          "id": "b",
+          "text": "High availability",
+          "explanation": "The scenario is not about surviving failures."
+        },
+        {
+          "id": "c",
+          "text": "Stop spending money on data center maintenance",
+          "explanation": "This is a real benefit, but the scenario focuses on quick, low-risk experimentation."
+        },
+        {
+          "id": "d",
+          "text": "Agility",
+          "explanation": "Correct. The ability to try ideas quickly and cheaply, and discard them if they fail, is agility."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Agility in the cloud means resources are available in minutes and the cost of a failed experiment is small.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.2-01",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "Which of the following is a pillar of the AWS Well-Architected Framework?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Elasticity",
+          "explanation": "Elasticity is a cloud benefit, not one of the six pillars."
+        },
+        {
+          "id": "b",
+          "text": "Scalability",
+          "explanation": "Scalability is a design goal, not a pillar."
+        },
+        {
+          "id": "c",
+          "text": "Sustainability",
+          "explanation": "Correct. Sustainability is the sixth pillar, added in 2021."
+        },
+        {
+          "id": "d",
+          "text": "Portability",
+          "explanation": "Portability is not a Well-Architected pillar."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "The six pillars are operational excellence, security, reliability, performance efficiency, cost optimization, and sustainability.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.2-02",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company wants its application to recover automatically when an Amazon EC2 instance fails and to test its disaster recovery procedures regularly. Which Well-Architected pillar does this goal align with?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Reliability",
+          "explanation": "Correct. Reliability covers recovering from failure and testing recovery procedures."
+        },
+        {
+          "id": "b",
+          "text": "Performance efficiency",
+          "explanation": "Performance efficiency is about selecting and using resources efficiently, not recovery."
+        },
+        {
+          "id": "c",
+          "text": "Operational excellence",
+          "explanation": "Operational excellence focuses on running and improving operations; recovery from failure is reliability."
+        },
+        {
+          "id": "d",
+          "text": "Cost optimization",
+          "explanation": "Cost optimization focuses on spending, not recovery."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Automatically recovering from failure and testing recovery procedures are design principles of the reliability pillar.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.2-03",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company wants to reduce the carbon footprint of its workloads by maximizing utilization and choosing more energy-efficient instance types. Which Well-Architected pillar does this describe?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cost optimization",
+          "explanation": "This action may save money, but the stated goal is environmental impact."
+        },
+        {
+          "id": "b",
+          "text": "Sustainability",
+          "explanation": "Correct. Minimizing environmental impact through utilization and efficient hardware is the sustainability pillar."
+        },
+        {
+          "id": "c",
+          "text": "Performance efficiency",
+          "explanation": "Performance efficiency focuses on meeting performance needs, not carbon footprint."
+        },
+        {
+          "id": "d",
+          "text": "Reliability",
+          "explanation": "Reliability is about functioning correctly and recovering from failure."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "When the goal is energy or carbon reduction, the pillar is sustainability, even if costs also fall.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.2-04",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "Users in Australia report slow page loads for an application hosted in a European Region. The team plans to add a content delivery network and evaluate newer instance types. Which pillar is the team primarily addressing?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Reliability",
+          "explanation": "Nothing has failed; the issue is speed, not recovery."
+        },
+        {
+          "id": "b",
+          "text": "Security",
+          "explanation": "The scenario does not concern protection of data or systems."
+        },
+        {
+          "id": "c",
+          "text": "Operational excellence",
+          "explanation": "The team is not changing how it runs operations."
+        },
+        {
+          "id": "d",
+          "text": "Performance efficiency",
+          "explanation": "Correct. Reducing latency and choosing the right resource types are performance efficiency practices."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Performance efficiency covers using computing resources efficiently and reducing latency, for example with edge caching and better-suited instance types.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.2-05",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "stem": "Which TWO practices are associated with the operational excellence pillar? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Perform operations as code",
+          "explanation": "Correct. Defining infrastructure and procedures as code is an operational excellence principle."
+        },
+        {
+          "id": "b",
+          "text": "Purchase Savings Plans for steady workloads",
+          "explanation": "This is a cost optimization practice."
+        },
+        {
+          "id": "c",
+          "text": "Make frequent, small, reversible changes",
+          "explanation": "Correct. Small reversible changes reduce the risk of each deployment."
+        },
+        {
+          "id": "d",
+          "text": "Encrypt data at rest and in transit",
+          "explanation": "This is a security pillar practice."
+        },
+        {
+          "id": "e",
+          "text": "Select AWS Regions with lower carbon intensity",
+          "explanation": "This is a sustainability practice."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Operational excellence is about how workloads are run and improved: operations as code, small reversible changes, anticipating failure, and learning from events.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.2-06",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A solutions architect wants to review a workload against AWS best practices, record answers to review questions, and receive a list of high-risk issues. Which AWS offering should the architect use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Config",
+          "explanation": "AWS Config records and evaluates resource configurations against rules; it is not the Well-Architected review tool."
+        },
+        {
+          "id": "b",
+          "text": "AWS Trusted Advisor",
+          "explanation": "Trusted Advisor gives automated checks, but the structured review against the framework's questions is done in the Well-Architected Tool."
+        },
+        {
+          "id": "c",
+          "text": "AWS Well-Architected Tool",
+          "explanation": "Correct. It guides you through the framework's questions and produces risk findings and improvement plans."
+        },
+        {
+          "id": "d",
+          "text": "AWS Artifact",
+          "explanation": "Artifact provides compliance reports and agreements, not workload reviews."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "The AWS Well-Architected Tool is a no-cost console service for reviewing workloads against the framework's pillars and lenses.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.3-01",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company plans to move its on-premises web servers to Amazon EC2 without changing the application code. Which migration strategy is this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Refactor",
+          "explanation": "Refactoring redesigns the application using cloud-native features."
+        },
+        {
+          "id": "b",
+          "text": "Repurchase",
+          "explanation": "Repurchasing replaces the application with a different product, often SaaS."
+        },
+        {
+          "id": "c",
+          "text": "Retire",
+          "explanation": "Retiring turns off an application that is no longer needed."
+        },
+        {
+          "id": "d",
+          "text": "Rehost",
+          "explanation": "Correct. Rehosting, or lift and shift, moves the application as-is."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Moving servers to EC2 without code changes is rehosting, often done with AWS Application Migration Service.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.3-02",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company needs to migrate a production Oracle database to Amazon Aurora. The source database must remain available to users during the migration, and downtime at cutover must be minimal. Which AWS service should the company use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Snowball Edge",
+          "explanation": "Snowball Edge transfers bulk data offline; it cannot keep a live database in sync."
+        },
+        {
+          "id": "b",
+          "text": "AWS Database Migration Service (AWS DMS)",
+          "explanation": "Correct. DMS keeps the source running and uses ongoing replication to keep the target in sync until cutover."
+        },
+        {
+          "id": "c",
+          "text": "AWS DataSync",
+          "explanation": "DataSync transfers files to storage services, not live database changes."
+        },
+        {
+          "id": "d",
+          "text": "AWS Migration Hub",
+          "explanation": "Migration Hub tracks migrations but does not move data itself."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "AWS DMS supports heterogeneous migrations (with schema conversion) and continuous replication, so cutover downtime is minimal.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.3-03",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "Which perspective of the AWS Cloud Adoption Framework (AWS CAF) focuses on culture, organizational change, and training staff for cloud skills?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "People",
+          "explanation": "Correct. The People perspective covers culture, leadership, workforce transformation, and change management."
+        },
+        {
+          "id": "b",
+          "text": "Platform",
+          "explanation": "Platform focuses on building the technical cloud platform."
+        },
+        {
+          "id": "c",
+          "text": "Governance",
+          "explanation": "Governance orchestrates cloud initiatives and manages risk and cost."
+        },
+        {
+          "id": "d",
+          "text": "Operations",
+          "explanation": "Operations focuses on delivering cloud services at agreed service levels."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "The CAF People perspective bridges technology and business with a focus on culture, structure, and skills.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.3-04",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "stem": "Which TWO are business outcomes that AWS describes as benefits of a cloud transformation in the AWS Cloud Adoption Framework? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Elimination of all IT staff",
+          "explanation": "The cloud changes roles; it does not eliminate the need for IT staff."
+        },
+        {
+          "id": "b",
+          "text": "Increased operational efficiency",
+          "explanation": "Correct. Lower operating costs and higher productivity are a CAF business outcome."
+        },
+        {
+          "id": "c",
+          "text": "Guaranteed zero downtime",
+          "explanation": "No framework guarantees zero downtime."
+        },
+        {
+          "id": "d",
+          "text": "Improved environmental, social, and governance (ESG) performance",
+          "explanation": "Correct. Improved ESG performance is one of the four CAF business outcomes."
+        },
+        {
+          "id": "e",
+          "text": "Removal of all compliance obligations",
+          "explanation": "Compliance obligations remain the customer's to meet, although the cloud can make it easier."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "The four CAF business outcomes are reduced business risk, improved ESG performance, increased revenue, and increased operational efficiency.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.3-05",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company must copy 400 TB of file data from its on-premises NAS to Amazon S3. It has a 10 Gbps AWS Direct Connect link with plenty of spare capacity and wants an automated online transfer that can be scheduled and that verifies data integrity. Which AWS service is most appropriate?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Application Migration Service",
+          "explanation": "Application Migration Service replicates whole servers for rehosting; it is not a tool for copying file shares into S3."
+        },
+        {
+          "id": "b",
+          "text": "AWS Database Migration Service",
+          "explanation": "DMS migrates databases, not file data on a NAS."
+        },
+        {
+          "id": "c",
+          "text": "AWS DataSync",
+          "explanation": "Correct. DataSync automates online transfers from on-premises file storage to Amazon S3, Amazon EFS, or Amazon FSx, with scheduling, encryption, and integrity verification."
+        },
+        {
+          "id": "d",
+          "text": "AWS Snowball Edge devices",
+          "explanation": "Offline device transfer is for cases where the network cannot move the data in time; here bandwidth is ample. Snowball Edge has also been limited to existing customers since November 7, 2025."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "With enough bandwidth, AWS DataSync is the recommended service for most data migrations. Offline physical options (AWS Data Transfer Terminal, or Snowball Edge for existing customers) are for when the network is too slow.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.3-06",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company moves its self-managed MySQL database from an on-premises server to Amazon RDS for MySQL. The application code is not changed. Which migration strategy is this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rehost",
+          "explanation": "Rehosting would move the server as-is, for example onto EC2 with MySQL still self-managed."
+        },
+        {
+          "id": "b",
+          "text": "Relocate",
+          "explanation": "Relocate moves a virtualized environment, such as VMware, without changes."
+        },
+        {
+          "id": "c",
+          "text": "Refactor",
+          "explanation": "Refactoring requires redesigning the application, which did not happen."
+        },
+        {
+          "id": "d",
+          "text": "Replatform",
+          "explanation": "Correct. Moving to a managed database service with minimal changes is replatforming."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Replatforming (lift, tinker, and shift) makes an optimization, such as adopting a managed service, without changing the core architecture.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.4-01",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "Which statement best describes how costs change when a company moves from an on-premises data center to the AWS Cloud?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Variable costs are replaced with fixed costs",
+          "explanation": "This is the reverse of what happens."
+        },
+        {
+          "id": "b",
+          "text": "Upfront capital expenditure is largely replaced with pay-as-you-go variable costs",
+          "explanation": "Correct. Spending shifts from CapEx paid in advance to OpEx based on usage."
+        },
+        {
+          "id": "c",
+          "text": "All IT costs are eliminated",
+          "explanation": "Costs are reduced or shifted, not eliminated."
+        },
+        {
+          "id": "d",
+          "text": "Costs become fixed for three years",
+          "explanation": "Commitments are optional pricing choices, not the default model."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "The cloud's pay-as-you-go model turns fixed, upfront capital expense into variable operating expense.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.4-02",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "A company is comparing the cost of its on-premises environment with AWS. Which TWO costs should be included on the on-premises side of a total cost of ownership (TCO) analysis? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Power and cooling for the data center",
+          "explanation": "Correct. Facility power and cooling are significant on-premises costs."
+        },
+        {
+          "id": "b",
+          "text": "AWS Support plan fees",
+          "explanation": "These are AWS-side costs, not on-premises costs."
+        },
+        {
+          "id": "c",
+          "text": "Amazon EC2 instance hours",
+          "explanation": "This is a cloud cost, not an on-premises cost."
+        },
+        {
+          "id": "d",
+          "text": "Staff time to rack, repair, and replace hardware",
+          "explanation": "Correct. Labor to maintain physical infrastructure is part of on-premises TCO."
+        },
+        {
+          "id": "e",
+          "text": "AWS data transfer charges",
+          "explanation": "These are cloud costs."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "A fair TCO comparison includes facility costs such as power, cooling, and space, and the labor to maintain hardware, not just server prices.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.4-03",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company already owns Microsoft SQL Server licenses with active support and wants to use them on AWS. The vendor's license terms tie licenses to physical cores. Which approach should the company use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Use license-included Amazon RDS for SQL Server",
+          "explanation": "License-included pricing would charge for a new license, ignoring the licenses the company already owns."
+        },
+        {
+          "id": "b",
+          "text": "Bring Your Own License (BYOL) on Amazon EC2 Dedicated Hosts",
+          "explanation": "Correct. BYOL reuses existing licenses, and Dedicated Hosts expose physical cores for licenses tied to hardware."
+        },
+        {
+          "id": "c",
+          "text": "Run the database on Spot Instances",
+          "explanation": "Spot Instances are a pricing model for interruptible workloads and do not address licensing."
+        },
+        {
+          "id": "d",
+          "text": "Use AWS Artifact to transfer the licenses",
+          "explanation": "AWS Artifact provides compliance reports, not license transfers."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "BYOL lets a company reuse eligible licenses; when licenses are bound to physical cores or sockets, Dedicated Hosts provide visibility into that hardware.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.4-04",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "Monitoring shows that a company's Amazon EC2 instances rarely use more than 10 percent of their CPU capacity. Which action follows the principle of rightsizing?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Purchase additional instances to handle future growth",
+          "explanation": "Adding capacity worsens over-provisioning."
+        },
+        {
+          "id": "b",
+          "text": "Move the instances to a second Region",
+          "explanation": "Changing Region does not address the oversized instances."
+        },
+        {
+          "id": "c",
+          "text": "Switch the instances to a smaller or better-matched instance type",
+          "explanation": "Correct. Rightsizing matches instance type and size to actual usage."
+        },
+        {
+          "id": "d",
+          "text": "Enable detailed billing reports only",
+          "explanation": "Reporting alone does not change resource size."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Rightsizing selects the instance type and size that fits measured demand. AWS Compute Optimizer can recommend options.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.4-05",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company's development environments run 24 hours a day, but developers work only during business hours on weekdays. What is the most effective way to reduce cost with minimal effort?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Use automation to stop the environments outside business hours and start them each morning",
+          "explanation": "Correct. Scheduled automation cuts running hours substantially with no manual work."
+        },
+        {
+          "id": "b",
+          "text": "Move the environments to larger instances so tasks finish faster",
+          "explanation": "Larger instances cost more per hour and still run all night."
+        },
+        {
+          "id": "c",
+          "text": "Buy a three-year commitment for all development instances",
+          "explanation": "A commitment lowers the rate but still pays for idle hours."
+        },
+        {
+          "id": "d",
+          "text": "Ask developers to delete and rebuild the environments by hand each day",
+          "explanation": "Manual rebuilding is error-prone and costly in staff time."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Automation, such as scheduled start and stop, removes idle running time without manual effort.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-1.4-06",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "How do customers benefit from the economies of scale that AWS achieves?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Customers must reach a minimum spend before receiving any discount",
+          "explanation": "Economies of scale are AWS's; customers benefit without a minimum."
+        },
+        {
+          "id": "b",
+          "text": "AWS guarantees that prices never increase",
+          "explanation": "AWS does not make that guarantee."
+        },
+        {
+          "id": "c",
+          "text": "Customers receive free dedicated hardware",
+          "explanation": "Dedicated hardware is a paid option."
+        },
+        {
+          "id": "d",
+          "text": "AWS's lower costs from aggregated usage result in lower pay-as-you-go prices",
+          "explanation": "Correct. AWS's scale lowers its unit costs, which has historically been passed on as lower prices."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "By aggregating usage from many customers, AWS lowers its costs and can offer lower prices than most companies could achieve on their own.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.1-01",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "According to the AWS shared responsibility model, which task is the responsibility of AWS?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Configuring security groups for Amazon EC2 instances",
+          "explanation": "Security group rules are configured by the customer."
+        },
+        {
+          "id": "b",
+          "text": "Managing IAM user permissions",
+          "explanation": "Identity and access management is a customer responsibility."
+        },
+        {
+          "id": "c",
+          "text": "Physical security of AWS data centers",
+          "explanation": "Correct. Protecting the facilities is part of security of the cloud."
+        },
+        {
+          "id": "d",
+          "text": "Encrypting customer data stored in Amazon S3",
+          "explanation": "Choosing and configuring encryption for data is the customer's responsibility."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "AWS is responsible for security of the cloud, which includes physical facilities, hardware, and the global network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.1-02",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "A company runs a web application on Amazon EC2 instances. Which TWO tasks are the company's responsibility? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Patching the guest operating system",
+          "explanation": "Correct. On EC2 the customer manages the guest OS, including patches."
+        },
+        {
+          "id": "b",
+          "text": "Maintaining the hypervisor",
+          "explanation": "The virtualization layer is managed by AWS."
+        },
+        {
+          "id": "c",
+          "text": "Replacing failed physical disks",
+          "explanation": "Hardware is AWS's responsibility."
+        },
+        {
+          "id": "d",
+          "text": "Configuring security group rules",
+          "explanation": "Correct. The customer controls which traffic security groups allow."
+        },
+        {
+          "id": "e",
+          "text": "Securing the network cabling between Availability Zones",
+          "explanation": "The global network infrastructure is AWS's responsibility."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "With EC2 (infrastructure as a service) the customer manages the guest OS, applications, and network access configuration, while AWS manages the physical and virtualization layers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.1-03",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company migrates a database from Amazon EC2 to Amazon RDS. Which responsibility moves from the company to AWS?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Patching the database host operating system",
+          "explanation": "Correct. With RDS, AWS patches the underlying OS and database engine."
+        },
+        {
+          "id": "b",
+          "text": "Managing database user accounts and passwords",
+          "explanation": "Database users and credentials remain the customer's responsibility."
+        },
+        {
+          "id": "c",
+          "text": "Deciding who can connect to the database through security groups",
+          "explanation": "Network access configuration remains with the customer."
+        },
+        {
+          "id": "d",
+          "text": "Classifying the data stored in the database",
+          "explanation": "Data classification is always the customer's responsibility."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Managed services shift OS and engine patching to AWS, but data, access, and configuration choices stay with the customer.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.1-04",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "Which controls does AWS describe as shared controls, where AWS and the customer each have responsibilities at their own layer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Physical and environmental controls",
+          "explanation": "These are inherited controls, fully handled by AWS."
+        },
+        {
+          "id": "b",
+          "text": "Patch management, configuration management, and awareness and training",
+          "explanation": "Correct. Each party patches, configures, and trains for its own layer."
+        },
+        {
+          "id": "c",
+          "text": "Data classification and customer application zoning",
+          "explanation": "These are customer-specific controls."
+        },
+        {
+          "id": "d",
+          "text": "Hardware decommissioning and data center access",
+          "explanation": "These are AWS responsibilities."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Shared controls apply in both the infrastructure and customer layers but in different contexts: patching, configuration management, and training.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.1-05",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company uses AWS Lambda to process uploaded files. A security scan finds a vulnerable third-party library packaged with the function code. Who is responsible for fixing it?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS, because Lambda is a managed service",
+          "explanation": "AWS manages the runtime and infrastructure, not the libraries the customer packages."
+        },
+        {
+          "id": "b",
+          "text": "AWS Support, after the company opens a case",
+          "explanation": "Support can advise, but updating the function's code is the customer's job."
+        },
+        {
+          "id": "c",
+          "text": "Both, equally, as a shared control",
+          "explanation": "The library is part of the customer's code, so it is not split."
+        },
+        {
+          "id": "d",
+          "text": "The company, because it owns the function code and its dependencies",
+          "explanation": "Correct. Customers are responsible for their code and the dependencies they include."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "With serverless, AWS patches the OS and runtime, but customer code and packaged libraries remain the customer's responsibility.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.1-06",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "An employee changes an Amazon S3 bucket policy to allow public read access, and confidential files are exposed. Under the shared responsibility model, who is responsible for this exposure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS, because S3 is a managed service",
+          "explanation": "AWS provides the access controls but does not decide how customers configure them."
+        },
+        {
+          "id": "b",
+          "text": "The customer, because it configured the bucket access",
+          "explanation": "Correct. Configuring resource access and protecting data is security in the cloud."
+        },
+        {
+          "id": "c",
+          "text": "AWS, because the data was stored on AWS hardware",
+          "explanation": "Hardware security is AWS's job, but the exposure came from a customer configuration."
+        },
+        {
+          "id": "d",
+          "text": "Neither, because public access is a default S3 setting",
+          "explanation": "S3 blocks public access by default for new buckets; it had to be changed."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Customers are always responsible for their data and for configuring access to it, even on fully managed services.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.2-01",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "An external auditor asks a company for the AWS SOC 2 report covering the data centers that host its workloads. Where can the company download this report?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Config",
+          "explanation": "Config records and evaluates the configuration of your own resources; it does not hold AWS's audit reports."
+        },
+        {
+          "id": "b",
+          "text": "AWS Audit Manager",
+          "explanation": "Audit Manager collects evidence about your own accounts for audits, but AWS's third-party reports are downloaded from AWS Artifact."
+        },
+        {
+          "id": "c",
+          "text": "AWS Artifact",
+          "explanation": "Correct. AWS Artifact provides on-demand access to AWS compliance reports such as SOC, PCI, and ISO, and to agreements such as the BAA."
+        },
+        {
+          "id": "d",
+          "text": "AWS Trusted Advisor",
+          "explanation": "Trusted Advisor gives best-practice recommendations for your account; it does not provide compliance reports."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "AWS Artifact is the self-service portal for AWS compliance reports and agreements. Auditors commonly request SOC and ISO reports that are downloaded there.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.2-02",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company discovers that an Amazon S3 bucket was deleted last week. The security team needs to find out which IAM user deleted it and from which IP address. Which AWS service provides this information?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon CloudWatch metrics",
+          "explanation": "Metrics track performance data such as request counts, not the identity of the caller who made an API request."
+        },
+        {
+          "id": "b",
+          "text": "AWS Config",
+          "explanation": "Config can show that the bucket's configuration item was deleted, but the record of who made the API call and from where comes from CloudTrail."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Inspector",
+          "explanation": "Inspector scans workloads for software vulnerabilities; it does not log account activity."
+        },
+        {
+          "id": "d",
+          "text": "AWS CloudTrail",
+          "explanation": "Correct. CloudTrail records API calls including the identity of the caller, the time, the source IP address, and the request parameters."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "CloudTrail answers 'who did what, when, and from where'. Event history keeps 90 days of management events by default, which covers last week.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.2-03",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "A company must show auditors that its stored data is protected by encryption at rest. Which two of the following are examples of encryption at rest? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon S3 server-side encryption using an AWS KMS key",
+          "explanation": "Correct. This encrypts objects while they are stored in S3."
+        },
+        {
+          "id": "b",
+          "text": "Requiring HTTPS on an Application Load Balancer listener",
+          "explanation": "HTTPS protects data while it travels across the network, which is encryption in transit."
+        },
+        {
+          "id": "c",
+          "text": "An encrypted Amazon EBS volume attached to an EC2 instance",
+          "explanation": "Correct. EBS encryption protects data stored on the volume and its snapshots."
+        },
+        {
+          "id": "d",
+          "text": "An AWS Site-to-Site VPN tunnel to the corporate network",
+          "explanation": "A VPN encrypts traffic between networks, which is encryption in transit."
+        },
+        {
+          "id": "e",
+          "text": "Calling Amazon API Gateway over TLS",
+          "explanation": "TLS protects data moving between client and service, which is encryption in transit."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Encryption at rest protects stored data (S3 objects, EBS volumes, database storage), usually with AWS KMS keys. TLS, HTTPS, and VPNs protect data in transit.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.2-04",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company wants a service that automatically and continuously scans its Amazon EC2 instances and container images in Amazon ECR for known software vulnerabilities. Which AWS service should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon GuardDuty",
+          "explanation": "GuardDuty detects threats and suspicious activity from logs; it does not scan software packages for CVEs."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Inspector",
+          "explanation": "Correct. Inspector automatically scans EC2 instances, ECR container images, and Lambda functions for known vulnerabilities and network exposure."
+        },
+        {
+          "id": "c",
+          "text": "AWS Shield",
+          "explanation": "Shield protects against DDoS attacks; it does not scan for vulnerabilities."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Macie",
+          "explanation": "Macie discovers sensitive data such as personal information in S3 buckets."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Vulnerability scanning of workloads is Amazon Inspector. A common trap is choosing GuardDuty, which is about detecting active threats.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.2-05",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A healthcare company is building a HIPAA workload on AWS and wants to use a recently launched AWS service. What should the company do first to confirm that the service can be used for this workload?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Assume the service is eligible because AWS as a whole supports HIPAA",
+          "explanation": "Compliance coverage varies by service; AWS supporting a program does not mean every service is in scope."
+        },
+        {
+          "id": "b",
+          "text": "Enable Amazon GuardDuty in the account",
+          "explanation": "GuardDuty detects threats but says nothing about whether a service is HIPAA eligible."
+        },
+        {
+          "id": "c",
+          "text": "Check the AWS Services in Scope by Compliance Program page",
+          "explanation": "Correct. This page lists which services are covered by each compliance program, such as HIPAA, PCI DSS, and FedRAMP."
+        },
+        {
+          "id": "d",
+          "text": "Create an Amazon CloudWatch dashboard for the service",
+          "explanation": "Dashboards show operational metrics, not compliance scope."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Compliance requirements and coverage vary among AWS services. The services-in-scope list shows which services are covered; the BAA itself is accepted in AWS Artifact.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.2-06",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company wants to keep a history of configuration changes to its security groups and be alerted automatically when a security group allows SSH from anywhere. Which AWS service best meets this requirement?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Config",
+          "explanation": "Correct. Config records resource configuration history and evaluates resources against rules, flagging noncompliant ones such as open SSH access."
+        },
+        {
+          "id": "b",
+          "text": "AWS CloudTrail",
+          "explanation": "CloudTrail logs the API calls that changed the group, but it does not track configuration state over time or evaluate compliance rules."
+        },
+        {
+          "id": "c",
+          "text": "AWS Artifact",
+          "explanation": "Artifact provides AWS compliance reports, not monitoring of your resources."
+        },
+        {
+          "id": "d",
+          "text": "AWS Shield",
+          "explanation": "Shield defends against DDoS attacks and does not evaluate security group rules."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "AWS Config is the service for resource configuration history and continuous compliance evaluation with Config rules.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.3-01",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "Which of the following tasks can be performed only by the AWS account root user?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Creating a new IAM user with administrator permissions",
+          "explanation": "An IAM administrator can create IAM users; this does not require root."
+        },
+        {
+          "id": "b",
+          "text": "Activating IAM user and role access to the Billing and Cost Management console",
+          "explanation": "Correct. Activating IAM access to billing information is one of the tasks that only the root user can perform."
+        },
+        {
+          "id": "c",
+          "text": "Launching an Amazon EC2 instance",
+          "explanation": "Any identity with the right IAM permissions can launch instances."
+        },
+        {
+          "id": "d",
+          "text": "Creating an AWS CloudTrail trail",
+          "explanation": "An IAM identity with CloudTrail permissions can create trails."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Root-only tasks include activating IAM access to billing, closing a standalone account, changing a standalone account's root email or password, and enabling MFA delete on an S3 bucket. Changing the Support plan does not require the root user. Everyday administration should use other identities.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.3-02",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "stem": "A company has just created a new AWS account. Which two actions follow best practices for protecting the root user? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Share the root password with the whole administrator team",
+          "explanation": "Sharing root credentials removes accountability and increases the chance of compromise."
+        },
+        {
+          "id": "b",
+          "text": "Enable multi-factor authentication (MFA) on the root user",
+          "explanation": "Correct. MFA adds a second factor so a stolen password alone is not enough."
+        },
+        {
+          "id": "c",
+          "text": "Create root access keys for use in automation scripts",
+          "explanation": "Root access keys give unrestricted programmatic access and should not be created."
+        },
+        {
+          "id": "d",
+          "text": "Use the root user for daily billing and monitoring tasks",
+          "explanation": "Daily tasks should be done with a separate administrative or job-function identity."
+        },
+        {
+          "id": "e",
+          "text": "Delete any existing root access keys",
+          "explanation": "Correct. Removing root access keys eliminates a powerful long-term credential that could leak."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Protect root with MFA, no access keys, a strong unique password, and use it only for root-only tasks.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.3-03",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "An application running on an Amazon EC2 instance needs to read objects from an Amazon S3 bucket. What is the MOST secure way to give the application access?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Store an IAM user's access keys in the application's source code",
+          "explanation": "Hard-coded long-term keys can be leaked through source control and are hard to rotate."
+        },
+        {
+          "id": "b",
+          "text": "Put the root user's access keys in an environment variable",
+          "explanation": "Root keys should never exist, and using them gives unrestricted access."
+        },
+        {
+          "id": "c",
+          "text": "Attach an IAM role with S3 read permissions to the EC2 instance",
+          "explanation": "Correct. The instance receives automatically rotated temporary credentials through the role, with only the permissions needed."
+        },
+        {
+          "id": "d",
+          "text": "Make the S3 bucket public so no credentials are needed",
+          "explanation": "A public bucket exposes the data to everyone on the internet."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "IAM roles provide temporary credentials and remove the need to store long-term access keys on the instance.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.3-04",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company has 40 AWS accounts in AWS Organizations. Employees already sign in to Microsoft Entra ID. The company wants employees to use those existing credentials to access the accounts they need with a single sign-on portal. Which AWS service should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "IAM users created in each of the 40 accounts",
+          "explanation": "Separate IAM users per account means many passwords to manage and no single sign-on."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Cognito user pools",
+          "explanation": "Cognito is for end users of your own web and mobile applications, not workforce access to AWS accounts."
+        },
+        {
+          "id": "c",
+          "text": "AWS Secrets Manager",
+          "explanation": "Secrets Manager stores and rotates secrets; it does not provide user sign-in."
+        },
+        {
+          "id": "d",
+          "text": "AWS IAM Identity Center connected to Entra ID as an external identity provider",
+          "explanation": "Correct. IAM Identity Center provides workforce single sign-on across Organizations accounts and can federate with Entra ID using SAML and SCIM."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "IAM Identity Center is the recommended service for workforce access to multiple AWS accounts and supports federation with external identity providers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.3-05",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company's application connects to an Amazon RDS database. The security team requires that the database password be stored securely and rotated automatically on a schedule. Which AWS service meets these requirements with the least effort?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Secrets Manager",
+          "explanation": "Correct. Secrets Manager stores secrets encrypted with AWS KMS and has built-in automatic rotation, including for RDS databases."
+        },
+        {
+          "id": "b",
+          "text": "AWS Systems Manager Parameter Store",
+          "explanation": "Parameter Store can hold encrypted SecureString values but has no built-in automatic rotation."
+        },
+        {
+          "id": "c",
+          "text": "AWS Key Management Service (AWS KMS)",
+          "explanation": "KMS manages encryption keys, not application passwords."
+        },
+        {
+          "id": "d",
+          "text": "An IAM password policy",
+          "explanation": "Password policies govern IAM user console passwords, not database credentials."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Automatic secret rotation is the deciding feature that points to AWS Secrets Manager.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.3-06",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "Fifteen developers need the same permissions to deploy AWS Lambda functions and read CloudWatch logs. Which approach best follows the principle of least privilege and is easiest to manage?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Attach the AdministratorAccess policy to each developer",
+          "explanation": "Administrator access grants far more than needed and violates least privilege."
+        },
+        {
+          "id": "b",
+          "text": "Create an IAM group with a customer managed policy granting only the required actions, and add the developers to it",
+          "explanation": "Correct. A scoped customer managed policy on a group gives everyone exactly the needed permissions in one place."
+        },
+        {
+          "id": "c",
+          "text": "Create one shared IAM user for all developers",
+          "explanation": "Shared credentials remove individual accountability and are hard to rotate."
+        },
+        {
+          "id": "d",
+          "text": "Write a separate inline policy for each developer",
+          "explanation": "Inline policies on each user duplicate work and are harder to maintain and review."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Assign permissions to groups by job function and keep policies as narrow as the job requires.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.4-01",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A company wants to protect its public web application from SQL injection and cross-site scripting attacks. Which AWS service should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Shield Standard",
+          "explanation": "Shield Standard defends against network and transport layer DDoS attacks, not application-layer injection attacks."
+        },
+        {
+          "id": "b",
+          "text": "Amazon GuardDuty",
+          "explanation": "GuardDuty detects threats by analyzing logs; it does not filter incoming web requests."
+        },
+        {
+          "id": "c",
+          "text": "AWS WAF",
+          "explanation": "Correct. AWS WAF inspects HTTP(S) requests and can block SQL injection, cross-site scripting, and other malicious patterns."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Inspector",
+          "explanation": "Inspector scans workloads for software vulnerabilities but does not block requests."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "AWS WAF is a layer 7 web application firewall that attaches to CloudFront, Application Load Balancers, API Gateway, and AppSync.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.4-02",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A security team needs to apply the same AWS WAF rules and security group policies to every account in its AWS Organizations organization, including accounts created in the future. Which service should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Firewall Manager",
+          "explanation": "Correct. Firewall Manager centrally configures and enforces WAF rules, Shield Advanced protections, security group policies, and Network Firewall policies across accounts."
+        },
+        {
+          "id": "b",
+          "text": "AWS Shield Standard",
+          "explanation": "Shield Standard is automatic DDoS protection; it does not manage rules across accounts."
+        },
+        {
+          "id": "c",
+          "text": "AWS Trusted Advisor",
+          "explanation": "Trusted Advisor reports on best practices but does not deploy firewall rules."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Detective",
+          "explanation": "Detective helps investigate security findings; it does not enforce rules."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Firewall Manager is the central management layer for firewall protections across an organization.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.4-03",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A company uses a particular third-party next-generation firewall in its data center and wants to deploy the same vendor's product in AWS, billed through its AWS account. Where should it look?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Artifact",
+          "explanation": "Artifact provides AWS compliance reports and agreements, not software products."
+        },
+        {
+          "id": "b",
+          "text": "AWS Security Blog",
+          "explanation": "The blog publishes articles; it does not sell or deploy products."
+        },
+        {
+          "id": "c",
+          "text": "AWS Knowledge Center",
+          "explanation": "The Knowledge Center answers common support questions; it does not offer third-party software."
+        },
+        {
+          "id": "d",
+          "text": "AWS Marketplace",
+          "explanation": "Correct. AWS Marketplace is a catalog of third-party software, including security products, that can be deployed and billed through AWS."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Third-party security products are available from AWS Marketplace.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.4-04",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "Which two of the following are security checks that AWS Trusted Advisor can report on? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Lambda function code that contains known software vulnerabilities",
+          "explanation": "Scanning code and packages for vulnerabilities is done by Amazon Inspector."
+        },
+        {
+          "id": "b",
+          "text": "EC2 instances communicating with known crypto-mining servers",
+          "explanation": "Detecting malicious activity like this is Amazon GuardDuty's job."
+        },
+        {
+          "id": "c",
+          "text": "Security groups that allow unrestricted access to specific ports",
+          "explanation": "Correct. Trusted Advisor flags security groups open to 0.0.0.0/0 on sensitive ports."
+        },
+        {
+          "id": "d",
+          "text": "Personal data stored in Amazon S3 objects",
+          "explanation": "Finding sensitive data inside objects is done by Amazon Macie."
+        },
+        {
+          "id": "e",
+          "text": "Whether MFA is enabled on the root user",
+          "explanation": "Correct. Trusted Advisor checks whether the root user has MFA enabled."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Trusted Advisor checks account configuration against best practices, such as open security groups, root MFA, and public S3 bucket permissions. It does not do vulnerability scanning, threat detection, or data classification.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.4-05",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "An administrator wants to quickly find AWS-written answers to the questions that customers most often ask AWS Support, such as how to troubleshoot a specific error. Which resource is designed for this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Security Blog",
+          "explanation": "The Security Blog covers new features and security how-to articles rather than frequent support questions."
+        },
+        {
+          "id": "b",
+          "text": "AWS Knowledge Center",
+          "explanation": "Correct. The Knowledge Center, part of AWS re:Post, collects answers to the most frequent questions and requests that AWS Support receives."
+        },
+        {
+          "id": "c",
+          "text": "AWS Artifact",
+          "explanation": "Artifact is for compliance reports and agreements."
+        },
+        {
+          "id": "d",
+          "text": "AWS Marketplace",
+          "explanation": "Marketplace is a catalog of third-party software."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "AWS Knowledge Center provides answers to common support questions; the Security Center and Security Blog cover broader security information.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-2.4-06",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A media company is a frequent target of large DDoS attacks. It wants enhanced detection, access to a team of AWS DDoS specialists during attacks, and protection from unexpected scaling charges caused by attacks. Which option meets these needs?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Shield Standard",
+          "explanation": "Shield Standard is free and automatic but does not include the response team or cost protection."
+        },
+        {
+          "id": "b",
+          "text": "AWS WAF alone",
+          "explanation": "WAF filters web requests but does not provide DDoS cost protection or specialist response."
+        },
+        {
+          "id": "c",
+          "text": "Amazon GuardDuty",
+          "explanation": "GuardDuty detects threats from logs; it is not a DDoS mitigation service."
+        },
+        {
+          "id": "d",
+          "text": "AWS Shield Advanced",
+          "explanation": "Correct. Shield Advanced adds enhanced detection and mitigation, access to the Shield Response Team, and cost protection for DDoS-related scaling."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Shield Advanced is the paid tier with response team access and cost protection; response team access also requires a Business-level or Enterprise-level AWS Support plan.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.1-01",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company must build identical development, test, and production environments, and rebuild them quickly if needed. Changes should be reviewed and tracked in version control. Which approach best meets these requirements?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Create each environment manually in the AWS Management Console",
+          "explanation": "Manual console work is slow, error-prone, and hard to reproduce identically or track in version control."
+        },
+        {
+          "id": "b",
+          "text": "Ask each team to write its own ad hoc CLI commands",
+          "explanation": "Ad hoc commands are better than clicking but are not a consistent, declarative description of the environment."
+        },
+        {
+          "id": "c",
+          "text": "Define the environments with AWS CloudFormation templates",
+          "explanation": "Correct. Infrastructure as code produces repeatable, consistent environments that can be stored and reviewed in version control."
+        },
+        {
+          "id": "d",
+          "text": "Use the AWS Console Mobile Application to create resources",
+          "explanation": "The mobile app is meant for monitoring on the go, not repeatable provisioning."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Repeatable processes that must be identical every time call for infrastructure as code such as AWS CloudFormation or the AWS CDK. One-time tasks are fine in the console.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.1-02",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "An administrator wants to run AWS CLI commands from a web browser without installing or configuring the CLI on a laptop. Which AWS service provides this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS CloudShell",
+          "explanation": "Correct. CloudShell is a browser-based shell launched from the console, with the CLI preinstalled and authenticated as the signed-in user."
+        },
+        {
+          "id": "b",
+          "text": "AWS Elastic Beanstalk",
+          "explanation": "Elastic Beanstalk deploys and manages applications; it is not a command shell."
+        },
+        {
+          "id": "c",
+          "text": "AWS CloudFormation",
+          "explanation": "CloudFormation deploys templates; it does not give an interactive shell."
+        },
+        {
+          "id": "d",
+          "text": "AWS Artifact",
+          "explanation": "Artifact provides compliance reports."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "AWS CloudShell gives instant CLI access in the browser with no local installation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.1-03",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A bank keeps its core transaction system in its own data center for regulatory reasons but runs new customer-facing applications on AWS, connected through AWS Direct Connect. Which deployment model is this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cloud-native",
+          "explanation": "In a cloud-native (all-in) model, all components run in the cloud."
+        },
+        {
+          "id": "b",
+          "text": "Hybrid",
+          "explanation": "Correct. A hybrid deployment connects cloud resources with infrastructure that remains on premises."
+        },
+        {
+          "id": "c",
+          "text": "On-premises (private cloud)",
+          "explanation": "A purely on-premises model would not use AWS for the new applications."
+        },
+        {
+          "id": "d",
+          "text": "Edge-only",
+          "explanation": "This is not a recognized deployment model; edge locations are for content delivery."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Combining on-premises systems with AWS resources is the hybrid deployment model.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.1-04",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "stem": "A company wants to automate the creation of AWS resources without using the graphical interface. Which two options provide programmatic access to AWS? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Management Console",
+          "explanation": "The console is the graphical web interface, not a programmatic method."
+        },
+        {
+          "id": "b",
+          "text": "AWS SDKs",
+          "explanation": "Correct. SDKs let applications call AWS APIs from languages such as Python, Java, and JavaScript."
+        },
+        {
+          "id": "c",
+          "text": "AWS Marketplace",
+          "explanation": "Marketplace is a software catalog, not an access method."
+        },
+        {
+          "id": "d",
+          "text": "AWS Command Line Interface (CLI)",
+          "explanation": "Correct. The CLI sends API requests from commands and scripts."
+        },
+        {
+          "id": "e",
+          "text": "AWS Artifact",
+          "explanation": "Artifact provides compliance documents."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Programmatic access uses the CLI, SDKs, or direct API calls. All use the same APIs and IAM permissions as the console.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.1-05",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A manufacturer needs to run Amazon EC2 and Amazon EBS in its own factory because the workloads require very low latency to local equipment. It wants to use the same AWS APIs and tools as in the cloud. Which AWS offering meets this need?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Direct Connect",
+          "explanation": "Direct Connect provides a private network link to AWS, but the workloads would still run in an AWS Region."
+        },
+        {
+          "id": "b",
+          "text": "Amazon CloudFront",
+          "explanation": "CloudFront caches content at edge locations; it does not run EC2 in a customer facility."
+        },
+        {
+          "id": "c",
+          "text": "AWS Storage Gateway",
+          "explanation": "Storage Gateway connects on-premises applications to cloud storage; it does not run EC2 locally."
+        },
+        {
+          "id": "d",
+          "text": "AWS Outposts",
+          "explanation": "Correct. Outposts installs AWS-managed infrastructure in the customer's site, running AWS services locally with the same APIs and tools."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "AWS Outposts extends AWS infrastructure and services into on-premises locations for low latency or local data processing.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.1-06",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A developer is writing a Python application that must upload user files to Amazon S3 as part of its normal processing. Which method should the application use to interact with S3?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "An AWS SDK, such as Boto3 for Python",
+          "explanation": "Correct. SDKs are designed for calling AWS services from application code."
+        },
+        {
+          "id": "b",
+          "text": "The AWS Management Console",
+          "explanation": "The console is for interactive human use, not for application logic."
+        },
+        {
+          "id": "c",
+          "text": "AWS CloudFormation",
+          "explanation": "CloudFormation provisions infrastructure such as the bucket itself, not runtime file uploads."
+        },
+        {
+          "id": "d",
+          "text": "AWS Trusted Advisor",
+          "explanation": "Trusted Advisor provides recommendations; it cannot upload files."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Application code calls AWS through an SDK. Provisioning the bucket might use infrastructure as code, but uploads at runtime use the SDK.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.2-01",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "Which statement best describes an AWS Availability Zone?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A cache location in a city used by Amazon CloudFront",
+          "explanation": "That describes an edge location."
+        },
+        {
+          "id": "b",
+          "text": "A separate geographic area that contains several data center groups",
+          "explanation": "That describes a Region."
+        },
+        {
+          "id": "c",
+          "text": "One or more discrete data centers with redundant power, networking, and connectivity within a Region",
+          "explanation": "Correct. Each AZ is one or more data centers, isolated from failures in other AZs."
+        },
+        {
+          "id": "d",
+          "text": "A rack of AWS hardware installed in a customer's data center",
+          "explanation": "That describes AWS Outposts."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Regions contain multiple Availability Zones; each AZ is one or more discrete data centers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.2-02",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company runs a web application on Amazon EC2 in one AWS Region. It wants the application to keep running if a single data center facility fails. What should it do?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Move the application to a larger EC2 instance type in the same Availability Zone",
+          "explanation": "A larger instance in one AZ is still a single point of failure."
+        },
+        {
+          "id": "b",
+          "text": "Run instances in at least two Availability Zones behind an Elastic Load Balancing load balancer",
+          "explanation": "Correct. Spreading instances across AZs with a load balancer keeps the application available if one AZ fails."
+        },
+        {
+          "id": "c",
+          "text": "Deploy the instances to several edge locations",
+          "explanation": "Edge locations run services such as CloudFront and Route 53, not your EC2 instances."
+        },
+        {
+          "id": "d",
+          "text": "Add more instances in the same Availability Zone",
+          "explanation": "More instances in one AZ do not protect against an AZ-wide failure."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "High availability within a Region is achieved by using multiple Availability Zones, which do not share single points of failure.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.2-03",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "Which two are valid reasons for a company to deploy a workload in more than one AWS Region? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "To reduce the cost of IAM users",
+          "explanation": "IAM is a global service with no extra charge; Regions do not affect it."
+        },
+        {
+          "id": "b",
+          "text": "To recover from an event that makes an entire Region unavailable",
+          "explanation": "Correct. Disaster recovery and business continuity are common reasons for multi-Region designs."
+        },
+        {
+          "id": "c",
+          "text": "To survive the failure of a single EC2 instance",
+          "explanation": "Multiple instances and AZs within one Region already handle single-instance failure."
+        },
+        {
+          "id": "d",
+          "text": "To give low latency to users on different continents",
+          "explanation": "Correct. Serving users from a nearby Region reduces latency."
+        },
+        {
+          "id": "e",
+          "text": "To gain access to edge locations",
+          "explanation": "Edge locations are used by services such as CloudFront regardless of how many Regions you use."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Use multiple Regions for disaster recovery, business continuity, low latency to distant users, and data sovereignty. Multiple AZs handle local failures.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.2-04",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company stores training videos in an Amazon S3 bucket in one Region. Viewers worldwide report slow load times. Which solution reduces latency for these users with the least effort?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Move the bucket to a Region in the middle of the company's user base",
+          "explanation": "Moving the bucket helps some users and hurts others; it does not solve global latency."
+        },
+        {
+          "id": "b",
+          "text": "Enable Amazon RDS Multi-AZ",
+          "explanation": "RDS Multi-AZ improves database availability, not video delivery latency."
+        },
+        {
+          "id": "c",
+          "text": "Add more Availability Zones to the bucket",
+          "explanation": "S3 already stores data across AZs; this does not bring content closer to viewers."
+        },
+        {
+          "id": "d",
+          "text": "Serve the videos through Amazon CloudFront, which caches content at edge locations",
+          "explanation": "Correct. CloudFront caches content at edge locations near viewers, lowering latency worldwide."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Edge locations, used by CloudFront, bring content closer to end users and reduce load on the origin.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.2-05",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company must ensure that personal data about its German customers is stored only in Germany. How can it meet this requirement on AWS?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Store the data in the Europe (Frankfurt) Region; AWS does not move data out of a Region unless the customer does",
+          "explanation": "Correct. Customers choose the Region, and data stays there unless they copy or move it."
+        },
+        {
+          "id": "b",
+          "text": "Use multiple Availability Zones in the US East (N. Virginia) Region",
+          "explanation": "AZs in a US Region do not keep data in Germany."
+        },
+        {
+          "id": "c",
+          "text": "Store the data in a CloudFront edge location in Berlin",
+          "explanation": "Edge locations cache content temporarily; they are not a place to store primary data for residency."
+        },
+        {
+          "id": "d",
+          "text": "Enable AWS Shield Advanced",
+          "explanation": "Shield protects against DDoS; it has nothing to do with data residency."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Data sovereignty is met by choosing the right Region. AWS does not replicate data between Regions on its own.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.2-06",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company is choosing a Region for a new application. One Region is cheapest and closest to its users, but regulations require the company's data to remain in another country. Which factor should drive the decision?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Price, because the cheapest Region lowers total cost",
+          "explanation": "Cost matters, but not if the Region breaks legal requirements."
+        },
+        {
+          "id": "b",
+          "text": "Latency, because users are closest to that Region",
+          "explanation": "Latency matters, but compliance requirements must be met first."
+        },
+        {
+          "id": "c",
+          "text": "Compliance and data residency requirements",
+          "explanation": "Correct. Legal and regulatory requirements usually come first; a Region that violates them cannot be used."
+        },
+        {
+          "id": "d",
+          "text": "The number of edge locations near the Region",
+          "explanation": "Edge locations are global and do not determine where data is stored."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Region selection weighs compliance, latency, service availability, and price, with compliance usually the deciding factor.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.3-01",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A media company runs video transcoding jobs that keep the processors near 100 percent utilization but need only modest memory. Which Amazon EC2 instance category is the best fit?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Memory optimized",
+          "explanation": "Incorrect. Memory optimized instances suit workloads that hold large data sets in RAM, which this workload does not need."
+        },
+        {
+          "id": "b",
+          "text": "Storage optimized",
+          "explanation": "Incorrect. Storage optimized instances provide high local disk I/O, which is not the bottleneck described."
+        },
+        {
+          "id": "c",
+          "text": "Compute optimized",
+          "explanation": "Correct. Compute optimized instances offer a high ratio of CPU to memory, ideal for processor-bound work such as transcoding."
+        },
+        {
+          "id": "d",
+          "text": "General purpose burstable",
+          "explanation": "Incorrect. Burstable instances suit workloads that are usually idle with short spikes, not sustained high CPU."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Match the instance family to the bottleneck. Sustained CPU-heavy work such as transcoding points to compute optimized (C family) instances.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.3-02",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company already runs its containerized applications on Kubernetes on premises and wants a managed AWS service that uses the same Kubernetes tools and APIs. Which service should it choose?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon Elastic Container Registry (Amazon ECR)",
+          "explanation": "Incorrect. ECR stores container images; it does not orchestrate running containers."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Elastic Kubernetes Service (Amazon EKS)",
+          "explanation": "Correct. EKS runs managed Kubernetes, so existing Kubernetes tooling and skills carry over."
+        },
+        {
+          "id": "c",
+          "text": "AWS Lambda",
+          "explanation": "Incorrect. Lambda runs event-driven functions and is not a Kubernetes platform."
+        },
+        {
+          "id": "d",
+          "text": "AWS Elastic Beanstalk",
+          "explanation": "Incorrect. Elastic Beanstalk deploys applications onto managed environments but does not provide Kubernetes."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "When a scenario mentions Kubernetes, the managed answer is Amazon EKS. Amazon ECS is AWS's own orchestrator and does not use Kubernetes APIs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.3-03",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company needs to run a nightly data-processing job that takes about three hours to finish. The team wants to package it as a container and avoid managing any servers. Which option meets these requirements?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Lambda",
+          "explanation": "Incorrect. A Lambda invocation can run for at most 15 minutes, so a three-hour job will not complete."
+        },
+        {
+          "id": "b",
+          "text": "Amazon EC2 instances in an Auto Scaling group",
+          "explanation": "Incorrect. This works technically but requires the team to manage the instances, which they want to avoid."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Lightsail",
+          "explanation": "Incorrect. Lightsail provides simple virtual servers that the customer still manages."
+        },
+        {
+          "id": "d",
+          "text": "Amazon ECS with AWS Fargate",
+          "explanation": "Correct. Fargate runs containers without servers to manage and has no 15-minute limit, so long-running tasks are supported."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "The job is too long for Lambda, and the team wants no servers to manage. Running the container on ECS with Fargate meets both needs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.3-04",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "Which AWS capability automatically adds Amazon EC2 instances when demand increases and removes them when demand falls?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon EC2 Auto Scaling",
+          "explanation": "Correct. EC2 Auto Scaling adjusts the number of instances in a group to match demand, providing elasticity."
+        },
+        {
+          "id": "b",
+          "text": "Elastic Load Balancing",
+          "explanation": "Incorrect. A load balancer distributes traffic across existing targets; it does not launch or terminate instances."
+        },
+        {
+          "id": "c",
+          "text": "Amazon CloudFront",
+          "explanation": "Incorrect. CloudFront caches content at edge locations; it does not manage EC2 capacity."
+        },
+        {
+          "id": "d",
+          "text": "AWS Outposts",
+          "explanation": "Incorrect. Outposts places AWS infrastructure on premises; it does not scale instance counts."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Elasticity, the ability to grow and shrink capacity automatically, is provided by EC2 Auto Scaling.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.3-05",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A web application runs on several Amazon EC2 instances in two Availability Zones. The company wants incoming HTTPS requests spread across the instances and wants traffic to stop going to any instance that fails a health check. Which service should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon Route 53 domain registration",
+          "explanation": "Incorrect. Registering a domain does not distribute requests across instances or perform per-instance health checks."
+        },
+        {
+          "id": "b",
+          "text": "AWS Global Accelerator only",
+          "explanation": "Incorrect. Global Accelerator improves global routing to endpoints but is not the standard way to balance HTTP requests across instances in a Region."
+        },
+        {
+          "id": "c",
+          "text": "Application Load Balancer",
+          "explanation": "Correct. An Application Load Balancer distributes HTTP/HTTPS traffic across targets in multiple AZs and routes only to healthy targets."
+        },
+        {
+          "id": "d",
+          "text": "Amazon EC2 Auto Scaling scheduled actions",
+          "explanation": "Incorrect. Scheduled scaling changes the number of instances at set times; it does not distribute traffic."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Load balancers distribute traffic and use health checks to avoid unhealthy targets. For HTTP/HTTPS, the Application Load Balancer is the usual choice.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.3-06",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "stem": "A startup wants to run application code without provisioning or managing servers. Which TWO AWS services are serverless compute options? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon EC2 Dedicated Hosts",
+          "explanation": "Incorrect. Dedicated Hosts are physical servers allocated to one customer, who manages the instances on them."
+        },
+        {
+          "id": "b",
+          "text": "AWS Lambda",
+          "explanation": "Correct. Lambda runs functions on demand with no servers to provision, scaling automatically."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Lightsail",
+          "explanation": "Incorrect. Lightsail offers simplified virtual private servers that the customer still administers."
+        },
+        {
+          "id": "d",
+          "text": "AWS Fargate",
+          "explanation": "Correct. Fargate is a serverless compute engine for containers used with ECS or EKS."
+        },
+        {
+          "id": "e",
+          "text": "AWS Outposts",
+          "explanation": "Incorrect. Outposts is AWS hardware installed in a customer data center, not a serverless service."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "AWS Lambda (functions) and AWS Fargate (containers) are the two core serverless compute services. The other options involve servers that the customer manages or hosts.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.4-01",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company runs a MySQL database on premises and wants to move it to AWS while minimizing time spent on patching, backups and hardware maintenance. Which option best meets this goal?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Install MySQL on an Amazon EC2 instance",
+          "explanation": "Incorrect. On EC2 the customer must still patch the operating system and database and manage backups."
+        },
+        {
+          "id": "b",
+          "text": "Amazon RDS for MySQL",
+          "explanation": "Correct. RDS is a managed relational database service that handles patching, automated backups and the underlying infrastructure."
+        },
+        {
+          "id": "c",
+          "text": "Amazon DynamoDB",
+          "explanation": "Incorrect. DynamoDB is a NoSQL database; moving to it would require redesigning the application rather than a like-for-like migration."
+        },
+        {
+          "id": "d",
+          "text": "Amazon ElastiCache",
+          "explanation": "Incorrect. ElastiCache is an in-memory cache, not a replacement for a MySQL database."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Reducing administrative work for a relational database points to a managed service. Amazon RDS for MySQL keeps the same engine and offloads operational tasks to AWS.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.4-02",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A gaming company needs a serverless database that delivers single-digit millisecond performance at any scale and allows each record to have different attributes. Which service should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon Redshift",
+          "explanation": "Incorrect. Redshift is a data warehouse for analytical queries, not low-latency key-value access."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Neptune",
+          "explanation": "Incorrect. Neptune is a graph database for highly connected data."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Aurora",
+          "explanation": "Incorrect. Aurora is relational and uses a fixed schema."
+        },
+        {
+          "id": "d",
+          "text": "Amazon DynamoDB",
+          "explanation": "Correct. DynamoDB is a serverless key-value and document database with a flexible schema and consistent low latency at scale."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Serverless NoSQL with flexible attributes and single-digit millisecond latency describes Amazon DynamoDB.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.4-03",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A retailer's product pages are slow because the same product data is read from its relational database thousands of times per minute. The company wants to cut response times and reduce database load without changing database engines. Which service should it add?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon ElastiCache",
+          "explanation": "Correct. ElastiCache keeps frequently read data in memory in front of the database, speeding reads and offloading the database."
+        },
+        {
+          "id": "b",
+          "text": "AWS Database Migration Service",
+          "explanation": "Incorrect. DMS moves data between databases; it does not speed up reads."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Timestream",
+          "explanation": "Incorrect. Timestream is a time series database, not a cache for product data."
+        },
+        {
+          "id": "d",
+          "text": "AWS Schema Conversion Tool",
+          "explanation": "Incorrect. SCT converts schemas between engines, which the company does not want to change."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Repeated reads of the same data are the classic use case for an in-memory cache. Amazon ElastiCache sits in front of the database to serve hot data quickly.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.4-04",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company wants to migrate an on-premises Oracle database to Amazon Aurora PostgreSQL. It must convert tables, views and stored procedures to the new engine before moving the data. Which tool handles the conversion step?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS DataSync",
+          "explanation": "Incorrect. DataSync transfers files and objects, not database schemas."
+        },
+        {
+          "id": "b",
+          "text": "Amazon RDS read replicas",
+          "explanation": "Incorrect. Read replicas copy data within the same engine for read scaling; they do not convert schemas."
+        },
+        {
+          "id": "c",
+          "text": "AWS Schema Conversion Tool (AWS SCT)",
+          "explanation": "Correct. SCT converts database schema and code from one engine to another for heterogeneous migrations."
+        },
+        {
+          "id": "d",
+          "text": "AWS Backup",
+          "explanation": "Incorrect. AWS Backup protects data with backups; it does not convert schemas."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Heterogeneous migrations need schema conversion first (AWS SCT or DMS Schema Conversion), then AWS DMS moves the data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.4-05",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company's accounting software requires a database engine version that Amazon RDS does not support, and the vendor requires an agent installed on the database server's operating system. Where should the company run the database?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon Aurora Serverless",
+          "explanation": "Incorrect. Aurora is managed and does not give operating system access or support arbitrary engine versions."
+        },
+        {
+          "id": "b",
+          "text": "On an Amazon EC2 instance managed by the company",
+          "explanation": "Correct. Running the database on EC2 gives full control of the operating system and engine version, at the cost of more management work."
+        },
+        {
+          "id": "c",
+          "text": "Amazon DynamoDB",
+          "explanation": "Incorrect. DynamoDB is a NoSQL service with no operating system access and is not compatible with a relational engine."
+        },
+        {
+          "id": "d",
+          "text": "Amazon RDS Multi-AZ deployment",
+          "explanation": "Incorrect. Multi-AZ adds availability but still does not allow an unsupported version or OS-level agents."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Managed databases trade control for convenience. When OS access or an unsupported version is required, a self-managed database on EC2 is the fit.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.4-06",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "Which TWO AWS services are relational database services? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon Aurora",
+          "explanation": "Correct. Aurora is a MySQL- and PostgreSQL-compatible relational database built by AWS."
+        },
+        {
+          "id": "b",
+          "text": "Amazon DynamoDB",
+          "explanation": "Incorrect. DynamoDB is a NoSQL key-value and document database."
+        },
+        {
+          "id": "c",
+          "text": "Amazon ElastiCache",
+          "explanation": "Incorrect. ElastiCache is an in-memory caching service."
+        },
+        {
+          "id": "d",
+          "text": "Amazon RDS",
+          "explanation": "Correct. RDS is a managed service for relational engines such as MySQL, PostgreSQL, Oracle and SQL Server."
+        },
+        {
+          "id": "e",
+          "text": "Amazon Neptune",
+          "explanation": "Incorrect. Neptune is a graph database."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Amazon RDS and Amazon Aurora are the relational options. DynamoDB is NoSQL, ElastiCache is in-memory, and Neptune is a graph database.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.5-01",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "Database servers in a private subnet need to download software updates from the internet, but they must not accept connections that start from the internet. Which VPC component enables this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Internet gateway attached directly to the private subnet route",
+          "explanation": "Incorrect. Routing a subnet to an internet gateway makes it public and allows inbound access to instances with public IPs."
+        },
+        {
+          "id": "b",
+          "text": "VPC peering connection",
+          "explanation": "Incorrect. Peering connects two VPCs privately; it does not provide internet access."
+        },
+        {
+          "id": "c",
+          "text": "Virtual private gateway",
+          "explanation": "Incorrect. A virtual private gateway terminates VPN or Direct Connect links to on-premises networks."
+        },
+        {
+          "id": "d",
+          "text": "NAT gateway",
+          "explanation": "Correct. A NAT gateway lets private resources start outbound internet connections while blocking unsolicited inbound connections."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Outbound-only internet access for private subnets is the job of a NAT gateway, which itself sits in a public subnet.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.5-02",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A security team must block all traffic from a specific range of malicious IP addresses to every instance in a subnet. Which feature should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Network ACL with a deny rule",
+          "explanation": "Correct. Network ACLs operate at the subnet level and support explicit deny rules."
+        },
+        {
+          "id": "b",
+          "text": "Security group with a deny rule",
+          "explanation": "Incorrect. Security groups support allow rules only and cannot explicitly deny traffic."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Inspector",
+          "explanation": "Incorrect. Inspector finds vulnerabilities and network exposure but does not block traffic."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Route 53 health check",
+          "explanation": "Incorrect. Health checks monitor endpoint health; they do not filter IP traffic."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Only network ACLs can explicitly deny traffic, and they apply to the whole subnet, which matches the requirement.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.5-03",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company runs its application in two AWS Regions and wants users automatically sent to the Region that gives them the fastest response. Which AWS service and feature should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon VPC route tables",
+          "explanation": "Incorrect. Route tables control traffic within and out of a VPC; they do not direct users to Regions."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Route 53 latency-based routing",
+          "explanation": "Correct. Route 53 latency-based routing answers DNS queries with the Region that offers the lowest latency to the user."
+        },
+        {
+          "id": "c",
+          "text": "Security groups",
+          "explanation": "Incorrect. Security groups filter traffic to instances; they do not route users."
+        },
+        {
+          "id": "d",
+          "text": "AWS Site-to-Site VPN",
+          "explanation": "Incorrect. A VPN connects networks privately; it does not direct public users to the nearest Region."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Route 53 is AWS's DNS service, and its latency routing policy directs users to the lowest-latency Region.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.5-04",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company transfers large volumes of data between its data center and AWS every day. It needs consistent network performance and does not want the traffic to travel over the public internet. Which option should it choose?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Client VPN",
+          "explanation": "Incorrect. Client VPN connects individual users' devices over the internet, not a whole data center with consistent performance."
+        },
+        {
+          "id": "b",
+          "text": "AWS Site-to-Site VPN",
+          "explanation": "Incorrect. Site-to-Site VPN is encrypted but runs over the public internet, so performance can vary."
+        },
+        {
+          "id": "c",
+          "text": "AWS Direct Connect",
+          "explanation": "Correct. Direct Connect provides a dedicated private connection with consistent performance that does not cross the public internet."
+        },
+        {
+          "id": "d",
+          "text": "Internet gateway",
+          "explanation": "Incorrect. An internet gateway sends traffic over the public internet."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Dedicated, private, consistent connectivity from a data center to AWS is AWS Direct Connect. A VPN is quicker and cheaper but uses the internet.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.5-05",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "Which statement correctly describes an Amazon VPC security group?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "It is stateless and evaluates numbered rules in order",
+          "explanation": "Incorrect. That describes a network ACL."
+        },
+        {
+          "id": "b",
+          "text": "It applies to an entire subnet and supports deny rules",
+          "explanation": "Incorrect. That also describes a network ACL."
+        },
+        {
+          "id": "c",
+          "text": "It scans instances for software vulnerabilities",
+          "explanation": "Incorrect. Vulnerability scanning is done by Amazon Inspector."
+        },
+        {
+          "id": "d",
+          "text": "It is stateful and acts as a virtual firewall for an instance's network interface",
+          "explanation": "Correct. Security groups are stateful, allow-only firewalls attached at the instance (network interface) level."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Security groups are stateful instance-level firewalls with allow rules only; network ACLs are stateless subnet-level filters with allow and deny rules.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.5-06",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "A solutions team is designing a new Amazon VPC. Which TWO items are components of a VPC? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Subnet",
+          "explanation": "Correct. Subnets divide a VPC's address range, each within one Availability Zone."
+        },
+        {
+          "id": "b",
+          "text": "Amazon S3 bucket",
+          "explanation": "Incorrect. S3 buckets are a Regional storage service that is not inside a VPC."
+        },
+        {
+          "id": "c",
+          "text": "Internet gateway",
+          "explanation": "Correct. An internet gateway attaches to a VPC to allow communication with the internet."
+        },
+        {
+          "id": "d",
+          "text": "AWS Organizations organizational unit",
+          "explanation": "Incorrect. An OU groups AWS accounts for governance; it is not a network component."
+        },
+        {
+          "id": "e",
+          "text": "IAM role",
+          "explanation": "Incorrect. IAM roles are identity resources, not VPC networking components."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Subnets, route tables, internet gateways, NAT gateways, security groups and network ACLs are VPC components. S3 buckets, OUs and IAM roles are not.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.6-01",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company must keep financial records for seven years to meet regulations. The records will almost never be read, and retrieval within 12 hours is acceptable. Which Amazon S3 storage class is the most cost-effective?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "S3 Standard-Infrequent Access",
+          "explanation": "Incorrect. Standard-IA provides millisecond access at a higher storage price than archive classes; that speed is not needed."
+        },
+        {
+          "id": "b",
+          "text": "S3 Glacier Deep Archive",
+          "explanation": "Correct. Deep Archive has the lowest storage cost and is designed for long-term retention with retrieval in hours."
+        },
+        {
+          "id": "c",
+          "text": "S3 Intelligent-Tiering",
+          "explanation": "Incorrect. Intelligent-Tiering suits unknown access patterns; here the pattern is known and archival."
+        },
+        {
+          "id": "d",
+          "text": "S3 Standard",
+          "explanation": "Incorrect. Standard is for frequently accessed data and is the most expensive option listed for storage."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Rarely accessed, long-retention data with a tolerance for hours of retrieval time fits S3 Glacier Deep Archive.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.6-02",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "An Amazon EC2 instance stores temporary processing files on its instance store volume. An administrator stops and later starts the instance. What happens to the files?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "They are lost, because instance store data does not persist when the instance stops",
+          "explanation": "Correct. Instance store is ephemeral; data is lost when the instance is stopped, hibernated or terminated."
+        },
+        {
+          "id": "b",
+          "text": "They remain, because instance store volumes persist like Amazon EBS",
+          "explanation": "Incorrect. Persistence across stops is a property of EBS, not instance store."
+        },
+        {
+          "id": "c",
+          "text": "They are automatically copied to Amazon S3 before the stop",
+          "explanation": "Incorrect. AWS does not automatically back up instance store data."
+        },
+        {
+          "id": "d",
+          "text": "They are saved as an EBS snapshot",
+          "explanation": "Incorrect. Snapshots apply to EBS volumes and must be created; instance store is not snapshotted."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Instance store is fast, temporary storage on the host. Anything that must survive a stop belongs on EBS or another persistent service.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.6-03",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "Dozens of Linux-based Amazon EC2 instances across multiple Availability Zones need to read and write the same set of files at the same time. Which service fits best?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon EBS",
+          "explanation": "Incorrect. An EBS volume is block storage tied to one Availability Zone and generally attached to a single instance."
+        },
+        {
+          "id": "b",
+          "text": "Amazon FSx for Windows File Server",
+          "explanation": "Incorrect. FSx for Windows File Server targets Windows SMB workloads rather than Linux NFS clients."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Elastic File System (Amazon EFS)",
+          "explanation": "Correct. EFS is a managed, elastic NFS file system that many Linux instances across AZs can mount concurrently."
+        },
+        {
+          "id": "d",
+          "text": "Instance store",
+          "explanation": "Incorrect. Instance store is local to one host and is temporary."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Shared file storage for many Linux clients across Availability Zones is the main use case for Amazon EFS.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.6-04",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company wants on-premises users to keep using mapped network file shares, with recently used files served from a local cache and all data stored durably in Amazon S3. Which service meets this need?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Backup",
+          "explanation": "Incorrect. AWS Backup manages backup policies; it does not present file shares to on-premises users."
+        },
+        {
+          "id": "b",
+          "text": "Amazon S3 Transfer Acceleration",
+          "explanation": "Incorrect. Transfer Acceleration speeds uploads to S3 but does not provide file shares or local caching."
+        },
+        {
+          "id": "c",
+          "text": "Amazon EFS",
+          "explanation": "Incorrect. EFS is a cloud file system; it does not offer an on-premises cache backed by S3 objects."
+        },
+        {
+          "id": "d",
+          "text": "AWS Storage Gateway (S3 File Gateway)",
+          "explanation": "Correct. S3 File Gateway presents NFS or SMB shares on premises, caches recent data locally, and stores files as objects in S3."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Hybrid storage with a local cache and cloud-backed data is the role of AWS Storage Gateway; the S3 File Gateway type provides file shares.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.6-05",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "Application logs in Amazon S3 are read often during the first month, rarely after that, and must be deleted after one year. The company wants this handled automatically. What should it configure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "An S3 Lifecycle configuration with transition and expiration actions",
+          "explanation": "Correct. Lifecycle rules move objects to cheaper classes as they age and delete them at the end of the retention period."
+        },
+        {
+          "id": "b",
+          "text": "S3 Versioning",
+          "explanation": "Incorrect. Versioning keeps prior versions of objects; it does not move or expire data by age on its own."
+        },
+        {
+          "id": "c",
+          "text": "Amazon EBS snapshots",
+          "explanation": "Incorrect. Snapshots back up EBS volumes and do not manage S3 objects."
+        },
+        {
+          "id": "d",
+          "text": "S3 Cross-Region Replication",
+          "explanation": "Incorrect. Replication copies objects to another bucket; it does not tier or delete them."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Predictable, age-based access patterns are handled by S3 Lifecycle rules: transition to cheaper classes, then expire.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.6-06",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "stem": "A company wants one service to define backup schedules and retention for its Amazon EBS volumes, Amazon RDS databases and Amazon DynamoDB tables. Which TWO capabilities does AWS Backup provide? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Converting database schemas between engines",
+          "explanation": "Incorrect. Schema conversion is done by AWS SCT or DMS Schema Conversion."
+        },
+        {
+          "id": "b",
+          "text": "Policy-based backup plans applied to resources across multiple AWS services",
+          "explanation": "Correct. Backup plans define frequency and retention and can target resources across many services, for example by tag."
+        },
+        {
+          "id": "c",
+          "text": "Copying backups to other AWS Regions or accounts",
+          "explanation": "Correct. AWS Backup supports cross-Region and cross-account copies for disaster recovery."
+        },
+        {
+          "id": "d",
+          "text": "Caching on-premises files locally for low-latency access",
+          "explanation": "Incorrect. Local caching of cloud-backed files is a Storage Gateway feature."
+        },
+        {
+          "id": "e",
+          "text": "Automatically scaling EC2 instances based on CPU",
+          "explanation": "Incorrect. That is EC2 Auto Scaling."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "AWS Backup centralizes backup policies across services and can copy backups across Regions and accounts. The other options belong to SCT, Storage Gateway and Auto Scaling.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.7-01",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A company wants to add a chatbot to its website that understands typed and spoken customer requests. Which AWS service is designed for building conversational interfaces?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon Polly",
+          "explanation": "Incorrect. Polly converts text to speech; it does not understand user intent."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Rekognition",
+          "explanation": "Incorrect. Rekognition analyzes images and video."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Lex",
+          "explanation": "Correct. Lex builds chatbots and voice bots with speech recognition and natural language understanding."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Athena",
+          "explanation": "Incorrect. Athena runs SQL queries on data in S3."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Conversational interfaces (chatbots and voice bots) are built with Amazon Lex.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.7-02",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A data science team wants a fully managed service to build, train and deploy its own custom machine learning models. Which service should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon SageMaker AI",
+          "explanation": "Correct. SageMaker AI covers the full ML life cycle for custom models: data preparation, training, deployment and monitoring."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Comprehend",
+          "explanation": "Incorrect. Comprehend is a pre-trained NLP service; it is not a platform for training arbitrary custom models."
+        },
+        {
+          "id": "c",
+          "text": "AWS Glue",
+          "explanation": "Incorrect. Glue is for data integration and ETL, not model training."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Q Business",
+          "explanation": "Incorrect. Q Business is a ready-made generative AI assistant, not a model-building platform."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Building, training and deploying your own models is the purpose of Amazon SageMaker AI.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.7-03",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "Analysts want to run standard SQL queries directly against CSV and Parquet files stored in Amazon S3 without loading the data into a database or managing servers. Which service should they use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon RDS",
+          "explanation": "Incorrect. RDS requires loading data into a managed relational database."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Kinesis Data Streams",
+          "explanation": "Incorrect. Kinesis Data Streams ingests real-time streaming data; it is not a query engine for files in S3."
+        },
+        {
+          "id": "c",
+          "text": "Amazon EMR",
+          "explanation": "Incorrect. EMR runs big data frameworks on clusters that must be configured, which is more than needed here."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Athena",
+          "explanation": "Correct. Athena is a serverless interactive query service that runs SQL directly on data in S3."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Serverless SQL on data in place in S3 is Amazon Athena.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.7-04",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A contact center wants to convert recorded customer calls into text and then determine whether each caller's sentiment was positive or negative. Which combination of services accomplishes this with no ML expertise?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon Polly and Amazon Translate",
+          "explanation": "Incorrect. Polly produces speech from text and Translate changes language; neither transcribes or measures sentiment."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Transcribe and Amazon Comprehend",
+          "explanation": "Correct. Transcribe converts speech to text, and Comprehend analyzes the text for sentiment."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Rekognition and Amazon Kendra",
+          "explanation": "Incorrect. Rekognition analyzes images and video; Kendra is enterprise search."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Textract and Amazon Lex",
+          "explanation": "Incorrect. Textract extracts text from documents and Lex builds chatbots."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Speech to text is Transcribe; sentiment analysis of text is Comprehend. Both are pre-trained AI services.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.7-05",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company needs to discover the schema of new data files in Amazon S3, record it in a central catalog, and run serverless jobs that clean and transform the data before analysis. Which service provides these capabilities?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Quick",
+          "explanation": "Incorrect. AWS Quick (called Amazon Quick in the exam guide) provides business intelligence dashboards and AI assistance, not schema crawling and ETL jobs."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Data Firehose",
+          "explanation": "Incorrect. Firehose delivers streaming data to destinations; it does not crawl S3 or maintain a catalog."
+        },
+        {
+          "id": "c",
+          "text": "AWS Glue",
+          "explanation": "Correct. Glue crawlers discover schemas, the Glue Data Catalog stores metadata, and Glue ETL jobs transform data serverlessly."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Personalize",
+          "explanation": "Incorrect. Personalize generates recommendations."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Schema discovery, a data catalog and serverless ETL are the core features of AWS Glue.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.7-06",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "stem": "A retailer wants to capture website clickstream events in real time and give managers interactive dashboards of the results. Which TWO services address these needs? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon Kinesis Data Streams",
+          "explanation": "Correct. Kinesis Data Streams captures and stores real-time streaming data such as clickstreams."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Polly",
+          "explanation": "Incorrect. Polly converts text to speech."
+        },
+        {
+          "id": "c",
+          "text": "AWS Schema Conversion Tool",
+          "explanation": "Incorrect. SCT converts database schemas for migrations."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Textract",
+          "explanation": "Incorrect. Textract extracts text and data from documents."
+        },
+        {
+          "id": "e",
+          "text": "AWS Quick (Quick Sight dashboards)",
+          "explanation": "Correct. AWS Quick (called Amazon Quick in the exam guide) provides interactive business intelligence dashboards and visualizations."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "e"
+        ]
+      },
+      "explanation": "Kinesis handles real-time ingestion and AWS Quick (formerly Amazon Quick and Amazon QuickSight) provides business intelligence dashboards.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.8-01",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "An online store's web tier receives orders in large bursts during sales. The order-processing system sometimes falls behind, and the company must not lose any orders while it catches up. Which AWS service should sit between the two tiers?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon SNS",
+          "explanation": "SNS pushes messages to subscribers immediately; it does not hold a backlog of work for a slow consumer to pull later."
+        },
+        {
+          "id": "b",
+          "text": "Amazon SES",
+          "explanation": "SES sends email. It is not used to pass work items between application tiers."
+        },
+        {
+          "id": "c",
+          "text": "Amazon SQS",
+          "explanation": "Correct. An SQS queue stores the orders durably until the processing tier pulls them, decoupling the tiers and absorbing bursts."
+        },
+        {
+          "id": "d",
+          "text": "AWS X-Ray",
+          "explanation": "X-Ray traces requests for troubleshooting; it does not store or deliver messages."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "Buffering work so producers and consumers can run at different speeds is the classic queue use case. Amazon SQS decouples the web tier from the processing tier and keeps messages until they are processed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.8-02",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A company wants its operations team to receive an email and an SMS text message whenever an Amazon CloudWatch alarm enters the ALARM state. Which service should deliver these notifications?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon SQS",
+          "explanation": "SQS is a pull-based queue. It cannot push an email or text message to people."
+        },
+        {
+          "id": "b",
+          "text": "Amazon SNS",
+          "explanation": "Correct. A CloudWatch alarm can publish to an SNS topic, and SNS pushes the message to email and SMS subscribers."
+        },
+        {
+          "id": "c",
+          "text": "Amazon Connect",
+          "explanation": "Connect is a contact center service for customer calls and chats, not an alerting channel for alarms."
+        },
+        {
+          "id": "d",
+          "text": "AWS CodePipeline",
+          "explanation": "CodePipeline automates software release stages; it does not deliver alarm notifications."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Amazon SNS is the publish/subscribe service for alerts and notifications. CloudWatch alarms commonly use an SNS topic as their action, fanning out to email, SMS, and other endpoints.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.8-03",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "A company wants remote employees to work from personal devices without company data being stored on those devices. Which TWO AWS services stream a full virtual desktop or installed desktop applications from AWS to the user's device? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon WorkSpaces",
+          "explanation": "Correct. WorkSpaces provides persistent virtual desktops; only the screen output reaches the user's device."
+        },
+        {
+          "id": "b",
+          "text": "AWS Amplify",
+          "explanation": "Amplify builds and hosts web and mobile app front ends; it does not stream desktops."
+        },
+        {
+          "id": "c",
+          "text": "Amazon SES",
+          "explanation": "SES is an email sending service."
+        },
+        {
+          "id": "d",
+          "text": "Amazon AppStream 2.0 (now named Amazon WorkSpaces Applications)",
+          "explanation": "Correct. AppStream 2.0, renamed Amazon WorkSpaces Applications in late 2025, streams individual desktop applications to a browser, keeping the application and data in AWS."
+        },
+        {
+          "id": "e",
+          "text": "AWS X-Ray",
+          "explanation": "X-Ray is a tracing tool for developers, not an end-user computing service."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "End-user computing services keep data in AWS and stream only pixels. WorkSpaces delivers whole desktops and AppStream 2.0 (Amazon WorkSpaces Applications) delivers individual applications.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.8-04",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A development team runs an application made of several microservices. Users report that checkout is slow, and the team needs to see which service in the request path is adding the delay. Which AWS service helps most?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS CodeBuild",
+          "explanation": "CodeBuild compiles and tests code; it gives no view of request latency in a running application."
+        },
+        {
+          "id": "b",
+          "text": "Amazon EventBridge",
+          "explanation": "EventBridge routes events between services; it does not trace request timing."
+        },
+        {
+          "id": "c",
+          "text": "AWS CodePipeline",
+          "explanation": "CodePipeline orchestrates release stages; it does not analyze runtime performance."
+        },
+        {
+          "id": "d",
+          "text": "AWS X-Ray",
+          "explanation": "Correct. X-Ray traces each request across services and shows where time is spent and where errors occur."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "AWS X-Ray provides distributed tracing, producing a service map and per-segment timings that pinpoint the slow component. The Code* services build and release software rather than troubleshoot it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.8-05",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "A retail company wants to launch a cloud-based customer service phone line with agent routing, and also send customers transactional emails such as order receipts. Which TWO services meet these needs? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amazon SQS",
+          "explanation": "SQS queues messages between application components; it does not handle phone calls or send email."
+        },
+        {
+          "id": "b",
+          "text": "Amazon Connect",
+          "explanation": "Correct. Connect is a cloud contact center with call routing, queues, and agent tools."
+        },
+        {
+          "id": "c",
+          "text": "Amazon WorkSpaces",
+          "explanation": "WorkSpaces provides virtual desktops; it is not a contact center or email service."
+        },
+        {
+          "id": "d",
+          "text": "AWS IoT Core",
+          "explanation": "IoT Core connects devices; it has nothing to do with customer calls or email."
+        },
+        {
+          "id": "e",
+          "text": "Amazon SES",
+          "explanation": "Correct. SES sends transactional and bulk email from applications at scale."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Amazon Connect covers the contact center requirement and Amazon SES covers application-generated email. Both are business application services.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-3.8-06",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A manufacturer is installing thousands of smart sensors in its factories. The sensors must connect securely to AWS and send telemetry that is routed to other AWS services for analysis. Which service should the company use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Amplify",
+          "explanation": "Amplify is for building web and mobile front ends, not for connecting device fleets."
+        },
+        {
+          "id": "b",
+          "text": "Amazon AppStream 2.0",
+          "explanation": "AppStream 2.0 streams desktop applications to users."
+        },
+        {
+          "id": "c",
+          "text": "AWS IoT Core",
+          "explanation": "Correct. IoT Core securely connects devices, receives their messages (for example over MQTT), and uses rules to route data to other services."
+        },
+        {
+          "id": "d",
+          "text": "Amazon Connect",
+          "explanation": "Connect is a contact center service."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "AWS IoT Core is the managed service for connecting IoT devices to AWS and processing their messages.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.1-01",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A media company renders video frames in large batch jobs. The jobs can be stopped and restarted without harm, and the company wants the lowest possible compute cost. Which EC2 purchasing option fits best?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "On-Demand Instances",
+          "explanation": "On-Demand works but carries the full price; it is not the cheapest option for interruptible work."
+        },
+        {
+          "id": "b",
+          "text": "Spot Instances",
+          "explanation": "Correct. Spot uses spare capacity at the deepest discount; interruptions are acceptable for this fault-tolerant batch workload."
+        },
+        {
+          "id": "c",
+          "text": "Dedicated Hosts",
+          "explanation": "Dedicated Hosts are the most expensive option and are used for licensing or compliance needs."
+        },
+        {
+          "id": "d",
+          "text": "On-Demand Capacity Reservations",
+          "explanation": "Capacity Reservations guarantee capacity at On-Demand rates; they do not lower cost."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Spot Instances suit flexible, interruptible workloads such as batch rendering and offer the largest savings compared with On-Demand.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.1-02",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company is moving a database server to AWS. Its existing software license is priced per physical CPU core, and the company wants to keep using that license. Which EC2 option allows this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dedicated Instances",
+          "explanation": "Dedicated Instances are single-tenant but do not give visibility into or control over the physical cores and sockets."
+        },
+        {
+          "id": "b",
+          "text": "Spot Instances",
+          "explanation": "Spot is a pricing model for interruptible work and provides no physical server visibility."
+        },
+        {
+          "id": "c",
+          "text": "Reserved Instances with shared tenancy",
+          "explanation": "Shared tenancy runs on hardware shared with other customers, so per-core licensing cannot be tracked."
+        },
+        {
+          "id": "d",
+          "text": "Dedicated Hosts",
+          "explanation": "Correct. A Dedicated Host is a physical server allocated to you, with visibility into sockets and cores for bring-your-own-license compliance."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Per-socket or per-core licensing requires visibility of the physical server, which only Dedicated Hosts provide.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.1-03",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company runs a steady production workload around the clock and wants a 3-year commitment discount on EC2. It expects to switch to a newer instance family partway through the term. Which option keeps a discount while allowing that change?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Convertible Reserved Instances",
+          "explanation": "Correct. Convertible RIs can be exchanged for RIs of a different instance family, operating system, or tenancy of equal or greater value."
+        },
+        {
+          "id": "b",
+          "text": "Standard Zonal Reserved Instances",
+          "explanation": "Standard RIs cannot be exchanged for a different instance family, and zonal scope adds even less flexibility."
+        },
+        {
+          "id": "c",
+          "text": "Spot Instances",
+          "explanation": "Spot is not a commitment and is unsuitable for an always-on production workload that cannot tolerate interruption."
+        },
+        {
+          "id": "d",
+          "text": "Dedicated Instances",
+          "explanation": "Dedicated Instances change tenancy, not pricing flexibility; on their own they carry no commitment discount."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Convertible Reserved Instances trade a slightly smaller discount for the ability to exchange to other instance families. (A Compute Savings Plan would also offer this flexibility, but it is not among the choices.)",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.1-04",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "Which TWO statements about AWS data transfer charges are true? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Data transferred from the internet into AWS is generally free.",
+          "explanation": "Correct. Inbound data transfer from the internet is not charged."
+        },
+        {
+          "id": "b",
+          "text": "Data transferred out from AWS to the internet is always free.",
+          "explanation": "Outbound transfer to the internet is charged per GB beyond a small free allowance."
+        },
+        {
+          "id": "c",
+          "text": "Data transferred between two AWS Regions is charged.",
+          "explanation": "Correct. Inter-Region transfer is billed per GB."
+        },
+        {
+          "id": "d",
+          "text": "Data transferred between Availability Zones in the same Region is always free.",
+          "explanation": "Cross-AZ transfer within a Region is normally charged."
+        },
+        {
+          "id": "e",
+          "text": "Data transfer is billed only for Amazon S3, not for EC2.",
+          "explanation": "Data transfer charges apply to EC2 and many other services, not just S3."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Inbound transfer is free; outbound to the internet, between Regions, and generally between AZs is charged. Traffic within one AZ over private IPs is free.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.1-05",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company uses AWS Organizations with consolidated billing. The development account bought EC2 Reserved Instances but stopped its matching instances. A production account in the same organization runs instances that match those RIs. Discount sharing has not been changed. What happens?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The RIs expire early because the purchasing account is not using them.",
+          "explanation": "RIs do not expire early for lack of use; they run for their full term."
+        },
+        {
+          "id": "b",
+          "text": "The production account must buy its own RIs to receive any discount.",
+          "explanation": "Consolidated billing lets unused RI discounts flow to other accounts, so no new purchase is required."
+        },
+        {
+          "id": "c",
+          "text": "The RI discount applies automatically to the production account's matching usage.",
+          "explanation": "Correct. By default RI and Savings Plans discounts are shared across all accounts in the organization's consolidated billing family."
+        },
+        {
+          "id": "d",
+          "text": "AWS refunds the unused RI hours to the development account.",
+          "explanation": "AWS does not refund unused reservation hours."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "With consolidated billing, RI benefits are shared by default. The purchasing account gets first use; unused discount then applies to matching usage in other accounts.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.1-06",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company must retain audit logs for seven years. The logs are almost never read, and when they are, waiting up to two days for retrieval is acceptable. Which Amazon S3 storage class offers the lowest storage cost?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "S3 Standard-Infrequent Access",
+          "explanation": "Standard-IA offers fast access at a moderate cost; it is far more expensive than archive classes for long retention."
+        },
+        {
+          "id": "b",
+          "text": "S3 Intelligent-Tiering",
+          "explanation": "Intelligent-Tiering suits unknown access patterns; for known, very rare access an archive class is cheaper."
+        },
+        {
+          "id": "c",
+          "text": "S3 One Zone-Infrequent Access",
+          "explanation": "One Zone-IA is cheaper than Standard-IA but still costs much more than Deep Archive and stores data in only one AZ."
+        },
+        {
+          "id": "d",
+          "text": "S3 Glacier Deep Archive",
+          "explanation": "Correct. Deep Archive is the lowest-cost storage class, designed for long-term retention with retrieval in hours."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "Rarely accessed data with tolerance for retrieval times measured in hours fits S3 Glacier Deep Archive, the cheapest S3 storage class.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.2-01",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A company is planning to migrate an application to AWS and needs to estimate the monthly cost of the proposed architecture before deploying anything. Which tool should it use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Cost Explorer",
+          "explanation": "Cost Explorer analyzes costs you have already incurred; it does not model an architecture that does not exist yet."
+        },
+        {
+          "id": "b",
+          "text": "AWS Pricing Calculator",
+          "explanation": "Correct. Pricing Calculator lets you configure planned services and get monthly and annual estimates."
+        },
+        {
+          "id": "c",
+          "text": "AWS Cost and Usage Report",
+          "explanation": "CUR contains detailed data about actual usage, so it cannot estimate a future build."
+        },
+        {
+          "id": "d",
+          "text": "AWS Budgets",
+          "explanation": "Budgets tracks spending against thresholds after resources are running."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "Before deployment, AWS Pricing Calculator is the estimating tool. The other tools work with actual usage data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.2-02",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A finance manager wants to receive an email when the company's AWS spending for the current month is forecasted to exceed a set amount. Which service provides this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Budgets",
+          "explanation": "Correct. Budgets can alert on actual or forecasted cost exceeding a threshold, via email or Amazon SNS."
+        },
+        {
+          "id": "b",
+          "text": "AWS Pricing Calculator",
+          "explanation": "Pricing Calculator produces estimates for planned architectures and sends no alerts."
+        },
+        {
+          "id": "c",
+          "text": "AWS Trusted Advisor",
+          "explanation": "Trusted Advisor gives optimization recommendations but does not track spend against a budget amount."
+        },
+        {
+          "id": "d",
+          "text": "AWS Organizations",
+          "explanation": "Organizations consolidates billing but does not itself send threshold alerts."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "AWS Budgets is the tool for threshold-based alerts on actual or forecasted cost and usage, and it can also trigger budget actions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.2-03",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A manager wants to view a chart of the past six months of AWS spending grouped by service and Region, and see a forecast for the next few months. Which tool should the manager use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Budgets",
+          "explanation": "Budgets is built around alert thresholds, not interactive historical charts grouped by service and Region."
+        },
+        {
+          "id": "b",
+          "text": "AWS Pricing Calculator",
+          "explanation": "Pricing Calculator does not read historical account data."
+        },
+        {
+          "id": "c",
+          "text": "AWS Cost Explorer",
+          "explanation": "Correct. Cost Explorer visualizes historical cost and usage with grouping and filtering, and provides forecasts."
+        },
+        {
+          "id": "d",
+          "text": "AWS Health Dashboard",
+          "explanation": "The Health Dashboard reports service events affecting your account, not costs."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "AWS Cost Explorer is the interactive tool for analyzing past spending trends and forecasting future costs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.2-04",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "Engineers added a Project tag to all EC2 instances, but the tag does not appear as a grouping option in AWS Cost Explorer. What must be done?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Enable AWS Config in every Region.",
+          "explanation": "AWS Config records resource configuration; it does not make tags available in billing tools."
+        },
+        {
+          "id": "b",
+          "text": "Recreate the instances with the tag applied at launch.",
+          "explanation": "Tags on existing resources are fine; recreating instances does not affect billing visibility."
+        },
+        {
+          "id": "c",
+          "text": "Buy a paid AWS Support plan.",
+          "explanation": "Cost allocation tags are available without a paid Support plan."
+        },
+        {
+          "id": "d",
+          "text": "Activate the tag as a user-defined cost allocation tag in the Billing and Cost Management console.",
+          "explanation": "Correct. Tags appear in billing tools only after they are activated as cost allocation tags, and only from that point forward."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "User-defined tags must be activated as cost allocation tags (by the management account in an organization) before Cost Explorer, Budgets, and the Cost and Usage Report can use them. Activation is not retroactive.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.2-05",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "A company manages 30 AWS accounts. Which TWO benefits does AWS Organizations consolidated billing provide? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A free upgrade to AWS Enterprise Support for all accounts",
+          "explanation": "Consolidated billing does not change Support plans; those are purchased separately."
+        },
+        {
+          "id": "b",
+          "text": "A single bill paid by the management account",
+          "explanation": "Correct. Charges from all member accounts roll up to one bill, while per-account detail remains visible."
+        },
+        {
+          "id": "c",
+          "text": "Automatic tagging of every resource with its account name",
+          "explanation": "Consolidated billing does not tag resources."
+        },
+        {
+          "id": "d",
+          "text": "Combined usage across accounts to reach volume pricing tiers sooner",
+          "explanation": "Correct. Usage is aggregated, so tiered discounts such as S3 storage tiers apply to the total."
+        },
+        {
+          "id": "e",
+          "text": "Elimination of data transfer charges between accounts",
+          "explanation": "Data transfer is charged based on where traffic flows, not on account ownership."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Consolidated billing gives one bill, aggregated usage for volume pricing, and shared RI and Savings Plans discounts, at no additional cost.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.2-06",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A data analytics team wants the most detailed AWS billing data available, with hourly line items per resource including tags, delivered to Amazon S3 so it can be queried with Amazon Athena. What should the team set up?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "An AWS Budgets usage budget",
+          "explanation": "Budgets tracks totals against thresholds; it does not export line-item data."
+        },
+        {
+          "id": "b",
+          "text": "The AWS Cost and Usage Report through AWS Data Exports",
+          "explanation": "Correct. CUR (now CUR 2.0 via Data Exports) delivers the most granular cost and usage data to S3 for querying."
+        },
+        {
+          "id": "c",
+          "text": "AWS Pricing Calculator exports",
+          "explanation": "Pricing Calculator exports contain estimates, not actual usage."
+        },
+        {
+          "id": "d",
+          "text": "Monthly PDF invoices from the Billing console",
+          "explanation": "Invoices summarize charges; they do not include hourly per-resource detail."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "The AWS Cost and Usage Report is the most comprehensive billing dataset and is delivered to an S3 bucket for analysis with tools such as Athena or AWS Quick Sight (formerly Amazon QuickSight).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.3-01",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "difficulty": 3,
+      "type": "single_choice",
+      "stem": "A company needs a designated Technical Account Manager to provide proactive guidance on its AWS environment. It wants the lowest-cost AWS Support plan that includes this. Which plan should it choose?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Basic Support",
+          "explanation": "Basic Support includes no technical support engineers and no TAM."
+        },
+        {
+          "id": "b",
+          "text": "AWS Business Support+",
+          "explanation": "Business Support+ includes 24/7 technical support but not a designated TAM."
+        },
+        {
+          "id": "c",
+          "text": "AWS Enterprise Support",
+          "explanation": "Correct. Enterprise Support is the lowest tier that includes a designated Technical Account Manager."
+        },
+        {
+          "id": "d",
+          "text": "AWS Unified Operations",
+          "explanation": "Unified Operations includes a TAM but costs more than Enterprise Support, so it is not the lowest-cost option."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "A designated TAM is first included at the Enterprise Support level. Unified Operations also includes one, but the question asks for the lowest-cost plan.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.3-02",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A security analyst notices that an IP address belonging to AWS is sending port scans and spam to the analyst's company network. The analyst is not an AWS customer. Who should the analyst report this to?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The AWS Trust and Safety team",
+          "explanation": "Correct. Trust and Safety handles reports of abusive or illegal use of AWS resources, and anyone can submit a report."
+        },
+        {
+          "id": "b",
+          "text": "AWS Professional Services",
+          "explanation": "Professional Services is a consulting organization for customer projects, not abuse handling."
+        },
+        {
+          "id": "c",
+          "text": "The AWS Partner Network",
+          "explanation": "The APN is a program for partner companies; it does not investigate abuse."
+        },
+        {
+          "id": "d",
+          "text": "AWS Marketplace support",
+          "explanation": "Marketplace support deals with software listings and purchases."
+        }
+      ],
+      "answer": {
+        "choiceId": "a"
+      },
+      "explanation": "Abuse originating from AWS resources is reported to the AWS Trust and Safety team through the abuse form or abuse contact, whether or not the reporter is an AWS customer.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.3-03",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "difficulty": 1,
+      "type": "single_choice",
+      "stem": "A company wants to buy a third-party firewall appliance that runs on AWS and have the charges appear on its existing AWS bill. Where should it look?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS re:Post",
+          "explanation": "re:Post is a community Q&A site; you cannot purchase software there."
+        },
+        {
+          "id": "b",
+          "text": "AWS Prescriptive Guidance",
+          "explanation": "Prescriptive Guidance offers patterns and guides, not software purchases."
+        },
+        {
+          "id": "c",
+          "text": "AWS Support Center",
+          "explanation": "Support Center is for support cases and quota requests."
+        },
+        {
+          "id": "d",
+          "text": "AWS Marketplace",
+          "explanation": "Correct. Marketplace is a catalog of third-party software and services, billed through the customer's AWS account."
+        }
+      ],
+      "answer": {
+        "choiceId": "d"
+      },
+      "explanation": "AWS Marketplace lets customers find, buy, and deploy third-party software, with charges consolidated on the AWS bill.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.3-04",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "stem": "Which TWO resources or features are included with AWS Basic Support at no extra cost? (Choose two.)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A designated Technical Account Manager",
+          "explanation": "A TAM requires Enterprise Support or higher."
+        },
+        {
+          "id": "b",
+          "text": "Customer service for account and billing questions",
+          "explanation": "Correct. Every account can open account and billing cases under Basic Support."
+        },
+        {
+          "id": "c",
+          "text": "The full set of AWS Trusted Advisor checks",
+          "explanation": "Basic Support includes only core checks; the full set requires a paid plan."
+        },
+        {
+          "id": "d",
+          "text": "24/7 technical support cases handled by AWS engineers",
+          "explanation": "Technical case support requires a paid plan."
+        },
+        {
+          "id": "e",
+          "text": "The AWS Health Dashboard",
+          "explanation": "Correct. All customers can view the AWS Health Dashboard, including events that affect their account."
+        }
+      ],
+      "answer": {
+        "choiceIds": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Basic Support covers account and billing customer service, documentation, re:Post, the AWS Health Dashboard, and core Trusted Advisor checks. Technical cases, a TAM, and full Trusted Advisor require paid plans.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.3-05",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company is planning a large migration and wants proven strategies, patterns, and step-by-step implementation guides written by AWS and partner experts. Which free AWS resource is the best fit?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Health API",
+          "explanation": "The Health API provides programmatic access to service events, not migration guidance."
+        },
+        {
+          "id": "b",
+          "text": "AWS Prescriptive Guidance",
+          "explanation": "Correct. Prescriptive Guidance publishes vetted strategies, patterns, and guides, especially for migration and modernization."
+        },
+        {
+          "id": "c",
+          "text": "AWS Budgets",
+          "explanation": "Budgets tracks spending; it provides no architectural guidance."
+        },
+        {
+          "id": "d",
+          "text": "AWS Trust and Safety",
+          "explanation": "Trust and Safety handles abuse reports."
+        }
+      ],
+      "answer": {
+        "choiceId": "b"
+      },
+      "explanation": "AWS Prescriptive Guidance is the library of proven migration and modernization strategies and patterns on the AWS website.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "q-4.3-06",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "difficulty": 2,
+      "type": "single_choice",
+      "stem": "A company wants an automated review of its AWS account that flags idle load balancers and underused EBS volumes to reduce cost, and also highlights security groups with unrestricted ports. Which AWS service provides these recommendations?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AWS Health Dashboard",
+          "explanation": "The Health Dashboard reports AWS service events and scheduled maintenance, not optimization checks."
+        },
+        {
+          "id": "b",
+          "text": "AWS Pricing Calculator",
+          "explanation": "Pricing Calculator estimates planned costs and does not inspect existing resources."
+        },
+        {
+          "id": "c",
+          "text": "AWS Trusted Advisor",
+          "explanation": "Correct. Trusted Advisor runs checks across cost optimization, security, performance, fault tolerance, and service limits."
+        },
+        {
+          "id": "d",
+          "text": "AWS Marketplace",
+          "explanation": "Marketplace sells third-party software; it does not review your account."
+        }
+      ],
+      "answer": {
+        "choiceId": "c"
+      },
+      "explanation": "AWS Trusted Advisor inspects an account and recommends improvements, including cost optimization and security checks. The full set of checks requires a paid Support plan.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

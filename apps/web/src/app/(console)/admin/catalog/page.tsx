@@ -8,7 +8,8 @@ import { CatalogError, fetchCatalog } from "@/server/catalog";
 import { db } from "@/server/db";
 import { requireRole } from "@/server/session";
 import { InstallFromCatalog } from "./install-button";
-import { CertBadge } from "@/components/cert-badge";
+import { CertBadge, VendorBadge } from "@/components/cert-badge";
+import { groupByVendor } from "@/lib/vendor-groups";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Add a certification" };
@@ -51,11 +52,22 @@ export default async function CatalogPage() {
               <EmptyState title="This catalog lists no packs yet" />
             </PanelBody>
           ) : (
-            <ul className="divide-y">
-              {catalog.index.packs.map((p) => (
-                <CatalogRow key={`${p.id}|${p.examCode}`} entry={p} current={installedVersion.get(`${p.id}|${p.examCode}`) ?? null} />
+            <div className="divide-y">
+              {groupByVendor(catalog.index.packs, (p) => p.vendor, (p) => p.certification ?? p.name).map((g) => (
+                <section key={g.slug} aria-label={g.vendor}>
+                  <h3 className="flex items-center gap-2 bg-surface-2/60 px-5 py-2.5 text-sm font-semibold">
+                    <VendorBadge vendor={g.vendor} className="size-6" />
+                    {g.vendor}
+                    <span className="font-normal text-text-3">{g.examCount}</span>
+                  </h3>
+                  <ul className="divide-y border-t">
+                    {g.certifications.flatMap((c) => c.exams).map((p) => (
+                      <CatalogRow key={`${p.id}|${p.examCode}`} entry={p} current={installedVersion.get(`${p.id}|${p.examCode}`) ?? null} />
+                    ))}
+                  </ul>
+                </section>
               ))}
-            </ul>
+            </div>
           )}
         </Panel>
       ) : null}
@@ -69,7 +81,7 @@ function CatalogRow({ entry: p, current }: { entry: CatalogEntry; current: strin
   return (
     <li className="flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-start sm:justify-between">
       <div className="flex min-w-0 items-start gap-3">
-        <CertBadge name={p.name} vendor={p.vendor} size="sm" />
+        <CertBadge name={p.name} vendor={p.vendor} code={p.examCode} size="sm" />
         <div className="min-w-0">
         <p className="font-medium">
           {p.name} <span className="text-text-2">{p.examCode}</span>

@@ -1,0 +1,140 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "aws-cloud-practitioner",
+  "name": "AWS Cloud Practitioner",
+  "description": "Study pack for the AWS Certified Cloud Practitioner (CLF-C02) exam: cloud concepts, security and compliance, cloud technology and services, and billing, pricing and support. Original, community-maintained content mapped to the published exam guide.",
+  "vendor": {
+    "name": "Amazon Web Services",
+    "url": "https://aws.amazon.com/"
+  },
+  "certification": {
+    "name": "AWS Certified Cloud Practitioner",
+    "level": "Foundational"
+  },
+  "exam": {
+    "code": "CLF-C02",
+    "status": "current",
+    "launchDate": "2023-09-19",
+    "retirementNote": "No successor (e.g. CLF-C03) is announced on aws.amazon.com or in the exam guide as of 2026-12-19. AWS notes the Italian and German language versions will be retired after 2026-12-31 (English unaffecte",
+    "durationMinutes": 90,
+    "maxQuestions": 65,
+    "questionFormats": [
+      "multiple-choice",
+      "multiple-response"
+    ],
+    "passingScore": {
+      "score": 700,
+      "scaleMin": 100,
+      "scaleMax": 1000
+    },
+    "officialUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+    "verification": {
+      "status": "verified",
+      "source": "Domains, weights, task statements and Knowledge/Skills bullets copied verbatim from the official AWS exam guide on docs.aws.amazon.com (fetched 2026-12-19). 65 questions = 50 scored + 15 unscored. Launch date from AWS Training and Certification blog ('CLF-C02 starting September 1",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "version": "0.1.0",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by Amazon Web Services, Inc. AWS and the AWS certification names are trademarks of Amazon.com, Inc. or its affiliates. Practice content in this pack is original and is not taken from any AWS exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "2a3217c342f9a61eb4c4151cc37813617de3b9efd875d217b9336c12fe1b4181"
+    },
+    "README.md": {
+      "sha256": "6468e5a787ca8e58931639d4c0c863f11f1b9e37dabb0c3c6393d5a35b7f71b4"
+    },
+    "attribution.json": {
+      "sha256": "1f969bb737139b66d49e12246c4c988b165ea0489f5a8ea50e4698a0b00f782b"
+    },
+    "flashcards.json": {
+      "sha256": "21c514ee75c31546ede65e064722e29648812c91d7bac38a78168b09c289f88e"
+    },
+    "labs.json": {
+      "sha256": "b2f09b9c5d2d9a698513938b00571a89d151703869cddfa37770e29a8b03d154"
+    },
+    "lessons.json": {
+      "sha256": "35712c0882731e92e59519df308690a9a3d83b7f6ead9bc613faf692181e403d"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "01c4e7c49fb2cb7f9dda9c7eb8f3d586c10a0f82ab5d03d2d66cd0e137535f6e"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "5598b751eec5a3ffe9ad06c9bbeb85a536d1e3729938c44d2b2db3b1f31de2b8"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "70f8894e5d31d23b5751d7e5ed0fb344c9938dfdccb40741f079a2bc4892c173"
+    },
+    "lessons/lesson-1-4.md": {
+      "sha256": "54ea89d0aeaeb7896d614d4d12d089fe7fcddd414875079ca223391f3236f8c3"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "6787f235940838d9f8105ce567cda3287782c4260d62e0a9d1f22bc94e39e8f6"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "23cef8af0e103d025045ee8ca390a597b0c9eece9e248e0a13e38c8bd06753ed"
+    },
+    "lessons/lesson-2-3.md": {
+      "sha256": "7b1576e116addb43bd0690d482aaa54d946fe6ac3ed8a33845c68a247e20ce2c"
+    },
+    "lessons/lesson-2-4.md": {
+      "sha256": "912ee483f9c4ec55090c6d315f6890c450efe78414015c8c15e285bdcd6b3a08"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "85ad7458ac5f3435c5a391a2ce738567e5e2dc404370b94d9662d173a755c04b"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "25a4eba810bfe5e83e2ff9fe337d9487561d0a755e9e7fbe77f6f7b56c0ced75"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "8dc7efde9a8a35b14fdb708cb30fa486e04de51a4851b063a8ac43281dbf24f8"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "e212d5e224a33d2be78bcd12ebf86bc26b28b41e1bcfaff77f7b090ffee9dc8b"
+    },
+    "lessons/lesson-3-5.md": {
+      "sha256": "d0885bea075c7f4e35a88d3e7ef2b30e2c5ac7c196ff15d2b49751635e4d1154"
+    },
+    "lessons/lesson-3-6.md": {
+      "sha256": "a81dc22dc6e7016ea2f28bb27e54707e3365b1295147bf5aff2f87d8886d2bfc"
+    },
+    "lessons/lesson-3-7.md": {
+      "sha256": "2bd0b842191d906a16fb3e64fc0230fee524a0c1e368636e1b0868b4b60dd9a1"
+    },
+    "lessons/lesson-3-8.md": {
+      "sha256": "f77c202d1e33c4e1a05f107276d30a274a2d3132076240fedbddeb2f16c603ed"
+    },
+    "lessons/lesson-4-1.md": {
+      "sha256": "03edf96b25c92ffec5bf0a548351f331ad0358c8293235c1534b6c68e064ca38"
+    },
+    "lessons/lesson-4-2.md": {
+      "sha256": "88c74c3916ce869c24db4d498ef46ddf858899fb15972806ff67214e7e7e3dd0"
+    },
+    "lessons/lesson-4-3.md": {
+      "sha256": "f19e954880e269a4e27459c2a25180eb81b9c6ba6a8a4a4f5c1d4e23aecc69e5"
+    },
+    "objectives.json": {
+      "sha256": "6f39956c47d1a85aeed11a0e65cfc8422cf3f18a8adabb6f496e2257a6e2fbd6"
+    },
+    "questions.json": {
+      "sha256": "652584ca5649bdcdc204bbe681cfb18dc172a0ff7d2255444518e0df94a589d4"
+    },
+    "resources.json": {
+      "sha256": "47558bc0387e60c3fd25a002f5d0b1e8692d8442c62d8196a2d820f8eb0b2c45"
+    }
+  }
+}

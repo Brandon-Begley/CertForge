@@ -1,0 +1,175 @@
+{
+  "$schema": "../../../docs/schemas/objectives.schema.json",
+  "domains": [
+    {
+      "id": "1.0",
+      "title": "Manage Azure identities and governance",
+      "weight": 24,
+      "objectives": [
+        {
+          "id": "1.1",
+          "title": "Manage Microsoft Entra users and groups",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "1.2",
+          "title": "Manage access to Azure resources",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Manage Azure subscriptions and governance",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.0",
+      "title": "Implement and manage storage",
+      "weight": 19,
+      "objectives": [
+        {
+          "id": "2.1",
+          "title": "Configure access to storage",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "2.2",
+          "title": "Configure and manage storage accounts",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "2.3",
+          "title": "Configure Azure Files and Azure Blob Storage",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.0",
+      "title": "Deploy and manage Azure compute resources",
+      "weight": 24,
+      "objectives": [
+        {
+          "id": "3.1",
+          "title": "Automate deployment of resources by using Azure Resource Manager (ARM) templates or Bicep files",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "3.2",
+          "title": "Create and configure virtual machines",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "3.3",
+          "title": "Provision and manage containers in the Azure portal",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "3.4",
+          "title": "Create and configure Azure App Service",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.0",
+      "title": "Implement and manage virtual networking",
+      "weight": 19,
+      "objectives": [
+        {
+          "id": "4.1",
+          "title": "Configure and manage virtual networks in Azure",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "4.2",
+          "title": "Configure secure access to virtual networks",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "4.3",
+          "title": "Configure name resolution and load balancing",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.0",
+      "title": "Monitor and maintain Azure resources",
+      "weight": 14,
+      "objectives": [
+        {
+          "id": "5.1",
+          "title": "Monitor resources in Azure",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        },
+        {
+          "id": "5.2",
+          "title": "Implement backup and recovery",
+          "verification": {
+            "status": "verified",
+            "source": "Official exam outline (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104): titles copied word for word",
+            "checkedAt": "2026-12-19"
+          }
+        }
+      ]
+    }
+  ]
+}

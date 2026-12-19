@@ -29,6 +29,7 @@ import { BrandMark } from "@/components/brand";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { authClient } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
+import { groupByVendor, vendorShortName } from "@/lib/vendor-groups";
 import { CertBadge } from "@/components/cert-badge";
 
 /**
@@ -352,24 +353,34 @@ function CertSwitcher({ enrollments }: { enrollments: Enrollment[] }) {
   if (enrollments.length <= 1) {
     return active ? (
       <Link href="/certifications" className="flex h-10 shrink-0 items-center gap-2 rounded-full border border-border bg-surface px-4 text-[14px] hover:border-accent">
-        <CertBadge name={active.name} vendor={active.vendor} size="xs" />
+        <CertBadge name={active.name} vendor={active.vendor} code={active.examCode} size="xs" />
         {active.name} <span className="text-text-2">{active.examCode}</span>
       </Link>
     ) : null;
   }
   return (
     <form action={studyCertification} className="flex h-10 shrink-0 items-center gap-2 rounded-full border border-border bg-surface pr-2 pl-2.5 text-[14px] focus-within:border-accent">
-      {active ? <CertBadge name={active.name} vendor={active.vendor} size="xs" /> : null}
+      {active ? <CertBadge name={active.name} vendor={active.vendor} code={active.examCode} size="xs" /> : null}
       <label htmlFor="cf-cert" className="sr-only">
         Certification you are studying
       </label>
       <select id="cf-cert" name="packRowId" defaultValue={active?.packRowId ?? ""} onChange={(e) => e.currentTarget.form?.requestSubmit()} className="bg-transparent outline-none">
         {!active ? <option value="">Choose a certification</option> : null}
-        {enrollments.map((e) => (
-          <option key={e.packRowId} value={e.packRowId} className="bg-surface">
-            {e.name} {e.examCode}
-          </option>
-        ))}
+        {(() => {
+          const option = (e: Enrollment) => (
+            <option key={e.packRowId} value={e.packRowId} className="bg-surface">
+              {e.name} {e.examCode}
+            </option>
+          );
+          const groups = groupByVendor(enrollments, (e) => e.vendor, () => "");
+          return groups.length > 1
+            ? groups.map((g) => (
+                <optgroup key={g.slug} label={vendorShortName(g.vendor)} className="bg-surface">
+                  {g.certifications.flatMap((c) => c.exams).map(option)}
+                </optgroup>
+              ))
+            : enrollments.map(option);
+        })()}
       </select>
     </form>
   );

@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../docs/schemas/attribution.schema.json",
+  "entries": [
+    {
+      "subject": "Exam code, format, duration, passing score, domain names and domain weights",
+      "source": "Cisco Systems, Inc., official exam page",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
+      "license": "Factual information (c) Cisco Systems, Inc.; used for identification and study organization only",
+      "notes": "Checked 2026-12-19."
+    },
+    {
+      "subject": "Objective numbers and titles in objectives.json",
+      "source": "Cisco Systems, Inc., official exam outline",
+      "url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+      "license": "(c) Cisco Systems, Inc.. Objective titles reproduced for identification only; detailed sub-bullets are not reproduced.",
+      "notes": "Copied word for word on 2026-12-19."
+    },
+    {
+      "subject": "Links in resources.json",
+      "source": "Cisco, Cisco Learning blog, Cisco Networking Academy, Cisco U., Flackbox (Neil Anderson), Jeremy's IT Lab, Practical Networking",
+      "license": "Linked only; videos play from the provider's own YouTube embed where they allow it, never copied or re-hosted"
+    },
+    {
+      "subject": "All other pack content (lessons, questions, flashcards, labs)",
+      "source": "CertForge contributors (original work)",
+      "license": "CC-BY-SA-4.0"
+    }
+  ]
+}

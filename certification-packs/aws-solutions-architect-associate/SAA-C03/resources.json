@@ -1,0 +1,311 @@
+{
+  "$schema": "../../../docs/schemas/resources.schema.json",
+  "items": [
+    {
+      "id": "aws-saa-c03-exam-guide",
+      "title": "AWS Certified Solutions Architect - Associate (SAA-C03) Exam Guide",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "Official exam guide: domains, tasks, in/out-of-scope services."
+    },
+    {
+      "id": "aws-saa-cert-page",
+      "title": "AWS Certified Solutions Architect - Associate - certification page",
+      "provider": "AWS",
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "format": "article",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Exam logistics, price, languages, prep links."
+    },
+    {
+      "id": "aws-sb-saa-c03-official-practice-question-set",
+      "title": "Official Practice Question Set: AWS Certified Solutions Architect - Associate (SAA-C03 - English)",
+      "provider": "AWS Skill Builder",
+      "url": "https://skillbuilder.aws/learn/6NV91XYP1P/official-practice-question-set-aws-certified-solutions-architect--associate-saac03--english/N1HSPV1K17",
+      "format": "practice_test",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "20 official exam-style questions with explanations; free sign-in required."
+    },
+    {
+      "id": "aws-sb-saa-c03-exam-prep-plan",
+      "title": "Exam Prep Plan: AWS Certified Solutions Architect - Associate (SAA-C03 - English)",
+      "provider": "AWS Skill Builder",
+      "url": "https://skillbuilder.aws/learning-plan/UYRXS2DF85/exam-prep-plan-aws-certified-solutions-architect--associate-saac03--english/U991QUF9C3",
+      "format": "course",
+      "cost": "freemium",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "AWS 4-step exam prep plan (domain reviews, 100+ questions, flashcards, labs). Some content requires a Skill Builder subscription. Replaces the retiring Exam Prep Standard/Enhanced courses."
+    },
+    {
+      "id": "aws-sb-saa-c03-exam-prep-category",
+      "title": "AWS Skill Builder exam prep hub: Solutions Architect - Associate (SAA-C03)",
+      "provider": "AWS Skill Builder",
+      "url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-associate-SAA-C03",
+      "format": "course",
+      "cost": "freemium",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "Category page linked from the AWS certification page; includes the Official Practice Exam (subscription)."
+    },
+    {
+      "id": "aws-well-architected-framework",
+      "title": "AWS Well-Architected Framework",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "The exam validates designing solutions based on this framework."
+    },
+    {
+      "id": "aws-wa-security-pillar",
+      "title": "Security pillar - AWS Well-Architected Framework",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "aws-wa-reliability-pillar",
+      "title": "Reliability pillar - AWS Well-Architected Framework",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "aws-wa-performance-efficiency-pillar",
+      "title": "Performance efficiency pillar - AWS Well-Architected Framework",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/performance-efficiency.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "aws-wa-cost-optimization-pillar",
+      "title": "Cost optimization pillar - AWS Well-Architected Framework",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "aws-wa-operational-excellence-pillar",
+      "title": "Operational excellence pillar - AWS Well-Architected Framework",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/operational-excellence.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "aws-wa-sustainability-pillar",
+      "title": "Sustainability Pillar - AWS Well-Architected Framework (whitepaper)",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sustainability-pillar.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Supplementary; not a dedicated SAA-C03 domain."
+    },
+    {
+      "id": "aws-whitepaper-disaster-recovery",
+      "title": "Disaster Recovery of Workloads on AWS: Recovery in the Cloud (whitepaper)",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "Backup/restore, pilot light, warm standby, multi-site; RPO/RTO."
+    },
+    {
+      "id": "aws-shared-responsibility-model",
+      "title": "Shared Responsibility Model",
+      "provider": "AWS",
+      "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+      "format": "article",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "aws-overview-global-infrastructure",
+      "title": "Global infrastructure (Overview of AWS)",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/global-infrastructure.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "aws-whitepaper-how-pricing-works",
+      "title": "How AWS Pricing Works (whitepaper)",
+      "provider": "AWS",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/how-aws-pricing-works.html",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "fcc-saa-c03-full-course",
+      "title": "AWS Solutions Architect Associate Certification (SAA-C03) - Full Course to PASS the Exam",
+      "provider": "freeCodeCamp.org (Andrew Brown, ExamPro)",
+      "url": "https://www.youtube.com/watch?v=c3Cn4xYfxJY",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "c3Cn4xYfxJY"
+      },
+      "notes": "Single long-form video (published May 2024). oEmbed 200."
+    }
+  ]
+}

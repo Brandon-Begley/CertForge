@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-subnet-design",
+      "title": "VPC subnet design",
+      "labType": "subnetting",
+      "objectiveIds": [
+        "1.2",
+        "3.4"
+      ],
+      "difficulty": 3,
+      "instructions": "Size subnets for a host count, count subnets in a CIDR block and check whether two addresses share a subnet: the arithmetic behind VPC and subnet CIDR planning. (AWS reserves 5 addresses in every subnet, which these generic questions do not subtract.)",
+      "params": {
+        "minPrefix": 16,
+        "maxPrefix": 28,
+        "tasks": [
+          "subnets-for-hosts",
+          "subnet-count",
+          "same-subnet"
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "original"
+    },
+    {
+      "id": "drill-saa-service-picker",
+      "title": "Pick the AWS service for the requirement",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.2",
+        "2.1",
+        "2.2"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the AWS service that best fits each requirement.",
+      "params": {
+        "question": "Which AWS service best fits this requirement: {prompt}?",
+        "reverseQuestion": "What requirement is {answer} the best fit for?",
+        "items": [
+          {
+            "prompt": "Find PII stored in S3 buckets",
+            "answer": "Amazon Macie"
+          },
+          {
+            "prompt": "Detect crypto mining or unusual API calls without agents",
+            "answer": "Amazon GuardDuty"
+          },
+          {
+            "prompt": "Scan EC2, ECR images, and Lambda for CVEs",
+            "answer": "Amazon Inspector"
+          },
+          {
+            "prompt": "Block SQL injection on an ALB",
+            "answer": "AWS WAF"
+          },
+          {
+            "prompt": "Rotate database passwords automatically",
+            "answer": "AWS Secrets Manager"
+          },
+          {
+            "prompt": "Managed SFTP endpoint backed by S3",
+            "answer": "AWS Transfer Family"
+          },
+          {
+            "prompt": "Static anycast IPs and fast failover for UDP",
+            "answer": "AWS Global Accelerator"
+          },
+          {
+            "prompt": "Pool database connections from Lambda",
+            "answer": "Amazon RDS Proxy"
+          },
+          {
+            "prompt": "Trace a request across microservices",
+            "answer": "AWS X-Ray"
+          },
+          {
+            "prompt": "Coordinate multi-step workflows with retries",
+            "answer": "AWS Step Functions"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-saa-encrypt-rds",
+      "title": "Encrypt an existing unencrypted RDS database",
+      "labType": "sequence",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 2,
+      "instructions": "Put the steps in the correct order.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the steps for encrypting an existing unencrypted RDS DB instance in order.",
+            "steps": [
+              "Take a manual snapshot of the DB instance",
+              "Copy the snapshot with encryption enabled using a KMS key",
+              "Restore a new DB instance from the encrypted snapshot",
+              "Point the application at the new endpoint and retire the old instance"
+            ],
+            "note": "Encryption cannot be enabled in place."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-saa-performance-service-pick",
+      "title": "Pick the high-performing service",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.1",
+        "3.4",
+        "3.5"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the AWS service that best fits each requirement.",
+      "params": {
+        "question": "Which AWS service best fits this requirement: {prompt}?",
+        "items": [
+          {
+            "prompt": "Shared NFS file system for Linux across AZs",
+            "answer": "Amazon EFS"
+          },
+          {
+            "prompt": "SMB shares with Active Directory",
+            "answer": "FSx for Windows File Server"
+          },
+          {
+            "prompt": "HPC file system linked to S3",
+            "answer": "FSx for Lustre"
+          },
+          {
+            "prompt": "Static anycast IPs for a global UDP app",
+            "answer": "AWS Global Accelerator"
+          },
+          {
+            "prompt": "Cache HTTP content at edge locations",
+            "answer": "Amazon CloudFront"
+          },
+          {
+            "prompt": "Path-based HTTP routing to microservices",
+            "answer": "Application Load Balancer"
+          },
+          {
+            "prompt": "Transitive routing among many VPCs",
+            "answer": "AWS Transit Gateway"
+          },
+          {
+            "prompt": "Expose one service to VPCs with overlapping CIDRs",
+            "answer": "AWS PrivateLink"
+          },
+          {
+            "prompt": "Deliver streaming data to S3 as Parquet",
+            "answer": "Amazon Data Firehose"
+          },
+          {
+            "prompt": "Online migration of NAS files to EFS",
+            "answer": "AWS DataSync"
+          },
+          {
+            "prompt": "Column- and row-level data lake permissions",
+            "answer": "AWS Lake Formation"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-saa-cost-optimized-choice",
+      "title": "Pick the cost-optimized option",
+      "labType": "recall",
+      "objectiveIds": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the AWS service or option that best fits each cost-driven requirement.",
+      "params": {
+        "question": "Which AWS service or option best fits this requirement: {prompt}?",
+        "reverseQuestion": "Which requirement is best met by {answer}?",
+        "items": [
+          {
+            "prompt": "Free private access to S3 from private subnets",
+            "answer": "Gateway VPC endpoint"
+          },
+          {
+            "prompt": "Partners keep uploading over SFTP into S3",
+            "answer": "AWS Transfer Family"
+          },
+          {
+            "prompt": "Scheduled online migration of NFS data to EFS",
+            "answer": "AWS DataSync"
+          },
+          {
+            "prompt": "Replace a physical tape library, keep backup software",
+            "answer": "Tape Gateway"
+          },
+          {
+            "prompt": "S3 objects with unpredictable access",
+            "answer": "S3 Intelligent-Tiering"
+          },
+          {
+            "prompt": "Archive that can wait up to 48 hours for retrieval",
+            "answer": "S3 Glacier Deep Archive"
+          },
+          {
+            "prompt": "Pool Lambda connections to a relational database",
+            "answer": "Amazon RDS Proxy"
+          },
+          {
+            "prompt": "Hub for dozens of VPCs and VPN connections",
+            "answer": "AWS Transit Gateway"
+          },
+          {
+            "prompt": "Interruptible, retryable batch compute",
+            "answer": "Spot Instances"
+          },
+          {
+            "prompt": "Static anycast IPs for a non-HTTP game, no caching",
+            "answer": "AWS Global Accelerator"
+          },
+          {
+            "prompt": "Relational database idle most of the day",
+            "answer": "Aurora Serverless v2"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

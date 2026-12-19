@@ -1,0 +1,178 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-az900-storage-choice",
+      "title": "Pick the Azure storage option",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the storage service, tier, or redundancy option that fits each description.",
+      "params": {
+        "question": "Which Azure storage option fits: {prompt}?",
+        "items": [
+          {
+            "prompt": "Rarely read compliance data; retrieval can take hours",
+            "answer": "Archive tier"
+          },
+          {
+            "prompt": "Website images read constantly",
+            "answer": "Hot tier"
+          },
+          {
+            "prompt": "Short-term backups kept at least 30 days and read only occasionally",
+            "answer": "Cool tier"
+          },
+          {
+            "prompt": "Three copies in a single datacenter",
+            "answer": "LRS"
+          },
+          {
+            "prompt": "Three copies across availability zones in one region",
+            "answer": "ZRS"
+          },
+          {
+            "prompt": "Zone copies in primary plus a copy in a secondary region",
+            "answer": "GZRS"
+          },
+          {
+            "prompt": "SMB file share hosted in the cloud",
+            "answer": "Azure Files"
+          },
+          {
+            "prompt": "Messages passed between application components",
+            "answer": "Azure Queues"
+          },
+          {
+            "prompt": "OS and data volumes for virtual machines",
+            "answer": "Azure Disks"
+          },
+          {
+            "prompt": "Schemaless NoSQL key-attribute data",
+            "answer": "Azure Tables"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-az900-hierarchy",
+      "title": "Azure management hierarchy",
+      "labType": "sequence",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 1,
+      "instructions": "Arrange the levels from the broadest scope to the narrowest.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the Azure management levels in order from top to bottom.",
+            "steps": [
+              "Root management group",
+              "Management group",
+              "Subscription",
+              "Resource group",
+              "Resource"
+            ],
+            "note": "Policy and RBAC assignments are inherited downward."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-az900-governance-tool-picker",
+      "title": "Pick the Azure management tool",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.1",
+        "3.2",
+        "3.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the Azure tool or feature that best meets each need.",
+      "params": {
+        "question": "Which Azure tool or feature should you use to {prompt}?",
+        "reverseQuestion": "What is a typical use of {answer}?",
+        "items": [
+          {
+            "prompt": "estimate the cost of resources before deploying",
+            "answer": "Azure pricing calculator"
+          },
+          {
+            "prompt": "break down last month's actual spending by resource group",
+            "answer": "Cost analysis"
+          },
+          {
+            "prompt": "get alerted when spending hits a threshold",
+            "answer": "Budgets in Cost Management"
+          },
+          {
+            "prompt": "block deployments outside approved regions",
+            "answer": "Azure Policy"
+          },
+          {
+            "prompt": "prevent accidental deletion of a resource group",
+            "answer": "Resource lock"
+          },
+          {
+            "prompt": "discover and classify sensitive data across clouds",
+            "answer": "Microsoft Purview"
+          },
+          {
+            "prompt": "get free best-practice recommendations",
+            "answer": "Azure Advisor"
+          },
+          {
+            "prompt": "learn if an Azure incident affects your regions",
+            "answer": "Azure Service Health"
+          },
+          {
+            "prompt": "query logs from many VMs with KQL",
+            "answer": "Log Analytics"
+          },
+          {
+            "prompt": "find slow requests and dependencies in a web app",
+            "answer": "Application Insights"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-az900-defense-in-depth-layers",
+      "title": "Defense-in-depth layers",
+      "labType": "sequence",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Order the defense-in-depth layers from the outermost to the innermost.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the seven defense-in-depth layers in order, from outermost to innermost.",
+            "steps": [
+              "Physical security",
+              "Identity and access",
+              "Perimeter",
+              "Network",
+              "Compute",
+              "Application",
+              "Data"
+            ],
+            "note": "Data sits at the center because it is what attackers ultimately want."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

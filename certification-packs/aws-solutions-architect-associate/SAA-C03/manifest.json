@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "aws-solutions-architect-associate",
+  "name": "AWS Solutions Architect Associate",
+  "description": "Study pack for the AWS Certified Solutions Architect - Associate (SAA-C03) exam: secure, resilient, high-performing and cost-optimized architectures. Original, community-maintained content mapped to the published exam guide.",
+  "vendor": {
+    "name": "Amazon Web Services",
+    "url": "https://aws.amazon.com/"
+  },
+  "certification": {
+    "name": "AWS Certified Solutions Architect - Associate",
+    "level": "Associate"
+  },
+  "exam": {
+    "code": "SAA-C03",
+    "status": "current",
+    "launchDate": "2022-08-30",
+    "retirementNote": "No successor (e.g. SAA-C04) is announced on aws.amazon.com or in the exam guide as of 2026-12-19; third-party sites claiming an SAA-C04 are not corroborated by AWS. AWS notes the Italian language vers",
+    "durationMinutes": 130,
+    "maxQuestions": 65,
+    "questionFormats": [
+      "multiple-choice",
+      "multiple-response"
+    ],
+    "passingScore": {
+      "score": 720,
+      "scaleMin": 100,
+      "scaleMax": 1000
+    },
+    "officialUrl": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "verification": {
+      "status": "verified",
+      "source": "Domains, weights, task statements and Knowledge/Skills bullets copied verbatim from the official AWS exam guide on docs.aws.amazon.com (fetched 2026-12-19). SAA task statements are titled 'Task 1.1: ...' without trailing periods in the guide. 65 questions = 50 scored + 15 unscore",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "version": "0.1.0",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by Amazon Web Services, Inc. AWS and the AWS certification names are trademarks of Amazon.com, Inc. or its affiliates. Practice content in this pack is original and is not taken from any AWS exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "2a3217c342f9a61eb4c4151cc37813617de3b9efd875d217b9336c12fe1b4181"
+    },
+    "README.md": {
+      "sha256": "47d9997ad29a4f19a6241a44c5724e07c968acc4b0aeff6c458cfd844ed4406f"
+    },
+    "attribution.json": {
+      "sha256": "702de459b9e54068af2ad16b7934403a8e8b07b322b62b84ef1e1e94cf498ce4"
+    },
+    "flashcards.json": {
+      "sha256": "9ac9a3d3223d61a70626d849aa0bdbee9a5a65592a4ddca45dbb18526e62a480"
+    },
+    "labs.json": {
+      "sha256": "936d3e746c0ddc30258b13068e146bdbcddb6434513bf04a4f8770b7a6c36e38"
+    },
+    "lessons.json": {
+      "sha256": "5302139e56aa6b17f74609e20e3489ecd8c986700b55583e62e4628d1cbace98"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "8840402ccb95045f97406d0f72a0a0f856ad4e431587f91e7d20a0b41cace927"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "566f1278a90ef3c5fe6de322f87b25a858d1585fbb08a07759f0cdc87a96700e"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "bab28ab94bfa6af3ac716a65a7c8b6691edebffa6d7e15f649e6fbba27e4d383"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "8cc36bca8c02a0f6e54392ad3606049376095ef5cffa52eef911e4fb026b514c"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "e22c9a42b399e2a14bedacb4bedc0a5522e86f90809a7ad6ad6440a4b4dfc023"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "c422fa3f69bf6cc1ef6ad104ae1e7e26ca372ad1abf30b2ffe2a8081732f4dab"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "a5d1d899500a7b7441c2828db1ed9180f37958a5e8a8ce96f338930934fb5358"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "c544fea8aceb36b1fdb17344714160bac8c5e0af981ebe86073e848c7d2b9397"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "636a7328d34f15bdd37469b072f410c8101800aaa5d7bce9aafe72934cdf8d03"
+    },
+    "lessons/lesson-3-5.md": {
+      "sha256": "a0392d6810dc9e7f46f49aa59be9da752e3e507b2fbadd1ff9c6aa26a119c69c"
+    },
+    "lessons/lesson-4-1.md": {
+      "sha256": "5fc4336043dc0663294ffa31a95e460ad067c6ed8a85a6f1f69183aee530de09"
+    },
+    "lessons/lesson-4-2.md": {
+      "sha256": "0c59171cc6d943efcd4e7708c7d0452eeb4621d4964158fa1834bbee3660e31b"
+    },
+    "lessons/lesson-4-3.md": {
+      "sha256": "16c7e89e81c63932ea72fe83db44a6ea742ab4127ce6cac3d49da0f58159f97e"
+    },
+    "lessons/lesson-4-4.md": {
+      "sha256": "f6951e45b2b000f1dc3211fe3e3d2f5027c5805c5bc213dd42f2e0445608cefd"
+    },
+    "objectives.json": {
+      "sha256": "0e166dd103cd08c4a72c3de548560d3a1b6193132fc2035270a81782bdfa94b3"
+    },
+    "questions.json": {
+      "sha256": "ed33af1fdbb3cefa140f1aaa4649af55ba86875d251c8aa3d08566d6e2b56c0c"
+    },
+    "resources.json": {
+      "sha256": "a09bfa8daead18dc87bba34316f98c375524827fe6eef0cd4b94fd9f5d797271"
+    }
+  }
+}

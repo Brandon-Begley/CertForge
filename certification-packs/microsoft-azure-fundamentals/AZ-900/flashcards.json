@@ -1,0 +1,1547 @@
+{
+  "$schema": "../../../docs/schemas/flashcards.schema.json",
+  "items": [
+    {
+      "revision": 1,
+      "id": "fc-1.1-01",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Cloud computing",
+      "back": "The delivery of computing services such as servers, storage, networking, databases, and software over the internet, provisioned on demand and billed by use.",
+      "tags": [
+        "cloud-basics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-02",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which responsibilities always stay with the customer under the shared responsibility model?",
+      "back": "Information and data, devices (phones and PCs), and accounts and identities.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-03",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which responsibilities always belong to the cloud provider?",
+      "back": "The physical datacenter, physical network, and physical hosts.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-04",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Public vs private cloud",
+      "back": "Public cloud is run by a provider and shared by many customers with no upfront cost. Private cloud is used by a single organization, giving full control but requiring it to buy and maintain the infrastructure.",
+      "tags": [
+        "cloud-models"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-05",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Hybrid cloud",
+      "back": "A combination of public and private cloud environments connected so workloads and data can interoperate, such as keeping regulated systems on-premises and running others in Azure.",
+      "tags": [
+        "cloud-models"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-06",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What does Azure Arc do?",
+      "back": "It lets you manage servers, Kubernetes clusters, and databases running on-premises or in other clouds from Azure, applying Azure policy, monitoring, and governance to them.",
+      "tags": [
+        "hybrid"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-07",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "CapEx vs OpEx",
+      "back": "CapEx is upfront spending on physical infrastructure that is depreciated over time. OpEx is ongoing spending on services as you use them; the cloud's consumption-based model is OpEx.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-08",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Azure Reservations vs Azure savings plan for compute",
+      "back": "Reservations commit to a specific resource type in a region for one or three years. A savings plan commits to a fixed hourly compute spend for one or three years and applies flexibly across sizes and regions.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-09",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Spot virtual machines",
+      "back": "VMs that use spare Azure capacity at a deep discount but can be evicted when Azure needs the capacity back. Best for interruptible workloads.",
+      "tags": [
+        "pricing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.1-10",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Serverless computing",
+      "back": "Running code or workflows without provisioning or managing servers; the provider handles scaling and infrastructure and you usually pay per execution. Examples: Azure Functions, Azure Logic Apps.",
+      "tags": [
+        "serverless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-01",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "High availability",
+      "back": "Keeping an application running and accessible with minimal downtime, even when individual components fail, by removing single points of failure.",
+      "tags": [
+        "availability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-02",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Service-level agreement (SLA)",
+      "back": "Microsoft's formal commitment to a level of uptime for a service, with service credits if it is not met. Values vary by service and configuration.",
+      "tags": [
+        "availability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-03",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Vertical scaling",
+      "back": "Changing the capacity of a single resource, such as adding CPUs or memory to a VM (scale up) or reducing them (scale down).",
+      "tags": [
+        "scalability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-04",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Horizontal scaling",
+      "back": "Changing the number of resources, such as adding VM instances (scale out) or removing them (scale in).",
+      "tags": [
+        "scalability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-05",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Elasticity",
+      "back": "Automatically adding or removing resources as demand changes, for example with autoscale rules.",
+      "tags": [
+        "scalability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-06",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Reliability",
+      "back": "The ability of a system to recover from failures and keep functioning, supported in Azure by multiple regions, availability zones, and built-in replication.",
+      "tags": [
+        "reliability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-07",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Pricing Calculator vs Microsoft Cost Management",
+      "back": "The Pricing Calculator estimates the cost of Azure services you plan to deploy, before you deploy them. Microsoft Cost Management tracks actual spending after deployment, with cost analysis, budgets, and alerts.",
+      "tags": [
+        "predictability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-08",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Which Azure features support governance?",
+      "back": "Azure Policy to enforce rules, templates for standardized deployments, resource locks to prevent accidental changes, and compliance reporting.",
+      "tags": [
+        "governance"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-09",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Management of the cloud",
+      "back": "Managing resources themselves: autoscaling, deploying from templates, monitoring health, replacing failed resources, and alerting on metrics.",
+      "tags": [
+        "manageability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.2-10",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Management in the cloud",
+      "back": "The interfaces used to manage Azure: the portal, Azure CLI, Azure PowerShell, REST APIs, Cloud Shell, and Microsoft Copilot in Azure.",
+      "tags": [
+        "manageability"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-01",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Infrastructure as a service (IaaS)",
+      "back": "The provider supplies physical hardware, networking, and virtualization; the customer manages the OS, middleware, applications, and data. Example: Azure Virtual Machines.",
+      "tags": [
+        "iaas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-02",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Platform as a service (PaaS)",
+      "back": "The provider manages infrastructure, OS, and runtime; the customer brings application code and data. Examples: Azure App Service, Azure SQL Database.",
+      "tags": [
+        "paas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-03",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Software as a service (SaaS)",
+      "back": "A complete application delivered over the internet and managed entirely by the provider; the customer uses and configures it. Example: Microsoft 365.",
+      "tags": [
+        "saas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-04",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Which service type gives the most control and most responsibility?",
+      "back": "IaaS. SaaS gives the least of both, and PaaS sits in between.",
+      "tags": [
+        "comparison"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-05",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Lift-and-shift migration fits which service type?",
+      "back": "IaaS, because existing servers can be moved to Azure VMs with the same configuration and no code changes.",
+      "tags": [
+        "iaas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-06",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Who patches the OS in PaaS?",
+      "back": "The cloud provider. The customer manages only the application code, data, and access.",
+      "tags": [
+        "paas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-07",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Typical PaaS use cases",
+      "back": "Development frameworks for building and deploying apps without managing servers, and analytics or business intelligence using managed data services.",
+      "tags": [
+        "paas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-08",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Typical SaaS use cases",
+      "back": "Email and messaging, business productivity apps, finance and expense tracking, and customer relationship management.",
+      "tags": [
+        "saas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-09",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What does the customer still manage in SaaS?",
+      "back": "Its data, its users' accounts and identities, and the devices used to access the service.",
+      "tags": [
+        "shared-responsibility"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-1.3-10",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Main disadvantage of PaaS compared with IaaS",
+      "back": "Less control: you cannot customize the underlying OS or install arbitrary host software, and apps must fit supported runtimes.",
+      "tags": [
+        "comparison"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-01",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Azure region",
+      "back": "A geographical area containing one or more datacenters connected by a low-latency network. You choose a region when deploying most resources.",
+      "tags": [
+        "regions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-02",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Availability zone",
+      "back": "A physically separate location within an Azure region made of one or more datacenters with independent power, cooling, and networking. Zone-enabled regions have at least three.",
+      "tags": [
+        "zones"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-03",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Zonal vs zone-redundant services",
+      "back": "Zonal services are pinned to a specific zone (such as a VM in zone 1). Zone-redundant services are replicated across zones automatically by the platform.",
+      "tags": [
+        "zones"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-04",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Benefits of region pairs",
+      "back": "Sequential platform updates, prioritized recovery of one region in a pair during a broad outage, and data residency within the same geography (with rare exceptions).",
+      "tags": [
+        "regions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-05",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Azure sovereign regions",
+      "back": "Isolated Azure instances for legal or compliance needs: Azure Government for US government agencies, and Azure operated by 21Vianet in China.",
+      "tags": [
+        "regions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-06",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Azure resource",
+      "back": "Any manageable item you create in Azure, such as a VM, virtual network, storage account, or database.",
+      "tags": [
+        "management"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-07",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Key rules for resource groups",
+      "back": "Each resource belongs to exactly one resource group, groups cannot be nested, resources can be moved between groups, and deleting a group deletes everything in it.",
+      "tags": [
+        "resource-groups"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-08",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Two boundaries provided by a subscription",
+      "back": "A billing boundary (separate invoices and cost reporting) and an access control boundary (separate access management policies).",
+      "tags": [
+        "subscriptions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-09",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Management group",
+      "back": "A container above subscriptions used to apply Azure Policy and RBAC to many subscriptions at once. Management groups can be nested, and each subscription has one parent.",
+      "tags": [
+        "management-groups"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.1-10",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Azure management hierarchy, top to bottom",
+      "back": "Root management group, management groups, subscriptions, resource groups, resources. Settings applied at a level are inherited by everything below.",
+      "tags": [
+        "hierarchy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-01",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Containers vs virtual machines",
+      "back": "VMs virtualize hardware and each run a full OS. Containers virtualize the OS, share the host kernel, and start faster with less overhead.",
+      "tags": [
+        "compute"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-02",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Azure Container Instances vs Azure Kubernetes Service",
+      "back": "ACI runs individual containers simply with no orchestrator to manage. AKS is a managed Kubernetes service for orchestrating many containers at scale.",
+      "tags": [
+        "containers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-03",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Azure Virtual Machine Scale Sets",
+      "back": "A service for deploying and managing a group of identical, load-balanced VMs that can scale in or out automatically.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-04",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Fault domain vs update domain",
+      "back": "A fault domain is a group of hardware sharing power and network, protecting against hardware failure. An update domain is a group of VMs rebooted together during planned maintenance.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-05",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Azure Virtual Desktop",
+      "back": "A desktop and app virtualization service that delivers Windows desktops and apps from Azure to users on almost any device, with Windows multi-session support.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-06",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Resources used by an Azure VM",
+      "back": "A size, an OS disk (plus optional data disks), a network interface, a virtual network and subnet, and optionally a public IP and network security group.",
+      "tags": [
+        "vm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-07",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Virtual network peering",
+      "back": "Connects two Azure virtual networks privately over the Microsoft backbone, within or across regions (global peering). It is not transitive by default.",
+      "tags": [
+        "networking"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-08",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Three VPN Gateway connection types",
+      "back": "Site-to-site (on-premises network to Azure), point-to-site (individual devices to Azure), and network-to-network (VNet to VNet).",
+      "tags": [
+        "networking"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-09",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Azure ExpressRoute",
+      "back": "A private connection from on-premises networks to Microsoft cloud services through a connectivity provider. Traffic does not cross the public internet.",
+      "tags": [
+        "networking"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.2-10",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Private endpoint",
+      "back": "A network interface with a private IP from your virtual network that connects privately to an Azure service through Azure Private Link, allowing public access to be disabled.",
+      "tags": [
+        "networking"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-01",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Five Azure Storage data services",
+      "back": "Azure Blobs (objects), Azure Files (SMB/NFS shares), Azure Queues (messages), Azure Tables (NoSQL key-attribute data), and Azure Disks (VM block volumes).",
+      "tags": [
+        "storage-services"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-02",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Recommended default storage account type",
+      "back": "Standard general-purpose v2, which supports blobs, files, queues, and tables with all redundancy options.",
+      "tags": [
+        "storage-accounts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-03",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Storage account naming rules",
+      "back": "Globally unique across Azure, 3 to 24 characters, lowercase letters and numbers only, because the name forms the service endpoint URL.",
+      "tags": [
+        "storage-accounts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-04",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Blob access tiers and minimum retention",
+      "back": "Hot (none), Cool (30 days), Cold (90 days), Archive (180 days). Archive is offline and must be rehydrated before reading.",
+      "tags": [
+        "tiers"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-05",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "LRS vs ZRS",
+      "back": "LRS keeps three copies in a single datacenter. ZRS keeps three copies across three availability zones in the primary region.",
+      "tags": [
+        "redundancy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-06",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "GRS vs GZRS",
+      "back": "Both add an asynchronous copy in a secondary region. GRS uses LRS in the primary region; GZRS uses ZRS in the primary region.",
+      "tags": [
+        "redundancy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-07",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What does the RA- prefix add (RA-GRS, RA-GZRS)?",
+      "back": "Read access to the data in the secondary region at any time, not only after a failover.",
+      "tags": [
+        "redundancy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-08",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "AzCopy vs Azure Storage Explorer",
+      "back": "AzCopy is a command-line utility for copying data to, from, and between storage accounts. Storage Explorer is a graphical desktop app that uses AzCopy behind the scenes.",
+      "tags": [
+        "data-movement"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-09",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Azure File Sync",
+      "back": "Synchronizes Windows Server file shares with Azure Files, turning the server into a local cache, with cloud tiering for infrequently used files.",
+      "tags": [
+        "data-movement"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.3-10",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Azure Migrate vs Azure Data Box",
+      "back": "Azure Migrate is a hub to discover, assess, and migrate servers, databases, and web apps. Azure Data Box is a physical device shipped to you for offline transfer of large data volumes.",
+      "tags": [
+        "migration"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-01",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is Microsoft Entra ID?",
+      "back": "Microsoft's cloud-based identity and access management service (formerly Azure Active Directory). It authenticates users and apps for Azure, Microsoft 365, and SaaS applications.",
+      "tags": [
+        "entra-id"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-02",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does Microsoft Entra Domain Services provide?",
+      "back": "A managed domain with domain join, Group Policy, LDAP, and Kerberos/NTLM, without you deploying or maintaining domain controllers. Useful for legacy apps moved to Azure.",
+      "tags": [
+        "entra-ds"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-03",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Single sign-on (SSO)",
+      "back": "Signing in once to access many applications. It reduces the number of passwords users manage and lets IT remove access everywhere by disabling one identity.",
+      "tags": [
+        "authentication"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-04",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What makes authentication multifactor?",
+      "back": "It requires two or more different types of evidence: something you know, something you have, and something you are. Two passwords are still a single factor type.",
+      "tags": [
+        "mfa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-05",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Name three passwordless options in Microsoft Entra ID.",
+      "back": "Windows Hello for Business, the Microsoft Authenticator app, and FIDO2 security keys or passkeys.",
+      "tags": [
+        "passwordless"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-06",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is B2B collaboration in Microsoft Entra External ID?",
+      "back": "A way to invite partners and contractors as guest users who sign in with their own identities, while you control which resources they can reach.",
+      "tags": [
+        "external-identities"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-07",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "How does Microsoft Entra Conditional Access work?",
+      "back": "It evaluates signals such as user, location, device, app, and risk at sign-in, then decides to allow, require MFA or a compliant device, or block.",
+      "tags": [
+        "conditional-access"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-08",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What three parts make up an Azure RBAC role assignment?",
+      "back": "A security principal (who), a role definition (what actions), and a scope (where: management group, subscription, resource group, or resource).",
+      "tags": [
+        "rbac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-09",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "The three principles of Zero Trust",
+      "back": "Verify explicitly, use least privilege access, and assume breach.",
+      "tags": [
+        "zero-trust"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-2.4-10",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is Microsoft Defender for Cloud?",
+      "back": "A cloud-native application protection platform that provides security posture management with a secure score, threat protection for workloads, and DevOps security across Azure, other clouds, and on-premises.",
+      "tags": [
+        "defender-for-cloud"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-01",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "List four factors that affect Azure costs.",
+      "back": "Any four of: resource type and tier, consumption, maintenance (leftover resources), geography/region, network traffic, subscription type, and Azure Marketplace purchases.",
+      "tags": [
+        "cost-factors"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-02",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Is data ingress or egress generally billed in Azure?",
+      "back": "Egress (data leaving Azure) and traffic between regions or zones is generally billed. Ingress (data coming into Azure) is generally free.",
+      "tags": [
+        "bandwidth"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-03",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is the Azure pricing calculator used for?",
+      "back": "Estimating the cost of Azure resources you plan to deploy, by choosing region, tier, billing option, and support. No Azure account is required.",
+      "tags": [
+        "pricing-calculator"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-04",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Pricing calculator vs cost analysis",
+      "back": "The pricing calculator estimates the cost of planned Azure resources before deployment and needs no account. Cost analysis in Microsoft Cost Management shows actual and forecast spending for resources you already run. (The standalone TCO calculator has been retired.)",
+      "tags": [
+        "pricing-calculator"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-05",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What are Azure reservations?",
+      "back": "A one- or three-year commitment to a specific resource type and region in exchange for a discounted rate compared with pay-as-you-go.",
+      "tags": [
+        "reservations"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-06",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is Azure Hybrid Benefit?",
+      "back": "A licensing benefit that lets you reuse eligible Windows Server and SQL Server licenses in Azure so you do not pay for those licenses again.",
+      "tags": [
+        "hybrid-benefit"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-07",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does Microsoft Cost Management provide?",
+      "back": "Cost analysis, budgets, alerts, recommendations, and exports to understand, monitor, and control Azure spending.",
+      "tags": [
+        "cost-management"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-08",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Does reaching a budget stop Azure resources?",
+      "back": "No. A budget sends alerts at defined thresholds. Resources keep running unless you attach automation through an action group.",
+      "tags": [
+        "budgets"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-09",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is a tag in Azure?",
+      "back": "A name-value pair of metadata applied to a resource, resource group, or subscription, such as costCenter = 4471, used for organizing, reporting, and automation.",
+      "tags": [
+        "tags"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.1-10",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Do resources inherit tags from their resource group?",
+      "back": "Not by default. Apply tags to resources directly or use Azure Policy to inherit or require them.",
+      "tags": [
+        "tags"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-01",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is Microsoft Purview?",
+      "back": "A family of data governance, security, risk, and compliance solutions that discover, classify, catalog, and protect data across on-premises, multicloud, and SaaS sources.",
+      "tags": [
+        "purview"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-02",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Give two examples of Microsoft Purview capabilities.",
+      "back": "Any two of: Data Map scanning and classification, data lineage, Unified Catalog, sensitivity labels, data loss prevention, eDiscovery, Audit, Insider Risk Management.",
+      "tags": [
+        "purview"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-03",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is Azure Policy?",
+      "back": "A service that creates, assigns, and evaluates rules for resource configuration, reports compliance, and can block, modify, or remediate non-compliant resources.",
+      "tags": [
+        "azure-policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-04",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is an Azure Policy initiative?",
+      "back": "A group of related policy definitions managed and assigned together, often to meet a regulatory standard.",
+      "tags": [
+        "azure-policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-05",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Azure Policy Deny vs Audit effect",
+      "back": "Deny blocks a non-compliant create or update request. Audit allows it but reports the resource as non-compliant.",
+      "tags": [
+        "azure-policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-06",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Azure Policy vs Azure RBAC",
+      "back": "Azure Policy controls what resources may look like and where they can be deployed. RBAC controls which users can perform which actions.",
+      "tags": [
+        "azure-policy",
+        "rbac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-07",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What are the two resource lock levels?",
+      "back": "CanNotDelete (Delete in the portal), which allows changes but blocks deletion, and ReadOnly, which blocks both changes and deletion.",
+      "tags": [
+        "locks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-08",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Do resource locks apply to subscription Owners?",
+      "back": "Yes. Locks apply to all users and roles. Someone with permission to manage locks must remove the lock before the blocked action can happen.",
+      "tags": [
+        "locks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-09",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Are resource locks inherited?",
+      "back": "Yes. A lock on a subscription or resource group applies to all resources within it.",
+      "tags": [
+        "locks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.2-10",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is a remediation task in Azure Policy?",
+      "back": "A task that brings existing non-compliant resources into compliance for policies with the Modify or DeployIfNotExists effect.",
+      "tags": [
+        "azure-policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-01",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is the Azure portal?",
+      "back": "A web-based, unified console for creating, managing, and monitoring Azure resources, with customizable dashboards.",
+      "tags": [
+        "portal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-02",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is Azure Cloud Shell?",
+      "back": "A browser-based, already-authenticated shell offering Bash or PowerShell, with Azure CLI, Azure PowerShell, and other tools preinstalled.",
+      "tags": [
+        "cloud-shell"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-03",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Azure CLI vs Azure PowerShell command style",
+      "back": "Azure CLI uses az commands, such as az group create. Azure PowerShell uses Verb-AzNoun cmdlets, such as New-AzResourceGroup.",
+      "tags": [
+        "cli",
+        "powershell"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-04",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does Azure Arc do?",
+      "back": "It extends Azure management to servers, Kubernetes clusters, and data services outside Azure by projecting them into Azure Resource Manager, without migrating them.",
+      "tags": [
+        "arc"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-05",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What can you apply to an Azure Arc-enabled server?",
+      "back": "Azure tools such as resource groups, tags, Azure RBAC, Azure Policy, Azure Monitor, and Microsoft Defender for Cloud.",
+      "tags": [
+        "arc"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-06",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is infrastructure as code (IaC)?",
+      "back": "Defining infrastructure in text files that can be version-controlled, reviewed, and deployed automatically and repeatably.",
+      "tags": [
+        "iac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-07",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Declarative vs imperative IaC",
+      "back": "Declarative describes the desired end state (ARM templates, Bicep, Terraform). Imperative lists the exact steps to run (scripts of CLI or PowerShell commands).",
+      "tags": [
+        "iac"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-08",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is Azure Resource Manager (ARM)?",
+      "back": "The deployment and management service for Azure. Every request from every tool passes through it, so RBAC, tags, policy, and locks apply consistently.",
+      "tags": [
+        "arm"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-09",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What format are ARM templates written in?",
+      "back": "JSON. They declare parameters, variables, resources, and outputs for a deployment.",
+      "tags": [
+        "arm-templates"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.3-10",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is Bicep?",
+      "back": "A Microsoft declarative language for deploying Azure resources that is simpler than JSON and compiles to an ARM template.",
+      "tags": [
+        "bicep"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-01",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does Azure Advisor do?",
+      "back": "It analyzes resource configuration and usage and gives free, personalized best-practice recommendations.",
+      "tags": [
+        "advisor"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-02",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "The five Azure Advisor categories",
+      "back": "Reliability, security, performance, cost, and operational excellence.",
+      "tags": [
+        "advisor"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-03",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What three views make up Azure Service Health?",
+      "back": "Azure status (global, public), Service Health (personalized to your services and regions), and Resource Health (individual resources).",
+      "tags": [
+        "service-health"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-04",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What event types does Service Health report?",
+      "back": "Service issues, planned maintenance, health advisories, and security advisories.",
+      "tags": [
+        "service-health"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-05",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is Azure Monitor?",
+      "back": "The platform that collects, analyzes, and acts on metrics and logs from Azure, on-premises, and multicloud resources and applications.",
+      "tags": [
+        "monitor"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-06",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Metrics vs logs in Azure Monitor",
+      "back": "Metrics are numeric values collected at regular intervals, good for near real-time charts and alerts. Logs are event records stored in a Log Analytics workspace and queried.",
+      "tags": [
+        "monitor"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-07",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is Log Analytics?",
+      "back": "The Azure portal tool for writing Kusto Query Language (KQL) queries against log data in a Log Analytics workspace.",
+      "tags": [
+        "log-analytics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-08",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What can an Azure Monitor alert rule be based on?",
+      "back": "Metrics, log search query results, or activity log events, including Service Health events.",
+      "tags": [
+        "alerts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-09",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is an action group?",
+      "back": "A reusable set of notifications and actions, such as email, SMS, webhook, Azure Function, or Logic App, that runs when an alert fires.",
+      "tags": [
+        "alerts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "revision": 1,
+      "id": "fc-3.4-10",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is Application Insights?",
+      "back": "The application performance monitoring feature of Azure Monitor. It tracks requests, response times, failures, dependencies, exceptions, and page views for apps in Azure or elsewhere.",
+      "tags": [
+        "app-insights"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

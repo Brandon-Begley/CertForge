@@ -1,0 +1,301 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-clf-7rs-migration",
+      "title": "Match the migration strategy",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the migration strategy described in each example.",
+      "params": {
+        "question": "Which migration strategy is this: {prompt}?",
+        "items": [
+          {
+            "prompt": "Move web servers to EC2 without code changes",
+            "answer": "Rehost"
+          },
+          {
+            "prompt": "Lift and shift",
+            "answer": "Rehost"
+          },
+          {
+            "prompt": "Move a self-managed MySQL database to Amazon RDS",
+            "answer": "Replatform"
+          },
+          {
+            "prompt": "Lift, tinker, and shift",
+            "answer": "Replatform"
+          },
+          {
+            "prompt": "Rebuild a monolith as containers and Lambda functions",
+            "answer": "Refactor"
+          },
+          {
+            "prompt": "Replace an on-premises CRM with a SaaS CRM",
+            "answer": "Repurchase"
+          },
+          {
+            "prompt": "Turn off a reporting tool nobody uses",
+            "answer": "Retire"
+          },
+          {
+            "prompt": "Keep a mainframe on premises for now",
+            "answer": "Retain"
+          },
+          {
+            "prompt": "Move VMware workloads to VMware Cloud on AWS unchanged",
+            "answer": "Relocate"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-clf-security-and-infra-services",
+      "title": "Match the AWS service to its job",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.2",
+        "2.3",
+        "2.4",
+        "3.2"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the AWS service that does each job.",
+      "params": {
+        "question": "Which AWS service {prompt}?",
+        "reverseQuestion": "What is {answer} mainly used for?",
+        "items": [
+          {
+            "prompt": "records API calls for auditing",
+            "answer": "AWS CloudTrail"
+          },
+          {
+            "prompt": "tracks resource configuration history and compliance rules",
+            "answer": "AWS Config"
+          },
+          {
+            "prompt": "provides downloadable AWS compliance reports",
+            "answer": "AWS Artifact"
+          },
+          {
+            "prompt": "scans EC2 and container images for vulnerabilities",
+            "answer": "Amazon Inspector"
+          },
+          {
+            "prompt": "detects threats by analyzing logs",
+            "answer": "Amazon GuardDuty"
+          },
+          {
+            "prompt": "blocks SQL injection in web requests",
+            "answer": "AWS WAF"
+          },
+          {
+            "prompt": "protects against DDoS attacks",
+            "answer": "AWS Shield"
+          },
+          {
+            "prompt": "manages firewall rules across all accounts",
+            "answer": "AWS Firewall Manager"
+          },
+          {
+            "prompt": "stores and automatically rotates secrets",
+            "answer": "AWS Secrets Manager"
+          },
+          {
+            "prompt": "gives workforce SSO across many accounts",
+            "answer": "AWS IAM Identity Center"
+          },
+          {
+            "prompt": "finds sensitive data in S3 buckets",
+            "answer": "Amazon Macie"
+          },
+          {
+            "prompt": "caches content at edge locations",
+            "answer": "Amazon CloudFront"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-clf-ai-analytics-match",
+      "title": "Match the AWS AI or analytics service to its task",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the AWS service that performs each task.",
+      "params": {
+        "question": "Which AWS service is used to {prompt}?",
+        "reverseQuestion": "What task is {answer} used for?",
+        "items": [
+          {
+            "prompt": "convert speech to text",
+            "answer": "Amazon Transcribe"
+          },
+          {
+            "prompt": "convert text to lifelike speech",
+            "answer": "Amazon Polly"
+          },
+          {
+            "prompt": "build a chatbot or voice bot",
+            "answer": "Amazon Lex"
+          },
+          {
+            "prompt": "detect sentiment in customer reviews",
+            "answer": "Amazon Comprehend"
+          },
+          {
+            "prompt": "identify objects and unsafe content in images",
+            "answer": "Amazon Rekognition"
+          },
+          {
+            "prompt": "extract fields and tables from scanned forms",
+            "answer": "Amazon Textract"
+          },
+          {
+            "prompt": "build, train and deploy custom ML models",
+            "answer": "Amazon SageMaker AI"
+          },
+          {
+            "prompt": "run SQL directly on data in S3",
+            "answer": "Amazon Athena"
+          },
+          {
+            "prompt": "catalog schemas and run serverless ETL",
+            "answer": "AWS Glue"
+          },
+          {
+            "prompt": "ingest real-time streaming data",
+            "answer": "Amazon Kinesis Data Streams"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-clf-storage-service-match",
+      "title": "Pick the AWS storage service",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the AWS storage service that best fits each need.",
+      "params": {
+        "question": "Which AWS storage service fits this need: {prompt}?",
+        "items": [
+          {
+            "prompt": "durable object storage for backups and data lakes",
+            "answer": "Amazon S3"
+          },
+          {
+            "prompt": "persistent block volume for one EC2 instance",
+            "answer": "Amazon EBS"
+          },
+          {
+            "prompt": "temporary scratch disk on the EC2 host",
+            "answer": "Instance store"
+          },
+          {
+            "prompt": "shared NFS file system for many Linux instances",
+            "answer": "Amazon EFS"
+          },
+          {
+            "prompt": "SMB file shares integrated with Active Directory",
+            "answer": "Amazon FSx for Windows File Server"
+          },
+          {
+            "prompt": "very fast parallel file system for HPC",
+            "answer": "Amazon FSx for Lustre"
+          },
+          {
+            "prompt": "on-premises file shares cached locally, stored in S3",
+            "answer": "AWS Storage Gateway"
+          },
+          {
+            "prompt": "central backup policies across many AWS services",
+            "answer": "AWS Backup"
+          },
+          {
+            "prompt": "managed NetApp ONTAP file system for NFS, SMB and iSCSI",
+            "answer": "Amazon FSx for NetApp ONTAP"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-clf-service-match",
+      "title": "Match the need to the AWS service",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.8",
+        "4.2"
+      ],
+      "difficulty": 2,
+      "instructions": "Name the AWS service that best meets each need.",
+      "params": {
+        "question": "Which AWS service fits this need: {prompt}?",
+        "reverseQuestion": "What is {answer} mainly used for?",
+        "items": [
+          {
+            "prompt": "Buffer work items between application tiers",
+            "answer": "Amazon SQS"
+          },
+          {
+            "prompt": "Push alerts to email and SMS subscribers",
+            "answer": "Amazon SNS"
+          },
+          {
+            "prompt": "Route events by rules and run scheduled jobs",
+            "answer": "Amazon EventBridge"
+          },
+          {
+            "prompt": "Run a cloud contact center",
+            "answer": "Amazon Connect"
+          },
+          {
+            "prompt": "Send transactional and marketing email",
+            "answer": "Amazon SES"
+          },
+          {
+            "prompt": "Trace requests across microservices",
+            "answer": "AWS X-Ray"
+          },
+          {
+            "prompt": "Provide full virtual desktops",
+            "answer": "Amazon WorkSpaces"
+          },
+          {
+            "prompt": "Connect and manage IoT devices",
+            "answer": "AWS IoT Core"
+          },
+          {
+            "prompt": "Estimate cost of a planned architecture",
+            "answer": "AWS Pricing Calculator"
+          },
+          {
+            "prompt": "Alert when forecasted spend exceeds a threshold",
+            "answer": "AWS Budgets"
+          },
+          {
+            "prompt": "Chart and forecast historical spending",
+            "answer": "AWS Cost Explorer"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

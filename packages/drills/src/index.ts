@@ -6,3 +6,4 @@ export * from "./registry";
 export * from "./check";
 export * from "./troubleshoot";
 export * from "./topology";
+export * from "./ios";

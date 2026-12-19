@@ -1,0 +1,953 @@
+{
+  "$schema": "../../../docs/schemas/resources.schema.json",
+  "items": [
+    {
+      "id": "az-104-study-guide",
+      "title": "Study guide for Exam AZ-104",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "format": "documentation",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Official skills measured, change log and study links."
+    },
+    {
+      "id": "az-104-practice-assessment",
+      "title": "Microsoft AZ-104 Practice Assessment (AI Skills Navigator)",
+      "provider": "Microsoft",
+      "url": "https://aka.ms/AZ104-PA",
+      "format": "practice_test",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free official practice assessment; sign-in required. Microsoft recommends this new experience."
+    },
+    {
+      "id": "az-104-practice-assessment-legacy",
+      "title": "Microsoft AZ-104 Practice Assessment (legacy, Microsoft Learn)",
+      "provider": "Microsoft Learn",
+      "url": "https://aka.ms/AZ104-LearnPA",
+      "format": "practice_test",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free; Microsoft says the legacy Learn assessments are no longer being updated."
+    },
+    {
+      "id": "az-104-exam-sandbox",
+      "title": "Microsoft certification exam sandbox",
+      "provider": "Microsoft",
+      "url": "https://aka.ms/examdemo",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Demo of the exam UI and item types (not exam content)."
+    },
+    {
+      "id": "az-104-instructor-led-course",
+      "title": "Course AZ-104T00-A: Microsoft Azure Administrator",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/courses/az-104t00",
+      "format": "course",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Instructor-led course outline; delivered by Microsoft training partners. The same content is free as self-paced learning paths."
+    },
+    {
+      "id": "az-104-path-prerequisites",
+      "title": "AZ-104: Prerequisites for Azure administrators",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-administrator-prerequisites/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 63,
+      "notes": "Official learning path: Cloud Shell and ARM templates."
+    },
+    {
+      "id": "az-104-mod-cloud-shell",
+      "title": "Introduction to Azure Cloud Shell",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-cloud-shell/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 20
+    },
+    {
+      "id": "az-104-mod-arm-templates",
+      "title": "Deploy Azure infrastructure by using JSON ARM templates",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-azure-resource-manager-template-vs-code/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 43
+    },
+    {
+      "id": "az-104-path-identities-governance",
+      "title": "AZ-104: Manage identities and governance in Azure",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-identities-governance/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 264
+    },
+    {
+      "id": "az-104-mod-entra-id",
+      "title": "Understand Microsoft Entra ID",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/understand-azure-active-directory/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 31
+    },
+    {
+      "id": "az-104-mod-identities",
+      "title": "Create, configure, and manage identities",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-configure-manage-identities/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 64
+    },
+    {
+      "id": "az-104-mod-core-architecture",
+      "title": "Describe the core architectural components of Azure",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 28
+    },
+    {
+      "id": "az-104-mod-policy-initiatives",
+      "title": "Azure Policy initiatives",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/sovereignty-policy-initiatives/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 73
+    },
+    {
+      "id": "az-104-mod-rbac",
+      "title": "Secure your Azure resources with Azure role-based access control (Azure RBAC)",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/secure-azure-resources-with-rbac/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 37
+    },
+    {
+      "id": "az-104-mod-sspr",
+      "title": "Allow users to reset their password with Microsoft Entra self-service password reset",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/allow-users-reset-their-password/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 31
+    },
+    {
+      "id": "az-104-path-storage",
+      "title": "AZ-104: Implement and manage storage in Azure",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-storage/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "2.2",
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 187
+    },
+    {
+      "id": "az-104-mod-storage-accounts",
+      "title": "Configure storage accounts",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-storage-accounts/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 47
+    },
+    {
+      "id": "az-104-mod-blob-storage",
+      "title": "Configure Azure Blob Storage",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-blob-storage/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 70
+    },
+    {
+      "id": "az-104-mod-storage-security",
+      "title": "Configure Azure Storage security",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-storage-security/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 34
+    },
+    {
+      "id": "az-104-mod-azure-files",
+      "title": "Configure Azure Files",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-azure-files-file-sync/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 36
+    },
+    {
+      "id": "az-104-path-compute",
+      "title": "AZ-104: Deploy and manage Azure compute resources",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-compute-resources/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 213
+    },
+    {
+      "id": "az-104-mod-vms",
+      "title": "Introduction to Azure virtual machines",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-virtual-machines/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 67
+    },
+    {
+      "id": "az-104-mod-vm-availability",
+      "title": "Configure virtual machine availability",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-virtual-machine-availability/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 41
+    },
+    {
+      "id": "az-104-mod-app-service-plans",
+      "title": "Configure Azure App Service plans",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-app-service-plans/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 24
+    },
+    {
+      "id": "az-104-mod-app-service",
+      "title": "Configure Azure App Service",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-azure-app-services/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 44
+    },
+    {
+      "id": "az-104-mod-container-instances",
+      "title": "Configure Azure Container Instances",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-azure-container-instances/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 37
+    },
+    {
+      "id": "az-104-path-networking",
+      "title": "AZ-104: Configure and manage virtual networks for Azure administrators",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-virtual-networks/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 270
+    },
+    {
+      "id": "az-104-mod-vnets",
+      "title": "Configure virtual networks",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-virtual-networks/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 42
+    },
+    {
+      "id": "az-104-mod-nsgs",
+      "title": "Configure network security groups",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-network-security-groups/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 43
+    },
+    {
+      "id": "az-104-mod-azure-dns",
+      "title": "Host your domain on Azure DNS",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/host-domain-azure-dns/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 43
+    },
+    {
+      "id": "az-104-mod-vnet-peering",
+      "title": "Configure Azure Virtual Network peering",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-vnet-peering/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 38
+    },
+    {
+      "id": "az-104-mod-routes",
+      "title": "Manage and control traffic flow in your Azure deployment with routes",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/control-network-traffic-flow-with-routes/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 50
+    },
+    {
+      "id": "az-104-mod-load-balancer",
+      "title": "Introduction to Azure Load Balancer",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-load-balancer/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "az-104-mod-app-gateway",
+      "title": "Introduction to Azure Application Gateway",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-application-gateway/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 18,
+      "notes": "In the official path; Application Gateway is not named in the current bullets."
+    },
+    {
+      "id": "az-104-mod-network-watcher",
+      "title": "Introduction to Azure Network Watcher",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-network-watcher/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1",
+        "5.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "az-104-path-monitor-backup",
+      "title": "AZ-104: Monitor and back up Azure resources",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [
+        "5.1",
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 88
+    },
+    {
+      "id": "az-104-mod-backup-intro",
+      "title": "Introduction to Azure Backup",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-azure-backup/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "az-104-mod-vm-backup",
+      "title": "Protect your virtual machines by using Azure Backup",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/protect-virtual-machines-with-azure-backup/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 35
+    },
+    {
+      "id": "az-104-mod-monitor-vms",
+      "title": "Monitor your Azure virtual machines with Azure Monitor",
+      "provider": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/modules/monitor-azure-vm-using-diagnostic-data/",
+      "format": "interactive",
+      "cost": "free",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 35
+    },
+    {
+      "id": "az-104-ms-exam-prep",
+      "title": "Prepare for Microsoft Certification Exam AZ-104: Microsoft Azure Administrator",
+      "provider": "Microsoft Learn",
+      "url": "https://www.youtube.com/watch?v=w_G1Rufop-s",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.1",
+        "4.2",
+        "4.3",
+        "5.1",
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "w_G1Rufop-s"
+      },
+      "estimatedMinutes": 50,
+      "notes": "Official exam-prep session linked from the certification page (aka.ms/AZ104-ExamPrep)."
+    },
+    {
+      "id": "az-104-savill-study-cram-v2",
+      "title": "AZ-104 Administrator Associate Study Cram v2",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=0Knf9nub4-k",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.1",
+        "4.2",
+        "4.3",
+        "5.1",
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "0Knf9nub4-k"
+      },
+      "estimatedMinutes": 242,
+      "notes": "Published Feb 2024, before the April 2026 skills update; still Savill's current AZ-104 cram."
+    },
+    {
+      "id": "az-104-savill-study-list",
+      "title": "AZ-104 Azure Administrator Study List (playlist)",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/playlist?list=PLlVtbbG169nGlGPWs9xaLKT1KfwqREHbs",
+      "format": "playlist",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.1",
+        "4.2",
+        "4.3",
+        "5.1",
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "notes": "About 30 long-form deep dives (Azure Master Class etc.); mapped videos listed separately below."
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v3-part-1-cloud-and-microsoft-azure-101",
+      "title": "Azure Master Class v3 - Part 1 - Cloud and Microsoft Azure 101",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=BqNbzeuxTaE",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "BqNbzeuxTaE"
+      },
+      "estimatedMinutes": 61
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v3-part-2-identity",
+      "title": "Azure Master Class v3 - Part 2 - Identity",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=megA6BPpYqo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "megA6BPpYqo"
+      },
+      "estimatedMinutes": 149
+    },
+    {
+      "id": "az-104-savill-what-are-azure-ad-external-identities",
+      "title": "What are Azure AD External Identities?",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=9P10hgPDRZg",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "9P10hgPDRZg"
+      },
+      "estimatedMinutes": 29
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v3-part-3-governance",
+      "title": "Azure Master Class v3 - Part 3 - Governance",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=t-i4XrygWCc",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2",
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "t-i4XrygWCc"
+      },
+      "estimatedMinutes": 132
+    },
+    {
+      "id": "az-104-savill-azure-role-based-access-control-deep-dive",
+      "title": "Azure Role-Based Access Control Deep Dive",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=qFoHDTxkQII",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "qFoHDTxkQII"
+      },
+      "estimatedMinutes": 35
+    },
+    {
+      "id": "az-104-savill-master-the-azure-pricing-calculator",
+      "title": "Master the Azure Pricing Calculator",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=rMKmbZ1SYQg",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "rMKmbZ1SYQg"
+      },
+      "estimatedMinutes": 30
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v3-part-4-resiliency",
+      "title": "Azure Master Class v3 - Part 4 - Resiliency",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=tGr1KqnuxeM",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2",
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "tGr1KqnuxeM"
+      },
+      "estimatedMinutes": 148
+    },
+    {
+      "id": "az-104-savill-understanding-microsoft-azure-availability-zones",
+      "title": "Understanding Microsoft Azure Availability Zones!",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=4nDRvZR2EjU",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "4nDRvZR2EjU"
+      },
+      "estimatedMinutes": 16
+    },
+    {
+      "id": "az-104-savill-disaster-recovery-in-microsoft-azure",
+      "title": "Disaster Recovery in Microsoft Azure",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=8fvO3WArG-Y",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "8fvO3WArG-Y"
+      },
+      "estimatedMinutes": 56
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v3-part-5-storage",
+      "title": "Azure Master Class v3 - Part 5 - Storage",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=YnFkgLxqrKQ",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1",
+        "2.2",
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "YnFkgLxqrKQ"
+      },
+      "estimatedMinutes": 159
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v3-part-6-networking",
+      "title": "Azure Master Class v3 - Part 6 - Networking",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=nDtCSQyG_I8",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "nDtCSQyG_I8"
+      },
+      "estimatedMinutes": 172
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v3-part-7-vms-and-vmss",
+      "title": "Azure Master Class v3 - Part 7 - VMs and VMSS",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=KRBFVqgxyo4",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "KRBFVqgxyo4"
+      },
+      "estimatedMinutes": 122
+    },
+    {
+      "id": "az-104-savill-creating-your-first-azure-vm",
+      "title": "Creating your first Azure VM!",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=_UuO52KgwGk",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "_UuO52KgwGk"
+      },
+      "estimatedMinutes": 44
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v2-module-8-app-services",
+      "title": "Azure Master Class v2 - Module 8 - App Services",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=bMlkYLX4ZfQ",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "bMlkYLX4ZfQ"
+      },
+      "estimatedMinutes": 131
+    },
+    {
+      "id": "az-104-savill-devops-master-class-part-7-containers-friends",
+      "title": "DevOps Master Class - Part 7 - Containers & Friends",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=r6YIlPEC4y4",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "r6YIlPEC4y4"
+      },
+      "estimatedMinutes": 95
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v2-module-10-monitoring-security",
+      "title": "Azure Master Class v2 - Module 10 - Monitoring & Security",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=gzBXFnfvoXo",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "gzBXFnfvoXo"
+      },
+      "estimatedMinutes": 128
+    },
+    {
+      "id": "az-104-savill-azure-master-class-v2-module-11-iac-devops",
+      "title": "Azure Master Class v2 - Module 11 - IaC & DevOps",
+      "provider": "John Savill's Technical Training",
+      "url": "https://www.youtube.com/watch?v=9GXKjDJNB9s",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "9GXKjDJNB9s"
+      },
+      "estimatedMinutes": 127
+    },
+    {
+      "id": "az-104-fcc-full-course",
+      "title": "Azure Administrator Certification (AZ-104) - Full Course to PASS the Exam",
+      "provider": "freeCodeCamp.org",
+      "url": "https://www.youtube.com/watch?v=10PbGbTUSAg",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.1",
+        "4.2",
+        "4.3",
+        "5.1",
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-19",
+      "embed": {
+        "kind": "youtube",
+        "id": "10PbGbTUSAg"
+      },
+      "estimatedMinutes": 676,
+      "notes": "Andrew Brown (ExamPro) full course; predates the April 2026 outline."
+    },
+    {
+      "id": "az-104-dion-full-course",
+      "title": "Microsoft Azure Administrator (AZ-104) Complete Course",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/microsoft-azure-administrator-az-104-full-course-exams",
+      "format": "course",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "USD 149.99 list price on 2026-12-19."
+    },
+    {
+      "id": "az-104-dion-practice-exams",
+      "title": "Microsoft Azure Administrator (AZ-104) Practice Exam Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/microsoft-azure-administrator-az-104-practice-exam-pack",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "USD 29.99 on 2026-12-19."
+    }
+  ]
+}
