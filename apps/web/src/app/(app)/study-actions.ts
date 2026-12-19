@@ -239,3 +239,88 @@ async function minutesOn(userId: string, day: string, tz: string, now: Date): Pr
   });
   return rows.filter((r) => localDateKey(r.occurredAt, tz) === day).reduce((s, r) => s + r.minutes, 0);
 }
+
+/** Seconds per stretch of video tracked as "played". */
+const SEGMENT = 10;
+/** Share of a video's stretches that must have played before it counts as watched. */
+const WATCHED_SHARE = 0.8;
+
+const videoSchema = z.object({
+  resourceId: z.string().min(1).max(40),
+  durationSeconds: z.number().int().min(1).max(24 * 3600),
+  segments: z.array(z.number().int().min(0).max(24 * 360)).max(24 * 360),
+  /** True once per minute of actual playback in a visible tab. */
+  minute: z.boolean(),
+});
+
+export interface VideoProgressResult {
+  watchedPercent: number;
+  done: boolean;
+  minutesToday: number;
+}
+
+/**
+ * Measured video watching. The in-app player (youtube-nocookie.com) reports which 10-second stretches have
+ * played and, once per minute of playback while the tab is visible, adds a study minute. A video counts as
+ * watched when 80% of it has played; that mark is recorded as verified, unlike a hand-ticked one.
+ */
+export async function videoProgress(input: z.input<typeof videoSchema>): Promise<VideoProgressResult | null> {
+  const user = await requireUser();
+  const parsed = videoSchema.safeParse(input);
+  if (!parsed.success) return null;
+  const v = parsed.data;
+  const study = await getActiveStudy(user.id);
+  if (!study) return null;
+  const resource = await db().packResource.findFirst({
+    where: { id: v.resourceId, packRowId: study.pack.id, retiredAt: null, embedYoutubeId: { not: null } },
+    select: { id: true, objectives: { select: { objectiveId: true } } },
+  });
+  if (!resource) return null;
+  const enrollmentId = study.enrollment.id;
+  const tz = study.profile.timezone;
+  const now = new Date();
+  const today = localDateKey(now, tz);
+  const total = Math.ceil(v.durationSeconds / SEGMENT);
+  const objectiveId = resource.objectives[0]?.objectiveId ?? null;
+
+  const result = await db().$transaction(async (tx) => {
+    await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${"heartbeat:" + user.id}))`;
+    const watch = await tx.videoWatch.findUnique({ where: { enrollmentId_resourceId: { enrollmentId, resourceId: resource.id } } });
+    const segments = [...new Set([...(watch?.segments ?? []), ...v.segments.filter((s) => s < total)])].sort((a, b) => a - b);
+    // At most one minute per 50 seconds, whatever the browser claims.
+    const countMinute = v.minute && (!watch?.lastMinuteAt || now.getTime() - watch.lastMinuteAt.getTime() >= 50_000);
+    await tx.videoWatch.upsert({
+      where: { enrollmentId_resourceId: { enrollmentId, resourceId: resource.id } },
+      create: { enrollmentId, resourceId: resource.id, segments, durationSeconds: v.durationSeconds, secondsPlayed: countMinute ? 60 : 0, lastMinuteAt: countMinute ? now : null },
+      update: { segments, durationSeconds: v.durationSeconds, ...(countMinute ? { secondsPlayed: { increment: 60 }, lastMinuteAt: now } : {}) },
+    });
+    if (countMinute && study.profile.autoTrackStudy) {
+      const autoKey = `auto:${user.id}:${today}:video:${objectiveId ?? "-"}`;
+      await tx.studyActivity.upsert({
+        where: { autoKey },
+        create: { userId: user.id, enrollmentId, objectiveId, kind: "video", minutes: 1, occurredAt: now, source: "automatic", autoKey },
+        update: { minutes: { increment: 1 } },
+      });
+    }
+    const share = segments.length / total;
+    let done = false;
+    if (share >= WATCHED_SHARE) {
+      done = true;
+      const existing = await tx.resourceProgress.findUnique({ where: { enrollmentId_resourceId: { enrollmentId, resourceId: resource.id } } });
+      if (!existing) await tx.resourceProgress.create({ data: { enrollmentId, resourceId: resource.id, verified: true } });
+      else if (!existing.verified) await tx.resourceProgress.update({ where: { id: existing.id }, data: { verified: true } });
+    }
+    if (countMinute || done) {
+      for (const { objectiveId: oid } of resource.objectives) {
+        await tx.objectiveProgress.upsert({
+          where: { enrollmentId_objectiveId: { enrollmentId, objectiveId: oid } },
+          create: { enrollmentId, objectiveId: oid, status: "in_progress", startedAt: now, lastActivityAt: now },
+          update: { lastActivityAt: now },
+        });
+        await tx.objectiveProgress.updateMany({ where: { enrollmentId, objectiveId: oid, status: "not_started" }, data: { status: "in_progress", startedAt: now } });
+      }
+    }
+    return { watchedPercent: Math.min(100, Math.floor(share * 100)), done };
+  });
+  return { ...result, minutesToday: await minutesOn(user.id, today, tz, now) };
+}

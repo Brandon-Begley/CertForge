@@ -16,19 +16,19 @@ datasource db {
 // ---------------------------------------------------------------------------------------------------
 
 model User {
-  id              String    @id
+  id              String   @id
   name            String
-  email           String    @unique
-  emailVerified   Boolean   @default(false)
+  email           String   @unique
+  emailVerified   Boolean  @default(false)
   image           String?
-  createdAt       DateTime  @default(now())
-  updatedAt       DateTime  @updatedAt
-  username        String?   @unique
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  username        String?  @unique
   displayUsername String?
   /// "user" | "editor" | "admin". Set server-side only (Better Auth additionalField with input: false).
-  role            String    @default("user")
+  role            String   @default("user")
   /// Banned users cannot create sessions; existing sessions are revoked when banned.
-  banned          Boolean   @default(false)
+  banned          Boolean  @default(false)
 
   sessions             Session[]
   accounts             Account[]
@@ -36,8 +36,8 @@ model User {
   priorCertifications  PriorCertification[]
   enrollments          Enrollment[]
   studyActivities      StudyActivity[]
-  invitesCreated       Invite[]             @relation("InviteCreatedBy")
-  invitesUsed          Invite[]             @relation("InviteUsedBy")
+  invitesCreated       Invite[]              @relation("InviteCreatedBy")
+  invitesUsed          Invite[]              @relation("InviteUsedBy")
   auditEntries         AuditLog[]
   notifications        Notification[]
   notificationChannels NotificationChannel[]
@@ -46,15 +46,15 @@ model User {
 }
 
 model Session {
-  id             String   @id
-  expiresAt      DateTime
-  token          String   @unique
-  createdAt      DateTime @default(now())
-  updatedAt      DateTime @updatedAt
-  ipAddress      String?
-  userAgent      String?
-  userId         String
-  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
   @@map("session")
@@ -206,7 +206,7 @@ enum PackSource {
 
 /// One row per (pack id, exam code). A different exam code is a different certification: progress never merges.
 model CertificationPack {
-  id            String        @id @default(cuid())
+  id            String          @id @default(cuid())
   packId        String
   examCode      String
   name          String
@@ -216,15 +216,15 @@ model CertificationPack {
   manifest      Json
   attribution   Json
   /// Learning paths from objectives.json (ordered objective keys per audience).
-  learningPaths Json          @default("[]")
+  learningPaths Json            @default("[]")
   /// Coverage report computed at install time.
-  coverage      Json          @default("{}")
+  coverage      Json            @default("{}")
   /// Non-fatal validation warnings at install time.
-  warnings      Json          @default("[]")
+  warnings      Json            @default("[]")
   source        PackSource
-  enabled       Boolean       @default(true)
-  installedAt   DateTime      @default(now())
-  updatedAt     DateTime      @updatedAt
+  enabled       Boolean         @default(true)
+  installedAt   DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
   domains       Domain[]
   objectives    Objective[]
   enrollments   Enrollment[]
@@ -260,27 +260,27 @@ enum VerificationStatus {
 }
 
 model Objective {
-  id                 String             @id @default(cuid())
-  packRowId          String
-  pack               CertificationPack  @relation(fields: [packRowId], references: [id], onDelete: Cascade)
-  domainId           String
-  domain             Domain             @relation(fields: [domainId], references: [id], onDelete: Cascade)
-  parentId           String?
-  parent             Objective?         @relation("ObjectiveChildren", fields: [parentId], references: [id], onDelete: Cascade)
-  children           Objective[]        @relation("ObjectiveChildren")
-  key                String
-  title              String
-  summary            String?
-  sortOrder          Int
-  verification       VerificationStatus @default(unverified)
-  retiredAt          DateTime?
-  progress           ObjectiveProgress[]
-  activities         StudyActivity[]
-  resources          ResourceObjective[]
-  lessons            LessonObjective[]
-  questions          QuestionObjective[]
-  flashcards         FlashcardObjective[]
-  personalCards      PersonalFlashcard[]
+  id            String               @id @default(cuid())
+  packRowId     String
+  pack          CertificationPack    @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  domainId      String
+  domain        Domain               @relation(fields: [domainId], references: [id], onDelete: Cascade)
+  parentId      String?
+  parent        Objective?           @relation("ObjectiveChildren", fields: [parentId], references: [id], onDelete: Cascade)
+  children      Objective[]          @relation("ObjectiveChildren")
+  key           String
+  title         String
+  summary       String?
+  sortOrder     Int
+  verification  VerificationStatus   @default(unverified)
+  retiredAt     DateTime?
+  progress      ObjectiveProgress[]
+  activities    StudyActivity[]
+  resources     ResourceObjective[]
+  lessons       LessonObjective[]
+  questions     QuestionObjective[]
+  flashcards    FlashcardObjective[]
+  personalCards PersonalFlashcard[]
 
   @@unique([packRowId, key])
   @@index([domainId])
@@ -299,22 +299,23 @@ enum EnrollmentStatus {
 }
 
 model Enrollment {
-  id             String            @id @default(cuid())
+  id             String              @id @default(cuid())
   userId         String
-  user           User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  user           User                @relation(fields: [userId], references: [id], onDelete: Cascade)
   packRowId      String
-  pack           CertificationPack @relation(fields: [packRowId], references: [id], onDelete: Restrict)
-  status         EnrollmentStatus  @default(active)
-  targetExamDate DateTime?         @db.Date
-  startedAt      DateTime          @default(now())
+  pack           CertificationPack   @relation(fields: [packRowId], references: [id], onDelete: Restrict)
+  status         EnrollmentStatus    @default(active)
+  targetExamDate DateTime?           @db.Date
+  startedAt      DateTime            @default(now())
   completedAt    DateTime?
-  activeFor      UserProfile?      @relation("ActiveEnrollment")
+  activeFor      UserProfile?        @relation("ActiveEnrollment")
   progress       ObjectiveProgress[]
   activities     StudyActivity[]
   resourcesDone  ResourceProgress[]
   lessonsRead    LessonProgress[]
   attempts       QuestionAttempt[]
   mockExams      MockExam[]
+  videoWatches   VideoWatch[]
   labRounds      LabRound[]
   personalCards  PersonalFlashcard[]
   cardStates     FlashcardState[]
@@ -359,24 +360,24 @@ enum StudyActivityKind {
 
 /// Time spent studying. Powers streaks, weekly activity and plan adherence. Self-reported in Phase 1.
 model StudyActivity {
-  id            String            @id @default(cuid())
-  userId        String
-  user          User              @relation(fields: [userId], references: [id], onDelete: Cascade)
-  enrollmentId  String?
-  enrollment    Enrollment?       @relation(fields: [enrollmentId], references: [id], onDelete: SetNull)
-  objectiveId   String?
-  objective     Objective?        @relation(fields: [objectiveId], references: [id], onDelete: SetNull)
-  kind          StudyActivityKind
-  minutes       Int
-  note          String?
-  occurredAt    DateTime
+  id           String            @id @default(cuid())
+  userId       String
+  user         User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  enrollmentId String?
+  enrollment   Enrollment?       @relation(fields: [enrollmentId], references: [id], onDelete: SetNull)
+  objectiveId  String?
+  objective    Objective?        @relation(fields: [objectiveId], references: [id], onDelete: SetNull)
+  kind         StudyActivityKind
+  minutes      Int
+  note         String?
+  occurredAt   DateTime
   /// "manual" (logged by the learner) or "automatic" (recorded by the app).
-  source        String            @default("manual")
+  source       String            @default("manual")
   /// Automatic rows only: one row per (user, local day, kind, objective) or per watched resource, so
   /// heartbeats add to a row instead of creating thousands.
-  autoKey       String?           @unique
-  createdAt     DateTime          @default(now())
-  updatedAt     DateTime          @default(now()) @updatedAt
+  autoKey      String?           @unique
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @default(now()) @updatedAt
 
   @@index([userId, occurredAt])
   @@map("study_activity")
@@ -400,6 +401,8 @@ model PackResource {
   cost             String
   difficulty       String?
   estimatedMinutes Int?
+  /// YouTube video id the app may play in place (youtube-nocookie.com), so watch time is measured.
+  embedYoutubeId   String?
   notes            String?
   /// When someone last opened the link and confirmed it matches the title.
   verifiedAt       DateTime            @db.Date
@@ -407,6 +410,7 @@ model PackResource {
   retiredAt        DateTime?
   objectives       ResourceObjective[]
   completions      ResourceProgress[]
+  watches          VideoWatch[]
 
   @@unique([packRowId, key])
   @@map("pack_resource")
@@ -431,9 +435,29 @@ model ResourceProgress {
   resourceId   String
   resource     PackResource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
   completedAt  DateTime     @default(now())
+  /// True when the app saw the video played (most of it, in the in-app player); false when ticked by hand.
+  verified     Boolean      @default(false)
 
   @@unique([enrollmentId, resourceId])
   @@map("resource_progress")
+}
+
+/// Measured viewing of an embedded video: which 10-second stretches have played, and for how long.
+model VideoWatch {
+  id              String       @id @default(cuid())
+  enrollmentId    String
+  enrollment      Enrollment   @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  resourceId      String
+  resource        PackResource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  /// Indexes of 10-second stretches that have played at least once.
+  segments        Int[]
+  durationSeconds Int
+  secondsPlayed   Int          @default(0)
+  lastMinuteAt    DateTime?
+  updatedAt       DateTime     @updatedAt
+
+  @@unique([enrollmentId, resourceId])
+  @@map("video_watch")
 }
 
 /// A lesson from a pack (sanitized Markdown is rendered at view time; raw Markdown is stored).
@@ -717,18 +741,18 @@ model FlashcardReview {
 
 /// A glossary entry from a certification pack.
 model GlossaryTerm {
-  id           String            @id @default(cuid())
-  packRowId    String
-  pack         CertificationPack @relation(fields: [packRowId], references: [id], onDelete: Cascade)
-  key          String
-  term         String
-  aliases      String[]
-  definition   String
+  id            String            @id @default(cuid())
+  packRowId     String
+  pack          CertificationPack @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  key           String
+  term          String
+  aliases       String[]
+  definition    String
   /// Objective keys (e.g. "1.4"), for links.
   objectiveKeys String[]
-  reviewStatus String
-  origin       String
-  retiredAt    DateTime?
+  reviewStatus  String
+  origin        String
+  retiredAt     DateTime?
 
   @@unique([packRowId, key])
   @@index([packRowId, term])

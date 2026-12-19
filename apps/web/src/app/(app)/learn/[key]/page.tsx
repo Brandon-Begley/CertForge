@@ -34,7 +34,10 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
     db().packResource.findMany({
       where: { packRowId: study.pack.id, retiredAt: null, objectives: { some: { objectiveId: objective.id } } },
       orderBy: { sortOrder: "asc" },
-      include: { completions: { where: { enrollmentId: study.enrollment.id }, select: { id: true } } },
+      include: {
+        completions: { where: { enrollmentId: study.enrollment.id }, select: { id: true, verified: true } },
+        watches: { where: { enrollmentId: study.enrollment.id }, select: { segments: true, durationSeconds: true } },
+      },
     }),
     db().packLesson.findMany({
       where: { packRowId: study.pack.id, retiredAt: null, objectives: { some: { objectiveId: objective.id } } },
@@ -49,7 +52,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
   ]);
   const questionsTried = questionRows.filter((q) => q.attempts.length > 0);
   const questionsRight = questionsTried.filter((q) => q.attempts[0]!.correct).length;
-  const resources = resourceRows.map((r) => ({ id: r.id, title: r.title, provider: r.provider, url: r.url, format: r.format, cost: r.cost, estimatedMinutes: r.estimatedMinutes, done: r.completions.length > 0 }));
+  const resources = resourceRows.map((r) => ({ id: r.id, title: r.title, provider: r.provider, url: r.url, format: r.format, cost: r.cost, estimatedMinutes: r.estimatedMinutes, done: r.completions.length > 0, verified: r.completions[0]?.verified ?? false, embedYoutubeId: r.embedYoutubeId, watchedPercent: watchedPercent(r.watches[0]) }));
   const resourcesDone = resources.filter((r) => r.done).length;
   const resourceMinutes = resources.reduce((n, r) => n + (r.estimatedMinutes ?? 0), 0);
   const totalMinutes = sessions.reduce((s, a) => s + a.minutes, 0);
@@ -121,7 +124,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
               title="Videos and links"
               description={
                 resources.length
-                  ? `${resourcesDone} of ${resources.length} done${resourceMinutes ? ` · about ${formatMinutes(resourceMinutes)} in total` : ""}. Links open in a new tab; tick each one when you've finished it.`
+                  ? `${resourcesDone} of ${resources.length} done${resourceMinutes ? ` · about ${formatMinutes(resourceMinutes)} in total` : ""}. ${resources.some((r) => r.embedYoutubeId) ? "Videos with “Watch here” play in the app and count themselves; other links open in a new tab, so tick them yourself." : "Links open in a new tab; tick each one when you've finished it."}`
                   : undefined
               }
             />
@@ -233,7 +236,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
           <PanelBody className="flex flex-col gap-3 text-sm text-text-2">
             <ol className="flex list-decimal flex-col gap-1.5 pl-4">
               {lessonRows.length ? <li>Read the lesson.</li> : null}
-              <li>Watch the videos and tick each one off.</li>
+              <li>Watch the videos here; they mark themselves watched once you have seen most of each.</li>
               {questionRows.length ? <li>Practise until you get most questions right.</li> : null}
               <li>Time on lessons and practice counts automatically; log anything you study elsewhere (books, labs).</li>
               <li>When it feels solid, set your status to Completed.</li>
@@ -262,4 +265,9 @@ export default async function ObjectivePage({ params }: { params: Promise<{ key:
       </div>
     </>
   );
+}
+
+function watchedPercent(w: { segments: number[]; durationSeconds: number } | undefined): number {
+  if (!w || w.durationSeconds <= 0) return 0;
+  return Math.min(100, Math.floor((w.segments.length / Math.ceil(w.durationSeconds / 10)) * 100));
 }

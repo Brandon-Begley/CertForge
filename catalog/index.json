@@ -8,7 +8,7 @@
       "examCode": "220-1201",
       "name": "CompTIA A+ Core 1",
       "vendor": "CompTIA",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "description": "Study pack for the CompTIA A+ Core 1 (220-1201) exam: mobile devices, networking, hardware, virtualization and cloud, and hardware and network troubleshooting. Original, community-maintained content mapped to the published exam objectives.",
       "contentNote": "Lessons, questions, flashcards and drills drafted with AI; all 466 items reviewed by a person.",
       "counts": {
@@ -16,12 +16,12 @@
         "lessons": 27,
         "questions": 162,
         "flashcards": 270,
-        "resources": 64
+        "resources": 68
       },
       "archive": {
-        "url": "packs/comptia-a-plus-core-1-220-1201-0.2.0.zip",
-        "sha256": "ca38d1a3506db5a062acac48eaa1c7d2348808431e4dc1d38529fc0ca699179e",
-        "bytes": 176071
+        "url": "packs/comptia-a-plus-core-1-220-1201-0.3.0.zip",
+        "sha256": "4c55ba4272eb995f316c0701f8fb06a56b0ffa5f24376038134d44ff64b49984",
+        "bytes": 177381
       }
     },
     {
@@ -29,7 +29,7 @@
       "examCode": "220-1202",
       "name": "CompTIA A+ Core 2",
       "vendor": "CompTIA",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "description": "Study pack for the CompTIA A+ Core 2 (220-1202) exam: operating systems, security, software troubleshooting and operational procedures. Original, community-maintained content mapped to the published exam objectives.",
       "contentNote": "Lessons, questions, flashcards and drills drafted with AI; all 618 items reviewed by a person.",
       "counts": {
@@ -37,12 +37,12 @@
         "lessons": 36,
         "questions": 216,
         "flashcards": 360,
-        "resources": 75
+        "resources": 80
       },
       "archive": {
-        "url": "packs/comptia-a-plus-core-2-220-1202-0.2.0.zip",
-        "sha256": "55004d096918f118eae36f9183760bda3166557113eb60d92b07ca4518557703",
-        "bytes": 227022
+        "url": "packs/comptia-a-plus-core-2-220-1202-0.3.0.zip",
+        "sha256": "92191c92a4d5fe1d6e09a6515947bb8340aeca519219b020ece463e46d5e6759",
+        "bytes": 228530
       }
     },
     {
@@ -50,7 +50,7 @@
       "examCode": "N10-009",
       "name": "CompTIA Network+",
       "vendor": "CompTIA",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "description": "Study pack for the CompTIA Network+ N10-009 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
       "contentNote": "Lessons, questions, flashcards, glossary and drills drafted with AI; all 635 items reviewed by a person.",
       "counts": {
@@ -58,12 +58,12 @@
         "lessons": 25,
         "questions": 150,
         "flashcards": 250,
-        "resources": 88
+        "resources": 94
       },
       "archive": {
-        "url": "packs/comptia-network-plus-n10-009-0.6.1.zip",
-        "sha256": "8d5e45e6b94589c611941f37b3e70da3a8d677f951579c7412f086c6110d9114",
-        "bytes": 214611
+        "url": "packs/comptia-network-plus-n10-009-0.7.0.zip",
+        "sha256": "8828fc54a9c95356765ec55c5e2333872201e6820115d05ca2c39869dd64169f",
+        "bytes": 216295
       }
     },
     {
@@ -71,7 +71,7 @@
       "examCode": "SY0-801",
       "name": "CompTIA Security+",
       "vendor": "CompTIA",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "description": "Study pack for the CompTIA Security+ SY0-801 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
       "contentNote": "Lessons, questions, flashcards and drills drafted with AI; all 462 items reviewed by a person.",
       "counts": {
@@ -79,12 +79,12 @@
         "lessons": 27,
         "questions": 162,
         "flashcards": 270,
-        "resources": 26
+        "resources": 31
       },
       "archive": {
-        "url": "packs/comptia-security-plus-sy0-801-0.2.0.zip",
-        "sha256": "54c961a18d575fc19336aade7f4591c1d2d1344ddf5b8f4dc2720ea964f52b50",
-        "bytes": 181584
+        "url": "packs/comptia-security-plus-sy0-801-0.3.0.zip",
+        "sha256": "29d79035822b128bcefa4ec8d1dda428cfb7d0c9e1a657f4227070a60f7b606e",
+        "bytes": 182463
       }
     }
   ]

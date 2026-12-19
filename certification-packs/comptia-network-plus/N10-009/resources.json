@@ -22,7 +22,11 @@
       "cost": "free",
       "objectiveIds": [],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "k7IOn3TiUc8"
+      }
     },
     {
       "id": "messer-understanding-the-osi-model-n10-009",
@@ -35,7 +39,11 @@
         "1.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 14
+      "estimatedMinutes": 14,
+      "embed": {
+        "kind": "youtube",
+        "id": "AYgXr1dynKU"
+      }
     },
     {
       "id": "messer-networking-devices-n10-009",
@@ -48,7 +56,11 @@
         "1.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 15
+      "estimatedMinutes": 15,
+      "embed": {
+        "kind": "youtube",
+        "id": "iqjj4ZSPV08"
+      }
     },
     {
       "id": "messer-networking-functions-n10-009",
@@ -61,7 +73,11 @@
         "1.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 14
+      "estimatedMinutes": 14,
+      "embed": {
+        "kind": "youtube",
+        "id": "9uDpWfMbAdQ"
+      }
     },
     {
       "id": "messer-designing-the-cloud-n10-009",
@@ -74,7 +90,11 @@
         "1.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "HzF7sg6Nx0c"
+      }
     },
     {
       "id": "messer-cloud-models-n10-009",
@@ -87,7 +107,11 @@
         "1.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 6
+      "estimatedMinutes": 6,
+      "embed": {
+        "kind": "youtube",
+        "id": "wI2x6eGF1Yg"
+      }
     },
     {
       "id": "messer-introduction-to-ip-n10-009",
@@ -100,7 +124,11 @@
         "1.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 15
+      "estimatedMinutes": 15,
+      "embed": {
+        "kind": "youtube",
+        "id": "ueth6WvFVMU"
+      }
     },
     {
       "id": "messer-common-ports-n10-009",
@@ -113,7 +141,11 @@
         "1.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 21
+      "estimatedMinutes": 21,
+      "embed": {
+        "kind": "youtube",
+        "id": "jX1pobYmZdE"
+      }
     },
     {
       "id": "messer-other-useful-protocols-n10-009",
@@ -126,7 +158,11 @@
         "1.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "5BahWbszVAY"
+      }
     },
     {
       "id": "messer-network-communication-n10-009",
@@ -139,7 +175,11 @@
         "1.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 4
+      "estimatedMinutes": 4,
+      "embed": {
+        "kind": "youtube",
+        "id": "9Vx-awO6qfc"
+      }
     },
     {
       "id": "messer-wireless-networking-n10-009",
@@ -152,7 +192,11 @@
         "1.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "NeTwL-040ds"
+      }
     },
     {
       "id": "messer-ethernet-standards-n10-009",
@@ -165,7 +209,11 @@
         "1.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 5
+      "estimatedMinutes": 5,
+      "embed": {
+        "kind": "youtube",
+        "id": "BxpRuARS56g"
+      }
     },
     {
       "id": "messer-optical-fiber-n10-009",
@@ -178,7 +226,11 @@
         "1.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 4
+      "estimatedMinutes": 4,
+      "embed": {
+        "kind": "youtube",
+        "id": "qLsNZSaj35E"
+      }
     },
     {
       "id": "messer-copper-cabling-n10-009",
@@ -191,7 +243,11 @@
         "1.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "zoefzxHIfPc"
+      }
     },
     {
       "id": "messer-network-transceivers-n10-009",
@@ -204,7 +260,11 @@
         "1.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 5
+      "estimatedMinutes": 5,
+      "embed": {
+        "kind": "youtube",
+        "id": "0aMmwkiuT0o"
+      }
     },
     {
       "id": "messer-fiber-connectors-n10-009",
@@ -217,7 +277,11 @@
         "1.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 4
+      "estimatedMinutes": 4,
+      "embed": {
+        "kind": "youtube",
+        "id": "PNoqhs5QvFw"
+      }
     },
     {
       "id": "messer-copper-connectors-n10-009",
@@ -230,7 +294,11 @@
         "1.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 4
+      "estimatedMinutes": 4,
+      "embed": {
+        "kind": "youtube",
+        "id": "Ca6rzoQm15w"
+      }
     },
     {
       "id": "messer-network-topologies-n10-009",
@@ -243,7 +311,11 @@
         "1.6"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 5
+      "estimatedMinutes": 5,
+      "embed": {
+        "kind": "youtube",
+        "id": "3ARTjvpZCoQ"
+      }
     },
     {
       "id": "messer-network-architectures-n10-009",
@@ -256,7 +328,11 @@
         "1.6"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 5
+      "estimatedMinutes": 5,
+      "embed": {
+        "kind": "youtube",
+        "id": "vVEL1LokboE"
+      }
     },
     {
       "id": "messer-binary-math-n10-009",
@@ -269,7 +345,11 @@
         "1.7"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "94dcHJfEAIo"
+      }
     },
     {
       "id": "messer-ipv4-addressing-n10-009",
@@ -282,7 +362,11 @@
         "1.7"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 12
+      "estimatedMinutes": 12,
+      "embed": {
+        "kind": "youtube",
+        "id": "JNNcyZ_VE2A"
+      }
     },
     {
       "id": "messer-classful-subnetting-n10-009",
@@ -295,7 +379,11 @@
         "1.7"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 11
+      "estimatedMinutes": 11,
+      "embed": {
+        "kind": "youtube",
+        "id": "XVIOtj-Z9m0"
+      }
     },
     {
       "id": "messer-ipv4-subnet-masks-n10-009",
@@ -308,7 +396,11 @@
         "1.7"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "p5NJ5Jt6oJo"
+      }
     },
     {
       "id": "messer-calculating-ipv4-subnets-and-hosts-n10-009",
@@ -321,7 +413,11 @@
         "1.7"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "cYQOMifDlKI"
+      }
     },
     {
       "id": "messer-magic-number-subnetting-n10-009",
@@ -334,7 +430,11 @@
         "1.7"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 22
+      "estimatedMinutes": 22,
+      "embed": {
+        "kind": "youtube",
+        "id": "P1ROXMLjL04"
+      }
     },
     {
       "id": "messer-seven-second-subnetting-n10-009",
@@ -347,7 +447,11 @@
         "1.7"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 18
+      "estimatedMinutes": 18,
+      "embed": {
+        "kind": "youtube",
+        "id": "I3LBYMXBhus"
+      }
     },
     {
       "id": "messer-software-defined-networking-n10-009",
@@ -360,7 +464,11 @@
         "1.8"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "A6tPNGEfOzc"
+      }
     },
     {
       "id": "messer-virtual-extensible-lan-n10-009",
@@ -373,7 +481,11 @@
         "1.8"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 6
+      "estimatedMinutes": 6,
+      "embed": {
+        "kind": "youtube",
+        "id": "eBhqN6d6lRU"
+      }
     },
     {
       "id": "messer-zero-trust-n10-009",
@@ -386,7 +498,11 @@
         "1.8"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "jlMwWL4yalM"
+      }
     },
     {
       "id": "messer-infrastructure-as-code-n10-009",
@@ -399,7 +515,11 @@
         "1.8"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "n6jIaKWixF4"
+      }
     },
     {
       "id": "messer-ipv6-addressing-n10-009",
@@ -412,7 +532,11 @@
         "1.8"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 14
+      "estimatedMinutes": 14,
+      "embed": {
+        "kind": "youtube",
+        "id": "CpLznUxkzg8"
+      }
     },
     {
       "id": "messer-static-routing-n10-009",
@@ -425,7 +549,11 @@
         "2.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "23a6_qexTvs"
+      }
     },
     {
       "id": "messer-dynamic-routing-n10-009",
@@ -438,7 +566,11 @@
         "2.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "YRZxshxI1xs"
+      }
     },
     {
       "id": "messer-routing-technologies-n10-009",
@@ -451,7 +583,11 @@
         "2.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 17
+      "estimatedMinutes": 17,
+      "embed": {
+        "kind": "youtube",
+        "id": "hU9bbmFhKxk"
+      }
     },
     {
       "id": "messer-network-address-translation-n10-009",
@@ -464,7 +600,11 @@
         "2.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "UILwCNOC5EI"
+      }
     },
     {
       "id": "messer-vlans-and-trunking-n10-009",
@@ -477,7 +617,11 @@
         "2.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 13
+      "estimatedMinutes": 13,
+      "embed": {
+        "kind": "youtube",
+        "id": "ATbzbST_OIw"
+      }
     },
     {
       "id": "messer-interface-configurations-n10-009",
@@ -490,7 +634,11 @@
         "2.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "dno_MRp57UQ"
+      }
     },
     {
       "id": "messer-spanning-tree-protocol-n10-009",
@@ -503,7 +651,11 @@
         "2.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "Jm0BOz1Ur28"
+      }
     },
     {
       "id": "messer-wireless-technologies-n10-009",
@@ -516,7 +668,11 @@
         "2.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "_VwpcLiBkAQ"
+      }
     },
     {
       "id": "messer-wireless-networking-n10-009-2",
@@ -529,7 +685,11 @@
         "2.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 12
+      "estimatedMinutes": 12,
+      "embed": {
+        "kind": "youtube",
+        "id": "YEDutqG4C4U"
+      }
     },
     {
       "id": "messer-network-types-n10-009",
@@ -542,7 +702,11 @@
         "2.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 5
+      "estimatedMinutes": 5,
+      "embed": {
+        "kind": "youtube",
+        "id": "8ExS_LYAe-M"
+      }
     },
     {
       "id": "messer-wireless-encryption-n10-009",
@@ -555,7 +719,11 @@
         "2.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 4
+      "estimatedMinutes": 4,
+      "embed": {
+        "kind": "youtube",
+        "id": "YNcobcHXnnY"
+      }
     },
     {
       "id": "messer-installing-networks-n10-009",
@@ -568,7 +736,11 @@
         "2.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 12
+      "estimatedMinutes": 12,
+      "embed": {
+        "kind": "youtube",
+        "id": "7NLsuBIvVVA"
+      }
     },
     {
       "id": "messer-power-n10-009",
@@ -581,7 +753,11 @@
         "2.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "Ok0XpAzwCVQ"
+      }
     },
     {
       "id": "messer-environmental-factors-n10-009",
@@ -594,7 +770,11 @@
         "2.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 4
+      "estimatedMinutes": 4,
+      "embed": {
+        "kind": "youtube",
+        "id": "v7AIXZi7pyA"
+      }
     },
     {
       "id": "messer-network-documentation-n10-009",
@@ -607,7 +787,11 @@
         "3.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 11
+      "estimatedMinutes": 11,
+      "embed": {
+        "kind": "youtube",
+        "id": "CEZyq-fBn3w"
+      }
     },
     {
       "id": "messer-life-cycle-management-n10-009",
@@ -620,7 +804,11 @@
         "3.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "E8423-hdsHg"
+      }
     },
     {
       "id": "messer-configuration-management-n10-009",
@@ -633,7 +821,11 @@
         "3.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 6
+      "estimatedMinutes": 6,
+      "embed": {
+        "kind": "youtube",
+        "id": "cbHcjzlLjuc"
+      }
     },
     {
       "id": "messer-snmp-n10-009",
@@ -646,7 +838,11 @@
         "3.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "We5MkaEJOs0"
+      }
     },
     {
       "id": "messer-logs-and-monitoring-n10-009",
@@ -659,7 +855,11 @@
         "3.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 14
+      "estimatedMinutes": 14,
+      "embed": {
+        "kind": "youtube",
+        "id": "ieqSi5Aicxc"
+      }
     },
     {
       "id": "messer-network-solutions-n10-009",
@@ -672,7 +872,11 @@
         "3.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "zIX_SzezCi0"
+      }
     },
     {
       "id": "messer-disaster-recovery-n10-009",
@@ -685,7 +889,11 @@
         "3.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 13
+      "estimatedMinutes": 13,
+      "embed": {
+        "kind": "youtube",
+        "id": "NaXMohP4-vU"
+      }
     },
     {
       "id": "messer-network-redundancy-n10-009",
@@ -698,7 +906,11 @@
         "3.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 5
+      "estimatedMinutes": 5,
+      "embed": {
+        "kind": "youtube",
+        "id": "dsvNPjK0ihM"
+      }
     },
     {
       "id": "messer-dhcp-n10-009",
@@ -711,7 +923,11 @@
         "3.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "b7fiXM3vO18"
+      }
     },
     {
       "id": "messer-configuring-dhcp-n10-009",
@@ -724,7 +940,11 @@
         "3.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 11
+      "estimatedMinutes": 11,
+      "embed": {
+        "kind": "youtube",
+        "id": "Zu70w3YTtpg"
+      }
     },
     {
       "id": "messer-ipv6-and-slaac-n10-009",
@@ -737,7 +957,11 @@
         "3.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 5
+      "estimatedMinutes": 5,
+      "embed": {
+        "kind": "youtube",
+        "id": "A6WVj82by3Y"
+      }
     },
     {
       "id": "messer-an-overview-of-dns-n10-009",
@@ -750,7 +974,11 @@
         "3.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 17
+      "estimatedMinutes": 17,
+      "embed": {
+        "kind": "youtube",
+        "id": "S4s3vgm4h84"
+      }
     },
     {
       "id": "messer-dns-records-n10-009",
@@ -763,7 +991,11 @@
         "3.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "qAyVND44jaE"
+      }
     },
     {
       "id": "messer-time-protocols-n10-009",
@@ -776,7 +1008,11 @@
         "3.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 6
+      "estimatedMinutes": 6,
+      "embed": {
+        "kind": "youtube",
+        "id": "9MwHexC3Fkc"
+      }
     },
     {
       "id": "messer-vpns-n10-009",
@@ -789,7 +1025,11 @@
         "3.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "tm7i0zEitPQ"
+      }
     },
     {
       "id": "messer-remote-access-n10-009",
@@ -802,7 +1042,11 @@
         "3.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "QbEDRTjcom4"
+      }
     },
     {
       "id": "messer-security-concepts-n10-009",
@@ -815,7 +1059,11 @@
         "4.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 14
+      "estimatedMinutes": 14,
+      "embed": {
+        "kind": "youtube",
+        "id": "51W4Fhds7DQ"
+      }
     },
     {
       "id": "messer-authentication-n10-009",
@@ -828,7 +1076,11 @@
         "4.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 13
+      "estimatedMinutes": 13,
+      "embed": {
+        "kind": "youtube",
+        "id": "enyRd-8m8SI"
+      }
     },
     {
       "id": "messer-security-technologies-n10-009",
@@ -841,7 +1093,11 @@
         "4.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "qIQQKCv6P_s"
+      }
     },
     {
       "id": "messer-regulatory-compliance-n10-009",
@@ -854,7 +1110,11 @@
         "4.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 4
+      "estimatedMinutes": 4,
+      "embed": {
+        "kind": "youtube",
+        "id": "5KjXu7SvU6E"
+      }
     },
     {
       "id": "messer-segmentation-enforcement-n10-009",
@@ -867,7 +1127,11 @@
         "4.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "DsOzQLX5cg4"
+      }
     },
     {
       "id": "messer-denial-of-service-n10-009",
@@ -880,7 +1144,11 @@
         "4.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "x8dIr6JYkjA"
+      }
     },
     {
       "id": "messer-vlan-hopping-n10-009",
@@ -893,7 +1161,11 @@
         "4.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "hcaGiWteVTM"
+      }
     },
     {
       "id": "messer-mac-flooding-n10-009",
@@ -906,7 +1178,11 @@
         "4.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "ttLNYwt-aq0"
+      }
     },
     {
       "id": "messer-arp-and-dns-poisoning-n10-009",
@@ -919,7 +1195,11 @@
         "4.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "2QijB5GtNE4"
+      }
     },
     {
       "id": "messer-rogue-services-n10-009",
@@ -932,7 +1212,11 @@
         "4.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "6AcRzyPuOL8"
+      }
     },
     {
       "id": "messer-social-engineering-n10-009",
@@ -945,7 +1229,11 @@
         "4.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 11
+      "estimatedMinutes": 11,
+      "embed": {
+        "kind": "youtube",
+        "id": "sF0uBtavItI"
+      }
     },
     {
       "id": "messer-malware-n10-009",
@@ -958,7 +1246,11 @@
         "4.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 7
+      "estimatedMinutes": 7,
+      "embed": {
+        "kind": "youtube",
+        "id": "rnfViZdGfmA"
+      }
     },
     {
       "id": "messer-device-security-n10-009",
@@ -971,7 +1263,11 @@
         "4.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "TZUh1qF6ypI"
+      }
     },
     {
       "id": "messer-security-rules-n10-009",
@@ -984,7 +1280,11 @@
         "4.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 11
+      "estimatedMinutes": 11,
+      "embed": {
+        "kind": "youtube",
+        "id": "ORRcLSS9_Ps"
+      }
     },
     {
       "id": "messer-network-troubleshooting-methodology-n10-009",
@@ -997,7 +1297,11 @@
         "5.1"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "dovuPm3dGhc"
+      }
     },
     {
       "id": "messer-cable-issues-n10-009",
@@ -1010,7 +1314,11 @@
         "5.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 15
+      "estimatedMinutes": 15,
+      "embed": {
+        "kind": "youtube",
+        "id": "L6P6ovTEPvU"
+      }
     },
     {
       "id": "messer-interface-issues-n10-009",
@@ -1023,7 +1331,11 @@
         "5.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "7b4RkdITO4Q"
+      }
     },
     {
       "id": "messer-hardware-issues-n10-009",
@@ -1036,7 +1348,11 @@
         "5.2"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "_IeIUxDe1fo"
+      }
     },
     {
       "id": "messer-switching-issues-n10-009",
@@ -1049,7 +1365,11 @@
         "5.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "rUONzfO11m8"
+      }
     },
     {
       "id": "messer-routing-and-ip-issues-n10-009",
@@ -1062,7 +1382,11 @@
         "5.3"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "pbOi48USeVw"
+      }
     },
     {
       "id": "messer-performance-issues-n10-009",
@@ -1075,7 +1399,11 @@
         "5.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "FVxENIjdAJk"
+      }
     },
     {
       "id": "messer-wireless-issues-n10-009",
@@ -1088,7 +1416,11 @@
         "5.4"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 10
+      "estimatedMinutes": 10,
+      "embed": {
+        "kind": "youtube",
+        "id": "UO3G_OJhBS4"
+      }
     },
     {
       "id": "messer-software-tools-n10-009",
@@ -1101,7 +1433,11 @@
         "5.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 8
+      "estimatedMinutes": 8,
+      "embed": {
+        "kind": "youtube",
+        "id": "b81_GeoN12I"
+      }
     },
     {
       "id": "messer-command-line-tools-n10-009",
@@ -1114,7 +1450,11 @@
         "5.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 18
+      "estimatedMinutes": 18,
+      "embed": {
+        "kind": "youtube",
+        "id": "iYojIK1173k"
+      }
     },
     {
       "id": "messer-hardware-tools-n10-009",
@@ -1127,7 +1467,11 @@
         "5.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "ytcAqNxkI9I"
+      }
     },
     {
       "id": "messer-basic-network-device-commands-n10-009",
@@ -1140,7 +1484,77 @@
         "5.5"
       ],
       "verifiedAt": "2026-12-17",
-      "estimatedMinutes": 9
+      "estimatedMinutes": 9,
+      "embed": {
+        "kind": "youtube",
+        "id": "3-KakmVmEpo"
+      }
+    },
+    {
+      "id": "dion-course-n10-009",
+      "title": "CompTIA Network+ (N10-009) Complete Certification Course",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-network-n10-009-full-course",
+      "format": "course",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 1620,
+      "notes": "Jason Dion's full video course with labs and practice questions (27+ hours)."
+    },
+    {
+      "id": "dion-practice-n10-009",
+      "title": "CompTIA Network+ (N10-009) Practice Exam Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-network-n10-009-practice-exam",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "dion-pbq-n10-009",
+      "title": "CompTIA Network+ (N10-009) PBQ Practice Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-network-n10-009-pbq-practice-pack",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Performance-based question practice."
+    },
+    {
+      "id": "dion-lab-n10-009",
+      "title": "CompTIA Network+ (N10-009) Lab",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-network_lab-002",
+      "format": "interactive",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Hands-on lab modules."
+    },
+    {
+      "id": "dion-free-n10-009",
+      "title": "Network+ student resources (study guide, exam guide, study plan)",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/pages/network-downloadable-resources",
+      "format": "pdf",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free downloads, including a small PBQ sample."
+    },
+    {
+      "id": "dion-readiness-n10-009",
+      "title": "Network+ Readiness Assessment",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/pages/network-readiness-assessment",
+      "format": "practice_test",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free 15-question readiness check."
     }
   ]
 }

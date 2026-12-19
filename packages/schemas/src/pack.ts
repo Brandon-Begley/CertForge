@@ -248,8 +248,11 @@ export const resourceSchema = z.object({
   estimatedMinutes: z.number().int().positive().max(100000).optional(),
   /** Date someone last opened the URL and confirmed it matches the title and description. Required. */
   verifiedAt: isoDate,
-  /** Embedding only where the provider explicitly permits it (e.g. YouTube embeds). */
-  embed: z.object({ kind: z.enum(["youtube"]), id: z.string().regex(/^[A-Za-z0-9_-]{6,64}$/) }).optional(),
+  /**
+   * Embedding only where the provider permits it (YouTube embeds). The app plays it from
+   * youtube-nocookie.com and measures watch time instead of relying on a self-reported tick.
+   */
+  embed: z.object({ kind: z.enum(["youtube"]), id: z.string().regex(/^[A-Za-z0-9_-]{11}$/, "YouTube video id (11 characters)") }).optional(),
   notes: z.string().max(1000).optional(),
 });
 

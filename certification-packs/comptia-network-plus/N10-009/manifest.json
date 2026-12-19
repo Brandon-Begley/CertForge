@@ -36,7 +36,7 @@
       "checkedAt": "2026-12-17"
     }
   },
-  "version": "0.6.1",
+  "version": "0.7.0",
   "publishedAt": "2026-12-17",
   "updatedAt": "2026-12-19",
   "minAppVersion": "0.1.0",
@@ -57,7 +57,7 @@
       "sha256": "09a7b7cd1197b40d6d18ef0ce6825fe7c1c8882c1acf0c7c363626b3a913bbcd"
     },
     "README.md": {
-      "sha256": "5b6e45bf300c9a8f83d1b08a4377baf73310b1bd29bf575582027c7f2d0c7042"
+      "sha256": "40df9a031f3759830f31592cb1bf1395007d610e0ec1a5dda282eac4c5ef8c20"
     },
     "attribution.json": {
       "sha256": "67f46d3e728710889d7173d72681b61e7c74cedb98140cca09d37eae43bdc3f8"
@@ -156,7 +156,7 @@
       "sha256": "24753a7cda02b7a34773a740a6ad72848f0ae5dc3dd65eceec4271615d9c7439"
     },
     "resources.json": {
-      "sha256": "3b174f2b40e5d3c579a03e2e21f3aadf99492c3e099c8ccb56ad1455e05208d9"
+      "sha256": "d3ede8bd6cbfee77150e25baea3fd2409d052521eb1caa388a6b9b4869c79058"
     }
   }
 }

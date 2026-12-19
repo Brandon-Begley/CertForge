@@ -94,6 +94,7 @@ export async function installPack(db: Db, pack: ParsedPack, source: PackSourceKi
         cost: r.cost,
         difficulty: r.difficulty ?? null,
         estimatedMinutes: r.estimatedMinutes ?? null,
+        embedYoutubeId: r.embed?.kind === "youtube" ? r.embed.id : null,
         notes: r.notes ?? null,
         verifiedAt: new Date(`${r.verifiedAt}T00:00:00Z`),
         sortOrder: i,

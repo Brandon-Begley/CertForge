@@ -1,6 +1,7 @@
 import { Check, ExternalLink, FileText, PlayCircle } from "lucide-react";
 import { toggleResourceDone } from "@/app/(app)/study-actions";
 import { cn } from "@/lib/utils";
+import { VideoPlayer } from "@/components/video-player";
 
 export interface ResourceItem {
   id: string;
@@ -11,11 +12,18 @@ export interface ResourceItem {
   cost: string;
   estimatedMinutes: number | null;
   done: boolean;
+  /** True when the app measured the viewing; false when the learner ticked it. */
+  verified: boolean;
+  embedYoutubeId: string | null;
+  watchedPercent: number;
 }
 
 const FORMAT_LABEL: Record<string, string> = { video: "Video", playlist: "Playlist", article: "Article", documentation: "Docs", pdf: "PDF", interactive: "Interactive", practice_test: "Practice test", course: "Course", book: "Book", rfc: "RFC", other: "Link" };
 
-/** Outside study material. Links open in a new tab; the checkbox records "watched/read" for this learner. */
+/**
+ * Study material. Videos that allow embedding play in place and are measured; everything else opens in a new
+ * tab, where the app can't see it, so its checkbox is the learner's own record.
+ */
 export function ResourceList({ items }: { items: ResourceItem[] }) {
   return (
     <ul className="divide-y">
@@ -30,7 +38,7 @@ export function ResourceList({ items }: { items: ResourceItem[] }) {
                 role="checkbox"
                 aria-checked={r.done}
                 aria-label={`${r.done ? "Watched" : "Not watched yet"}: ${r.title}`}
-                title={r.done ? "Mark as not watched" : "Mark as watched"}
+                title={r.done ? "Mark as not watched" : "Mark as watched (your own record; the app can't see other sites)"}
                 className={cn(
                   "inline-flex size-5 items-center justify-center rounded-md border transition-colors",
                   r.done ? "border-accent bg-accent text-accent-text" : "border-border-strong bg-surface hover:bg-surface-2",
@@ -51,7 +59,13 @@ export function ResourceList({ items }: { items: ResourceItem[] }) {
                 {r.provider} · {FORMAT_LABEL[r.format] ?? r.format}
                 {r.estimatedMinutes ? ` · ${r.estimatedMinutes} min` : ""}
                 {r.cost !== "free" ? ` · ${r.cost}` : " · free"}
+                {r.done ? (r.verified ? " · watched in the app" : " · marked by you") : ""}
               </p>
+              {r.embedYoutubeId ? (
+                <div className="pl-5.5">
+                  <VideoPlayer resourceId={r.id} youtubeId={r.embedYoutubeId} title={r.title} initialPercent={r.watchedPercent} />
+                </div>
+              ) : null}
             </div>
           </li>
         );

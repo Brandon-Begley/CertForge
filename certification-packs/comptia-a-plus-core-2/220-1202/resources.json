@@ -23,7 +23,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "IhcZqUs1IF8"
+      }
     },
     {
       "id": "messer-file-systems-220-1202",
@@ -35,7 +39,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "lwCu2rpXP1E"
+      }
     },
     {
       "id": "messer-installing-operating-systems-220-1202",
@@ -47,7 +55,11 @@
       "objectiveIds": [
         "1.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "SoDrALxWWTg"
+      }
     },
     {
       "id": "messer-upgrading-windows-220-1202",
@@ -59,7 +71,11 @@
       "objectiveIds": [
         "1.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "KUD7v9nHiL4"
+      }
     },
     {
       "id": "messer-an-overview-of-windows-220-1202",
@@ -71,7 +87,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "B7JZ6rfH06Q"
+      }
     },
     {
       "id": "messer-windows-features-220-1202",
@@ -83,7 +103,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "uvreKWR__FA"
+      }
     },
     {
       "id": "messer-task-manager-220-1202",
@@ -95,7 +119,11 @@
       "objectiveIds": [
         "1.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "iyUyHTelPeQ"
+      }
     },
     {
       "id": "messer-the-microsoft-management-console-220-1202",
@@ -107,7 +135,11 @@
       "objectiveIds": [
         "1.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "e0KInDq-6Pw"
+      }
     },
     {
       "id": "messer-additional-windows-tools-220-1202",
@@ -119,7 +151,11 @@
       "objectiveIds": [
         "1.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "kLIUVFTTdcA"
+      }
     },
     {
       "id": "messer-windows-command-line-tools-220-1202",
@@ -131,7 +167,11 @@
       "objectiveIds": [
         "1.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "iLgAwxmTSzI"
+      }
     },
     {
       "id": "messer-the-windows-network-command-line-220-1202",
@@ -143,7 +183,11 @@
       "objectiveIds": [
         "1.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "FOaw5aPO0ZI"
+      }
     },
     {
       "id": "messer-the-windows-control-panel-220-1202",
@@ -155,7 +199,11 @@
       "objectiveIds": [
         "1.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "AhGWshIRcKw"
+      }
     },
     {
       "id": "messer-windows-settings-220-1202",
@@ -167,7 +215,11 @@
       "objectiveIds": [
         "1.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "0qfZtEZCvn0"
+      }
     },
     {
       "id": "messer-windows-network-technologies-220-1202",
@@ -179,7 +231,11 @@
       "objectiveIds": [
         "1.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "1OlbYiS-xHY"
+      }
     },
     {
       "id": "messer-configuring-windows-firewall-220-1202",
@@ -191,7 +247,11 @@
       "objectiveIds": [
         "1.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "ZmtkzwzVDaE"
+      }
     },
     {
       "id": "messer-windows-ip-address-configuration-220-1202",
@@ -203,7 +263,11 @@
       "objectiveIds": [
         "1.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "wA0BV7FzH9Q"
+      }
     },
     {
       "id": "messer-windows-network-connections-220-1202",
@@ -215,7 +279,11 @@
       "objectiveIds": [
         "1.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "Ir1Yhigsdtw"
+      }
     },
     {
       "id": "messer-macos-overview-220-1202",
@@ -227,7 +295,11 @@
       "objectiveIds": [
         "1.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "6Xg4VbEfx88"
+      }
     },
     {
       "id": "messer-macos-system-preferences-220-1202",
@@ -239,7 +311,11 @@
       "objectiveIds": [
         "1.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "vhf6FMK1BOk"
+      }
     },
     {
       "id": "messer-macos-features-220-1202",
@@ -251,7 +327,11 @@
       "objectiveIds": [
         "1.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "J5aZyz-ng7A"
+      }
     },
     {
       "id": "messer-linux-220-1202",
@@ -263,7 +343,11 @@
       "objectiveIds": [
         "1.9"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "cpc3bHzWKG4"
+      }
     },
     {
       "id": "messer-linux-commands-part-1-220-1202",
@@ -275,7 +359,11 @@
       "objectiveIds": [
         "1.9"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "ig0X_dR68Ac"
+      }
     },
     {
       "id": "messer-linux-commands-part-2-220-1202",
@@ -287,7 +375,11 @@
       "objectiveIds": [
         "1.9"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "rtL8aKAFlqc"
+      }
     },
     {
       "id": "messer-installing-applications-220-1202",
@@ -299,7 +391,11 @@
       "objectiveIds": [
         "1.10"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "G2Equ2pG7aY"
+      }
     },
     {
       "id": "messer-cloud-productivity-tools-220-1202",
@@ -311,7 +407,11 @@
       "objectiveIds": [
         "1.11"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "FTRbdIjK1DU"
+      }
     },
     {
       "id": "messer-physical-security-220-1202",
@@ -323,7 +423,11 @@
       "objectiveIds": [
         "2.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "ZseOfNiOaYM"
+      }
     },
     {
       "id": "messer-physical-access-security-220-1202",
@@ -335,7 +439,11 @@
       "objectiveIds": [
         "2.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "X1v63NhrcP4"
+      }
     },
     {
       "id": "messer-logical-security-220-1202",
@@ -347,7 +455,11 @@
       "objectiveIds": [
         "2.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "xU_OoSXTVHA"
+      }
     },
     {
       "id": "messer-authentication-and-access-220-1202",
@@ -359,7 +471,11 @@
       "objectiveIds": [
         "2.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "4U0WRPkDPhM"
+      }
     },
     {
       "id": "messer-defender-antivirus-220-1202",
@@ -371,7 +487,11 @@
       "objectiveIds": [
         "2.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "zAArPlmVssU"
+      }
     },
     {
       "id": "messer-windows-firewall-220-1202",
@@ -383,7 +503,11 @@
       "objectiveIds": [
         "2.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "VecgTIZTG1g"
+      }
     },
     {
       "id": "messer-windows-security-settings-220-1202",
@@ -395,7 +519,11 @@
       "objectiveIds": [
         "2.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "SR7tw10W5YU"
+      }
     },
     {
       "id": "messer-active-directory-220-1202",
@@ -407,7 +535,11 @@
       "objectiveIds": [
         "2.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "GuWMKVTMD7k"
+      }
     },
     {
       "id": "messer-wireless-encryption-220-1202",
@@ -419,7 +551,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "oQV7ZLu25KI"
+      }
     },
     {
       "id": "messer-authentication-methods-220-1202",
@@ -431,7 +567,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "zj9bqo_s0yE"
+      }
     },
     {
       "id": "messer-malware-220-1202",
@@ -443,7 +583,11 @@
       "objectiveIds": [
         "2.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "lB5VwnsUG3E"
+      }
     },
     {
       "id": "messer-anti-malware-tools-220-1202",
@@ -455,7 +599,11 @@
       "objectiveIds": [
         "2.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "u2oKe31twIU"
+      }
     },
     {
       "id": "messer-social-engineering-220-1202",
@@ -467,7 +615,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "9xtzpbY1n9I"
+      }
     },
     {
       "id": "messer-denial-of-service-220-1202",
@@ -479,7 +631,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "00dFDSv03EQ"
+      }
     },
     {
       "id": "messer-on-path-attacks-220-1202",
@@ -491,7 +647,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "STiRgWoRtI4"
+      }
     },
     {
       "id": "messer-zero-day-attacks-220-1202",
@@ -503,7 +663,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "H3mG-ovnXJc"
+      }
     },
     {
       "id": "messer-password-attacks-220-1202",
@@ -515,7 +679,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "JEBzY5QjYAY"
+      }
     },
     {
       "id": "messer-insider-threats-220-1202",
@@ -527,7 +695,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "3cgrALf45zs"
+      }
     },
     {
       "id": "messer-sql-injection-attacks-220-1202",
@@ -539,7 +711,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "yAt4DO8dUNM"
+      }
     },
     {
       "id": "messer-cross-site-scripting-220-1202",
@@ -551,7 +727,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "BIO49rnHCQM"
+      }
     },
     {
       "id": "messer-business-email-compromise-220-1202",
@@ -563,7 +743,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "8HoIOlYk82g"
+      }
     },
     {
       "id": "messer-supply-chain-attacks-220-1202",
@@ -575,7 +759,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "iw3aytkhi_I"
+      }
     },
     {
       "id": "messer-security-vulnerabilities-220-1202",
@@ -587,7 +775,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "bReDIugJDyA"
+      }
     },
     {
       "id": "messer-removing-malware-220-1202",
@@ -599,7 +791,11 @@
       "objectiveIds": [
         "2.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "job81SfpQNU"
+      }
     },
     {
       "id": "messer-security-best-practices-220-1202",
@@ -611,7 +807,11 @@
       "objectiveIds": [
         "2.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "6OR_EiHoG8k"
+      }
     },
     {
       "id": "messer-mobile-device-security-220-1202",
@@ -623,7 +823,11 @@
       "objectiveIds": [
         "2.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "WNWFV4r_6Wk"
+      }
     },
     {
       "id": "messer-data-destruction-220-1202",
@@ -635,7 +839,11 @@
       "objectiveIds": [
         "2.9"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "VCQpo2pas1o"
+      }
     },
     {
       "id": "messer-securing-a-soho-network-220-1202",
@@ -647,7 +855,11 @@
       "objectiveIds": [
         "2.10"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "pq_CKhYYYVQ"
+      }
     },
     {
       "id": "messer-browser-security-220-1202",
@@ -659,7 +871,11 @@
       "objectiveIds": [
         "2.11"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "aIcO1ZMj92U"
+      }
     },
     {
       "id": "messer-troubleshooting-windows-220-1202",
@@ -671,7 +887,11 @@
       "objectiveIds": [
         "3.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "qIenQsBAg2U"
+      }
     },
     {
       "id": "messer-troubleshooting-mobile-devices-220-1202",
@@ -683,7 +903,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "F5NxaV7t6Bc"
+      }
     },
     {
       "id": "messer-troubleshooting-mobile-device-security-220-1202",
@@ -695,7 +919,11 @@
       "objectiveIds": [
         "3.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "_nsBbRwyNMo"
+      }
     },
     {
       "id": "messer-troubleshooting-security-issues-220-1202",
@@ -707,7 +935,11 @@
       "objectiveIds": [
         "3.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "OCLOLvwgdMY"
+      }
     },
     {
       "id": "messer-ticketing-systems-220-1202",
@@ -719,7 +951,11 @@
       "objectiveIds": [
         "4.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "EzjHn6vvrsI"
+      }
     },
     {
       "id": "messer-asset-management-220-1202",
@@ -731,7 +967,11 @@
       "objectiveIds": [
         "4.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "aYp60Y9_bbg"
+      }
     },
     {
       "id": "messer-document-types-220-1202",
@@ -743,7 +983,11 @@
       "objectiveIds": [
         "4.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "LVNSo06uPqM"
+      }
     },
     {
       "id": "messer-change-management-220-1202",
@@ -755,7 +999,11 @@
       "objectiveIds": [
         "4.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "AhcQlR73Bo4"
+      }
     },
     {
       "id": "messer-managing-backups-220-1202",
@@ -767,7 +1015,11 @@
       "objectiveIds": [
         "4.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "xJc7-KM-Fsk"
+      }
     },
     {
       "id": "messer-managing-electrostatic-discharge-220-1202",
@@ -779,7 +1031,11 @@
       "objectiveIds": [
         "4.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "sDlVVU3oAlA"
+      }
     },
     {
       "id": "messer-safety-procedures-220-1202",
@@ -791,7 +1047,11 @@
       "objectiveIds": [
         "4.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "JZ5Ht_wzyt8"
+      }
     },
     {
       "id": "messer-environmental-impacts-220-1202",
@@ -803,7 +1063,11 @@
       "objectiveIds": [
         "4.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "FqWHM4Sws1M"
+      }
     },
     {
       "id": "messer-incident-response-220-1202",
@@ -815,7 +1079,11 @@
       "objectiveIds": [
         "4.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "jKhIYQioCE8"
+      }
     },
     {
       "id": "messer-privacy-licensing-and-policies-220-1202",
@@ -827,7 +1095,11 @@
       "objectiveIds": [
         "4.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "FnRB3yS_Qxo"
+      }
     },
     {
       "id": "messer-professionalism-220-1202",
@@ -839,7 +1111,11 @@
       "objectiveIds": [
         "4.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "8kKg8RJHAFQ"
+      }
     },
     {
       "id": "messer-communication-220-1202",
@@ -851,7 +1127,11 @@
       "objectiveIds": [
         "4.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "1mIkDOfjd_I"
+      }
     },
     {
       "id": "messer-scripting-languages-220-1202",
@@ -863,7 +1143,11 @@
       "objectiveIds": [
         "4.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "nJKUP1twjbY"
+      }
     },
     {
       "id": "messer-scripting-use-cases-220-1202",
@@ -875,7 +1159,11 @@
       "objectiveIds": [
         "4.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "YTi7jALWueg"
+      }
     },
     {
       "id": "messer-remote-access-220-1202",
@@ -887,7 +1175,11 @@
       "objectiveIds": [
         "4.9"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "B-xa0hjmuAs"
+      }
     },
     {
       "id": "messer-managing-ai-220-1202",
@@ -899,7 +1191,66 @@
       "objectiveIds": [
         "4.10"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "oofb6ROU7LM"
+      }
+    },
+    {
+      "id": "dion-course-220-1202",
+      "title": "CompTIA A+ Core 2 (220-1202) Complete Certification Course",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-a-220-1202-complete-course-labs-practice-exams",
+      "format": "course",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 1800,
+      "notes": "Jason Dion's full video course with labs and practice questions (30+ hours)."
+    },
+    {
+      "id": "dion-practice-220-1202",
+      "title": "CompTIA A+ Core 2 (220-1202) Practice Exam Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-a-core-1-220-1202-practice-exam",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "dion-pbq-220-1202",
+      "title": "CompTIA A+ Core 2 (220-1202) PBQ Practice Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-a-core-2-220-1202-pbq-practice-pack",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Performance-based question practice."
+    },
+    {
+      "id": "dion-lab-220-1202",
+      "title": "CompTIA A+ Core 2 (220-1202) Lab",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-a-core-2_lab-001",
+      "format": "interactive",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Hands-on lab modules."
+    },
+    {
+      "id": "dion-free-220-1202",
+      "title": "A+ Core 2 student resources (study guide, study plan, exam guide)",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/pages/a-core-2-downloadable-resources",
+      "format": "pdf",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free downloads, including a small PBQ sample."
     }
   ]
 }

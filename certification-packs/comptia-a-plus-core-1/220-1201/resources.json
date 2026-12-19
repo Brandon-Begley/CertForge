@@ -21,7 +21,11 @@
       "format": "video",
       "cost": "free",
       "objectiveIds": [],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "AIfIA7hEgrw"
+      }
     },
     {
       "id": "messer-laptop-hardware-220-1201",
@@ -33,7 +37,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "zODZ0i-Iark"
+      }
     },
     {
       "id": "messer-connecting-mobile-devices-220-1201",
@@ -45,7 +53,11 @@
       "objectiveIds": [
         "1.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "Iis2-_89YvQ"
+      }
     },
     {
       "id": "messer-mobile-device-accessories-220-1201",
@@ -57,7 +69,11 @@
       "objectiveIds": [
         "1.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "14iM8lLBS0c"
+      }
     },
     {
       "id": "messer-mobile-device-networks-220-1201",
@@ -69,7 +85,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "1LADZLBV3vo"
+      }
     },
     {
       "id": "messer-mobile-device-management-220-1201",
@@ -81,7 +101,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "NhGi9M4JP7g"
+      }
     },
     {
       "id": "messer-introduction-to-ip-220-1201",
@@ -93,7 +117,11 @@
       "objectiveIds": [
         "2.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "RRFjKXxYJdM"
+      }
     },
     {
       "id": "messer-common-ports-220-1201",
@@ -105,7 +133,11 @@
       "objectiveIds": [
         "2.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "_qGlbfZ44hg"
+      }
     },
     {
       "id": "messer-wireless-network-technologies-220-1201",
@@ -117,7 +149,11 @@
       "objectiveIds": [
         "2.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "aTuaEk5hnAs"
+      }
     },
     {
       "id": "messer-network-services-220-1201",
@@ -129,7 +165,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "Z-9mkqi2ELI"
+      }
     },
     {
       "id": "messer-dns-configuration-220-1201",
@@ -141,7 +181,11 @@
       "objectiveIds": [
         "2.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "lAHqO9sDVy4"
+      }
     },
     {
       "id": "messer-dhcp-220-1201",
@@ -153,7 +197,11 @@
       "objectiveIds": [
         "2.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "HwUqCZFx6wk"
+      }
     },
     {
       "id": "messer-vlans-and-vpns-220-1201",
@@ -165,7 +213,11 @@
       "objectiveIds": [
         "2.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "Z1wPgxsx4GI"
+      }
     },
     {
       "id": "messer-network-devices-220-1201",
@@ -177,7 +229,11 @@
       "objectiveIds": [
         "2.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "0hd6_bx0ydo"
+      }
     },
     {
       "id": "messer-ipv4-and-ipv6-220-1201",
@@ -189,7 +245,11 @@
       "objectiveIds": [
         "2.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "yubEz-ZEVwY"
+      }
     },
     {
       "id": "messer-assigning-ip-addresses-220-1201",
@@ -201,7 +261,11 @@
       "objectiveIds": [
         "2.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "nU5ko6cQWmc"
+      }
     },
     {
       "id": "messer-internet-connection-types-220-1201",
@@ -213,7 +277,11 @@
       "objectiveIds": [
         "2.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "iN2QnGFl06E"
+      }
     },
     {
       "id": "messer-network-types-220-1201",
@@ -225,7 +293,11 @@
       "objectiveIds": [
         "2.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "PBEXIMeqRNY"
+      }
     },
     {
       "id": "messer-network-tools-220-1201",
@@ -237,7 +309,11 @@
       "objectiveIds": [
         "2.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "CHQQgjtrhYU"
+      }
     },
     {
       "id": "messer-display-types-220-1201",
@@ -249,7 +325,11 @@
       "objectiveIds": [
         "3.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "xOyialyd4JU"
+      }
     },
     {
       "id": "messer-display-attributes-220-1201",
@@ -261,7 +341,11 @@
       "objectiveIds": [
         "3.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "fmrWo8swzyU"
+      }
     },
     {
       "id": "messer-network-cables-220-1201",
@@ -273,7 +357,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "29X5Ho3m2KU"
+      }
     },
     {
       "id": "messer-568a-and-568b-colors-220-1201",
@@ -285,7 +373,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "1w42VC2_JYo"
+      }
     },
     {
       "id": "messer-optical-fiber-220-1201",
@@ -297,7 +389,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "poQdq2APqic"
+      }
     },
     {
       "id": "messer-peripheral-cables-220-1201",
@@ -309,7 +405,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "JGuVE-3CvT4"
+      }
     },
     {
       "id": "messer-video-cables-220-1201",
@@ -321,7 +421,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "FK1b4stA2hk"
+      }
     },
     {
       "id": "messer-storage-cables-220-1201",
@@ -333,7 +437,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "YM4pig2XYCo"
+      }
     },
     {
       "id": "messer-adapters-and-converters-220-1201",
@@ -345,7 +453,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "3GkSvmeuhe8"
+      }
     },
     {
       "id": "messer-copper-connectors-220-1201",
@@ -357,7 +469,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "VO8C3lrWlVU"
+      }
     },
     {
       "id": "messer-fiber-connectors-220-1201",
@@ -369,7 +485,11 @@
       "objectiveIds": [
         "3.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "Qxbp-c23cYY"
+      }
     },
     {
       "id": "messer-an-overview-of-memory-220-1201",
@@ -381,7 +501,11 @@
       "objectiveIds": [
         "3.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "JylKt1N6o0I"
+      }
     },
     {
       "id": "messer-memory-technologies-220-1201",
@@ -393,7 +517,11 @@
       "objectiveIds": [
         "3.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "HU-qsVtpnM0"
+      }
     },
     {
       "id": "messer-storage-devices-220-1201",
@@ -405,7 +533,11 @@
       "objectiveIds": [
         "3.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "UfLNl8-c9VM"
+      }
     },
     {
       "id": "messer-raid-220-1201",
@@ -417,7 +549,11 @@
       "objectiveIds": [
         "3.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "5E16qftlfRY"
+      }
     },
     {
       "id": "messer-motherboard-form-factors-220-1201",
@@ -429,7 +565,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "dbxM_LFMXpw"
+      }
     },
     {
       "id": "messer-motherboard-expansion-slots-220-1201",
@@ -441,7 +581,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "QvPX1XJwJH8"
+      }
     },
     {
       "id": "messer-motherboard-connections-220-1201",
@@ -453,7 +597,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "UjJwjjwa6Q0"
+      }
     },
     {
       "id": "messer-motherboard-compatibility-220-1201",
@@ -465,7 +613,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "O5wA53NYv1M"
+      }
     },
     {
       "id": "messer-the-bios-220-1201",
@@ -477,7 +629,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "TgUxAM8rjyg"
+      }
     },
     {
       "id": "messer-bios-settings-220-1201",
@@ -489,7 +645,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "QfJkU0vD3gg"
+      }
     },
     {
       "id": "messer-hsm-and-tpm-220-1201",
@@ -501,7 +661,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "qLSV_lpM_Mk"
+      }
     },
     {
       "id": "messer-cpu-features-220-1201",
@@ -513,7 +677,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "4RPVQQd2sOM"
+      }
     },
     {
       "id": "messer-expansion-cards-220-1201",
@@ -525,7 +693,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "KtipbKR8rqo"
+      }
     },
     {
       "id": "messer-cooling-220-1201",
@@ -537,7 +709,11 @@
       "objectiveIds": [
         "3.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "qC306MGytR8"
+      }
     },
     {
       "id": "messer-computer-power-220-1201",
@@ -549,7 +725,11 @@
       "objectiveIds": [
         "3.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "gK0SYCnWoIM"
+      }
     },
     {
       "id": "messer-multifunction-devices-220-1201",
@@ -561,7 +741,11 @@
       "objectiveIds": [
         "3.7"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "ctAOL7WyEUY"
+      }
     },
     {
       "id": "messer-laser-printer-maintenance-220-1201",
@@ -573,7 +757,11 @@
       "objectiveIds": [
         "3.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "hp2DfL6KxwA"
+      }
     },
     {
       "id": "messer-inkjet-printers-220-1201",
@@ -585,7 +773,11 @@
       "objectiveIds": [
         "3.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "qIIiTWNnWuQ"
+      }
     },
     {
       "id": "messer-inkjet-printer-maintenance-220-1201",
@@ -597,7 +789,11 @@
       "objectiveIds": [
         "3.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "yRjKpaQQw1k"
+      }
     },
     {
       "id": "messer-thermal-printers-220-1201",
@@ -609,7 +805,11 @@
       "objectiveIds": [
         "3.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "izk4zbSkUTg"
+      }
     },
     {
       "id": "messer-thermal-printer-maintenance-220-1201",
@@ -621,7 +821,11 @@
       "objectiveIds": [
         "3.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "emKON9CAjks"
+      }
     },
     {
       "id": "messer-impact-printers-220-1201",
@@ -633,7 +837,11 @@
       "objectiveIds": [
         "3.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "wkSlTGmPlWU"
+      }
     },
     {
       "id": "messer-impact-printer-maintenance-220-1201",
@@ -645,7 +853,11 @@
       "objectiveIds": [
         "3.8"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "KCLqKxFsEOM"
+      }
     },
     {
       "id": "messer-virtualization-concepts-220-1201",
@@ -657,7 +869,11 @@
       "objectiveIds": [
         "4.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "xXOIdDWUNGU"
+      }
     },
     {
       "id": "messer-virtualization-services-220-1201",
@@ -669,7 +885,11 @@
       "objectiveIds": [
         "4.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "wPB_C7hOY-8"
+      }
     },
     {
       "id": "messer-cloud-models-220-1201",
@@ -681,7 +901,11 @@
       "objectiveIds": [
         "4.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "KZxAY5ssUxc"
+      }
     },
     {
       "id": "messer-cloud-characteristics-220-1201",
@@ -693,7 +917,11 @@
       "objectiveIds": [
         "4.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "XzNnFbY0dMQ"
+      }
     },
     {
       "id": "messer-troubleshooting-hardware-220-1201",
@@ -705,7 +933,11 @@
       "objectiveIds": [
         "5.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "HgeURynWn_w"
+      }
     },
     {
       "id": "messer-troubleshooting-storage-devices-220-1201",
@@ -717,7 +949,11 @@
       "objectiveIds": [
         "5.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "aVIuyHCNPCE"
+      }
     },
     {
       "id": "messer-troubleshooting-display-issues-220-1201",
@@ -729,7 +965,11 @@
       "objectiveIds": [
         "5.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "KXZu72i1eX8"
+      }
     },
     {
       "id": "messer-troubleshooting-mobile-devices-220-1201",
@@ -741,7 +981,11 @@
       "objectiveIds": [
         "5.4"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "huQwiY4kiko"
+      }
     },
     {
       "id": "messer-troubleshooting-networks-220-1201",
@@ -753,7 +997,11 @@
       "objectiveIds": [
         "5.5"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "VBDS_kOHhVk"
+      }
     },
     {
       "id": "messer-troubleshooting-printers-220-1201",
@@ -765,7 +1013,55 @@
       "objectiveIds": [
         "5.6"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "_BhO_nYod0o"
+      }
+    },
+    {
+      "id": "dion-course-220-1201",
+      "title": "CompTIA A+ Core 1 (220-1201) Complete Certification Course",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-a-220-1201-full-course-practice-exams",
+      "format": "course",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 1500,
+      "notes": "Jason Dion's full video course with practice questions (25+ hours)."
+    },
+    {
+      "id": "dion-practice-220-1201",
+      "title": "CompTIA A+ Core 1 (220-1201) Practice Exam Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-a-core-1-220-1201-practice-exam-1",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "dion-pbq-220-1201",
+      "title": "CompTIA A+ Core 1 (220-1201) PBQ Practice Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-a-core-1-220-1201-pbq-practice-pack",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Performance-based question practice."
+    },
+    {
+      "id": "dion-free-220-1201",
+      "title": "A+ Core 1 student resources (study guide, study plan, exam guide)",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/pages/a-core-1-downloadable-resources",
+      "format": "pdf",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free downloads, including a small PBQ sample."
     }
   ]
 }

@@ -23,7 +23,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "wBTMyD_lp_A"
+      }
     },
     {
       "id": "messer-the-cia-triad-sy0-801",
@@ -35,7 +39,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "dtxmcv1lBKk"
+      }
     },
     {
       "id": "messer-authentication-authorization-and-accounting-sy0-801",
@@ -47,7 +55,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "MwEY32PWy0c"
+      }
     },
     {
       "id": "messer-non-repudiation-sy0-801",
@@ -59,7 +71,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "CYaG_clGRgU"
+      }
     },
     {
       "id": "messer-zero-trust-sy0-801",
@@ -71,7 +87,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "JQo9OBdKJsw"
+      }
     },
     {
       "id": "messer-security-controls-sy0-801",
@@ -83,7 +103,11 @@
       "objectiveIds": [
         "1.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "yrE0fEEChu4"
+      }
     },
     {
       "id": "messer-change-management-sy0-801",
@@ -95,7 +119,11 @@
       "objectiveIds": [
         "1.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "ZVpqdcbDC0Y"
+      }
     },
     {
       "id": "messer-technical-change-management-sy0-801",
@@ -107,7 +135,11 @@
       "objectiveIds": [
         "1.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "xTfMWuvoRCA"
+      }
     },
     {
       "id": "messer-public-key-infrastructure-sy0-801",
@@ -119,7 +151,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "2byIgTsN4xw"
+      }
     },
     {
       "id": "messer-certificates-sy0-801",
@@ -131,7 +167,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "95NEPMw5ghc"
+      }
     },
     {
       "id": "messer-encrypting-data-sy0-801",
@@ -143,7 +183,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "dx_UYePRdZY"
+      }
     },
     {
       "id": "messer-key-exchange-sy0-801",
@@ -155,7 +199,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "4URhGAVRfqQ"
+      }
     },
     {
       "id": "messer-hashing-and-digital-signatures-sy0-801",
@@ -167,7 +215,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "x_yGRSG3q4A"
+      }
     },
     {
       "id": "messer-obfuscation-sy0-801",
@@ -179,7 +231,11 @@
       "objectiveIds": [
         "1.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "OZsjwZTAjUM"
+      }
     },
     {
       "id": "messer-threat-intelligence-sy0-801",
@@ -191,7 +247,11 @@
       "objectiveIds": [
         "2.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "CbPscRvoOJg"
+      }
     },
     {
       "id": "messer-analyzing-vulnerabilities-sy0-801",
@@ -203,7 +263,11 @@
       "objectiveIds": [
         "2.1"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "VcjEJScs-Rg"
+      }
     },
     {
       "id": "messer-threat-actors-sy0-801",
@@ -215,7 +279,11 @@
       "objectiveIds": [
         "2.2"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "KQjXBidMuKY"
+      }
     },
     {
       "id": "messer-advanced-persistent-threats-sy0-801",
@@ -227,7 +295,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "p03_RAwWgcI"
+      }
     },
     {
       "id": "messer-message-threat-vectors-sy0-801",
@@ -239,7 +311,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "uJ8VQs5NPCk"
+      }
     },
     {
       "id": "messer-image-threat-vectors-sy0-801",
@@ -251,7 +327,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "iMvuT2aBTR0"
+      }
     },
     {
       "id": "messer-attachment-threat-vectors-sy0-801",
@@ -263,7 +343,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "rUrvTQ7sL0Q"
+      }
     },
     {
       "id": "messer-browser-threat-vectors-sy0-801",
@@ -275,7 +359,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "DTY3wIrdZXc"
+      }
     },
     {
       "id": "messer-network-threat-vectors-sy0-801",
@@ -287,7 +375,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "5LdDHYU7oh4"
+      }
     },
     {
       "id": "messer-remote-access-threat-vectors-sy0-801",
@@ -299,7 +391,11 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "P7EZIszP2Vs"
+      }
     },
     {
       "id": "messer-endpoint-threat-vectors-sy0-801",
@@ -311,7 +407,66 @@
       "objectiveIds": [
         "2.3"
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "embed": {
+        "kind": "youtube",
+        "id": "G6XFkjAYriY"
+      }
+    },
+    {
+      "id": "dion-course-sy0-801",
+      "title": "CompTIA Security+ (SY0-801) Complete Certification Course",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-security-sy0-801-complete-certification-course",
+      "format": "course",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "estimatedMinutes": 1680,
+      "notes": "Jason Dion's full video course with practice questions (28+ hours)."
+    },
+    {
+      "id": "dion-practice-sy0-801",
+      "title": "CompTIA Security+ (SY0-801) Practice Exam Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-security-sy0-801-practice-exam-pack",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "dion-pbq-sy0-801",
+      "title": "CompTIA Security+ (SY0-801) PBQ Practice Pack",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/products/comptia-security-sy0-801-pbq-practice-pack",
+      "format": "practice_test",
+      "cost": "paid",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Performance-based question practice."
+    },
+    {
+      "id": "dion-free-sy0-801",
+      "title": "Security+ (SY0-801) student resources (study guide, study plan, exam objectives)",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/pages/security-801-downloadable-resources",
+      "format": "pdf",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free downloads, including a small PBQ sample."
+    },
+    {
+      "id": "dion-readiness-sy0-801",
+      "title": "Security+ SY0-801 Readiness Assessment",
+      "provider": "Dion Training",
+      "url": "https://www.diontraining.com/pages/sec-801-readiness-assessment",
+      "format": "practice_test",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-19",
+      "notes": "Free 15-question readiness check."
     }
   ]
 }

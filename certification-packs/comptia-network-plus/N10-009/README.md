@@ -1,9 +1,13 @@
 # CompTIA Network+ (N10-009) pack
 
-Status: **community content** (v0.6.1). Run `pnpm packs:validate` for the current coverage report.
+Status: **community content** (v0.7.0). Run `pnpm packs:validate` for the current coverage report.
 
 - Exam outline: 5 domains, 25 objectives, learning paths.
 - 88 links to Professor Messer's free N10-009 videos (linked, never copied; each checked on 2026-12-17).
+  All of them play inside the app (YouTube's embed, from youtube-nocookie.com) so watch time is measured;
+  embed ids read from each video page and checked as embeddable on 2026-12-19.
+- Links to Dion Training's courses, practice exams and free study resources (paid items marked paid;
+  checked on 2026-12-19).
 - 25 lessons (one per objective), 150 practice questions (six per objective, all six question types) and
   250 flashcards (ten per objective), and a 204-term glossary.
 - 11 drills: subnetting (three kinds, answers calculated with the working shown), binary/hex conversion and

@@ -476,6 +476,39 @@ test("drills: a subnetting round is checked with the working shown and saved; or
   await expect(page.getByRole("status").filter({ hasText: /Correct|Not quite/ })).toBeVisible();
 });
 
+test("video plays in the app and counts as watched once most of it has played (fake player, no YouTube)", async ({ page }) => {
+  // Stand-in for the YouTube embed: speaks the same postMessage protocol and "plays" a 20-second video.
+  await page.route("https://www.youtube-nocookie.com/embed/**", (route) =>
+    route.fulfill({
+      contentType: "text/html",
+      body: `<!doctype html><body style="background:#000;color:#fff">fake player<script>
+        let t = 0, started = false;
+        const send = (event, info) => parent.postMessage(JSON.stringify({ event, info }), "*");
+        addEventListener("message", (e) => {
+          const m = JSON.parse(e.data);
+          if (m.event !== "listening" || started) return;
+          started = true;
+          send("initialDelivery", { duration: 20, currentTime: 0, playerState: -1, playbackRate: 1 });
+          send("onStateChange", 1);
+          const iv = setInterval(() => {
+            t += 1;
+            send("infoDelivery", { currentTime: t });
+            if (t >= 20) { clearInterval(iv); send("onStateChange", 0); }
+          }, 250);
+        });
+      </script></body>`,
+    }),
+  );
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/learn/1.2");
+  const item = page.getByRole("listitem").filter({ has: page.getByRole("checkbox", { name: /Networking Devices/ }) });
+  await item.getByRole("button", { name: "Watch here" }).click();
+  await expect(item.locator("iframe")).toBeVisible();
+  await expect(item.getByRole("status")).toContainText(/Watched \(\d+% played in the app\)/, { timeout: 20_000 });
+  await page.reload();
+  await expect(page.getByText("watched in the app").first()).toBeVisible();
+});
+
 test("admin creates an invitation", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/admin/registration");

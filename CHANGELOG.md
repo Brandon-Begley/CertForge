@@ -5,6 +5,13 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Videos play in the app and are measured.** Every Professor Messer video (249) now has a "Watch here"
+  player on its objective page (YouTube's embed from youtube-nocookie.com, loaded only when you press play;
+  driven over postMessage, so no YouTube script runs in CertForge's page). Only time the video is actually
+  playing in a visible tab counts as study time, and it is marked watched once 80% of it has played. Links
+  the app can't see stay as your own tick, labelled "marked by you".
+- **Dion Training resources** added to all four packs: complete courses, practice exam and PBQ packs, labs,
+  free study guides and readiness checks (packs: A+ and Security+ 0.3.0, Network+ 0.7.0).
 - **Reviewed:** all A+ Core 1/Core 2 and Security+ content and every drill reviewed by the maintainer (A+ and
   Security+ packs 0.2.0, Network+ 0.6.1).
 - **New certifications:** CompTIA A+ Core 1 (220-1201), A+ Core 2 (220-1202) and Security+ (SY0-801, the

@@ -97,7 +97,7 @@
               },
               "id": {
                 "type": "string",
-                "pattern": "^[A-Za-z0-9_-]{6,64}$"
+                "pattern": "^[A-Za-z0-9_-]{11}$"
               }
             },
             "required": [
