@@ -9,6 +9,7 @@ import { LogStudyDialog } from "@/components/log-study-dialog";
 import { Notice } from "@/components/ui/notice";
 import { getHome } from "@/server/study-data";
 import { requireUser } from "@/server/session";
+import { CertBadge } from "@/components/cert-badge";
 
 const DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const PLAN_ICON = { lesson: BookOpen, resource: CirclePlay, practice: ListChecks, flashcards: Layers } as const;
@@ -79,6 +80,7 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
             <div className="cfx-feature grid gap-4 p-6 sm:grid-cols-[minmax(0,1fr)_220px] sm:p-8">
               <div className="flex min-w-0 flex-col gap-4">
                 <div className="flex flex-wrap items-center gap-2 text-[13px] text-white">
+                  <CertBadge name={study.pack.name} vendor={study.pack.vendorName} size="sm" />
                   <span className="rounded-full bg-white/15 px-2.5 py-0.5 font-medium text-white">
                     {study.pack.name}
                   </span>

@@ -29,6 +29,7 @@ import { BrandMark } from "@/components/brand";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { authClient } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
+import { CertBadge } from "@/components/cert-badge";
 
 /**
  * Only features that work are listed. Planned sections are
@@ -100,6 +101,7 @@ export interface Enrollment {
   packRowId: string;
   name: string;
   examCode: string;
+  vendor: string;
   active: boolean;
 }
 
@@ -350,13 +352,14 @@ function CertSwitcher({ enrollments }: { enrollments: Enrollment[] }) {
   if (enrollments.length <= 1) {
     return active ? (
       <Link href="/certifications" className="flex h-10 shrink-0 items-center gap-2 rounded-full border border-border bg-surface px-4 text-[14px] hover:border-accent">
-        <span className="size-2 rounded-full bg-brand" aria-hidden="true" />
+        <CertBadge name={active.name} vendor={active.vendor} size="xs" />
         {active.name} <span className="text-text-2">{active.examCode}</span>
       </Link>
     ) : null;
   }
   return (
-    <form action={studyCertification} className="flex h-10 shrink-0 items-center rounded-full border border-border bg-surface pr-2 pl-4 text-[14px] focus-within:border-accent">
+    <form action={studyCertification} className="flex h-10 shrink-0 items-center gap-2 rounded-full border border-border bg-surface pr-2 pl-2.5 text-[14px] focus-within:border-accent">
+      {active ? <CertBadge name={active.name} vendor={active.vendor} size="xs" /> : null}
       <label htmlFor="cf-cert" className="sr-only">
         Certification you are studying
       </label>

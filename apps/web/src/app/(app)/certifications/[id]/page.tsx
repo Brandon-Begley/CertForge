@@ -8,6 +8,7 @@ import { PageHeader, Panel, PanelBody, PanelHeader } from "@/components/ui/panel
 import { Table, Td, Th } from "@/components/ui/table";
 import { db } from "@/server/db";
 import { requireUser } from "@/server/session";
+import { CertBadge } from "@/components/cert-badge";
 
 export const dynamic = "force-dynamic";
 
@@ -64,7 +65,17 @@ export default async function CertificationDetail({ params }: { params: Promise<
           Certifications
         </Link>
       </nav>
-      <PageHeader title={`${pack.name} ${pack.examCode}`} description={m.description} />
+      <PageHeader
+        title={
+          <span className="flex items-center gap-3">
+            <CertBadge name={pack.name} vendor={pack.vendorName} size="lg" />
+            <span>
+              {pack.name} {pack.examCode}
+            </span>
+          </span>
+        }
+        description={m.description}
+      />
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
         <div className="flex flex-col gap-4 lg:col-span-2">
           <Panel>

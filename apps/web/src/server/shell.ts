@@ -15,7 +15,7 @@ export async function shellProps(user: SessionUser) {
     db().enrollment.findMany({
       where: { userId: user.id, status: "active", pack: { enabled: true } },
       orderBy: { startedAt: "asc" },
-      select: { id: true, packRowId: true, pack: { select: { name: true, examCode: true } } },
+      select: { id: true, packRowId: true, pack: { select: { name: true, examCode: true, vendorName: true } } },
     }),
     db().notification.count({ where: { userId: user.id, readAt: null } }),
   ]);
@@ -25,7 +25,7 @@ export async function shellProps(user: SessionUser) {
     initialCollapsed: jar.get("cf_sidebar")?.value === "collapsed",
     unread,
     enrollments: enrollments.map(
-      (e): Enrollment => ({ packRowId: e.packRowId, name: e.pack.name, examCode: e.pack.examCode, active: e.id === profile?.activeEnrollmentId }),
+      (e): Enrollment => ({ packRowId: e.packRowId, name: e.pack.name, examCode: e.pack.examCode, vendor: e.pack.vendorName, active: e.id === profile?.activeEnrollmentId }),
     ),
   };
 }

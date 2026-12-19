@@ -5,6 +5,10 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Certification badges:** every certification shows a CertForge-made badge (its short mark, such as N+, A+ 1
+  or S+, on a colour per vendor) in setup, the certification switcher, Home, Study, the certification
+  pages and the catalog. These are deliberately not vendor logos, which are trademarks CertForge has no
+  licence to ship.
 - **Videos play in the app and are measured.** Every Professor Messer video (249) now has a "Watch here"
   player on its objective page (YouTube's embed from youtube-nocookie.com, loaded only when you press play;
   driven over postMessage, so no YouTube script runs in CertForge's page). Only time the video is actually

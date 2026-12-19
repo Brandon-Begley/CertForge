@@ -8,6 +8,7 @@ import { CatalogError, fetchCatalog } from "@/server/catalog";
 import { db } from "@/server/db";
 import { requireRole } from "@/server/session";
 import { InstallFromCatalog } from "./install-button";
+import { CertBadge } from "@/components/cert-badge";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Add a certification" };
@@ -67,7 +68,9 @@ function CatalogRow({ entry: p, current }: { entry: CatalogEntry; current: strin
   const label = `${p.name} ${p.examCode}`;
   return (
     <li className="flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-start sm:justify-between">
-      <div className="min-w-0">
+      <div className="flex min-w-0 items-start gap-3">
+        <CertBadge name={p.name} vendor={p.vendor} size="sm" />
+        <div className="min-w-0">
         <p className="font-medium">
           {p.name} <span className="text-text-2">{p.examCode}</span>
           <span className="ml-2 text-xs text-text-3">
@@ -85,6 +88,7 @@ function CatalogRow({ entry: p, current }: { entry: CatalogEntry; current: strin
             <CircleAlert className="size-3.5" aria-hidden /> {p.contentNote}
           </p>
         ) : null}
+        </div>
       </div>
       <div className="shrink-0">
         {current && cmp === 0 ? <Badge tone="success">Installed</Badge> : null}

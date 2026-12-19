@@ -1,7 +1,7 @@
 import { ArrowRight, ArrowUpRight, BookOpen, Check, ChevronDown, CirclePlay, CircleDashed, CircleDot, Clock, ListChecks, RotateCcw } from "lucide-react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { DOMAIN_TONES, NetworkArt } from "@/components/cfx/art";
+import { DOMAIN_TONES } from "@/components/cfx/art";
 import { Card, formatDate, minutesLabel, Pill, Section } from "@/components/cfx/bits";
 import { Notice } from "@/components/ui/notice";
 import { ProgressLine, SegmentedGauge } from "@/components/cfx/gauge";
@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 import { getDashboard } from "@/server/learner";
 import { getCertificationDetail } from "@/server/study-data";
 import { requireUser } from "@/server/session";
+import { CertBadge } from "@/components/cert-badge";
 
 const TABS = [
   { key: "overview", label: "Overview" },
@@ -59,7 +60,7 @@ export default async function StudyPage({ searchParams }: { searchParams: Promis
       <div className="cfx-card overflow-hidden">
         <div className="grid gap-6 p-5 sm:grid-cols-[180px_minmax(0,1fr)] sm:p-6 lg:grid-cols-[220px_minmax(0,1fr)_auto] lg:items-center">
           <div className="cfx-feature flex aspect-[4/3] items-center justify-center rounded-2xl p-4 sm:aspect-square">
-            <NetworkArt className="w-full" />
+            <CertBadge name={study.pack.name} vendor={study.pack.vendorName} size="xl" />
           </div>
           <div className="flex min-w-0 flex-col gap-3">
             <div className="flex flex-wrap items-center gap-2">

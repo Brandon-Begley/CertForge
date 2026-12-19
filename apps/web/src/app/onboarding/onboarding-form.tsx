@@ -9,6 +9,7 @@ import { SubmitButton } from "@/components/ui/submit-button";
 import { COMMON_CERTIFICATION_GROUPS, COMMON_CERTIFICATIONS } from "@/lib/common-certifications";
 import { cn } from "@/lib/utils";
 import { completeOnboarding } from "./actions";
+import { CertBadge, VendorBadge } from "@/components/cert-badge";
 
 export interface PackOption {
   id: string;
@@ -156,6 +157,7 @@ export function OnboardingForm({ packs }: { packs: PackOption[] }) {
               {packs.map((p) => (
                 <label key={p.id} className={cn("flex min-h-14 cursor-pointer items-start gap-3 rounded-2xl border px-4 py-4 transition-colors", pack === p.id ? "border-brand bg-brand text-white [&_.opt-sub]:text-white" : "border-border bg-surface-2 hover:border-border-strong")}>
                   <input type="radio" name="packRowId" value={p.id} checked={pack === p.id} onChange={() => setPack(p.id)} className="mt-1 size-4 accent-white" />
+                  <CertBadge name={p.name} vendor={p.vendor} size="sm" />
                   <span className="min-w-0">
                     <span className="block font-medium">
                       {p.name} <span className="opt-sub ml-1 rounded-full bg-black/20 px-2 py-0.5 text-xs font-medium text-text-2">{p.examCode}</span>
@@ -385,7 +387,10 @@ function PriorCertifications({
       </label>
       {COMMON_CERTIFICATION_GROUPS.map((g) => (
         <div key={g.vendor} className="mt-4">
-          <p className="eyebrow mb-1.5">{g.vendor}</p>
+          <p className="eyebrow mb-1.5 flex items-center gap-1.5">
+            <VendorBadge vendor={g.vendor} />
+            {g.vendor}
+          </p>
           <div className="flex flex-wrap gap-1.5">
             {g.items.map((c) => (
               <label key={c.id} className="cursor-pointer">

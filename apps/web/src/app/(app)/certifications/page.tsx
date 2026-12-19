@@ -8,6 +8,7 @@ import { db } from "@/server/db";
 import { getProfile } from "@/server/learner";
 import { requireUser } from "@/server/session";
 import { studyCertification } from "./actions";
+import { CertBadge } from "@/components/cert-badge";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Certifications" };
@@ -56,6 +57,7 @@ export default async function CertificationsPage() {
               const active = enrollmentId && enrollmentId === profile?.activeEnrollmentId;
               return (
                 <li key={p.id} className="flex flex-wrap items-center gap-3 px-4 py-3">
+                  <CertBadge name={p.name} vendor={p.vendorName} size="md" />
                   <div className="min-w-0 flex-1">
                     <Link href={`/certifications/${p.id}`} className="text-sm font-medium hover:text-accent">
                       {p.name} <span className="font-mono text-text-2">{p.examCode}</span>
