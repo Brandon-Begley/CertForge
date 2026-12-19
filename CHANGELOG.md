@@ -5,10 +5,12 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Reviewed:** all A+ Core 1/Core 2 and Security+ content and every drill reviewed by the maintainer (A+ and
+  Security+ packs 0.2.0, Network+ 0.6.1).
 - **New certifications:** CompTIA A+ Core 1 (220-1201), A+ Core 2 (220-1202) and Security+ (SY0-801, the
   exam CompTIA launched on 2026-11-17). Each has a lesson, six questions and ten flashcards per objective,
   drills, and links to Professor Messer's free videos. Objective titles verified against CompTIA's official
-  PDFs; all content AI-drafted and AI fact-checked, **not yet reviewed by a person**, and labelled so.
+  PDFs; all content AI-drafted and AI fact-checked.
 - **Drills** (sidebar, or the Drills tab in Practice): endless subnetting, binary/hex and IPv6 practice with
   calculated answers and the working shown, plus fact drills (ports, OSI layers, Wi-Fi, Windows and Linux
   commands, RAID, crypto) and put-in-order drills (troubleshooting, malware removal, incident response,

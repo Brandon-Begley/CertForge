@@ -36,7 +36,7 @@
         "choiceId": "c"
       },
       "explanation": "exFAT is the usual choice for removable drives shared between Windows and macOS because both can read and write it and it has no 4 GB per-file limit. FAT32 is limited to files under 4 GB, NTFS is read-only on a Mac by default, and APFS is not supported natively on Windows.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -74,7 +74,7 @@
         "choiceId": "d"
       },
       "explanation": "ChromeOS devices (Chromebooks) are designed for web-based work, sign in with Google accounts, and are commonly managed at scale through Google's admin tools, which is why they are popular in schools.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -112,7 +112,7 @@
         "choiceId": "b"
       },
       "explanation": "End of life means the vendor no longer provides security updates or fixes. The system still works, but each new vulnerability remains exploitable, which can also break compliance requirements. The fix is to upgrade or replace the system before support ends.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -158,7 +158,7 @@
         ]
       },
       "explanation": "ext4 and XFS are both Linux filesystems. ReFS and NTFS come from Microsoft, and APFS comes from Apple.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -239,7 +239,7 @@
         ]
       },
       "explanation": "NTFS is the Windows standard with permissions and EFS encryption. FAT32 works almost everywhere but cannot hold a file of 4 GB or more. APFS is Apple's modern filesystem. ReFS is Microsoft's resilience-focused filesystem for large storage. ext4 is a common Linux default.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -255,7 +255,7 @@
         "value": false
       },
       "explanation": "False. Android is used by many manufacturers, and each manufacturer (and sometimes the mobile carrier) decides when and for how long its devices receive updates. Apple, by contrast, delivers iOS and iPadOS updates directly to all supported devices.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -293,7 +293,7 @@
         "choiceId": "c"
       },
       "explanation": "When Windows setup shows no drives, the most common cause is a storage or RAID controller that needs a third-party driver. Use the Load driver option and point it at the vendor's driver on removable media.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -331,7 +331,7 @@
         "choiceId": "b"
       },
       "explanation": "MBR partition tables can only address roughly 2 TB on disks with 512-byte sectors. Converting the empty disk to GPT, which is used with UEFI, makes the full capacity available.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -369,7 +369,7 @@
         "choiceId": "a"
       },
       "explanation": "Zero-touch deployment, such as Microsoft's Windows Autopilot, lets a new device register with the organization and configure itself over the internet when the user first signs in.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -421,7 +421,7 @@
         ]
       },
       "explanation": "Good upgrade preparation means backing up files and user preferences, checking application and driver support, and confirming hardware compatibility. Wiping or converting the disk would destroy the installation you are trying to upgrade.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -465,7 +465,7 @@
         ]
       },
       "explanation": "You first make the installer, then boot from it, make the disk visible with a driver if needed, prepare the partition for installation, and finally finish with drivers and updates once Windows is running.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -488,7 +488,7 @@
         "caseSensitive": false
       },
       "explanation": "Windows boots from GPT disks when the firmware runs in UEFI mode, and Windows 11 requires UEFI. MBR is paired with legacy BIOS booting.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -526,7 +526,7 @@
         "choiceId": "c"
       },
       "explanation": "Joining an Active Directory domain requires Pro, Pro for Workstations, Enterprise, or Education. Home PCs need an edition upgrade, which can be done with a Pro product key without reinstalling.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -564,7 +564,7 @@
         "choiceId": "a"
       },
       "explanation": "Every Windows edition can act as a Remote Desktop client, but only Pro and higher can be the host that accepts RDP connections (TCP 3389). Upgrading to Pro, or using a different remote access tool, solves the problem.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -602,7 +602,7 @@
         "choiceId": "b"
       },
       "explanation": "TPM 2.0 and UEFI with Secure Boot are the requirements that most often block older PCs. If the hardware supports them, enabling the firmware TPM and switching to UEFI boot (with a GPT system disk) can make the PC eligible.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -654,7 +654,7 @@
         ]
       },
       "explanation": "BitLocker, the Local Group Policy Editor, and domain join are business features found in Pro, Pro for Workstations, Enterprise, and Education. The Remote Desktop client, Windows Update, and Edge are part of every edition.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -723,7 +723,7 @@
         ]
       },
       "explanation": "Home supports 128 GB, Pro supports 2 TB, and Pro for Workstations and Enterprise support 6 TB. Any 32-bit Windows can address only about 4 GB of RAM, regardless of edition.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -739,7 +739,7 @@
         "value": false
       },
       "explanation": "False. Changing from 32-bit to 64-bit Windows requires a clean install; in-place upgrades keep the same architecture. Back up data and reinstall applications afterwards. Windows 11 is 64-bit only, so such a PC must be clean-installed to reach Windows 11 as well.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -777,7 +777,7 @@
         "choiceId": "d"
       },
       "explanation": "Since Windows 8, startup programs are managed in Task Manager. msconfig is still useful for boot options and for disabling services during a clean boot.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -815,7 +815,7 @@
         "choiceId": "a"
       },
       "explanation": "Event Viewer keeps the Application, Security, Setup, and System logs. Filtering the Application log for Error events around the crash times usually reveals the faulting application or module.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -853,7 +853,7 @@
         "choiceId": "c"
       },
       "explanation": "Resource Monitor (resmon.exe) shows detailed per-process activity, including which files each process has open. Searching associated handles for the file name identifies the process to close.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -899,7 +899,7 @@
         ]
       },
       "explanation": "Home editions lack the Local Users and Groups snap-in and the Local Group Policy Editor. Accounts on Home are managed through Settings or the net user command, and policy-type settings through Settings or the registry.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -980,7 +980,7 @@
         ]
       },
       "explanation": "Disk Management handles partitions and drive letters, Device Manager handles drivers, Task Scheduler automates jobs, Performance Monitor logs counters over time, and System Configuration (msconfig) sets boot options such as Safe boot.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1000,7 +1000,7 @@
         "caseSensitive": false
       },
       "explanation": "msinfo32.exe opens System Information, a read-only inventory of hardware resources, components, and the software environment. It is a quick way to collect details for a ticket.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1038,7 +1038,7 @@
         "choiceId": "b"
       },
       "explanation": "Successful pings to an IP address prove routing works. Failing names point to DNS, and nslookup queries the configured DNS server directly. ipconfig /all would also show which DNS servers the PC uses.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1076,7 +1076,7 @@
         "choiceId": "c"
       },
       "explanation": "gpupdate /force reapplies computer and user policy immediately. Afterwards, gpresult /r can confirm that the expected policy object applied.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1114,7 +1114,7 @@
         "choiceId": "d"
       },
       "explanation": "pathping combines tracert-style route discovery with repeated pinging of each hop, so it can show where loss begins. That makes it well suited to intermittent problems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1160,7 +1160,7 @@
         ]
       },
       "explanation": "sfc /scannow repairs system files, and chkdsk /r checks the disk surface and filesystem. Both need an elevated prompt; checking the system drive with repair switches is scheduled for the next restart.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1204,7 +1204,7 @@
         ]
       },
       "explanation": "First list the disks to confirm the right number, select it, create a partition, format it with a filesystem, and finally assign a drive letter so it appears in File Explorer. Selecting before listing risks working on the wrong disk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1224,7 +1224,7 @@
         "caseSensitive": false
       },
       "explanation": "net use connects, lists, and removes mapped network drives. Adding /persistent:yes makes the mapping return at the next sign-in.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1262,7 +1262,7 @@
         "choiceId": "d"
       },
       "explanation": "By default File Explorer hides extensions for known file types, so invoice.pdf.exe is shown as invoice.pdf. Clearing that option in File Explorer Options > View shows the real extension.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1300,7 +1300,7 @@
         "choiceId": "a"
       },
       "explanation": "Sleep keeps the session in RAM and needs continuous power. Hibernate writes RAM contents to hiberfil.sys and powers off completely, so the open work survives and the battery is not drained.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1338,7 +1338,7 @@
         "choiceId": "b"
       },
       "explanation": "With fast startup enabled, Shut down saves the kernel session to disk and restores it at the next power-on, so some driver changes do not take effect. Restart does a full shutdown and boot.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1384,7 +1384,7 @@
         ]
       },
       "explanation": "Windows system proxy settings can be set in Internet Options (Connections tab, LAN settings) or in Settings under Network and Internet > Proxy.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1465,7 +1465,7 @@
         ]
       },
       "explanation": "Programs and Features includes Turn Windows features on or off. Network and Sharing Center links to adapter settings, where IP and DNS are set. Indexing Options rebuilds search. Sound sets default devices. User Accounts includes the UAC slider.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1481,7 +1481,7 @@
         "value": true
       },
       "explanation": "True. Windows 11 renamed Administrative Tools to Windows Tools. It still holds shortcuts to consoles such as Event Viewer, Disk Management (through Computer Management), Services, and Task Scheduler.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1519,7 +1519,7 @@
         "choiceId": "b"
       },
       "explanation": "When connectivity by IP address works but names do not resolve, the client's DNS configuration is the likely fault. A successful ping to an internet address rules out the gateway and basic addressing.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1557,7 +1557,7 @@
         "choiceId": "c"
       },
       "explanation": "Domain membership requires Pro, Enterprise or Education editions of Windows. Home editions can only participate in workgroups, so the PCs must be upgraded first.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1595,7 +1595,7 @@
         "choiceId": "a"
       },
       "explanation": "Marking a connection as metered tells Windows to conserve data by postponing most update downloads and limiting background transfers. Clearing the metered setting on a trusted, unlimited network lets updates resume.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1641,7 +1641,7 @@
         ]
       },
       "explanation": "The Public profile is designed for untrusted networks: network discovery and file and printer sharing are off, and firewall rules are stricter. The Domain profile is applied when a domain controller is reachable.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1722,7 +1722,7 @@
         ]
       },
       "explanation": "net use maps drives at the command line, the Advanced Security console builds port-based rules, ipconfig /all shows the full IP configuration, the proxy page accepts a setup script address, and the simple allowed-apps list creates per-program exceptions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1746,7 +1746,7 @@
         "caseSensitive": false
       },
       "explanation": "A 169.254.x.x address is an Automatic Private IP Addressing (APIPA), or IPv4 link-local, address. Windows assigns it when no DHCP server responds, so the next step is to check the cable or Wi-Fi association and the DHCP server.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1784,7 +1784,7 @@
         "choiceId": "d"
       },
       "explanation": "A .dmg disk image mounts like a virtual drive. Most vendors put the .app bundle and a link to /Applications inside so the user can drag the app across, then eject the image.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1822,7 +1822,7 @@
         "choiceId": "b"
       },
       "explanation": "FileVault provides full-disk encryption for the Mac startup disk. Without the user's password or the recovery key, a thief cannot read the data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1860,7 +1860,7 @@
         "choiceId": "c"
       },
       "explanation": "Command+Option+Esc opens Force Quit, the macOS counterpart to ending a task. It is also available from the Apple menu.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1906,7 +1906,7 @@
         ]
       },
       "explanation": "Mobile device management and organization-controlled Apple accounts let a company restrict personal iCloud syncing and enforce its policies. Desktop features such as Mission Control and Spotlight do not affect where data is stored.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1987,7 +1987,7 @@
         ]
       },
       "explanation": "Spotlight is search, Mission Control is the window overview, Continuity links Apple devices, Disk Utility manages and repairs drives, and Time Machine is the built-in backup tool.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2003,7 +2003,7 @@
         "value": false
       },
       "explanation": "False. Rapid Security Response delivers urgent security fixes between regular software updates, through Software Update, and is lighter than a full upgrade. It is not a new macOS version.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2041,7 +2041,7 @@
         "choiceId": "b"
       },
       "explanation": "du (disk usage) totals the space used by files in a directory; -s summarizes and -h uses readable units. df reports space per mounted filesystem.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2079,7 +2079,7 @@
         "choiceId": "c"
       },
       "explanation": "sudo elevates a single command after asking for the user's own password, provided the user is authorized. apt is the package tool for Debian-based distributions such as Ubuntu.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2117,7 +2117,7 @@
         "choiceId": "d"
       },
       "explanation": "The /etc/fstab file defines which filesystems are mounted automatically at startup, where they are mounted and with which options.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2169,7 +2169,7 @@
         ]
       },
       "explanation": "ip addr confirms the client's addressing, dig tests name resolution, and curl tests the web service itself. chown, fsck and pwd are file and filesystem commands.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2250,7 +2250,7 @@
         ]
       },
       "explanation": "pwd shows where you are, grep searches text, chmod changes permissions, ps lists processes and man opens documentation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2271,7 +2271,7 @@
         "caseSensitive": false
       },
       "explanation": "Password hashes are kept in /etc/shadow, readable only by root. /etc/passwd holds general account information and is readable by all users, which is why hashes were moved out of it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2309,7 +2309,7 @@
         "choiceId": "b"
       },
       "explanation": "A 64-bit application needs a 64-bit operating system. The fix is to use a 32-bit build of the program if the vendor offers one, or move to 64-bit Windows, which may require new hardware or a reinstall.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2347,7 +2347,7 @@
         "choiceId": "d"
       },
       "explanation": "Integrated graphics share system RAM and cannot satisfy a stated VRAM requirement. Graphics-heavy software of this kind needs a dedicated graphics card with enough VRAM.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2385,7 +2385,7 @@
         "choiceId": "a"
       },
       "explanation": "Image deployment, or pushing software with management tools, is designed for installing a consistent set of applications on many computers. Per-machine methods do not scale.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2431,7 +2431,7 @@
         ]
       },
       "explanation": "Impact planning looks beyond the single PC. Licensing and approval are business concerns, and bandwidth use is a network concern. Cosmetic preferences and package formats do not affect the organization.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2475,7 +2475,7 @@
         ]
       },
       "explanation": "Start with approval and licensing so no time is wasted, confirm the hardware and OS meet requirements, get the installer from a trusted source, install and update it, and finish by verifying with the user and documenting.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2491,7 +2491,7 @@
         "value": true
       },
       "explanation": "True. Double-clicking an ISO file, or choosing Mount, presents it as a virtual optical drive in File Explorer, so the installer can run directly from the image.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2529,7 +2529,7 @@
         "choiceId": "b"
       },
       "explanation": "In cloud suites the account and the license are separate. Assigning a license that includes email and desktop apps provisions the mailbox and activates the apps, usually after the user signs out and back in.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2567,7 +2567,7 @@
         "choiceId": "a"
       },
       "explanation": "Identity synchronization copies users and groups (and, depending on configuration, password hashes) from the on-premises directory to the cloud, so the same credentials work for both. Combined with single sign-on, users have one identity everywhere.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2605,7 +2605,7 @@
         "choiceId": "c"
       },
       "explanation": "Files on demand shows the full folder structure while keeping file contents in the cloud until needed, which saves local storage. Files she needs offline can be marked to always stay on the device.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2651,7 +2651,7 @@
         ]
       },
       "explanation": "Cloud document tools let multiple users edit simultaneously and keep version history. Permissions still apply, deletions propagate through sync, and offline access must be configured.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2732,7 +2732,7 @@
         ]
       },
       "explanation": "Each collaboration category matches a familiar task: spreadsheets for numeric models, videoconferencing for meetings, instant messaging for quick chat, presentation tools for slides and word processing for documents.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2748,7 +2748,7 @@
         "value": false
       },
       "explanation": "False. Sync copies changes, including deletions and corruption, to every device. Version history and recycle bins help for a limited time, but an organization still needs a backup and retention strategy.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2786,7 +2786,7 @@
         "choiceId": "b"
       },
       "explanation": "Bollards are designed to absorb or stop vehicle impacts in front of entrances and storefronts while leaving gaps for foot traffic. Sensors and magnetometers detect rather than block, and a vestibule only controls people passing through doors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2824,7 +2824,7 @@
         "choiceId": "c"
       },
       "explanation": "An access control vestibule has two interlocking doors, so only a small number of people (usually one) can pass at a time and each must badge in. That directly defeats tailgating. Cameras are detective, and changing the type of credential does not stop someone from following.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2862,7 +2862,7 @@
         "choiceId": "a"
       },
       "explanation": "Just-in-time access grants elevated permissions for a limited time and removes them automatically, so no one holds standing admin rights. It is often delivered by privileged access management tools. SSO, Zero Trust and directory services are related identity concepts but do not describe time-limited elevation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2908,7 +2908,7 @@
         ]
       },
       "explanation": "MFA requires factors from different categories: something you know, something you have and something you are. A password with an authenticator code and a smart card with a PIN each combine two categories. Any combination of passwords, PINs and security questions is still a single factor.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2977,7 +2977,7 @@
         ]
       },
       "explanation": "DLP inspects data in motion or at rest to stop leaks, MDM centrally manages mobile devices, SAML is an XML standard used by identity providers to pass authentication to web applications for SSO, and least privilege limits permissions to what is necessary.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2993,7 +2993,7 @@
         "value": false
       },
       "explanation": "SMS codes are better than no second factor, but they are among the weakest options because attackers can redirect messages with SIM swapping or intercept them. Authenticator apps and hardware tokens are considered stronger.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3031,7 +3031,7 @@
         "choiceId": "b"
       },
       "explanation": "When a user connects to a shared folder over the network, Windows evaluates both share and NTFS permissions, and the more restrictive result is the effective permission. Read at the share level limits Dana to reading, even though NTFS allows Modify. Locally, only NTFS would apply.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3069,7 +3069,7 @@
         "choiceId": "c"
       },
       "explanation": "BitLocker's full feature set is not part of Windows Home, so upgrading to Pro (or higher) is the way to get it. EFS is also unavailable in Home and works per file. Some Home devices offer a simpler Device encryption feature, but the question asks for BitLocker.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3107,7 +3107,7 @@
         "choiceId": "d"
       },
       "explanation": "Group Policy linked to an organizational unit applies to the users and computers in that OU. The default Users container is not an OU and cannot have GPOs linked to it directly, so moving the account into the Sales OU (then running gpupdate or signing in again) applies the policy.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3159,7 +3159,7 @@
         ]
       },
       "explanation": "Windows Defender Firewall supports port rules, application rules and separate profiles for Domain, Private and Public networks. Encryption, antivirus definitions and category-based content filtering are handled by other tools.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3228,7 +3228,7 @@
         ]
       },
       "explanation": "BitLocker To Go protects removable drives, EFS encrypts individual files and folders for a specific user, UAC prompts before elevation, and a Windows Hello PIN is tied to the device and protected by the TPM when available.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3244,7 +3244,7 @@
         "value": true
       },
       "explanation": "Standard users get a credential prompt and must enter an administrator's username and password. Administrators instead get a consent prompt where they simply confirm with Yes. This keeps standard users from making system changes on their own.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3282,7 +3282,7 @@
         "choiceId": "d"
       },
       "explanation": "WPA2 should be configured for AES (implemented as CCMP). TKIP was a temporary fix for older hardware, is deprecated, and allowing it in mixed mode weakens the network. WEP is completely broken.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3320,7 +3320,7 @@
         "choiceId": "b"
       },
       "explanation": "TACACS+ runs over TCP, encrypts the whole message body and keeps authentication, authorization and accounting separate, which allows fine-grained command authorization for network device administrators. RADIUS is the more common choice for user network access such as Wi-Fi and VPN.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3358,7 +3358,7 @@
         "choiceId": "a"
       },
       "explanation": "Kerberos is the default authentication protocol in Active Directory and relies on timestamps in its tickets. If a client's clock differs from the domain controller's by more than the allowed skew (five minutes by default), authentication fails. Correcting time synchronization fixes the problem.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3410,7 +3410,7 @@
         ]
       },
       "explanation": "WPA3 adds SAE, which stops attackers from testing passwords offline against a captured handshake, provides forward secrecy, and requires protected management frames. It continues to use AES and still uses a passphrase in Personal mode.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3491,7 +3491,7 @@
         ]
       },
       "explanation": "RADIUS is the common AAA back end for network access, TKIP is the deprecated RC4-based method from the original WPA, AES is the current strong cipher, Kerberos issues tickets in Active Directory, and Enterprise mode uses 802.1X so each user has their own credentials.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3514,7 +3514,7 @@
         "caseSensitive": false
       },
       "explanation": "TACACS+ uses TCP port 49. RADIUS, by contrast, uses UDP, commonly ports 1812 for authentication and 1813 for accounting.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3552,7 +3552,7 @@
         "choiceId": "c"
       },
       "explanation": "Sustained CPU or GPU usage with no user activity, along with heat and fan noise, is a classic sign of a cryptominer. The attacker profits from the victim's hardware and electricity. Adware, keyloggers and boot sector viruses have different symptoms.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3590,7 +3590,7 @@
         "choiceId": "b"
       },
       "explanation": "A process that hides from Task Manager and antivirus suggests a rootkit. Rootkits subvert the running OS, so scanning from a boot environment such as Microsoft Defender Offline or a bootable rescue disk is more effective. If the rootkit cannot be removed confidently, reimaging is the safest option.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3628,7 +3628,7 @@
         "choiceId": "a"
       },
       "explanation": "MDR combines detection tools, typically EDR, with a provider's security analysts who watch alerts and respond 24/7. It fits organizations that lack their own security team. Firewalls and email gateways are useful preventive layers but do not supply monitoring staff.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3674,7 +3674,7 @@
         ]
       },
       "explanation": "A Trojan pretends to be something the user wants, such as a free utility or game, and depends on the user running it. Unlike a virus, it does not infect other files. Its payload might be a backdoor, spyware or ransomware, but encryption is not a defining trait.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3755,7 +3755,7 @@
         ]
       },
       "explanation": "Rootkits are defined by concealment, fileless malware by running in memory with legitimate tools, stalkerware by covertly tracking a person, PUPs by being unwanted bundled software, and ransomware by holding data hostage.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3771,7 +3771,7 @@
         "value": true
       },
       "explanation": "Signature scanners look for known malicious files, and fileless malware avoids writing them. EDR watches for suspicious behavior, such as a document launching PowerShell with encoded commands, so it is better suited to catching these attacks.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3809,7 +3809,7 @@
         "choiceId": "c"
       },
       "explanation": "Phishing by SMS is called smishing. Fake delivery notices are a common lure because many people are expecting packages. Vishing is by phone call, and whaling describes the target, not the channel.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3847,7 +3847,7 @@
         "choiceId": "a"
       },
       "explanation": "Business email compromise relies on a trusted email account, real or spoofed, to request fraudulent payments or data. Because there may be no link or attachment, filters often miss it. The defense is to verify any payment change by calling a known number, not one in the email.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3885,7 +3885,7 @@
         "choiceId": "b"
       },
       "explanation": "An evil twin advertises the same SSID as a legitimate network. Once users connect, the attacker is on-path and may try to intercept or alter traffic, which can trigger certificate warnings. Users should avoid proceeding past certificate errors and use a VPN on public Wi-Fi.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3937,7 +3937,7 @@
         ]
       },
       "explanation": "Tailgating, dumpster diving and shoulder surfing all require the attacker to be physically nearby. Smishing and spear phishing use electronic messages, and cross-site scripting is a technical web attack.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4018,7 +4018,7 @@
         ]
       },
       "explanation": "SQL injection targets the database behind an application, XSS targets the site's visitors, on-path attacks intercept communications, supply chain attacks abuse trust in a vendor, and dictionary attacks use word lists to guess passwords faster than pure brute force.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4034,7 +4034,7 @@
         "value": false
       },
       "explanation": "End of life means the vendor has stopped providing updates, including security patches. Any new vulnerability discovered after that date will remain unfixed, so EOL systems should be upgraded, replaced or isolated.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4072,7 +4072,7 @@
         "choiceId": "b"
       },
       "explanation": "After investigating and verifying the symptoms, the next step is quarantine: disconnect the system from wired and wireless networks so the malware cannot spread or communicate. Then disable System Restore, remediate, update definitions and scan.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4110,7 +4110,7 @@
         "choiceId": "c"
       },
       "explanation": "Restore points can hold copies of infected files. If someone rolls back to one after cleaning, the malware returns. Disabling System Restore removes those points; after the system is clean, it is turned back on and a fresh restore point is created.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4148,7 +4148,7 @@
         "choiceId": "d"
       },
       "explanation": "Safe Mode loads only essential drivers and services, and a preinstallation or recovery environment runs entirely outside the installed OS. Either can prevent the malware from interfering with the scan. If that fails, reimaging is the fallback.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4197,7 +4197,7 @@
         ]
       },
       "explanation": "The procedure starts by verifying symptoms, then quarantining the system and disabling System Restore. Remediation follows, beginning with updating anti-malware definitions before scanning. After the system is clean and updated, System Restore is re-enabled with a new restore point, and user education comes last.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4244,7 +4244,7 @@
         ]
       },
       "explanation": "The closing steps are scheduling scans and running updates, re-enabling System Restore with a fresh restore point, and educating the user. Rolling back to old restore points or disabling the firewall would undo the work.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4260,7 +4260,7 @@
         "value": true
       },
       "explanation": "Reimaging or reinstalling is part of the remediation phase and is the most reliable way to guarantee a clean system, especially with rootkits or persistent infections. User data should be backed up and scanned before it is restored.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4298,7 +4298,7 @@
         "choiceId": "c"
       },
       "explanation": "Account expiration dates are designed for temporary users such as interns and contractors: the account disables itself on the set date. Login-time restrictions limit hours of use, and lockout policies respond to password guessing.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4336,7 +4336,7 @@
         "choiceId": "a"
       },
       "explanation": "Booting alternate media happens before the operating system loads, so the control must live in firmware. A supervisor or setup password stops someone from entering firmware setup to change boot order or disable Secure Boot. Encrypting the drive would also protect the data if the attacker succeeded in booting another OS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4374,7 +4374,7 @@
         "choiceId": "d"
       },
       "explanation": "Length has the greatest effect on how many guesses an attacker needs, which is why long passphrases are recommended. Predictable substitutions, appended numbers, and frequent forced changes add little real strength.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4420,7 +4420,7 @@
         ]
       },
       "explanation": "Account lockout limits how many passwords an attacker can try before the account locks, and an idle timeout with screen lock protects computers left signed in. AutoPlay and the guest account should be disabled, and unused services should be disabled rather than started automatically.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4501,7 +4501,7 @@
         ]
       },
       "explanation": "Encryption protects data at rest on lost hardware, disabling AutoRun/AutoPlay blocks a classic removable-media infection path, login-time restrictions limit when accounts can be used, disabling unused services removes unnecessary code paths, and a password manager makes unique passwords practical.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4517,7 +4517,7 @@
         "value": false
       },
       "explanation": "It is the other way around. BitLocker encrypts whole volumes (and BitLocker To Go protects removable drives), while EFS encrypts individual files and folders on NTFS and is tied to the user's account.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4555,7 +4555,7 @@
         "choiceId": "b"
       },
       "explanation": "BYOD devices are usually enrolled so that company data lives in a managed container or work profile. A selective wipe removes that company data and leaves personal content alone, which avoids the privacy problems of a full wipe.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4593,7 +4593,7 @@
         "choiceId": "c"
       },
       "explanation": "A swipe lock only prevents accidental touches; it requires no secret at all. Patterns are weak, PINs are stronger as they get longer, and biometrics such as fingerprints are convenient and backed by a PIN or password.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4631,7 +4631,7 @@
         "choiceId": "d"
       },
       "explanation": "Configuration profiles can install certificates and route traffic through a VPN or proxy. When the source is untrusted, those settings let an attacker intercept traffic, including HTTPS, because the device now trusts the attacker's certificate. The profile should be removed and credentials changed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4678,7 +4678,7 @@
         ]
       },
       "explanation": "A strong lock with an auto-lock timeout protects the encrypted data, a failed-attempt limit stops brute-force guessing, and remote wipe removes data when recovery is unlikely. Disabling updates and allowing untrusted app sources both weaken security.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4759,7 +4759,7 @@
         ]
       },
       "explanation": "Locator apps help find a lost device, remote backup protects the data itself, configuration profiles deliver settings, content filtering restricts which sites can be reached, and MDM is the central platform that enforces all of these policies across many devices.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4775,7 +4775,7 @@
         "value": false
       },
       "explanation": "Biometric unlock is a convenience layer on top of a knowledge factor. The device asks for the PIN or password after a restart, after repeated biometric failures, and for sensitive changes, and the storage encryption is protected by that secret, so it still needs to be strong.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4813,7 +4813,7 @@
         "choiceId": "b"
       },
       "explanation": "Degaussers scramble magnetic domains, so they work on hard disk drives and tapes but have no effect on flash memory. For SSDs, use the drive's secure erase or sanitize function, cryptographic erase, or physical destruction.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4851,7 +4851,7 @@
         "choiceId": "c"
       },
       "explanation": "Software methods need a working drive. When a drive has failed and holds sensitive data, physical destruction such as shredding or incineration is the reliable way to make the data unrecoverable, often documented with a certificate of destruction.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4889,7 +4889,7 @@
         "choiceId": "a"
       },
       "explanation": "A certificate of destruction (or recycling) from the vendor lists the devices by serial number or asset tag, the method used, and the date. The organization keeps it with its asset records as evidence for auditors and regulators.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4935,7 +4935,7 @@
         ]
       },
       "explanation": "A quick format leaves data recoverable, so it is unsuitable for drives leaving the organization. True low-level formatting is done at the factory; utilities sold under that name today overwrite the drive with zeros, which is far more thorough than a standard format.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4979,7 +4979,7 @@
         ]
       },
       "explanation": "Start by inventorying what is leaving so it can be matched later. Sanitize data before the equipment leaves your control, then transfer it with chain-of-custody documentation. The vendor's certificate is the proof of disposal, and the asset inventory is updated once that proof is in hand.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4995,7 +4995,7 @@
         "value": false
       },
       "explanation": "Deleting a file usually just marks its space as free. The data remains until it is overwritten, and recovery tools can often restore it. Overwriting, secure erase, or physical destruction is needed to sanitize a drive.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5033,7 +5033,7 @@
         "choiceId": "b"
       },
       "explanation": "Port forwards send traffic to a specific internal IP address. If the device gets a new address after a restart, the rule points to the wrong place. Give such devices a DHCP reservation or a static IP address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5071,7 +5071,7 @@
         "choiceId": "a"
       },
       "explanation": "Universal Plug and Play allows devices and applications to ask the router to forward ports without administrator involvement. Disabling it ensures only manually created, documented port forwards exist.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5109,7 +5109,7 @@
         "choiceId": "d"
       },
       "explanation": "WPA3-Personal replaces WPA2's pre-shared key handshake with Simultaneous Authentication of Equals, which makes offline guessing much harder. WPA2 with AES is the fallback when older devices must connect; WEP and TKIP should never be used.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5161,7 +5161,7 @@
         ]
       },
       "explanation": "Changing default credentials, keeping management off the internet, and isolating guests are core SOHO hardening steps. Default SSIDs, WPS, and physically exposed equipment all make the network easier to attack.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5242,7 +5242,7 @@
         ]
       },
       "explanation": "Port forwarding creates a specific inbound exception, a screened subnet isolates public-facing services, IP filtering works on addresses, content filtering works on website content or categories, and a guest network separates visitor traffic from internal resources.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5258,7 +5258,7 @@
         "value": false
       },
       "explanation": "A hidden SSID is still visible to wireless analysis tools, and client devices reveal the network name when they search for it. Disabling broadcast only hides the network from casual users; strong encryption and a strong passphrase provide the real protection.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5296,7 +5296,7 @@
         "choiceId": "c"
       },
       "explanation": "A hash changes completely if any part of the file changes. Running a tool such as Get-FileHash or certutil -hashfile and comparing the result to the vendor's value confirms integrity. A code-signing signature is what confirms the publisher's identity.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5334,7 +5334,7 @@
         "choiceId": "b"
       },
       "explanation": "Certificates are valid only within a date range, so a wrong system clock causes warnings on almost every secure site. Because only one computer is affected, a local cause such as the clock (or possibly interfering security software) is far more likely than problems with the sites.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5372,7 +5372,7 @@
         "choiceId": "d"
       },
       "explanation": "Browsers cache images, scripts, and pages to load sites faster. When a site changes, stale cached files can make it look outdated or broken. Clearing the cache forces the browser to download current versions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5418,7 +5418,7 @@
         ]
       },
       "explanation": "Using official stores and checking requested permissions are the main defenses against malicious extensions. Extensions from email links, unused extensions, and disabled browser updates all increase risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5499,7 +5499,7 @@
         ]
       },
       "explanation": "Private browsing avoids leaving local traces on a shared computer, secure DNS (DNS over HTTPS) encrypts lookups, pop-up exceptions allow trusted sites to work while blocking others, proxy settings route traffic through an intermediary, and a password manager makes unique passwords practical.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5515,7 +5515,7 @@
         "value": false
       },
       "explanation": "Private browsing only stops the browser from keeping history, cookies, and form data on that device after the window closes. Network administrators, the internet provider, and the websites themselves can still see the activity.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5553,7 +5553,7 @@
         "choiceId": "c"
       },
       "explanation": "Match the failure to the most recent change. A stop error that began right after a driver install is best handled by rolling that driver back, which can be done from Safe Mode because Safe Mode loads only essential drivers. Hardware replacement or a full reinstall are later steps if the targeted fix fails.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5591,7 +5591,7 @@
         "choiceId": "a"
       },
       "explanation": "The simplest explanation comes first: removable media in the boot order can make firmware report that nothing is bootable. Remove the media and check the boot order before suspecting the drive or boot records.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5629,7 +5629,7 @@
         "choiceId": "d"
       },
       "explanation": "Kerberos, used for domain logons, rejects requests when the client and domain controller clocks are too far apart. Restarting the Windows Time service and resynchronizing fixes the drift. If the time is lost every time the PC is unplugged, also replace the CMOS battery.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5675,7 +5675,7 @@
         ]
       },
       "explanation": "Sudden power-offs without a stop error point to hardware: heat or power. Kernel-Power events record that the system lost power without a clean shutdown. Clean dust, check fans and temperatures, and test or swap the power supply.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5744,7 +5744,7 @@
         ]
       },
       "explanation": "Each symptom has a typical first fix: the Services console shows why a service will not start, SFC repairs system files, large roaming profiles slow sign-in because they copy over the network, and USB resource warnings mean too many devices share one controller.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5766,7 +5766,7 @@
         "caseSensitive": false
       },
       "explanation": "DISM /Online /Cleanup-Image /RestoreHealth repairs the component store that SFC uses as its source of good files. After DISM finishes, run sfc /scannow again.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5804,7 +5804,7 @@
         "choiceId": "b"
       },
       "explanation": "Start with the simplest and most common cause. Rotation lock in Control Center (iOS) or the Auto-rotate tile (Android) prevents rotation. Also confirm the app supports landscape before suspecting sensors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5842,7 +5842,7 @@
         "choiceId": "d"
       },
       "explanation": "Work from least to most disruptive. Clearing the cache removes temporary files only. If that fails, clearing data or reinstalling are next, after confirming the notes are synced or backed up.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5880,7 +5880,7 @@
         "choiceId": "a"
       },
       "explanation": "OS updates need enough storage, battery and a stable connection. Here the battery and Wi-Fi are fine, leaving storage as the likely problem. Free space by offloading unused apps or moving photos to cloud storage, then retry.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5927,7 +5927,7 @@
         ]
       },
       "explanation": "The battery usage screen shows which apps use the most power. Common causes are background activity, a bright display and an aging battery. Power-saving modes, limiting background refresh, lowering brightness, or replacing the battery are typical fixes.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5996,7 +5996,7 @@
         ]
       },
       "explanation": "NFC works only at a few centimeters and can be blocked by cases or turned off; Bluetooth pairings can be corrupted and fixed by re-pairing; a saved Wi-Fi network with an old password must be forgotten and rejoined; and toggling airplane mode resets all radios at once.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6012,7 +6012,7 @@
         "value": true
       },
       "explanation": "Offloading frees the storage used by the app itself but keeps its documents and data on the device. This makes it a useful step for fixing a misbehaving app or freeing space without losing the user's information. Deleting the app instead removes its data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6050,7 +6050,7 @@
         "choiceId": "b"
       },
       "explanation": "Sideloaded apps skip store review and often carry adware. Ads appearing outside the app, such as on the home screen, are a strong sign. Uninstall it (Android safe mode can help) and turn off the install-unknown-apps permission.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6088,7 +6088,7 @@
         "choiceId": "a"
       },
       "explanation": "Rooting or jailbreaking removes the sandbox and other OS protections. MDM tools and many corporate and banking apps detect it and refuse access. Restoring official firmware, usually via a factory restore, returns the device to a supported, compliant state.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6126,7 +6126,7 @@
         "choiceId": "c"
       },
       "explanation": "Unexpected data use plus heat and drain is a common sign of a malicious or misbehaving background app. The per-app data usage and battery views identify it so it can be investigated and removed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6173,7 +6173,7 @@
         ]
       },
       "explanation": "Sideloading permissions, developer features such as USB debugging, and root access all weaken the built-in protections of a mobile OS. Automatic updates and a screen lock are recommended controls.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6242,7 +6242,7 @@
         ]
       },
       "explanation": "Scareware fakes infection warnings to push a download; spoofed apps imitate trusted brands to harvest credentials; malicious profiles or VPN settings can redirect or break connectivity; and messages sent without the user's knowledge show a malicious app or stolen account is misusing data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6258,7 +6258,7 @@
         "value": true
       },
       "explanation": "Removing the app stops further theft but does not undo what was already captured. Changing passwords, ideally from a clean device, and checking MFA protects the accounts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6296,7 +6296,7 @@
         "choiceId": "d"
       },
       "explanation": "Renamed, unreadable files with a ransom note mean ransomware. Isolate the system first, report it per policy, and plan recovery from clean backups. Removing the malware does not decrypt the files.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6334,7 +6334,7 @@
         "choiceId": "a"
       },
       "explanation": "Because only one PC is affected and extensions are clean, look for local name resolution changes: the hosts file in C:\\Windows\\System32\\drivers\\etc, and the PC's DNS and proxy settings. Malware often edits these to redirect traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6372,7 +6372,7 @@
         "choiceId": "c"
       },
       "explanation": "Fake alerts often appear in a browser, use urgent language and list a phone number. Close the browser (using Task Manager if needed), check notifications and extensions, run a scan with the real security tool, and educate the user never to call such numbers.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6418,7 +6418,7 @@
         ]
       },
       "explanation": "When warnings appear on every site, the cause is almost always local. Check the clock first, then look for an unknown proxy or an injected root certificate. If only one site shows a warning, that site's certificate is the likely problem.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6467,7 +6467,7 @@
         ]
       },
       "explanation": "First confirm it is malware, then isolate the system so it cannot spread. Disable System Restore so infected restore points cannot bring it back, clean the system with updated tools, schedule scans and patch, and only then re-enable System Restore with a clean restore point. Educating the user follows these steps.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6483,7 +6483,7 @@
         "value": false
       },
       "explanation": "Removing ransomware stops further encryption but does not reverse it. Files are normally recovered from clean backups, ideally offline or immutable copies that the ransomware could not reach.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6521,7 +6521,7 @@
         "choiceId": "b"
       },
       "explanation": "Resolution notes are part of clear written communication. Recording the cause, exact fix, and verification makes the ticket useful for the next technician, for knowledge base articles, and for trend reporting.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6559,7 +6559,7 @@
         "choiceId": "c"
       },
       "explanation": "A CMDB goes beyond a simple inventory by tracking configuration items and how they relate, which is what you need to judge the impact of taking a system down.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6597,7 +6597,7 @@
         "choiceId": "d"
       },
       "explanation": "Offboarding checklists prioritize removing access promptly. Accounts are usually disabled rather than deleted so files, mail, and logs can be transferred or retained according to policy.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6643,7 +6643,7 @@
         ]
       },
       "explanation": "Category determines who should work the ticket and severity determines how urgently. Together they drive routing and response targets.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6724,7 +6724,7 @@
         ]
       },
       "explanation": "Incident reports record specific events, SOPs standardize repeatable tasks, external SLAs are contracts with providers, KB articles answer known questions, and onboarding checklists make sure new users get everything they need.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6740,7 +6740,7 @@
         "value": false
       },
       "explanation": "That describes an external or third-party SLA. An internal SLA is a commitment between IT and other departments in the same organization, such as help desk response times.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6778,7 +6778,7 @@
         "choiceId": "c"
       },
       "explanation": "Standard changes are pre-approved because they are frequent, well understood, and low risk. They still follow the documented procedure and are recorded.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6816,7 +6816,7 @@
         "choiceId": "a"
       },
       "explanation": "A rollback plan, backed by a configuration and firmware backup, is a core element of every change request. Approvers will not accept a risky change on critical infrastructure without one.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6854,7 +6854,7 @@
         "choiceId": "d"
       },
       "explanation": "A change freeze blocks non-emergency changes. An actively exploited vulnerability justifies an emergency change, which gets fast-tracked approval, is still documented, and is reviewed afterward.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6901,7 +6901,7 @@
         ]
       },
       "explanation": "Sandbox testing, risk analysis, and a rollback plan are all prerequisites that the change board reviews. End-user acceptance and closure happen after implementation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6945,7 +6945,7 @@
         ]
       },
       "explanation": "A change is requested, approved by the board, implemented in the agreed window, accepted by end users, and then documented and closed. Testing and planning happen before the request is approved.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6961,7 +6961,7 @@
         "value": false
       },
       "explanation": "Emergency changes use an expedited approval path, but they are still documented, usually with a review afterward to confirm what was done and whether follow-up is needed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6999,7 +6999,7 @@
         "choiceId": "a"
       },
       "explanation": "Differential backups are cumulative since the last full. Restoring requires the last full backup plus the most recent differential.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7037,7 +7037,7 @@
         "choiceId": "c"
       },
       "explanation": "A synthetic full combines the previous full with later incrementals already on the backup system, giving a fresh full backup without re-reading or re-sending all source data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7075,7 +7075,7 @@
         "choiceId": "b"
       },
       "explanation": "Restoring to an alternative location is the safe choice when the current data might still be needed. In-place restores are for when the current copy is clearly bad.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7127,7 +7127,7 @@
         ]
       },
       "explanation": "The 3-2-1 rule calls for three copies of the data, on two different media or systems, with one copy offsite. Many organizations also keep one copy offline or immutable for ransomware protection.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7208,7 +7208,7 @@
         ]
       },
       "explanation": "Full, incremental, and differential differ in what they copy relative to earlier backups. A synthetic full is assembled from existing backups, and GFS is a rotation scheme rather than a backup type.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7231,7 +7231,7 @@
         "caseSensitive": false
       },
       "explanation": "In GFS rotation, the daily backups are the son, the weekly backups are the father, and the monthly backups are the grandfather. Each generation is kept for a progressively longer period.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7269,7 +7269,7 @@
         "choiceId": "b"
       },
       "explanation": "A wrist strap must connect to a ground point, typically the mat's snap or bare metal on the chassis, so that charge drains continuously rather than discharging into components.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7307,7 +7307,7 @@
         "choiceId": "c"
       },
       "explanation": "Technicians replace power supplies rather than opening them. Stored charge in the capacitors can be dangerous, and ESD straps should never be worn inside high-voltage equipment.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7345,7 +7345,7 @@
         "choiceId": "d"
       },
       "explanation": "Electrical fires require a non-conductive agent such as CO2 or a dry chemical rated for class C (US classification). If it is safe to do so, cutting power helps, and you should evacuate if the fire is not small.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7391,7 +7391,7 @@
         ]
       },
       "explanation": "Safe lifting means keeping your back straight, lifting with your legs, keeping the load close, avoiding twisting, and using help or equipment for heavy items.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7472,7 +7472,7 @@
         ]
       },
       "explanation": "Each control targets a specific hazard: straps and shielding bags against ESD, goggles for eyes, masks for airborne particles, and cable management for trip hazards.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7488,7 +7488,7 @@
         "value": false
       },
       "explanation": "A desktop power supply can still deliver standby power to the motherboard while the cord is connected, even when the PC is off. Always unplug the power cord before working inside the case.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7526,7 +7526,7 @@
         "choiceId": "a"
       },
       "explanation": "Manufacturers provide safety data sheets (formerly called material safety data sheets) describing a product's hazards, required protective equipment, spill procedures, and disposal guidance.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7564,7 +7564,7 @@
         "choiceId": "b"
       },
       "explanation": "Voltage sags and brownouts call for a UPS. Line-interactive models can boost low voltage without draining the battery and switch to battery when needed. Surge suppressors do nothing for undervoltage.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7602,7 +7602,7 @@
         "choiceId": "d"
       },
       "explanation": "Swollen lithium-ion batteries are a fire risk. Stop using the device, avoid puncturing or compressing the battery, store it safely, and recycle it through an appropriate program.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7654,7 +7654,7 @@
         ]
       },
       "explanation": "Safe dust cleanup means unplugging first, using compressed air upright in short bursts while holding fans, using ESD-safe vacuums, and wearing goggles and a mask.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7723,7 +7723,7 @@
         ]
       },
       "explanation": "Brownouts are sustained low voltage and blackouts are complete outages; both require a UPS. Surge suppressors address overvoltage only. Online UPS units continuously power equipment from the inverter.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7739,7 +7739,7 @@
         "value": true
       },
       "explanation": "Dry air allows static charges to build up more easily, increasing ESD risk. Very high humidity has the opposite problem: condensation and corrosion. Moderate, stable humidity is the goal.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7777,7 +7777,7 @@
         "choiceId": "b"
       },
       "explanation": "A technician who discovers prohibited content should stop, preserve the system as found, and report it according to policy. Management, security, HR, or legal then decide on next steps, including whether to involve law enforcement. Deleting, exploring, or confronting can destroy evidence or compromise an investigation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7815,7 +7815,7 @@
         "choiceId": "c"
       },
       "explanation": "Chain of custody is the documented record of everyone who handled evidence and where it was kept. Unlogged, unsecured storage creates a gap that allows someone to argue the evidence could have been tampered with.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7853,7 +7853,7 @@
         "choiceId": "c"
       },
       "explanation": "Personal-use licenses usually prohibit commercial use, even when the software costs nothing. The firm should read the EULA and obtain a corporate or commercial license if needed, so it can show valid licenses in an audit.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7905,7 +7905,7 @@
         ]
       },
       "explanation": "Payment card information, healthcare data, and government-issued ID numbers are all regulated categories with legal or industry rules for storage, access, and disposal. Public price lists, network settings, and equipment lists are not personal data covered by those rules.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7949,7 +7949,7 @@
         ]
       },
       "explanation": "Collect the data most likely to disappear first. CPU registers and cache change constantly, RAM is lost at power-off, temporary and swap files may be overwritten during normal operation, local disk data persists through reboots, and backups stored offsite are the most stable.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -7965,7 +7965,7 @@
         "value": true
       },
       "explanation": "A one-way NDA binds only the receiving party, while a mutual NDA binds both sides. MNDAs are common when two organizations share sensitive information with each other, such as during a partnership discussion.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8003,7 +8003,7 @@
         "choiceId": "b"
       },
       "explanation": "Being on time is part of professionalism, and when that is impossible the technician should contact the customer as soon as the delay is known, before the appointment time, with a realistic new estimate.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8041,7 +8041,7 @@
         "choiceId": "a"
       },
       "explanation": "With a frustrated user, stay calm, acknowledge the impact, avoid arguing or judging, and ask open-ended questions to learn what is actually happening. Plain language keeps the user engaged.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8079,7 +8079,7 @@
         "choiceId": "c"
       },
       "explanation": "Technicians must handle customers' confidential materials discreetly. Anything left on a desk, screen, or printer should not be read or copied; return it to the owner or set it aside face down.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8125,7 +8125,7 @@
         ]
       },
       "explanation": "Documenting the work and following up later to confirm satisfaction are both expected parts of professional service. Gossiping, closing silently, and browsing files are unprofessional.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8194,7 +8194,7 @@
         ]
       },
       "explanation": "Open-ended questions invite detailed answers, closed-ended questions narrow the scope with a yes/no or short answer, restating confirms understanding, and giving a timeline with planned updates sets expectations.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8210,7 +8210,7 @@
         "value": false
       },
       "explanation": "Technicians should use plain language and avoid jargon, acronyms, and slang with users who may not understand them. The goal is clear communication, not demonstrating expertise.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8248,7 +8248,7 @@
         "choiceId": "d"
       },
       "explanation": "Shell scripts for Bash and similar Unix shells conventionally use the .sh extension and often start with a shebang line naming the interpreter, such as #!/bin/bash.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8286,7 +8286,7 @@
         "choiceId": "a"
       },
       "explanation": "PowerShell's execution policy controls whether scripts may run. Windows client editions default to a restrictive setting, so an administrator must change the policy (for example, to RemoteSigned) or the script must meet the policy's signing requirements.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8324,7 +8324,7 @@
         "choiceId": "b"
       },
       "explanation": "Scripts that open files, connections, or objects in a loop without closing them, or that never exit a loop, can exhaust memory and crash a browser or system. Testing on a non-production machine, as the administrator did, is the right way to catch this.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8371,7 +8371,7 @@
         ]
       },
       "explanation": "Scripts are ideal for repeatable software tasks such as mapping drives, installing applications, and gathering inventory data. Physical hardware tasks still need a technician.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8452,7 +8452,7 @@
         ]
       },
       "explanation": ".bat files run in cmd.exe, .ps1 files in PowerShell, .vbs files in Windows Script Host, .py files in a Python interpreter, and .js files in a JavaScript engine such as a web browser or Node.js.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8468,7 +8468,7 @@
         "value": true
       },
       "explanation": "Scripts do exactly what they are written to do on every machine they run against. Testing on one non-critical system first, with backups and least privilege, catches mistakes before they spread.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8506,7 +8506,7 @@
         "choiceId": "c"
       },
       "explanation": "SSH (TCP 22) is the secure standard for command-line administration of Linux and network devices. Telnet is its insecure predecessor and should not be used.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8544,7 +8544,7 @@
         "choiceId": "a"
       },
       "explanation": "Only Pro, Enterprise, Education, and Server editions of Windows can host incoming Remote Desktop sessions. On a Home edition PC, a technician would need a different method, such as Quick Assist or another screen-sharing tool.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8582,7 +8582,7 @@
         "choiceId": "b"
       },
       "explanation": "Screen-sharing software is legitimate when used with known support staff, but unsolicited requests to install it are a classic tech-support scam. The user should refuse and report the attempt.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8628,7 +8628,7 @@
         ]
       },
       "explanation": "RDP should never be exposed directly to the internet. Placing it behind a VPN or gateway and requiring NLA plus MFA are standard hardening steps. Disabling encryption, using Telnet, and shared accounts all weaken security.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8697,7 +8697,7 @@
         ]
       },
       "explanation": "RDP listens on TCP 3389, SSH on TCP 22, VNC on TCP 5900 for its first display, and WinRM on TCP 5985 for HTTP and TCP 5986 for HTTPS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8718,7 +8718,7 @@
         "caseSensitive": false
       },
       "explanation": "PowerShell remoting, including Invoke-Command and Enter-PSSession, uses Windows Remote Management (WinRM), which listens on TCP 5985 for HTTP and 5986 for HTTPS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8756,7 +8756,7 @@
         "choiceId": "c"
       },
       "explanation": "Generative AI can produce output that sounds plausible but is false, such as nonexistent commands or citations. This is a hallucination, and it is why AI-generated commands should be verified and tested before use.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8794,7 +8794,7 @@
         "choiceId": "b"
       },
       "explanation": "Public AI services process prompts on the provider's systems and may store them or use them for training, depending on their terms. Entering customer PII into an unapproved tool can violate privacy rules and company policy.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8832,7 +8832,7 @@
         "choiceId": "a"
       },
       "explanation": "Private AI, whether self-hosted or delivered under a business contract, gives the organization control over data security and privacy and allows it to choose the data source, such as its own knowledge base.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8879,7 +8879,7 @@
         ]
       },
       "explanation": "AI policies usually cover which tools are approved, which data may be entered, when output must be reviewed by a person, and when AI assistance must be disclosed to avoid plagiarism.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8948,7 +8948,7 @@
         ]
       },
       "explanation": "Bias is unfair skew inherited from training data, a hallucination is fabricated output, plagiarism is presenting AI-generated work as your own, and data privacy concerns how personal information in prompts is stored and used.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -8964,7 +8964,7 @@
         "value": false
       },
       "explanation": "AI output can be inaccurate or contain hallucinated commands. Scripts generated by AI should be reviewed, tested in a non-production environment, and verified against official documentation before use.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     }
   ]

@@ -9,7 +9,7 @@
       ],
       "front": "Where are laptop Wi-Fi antennas usually located?",
       "back": "In the display lid, often around the screen bezel, connected to the wireless card by leads that run through the hinge.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wireless",
@@ -24,7 +24,7 @@
       ],
       "front": "What type of memory module do upgradeable laptops use?",
       "back": "SO-DIMM, a smaller form factor than desktop DIMMs.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -39,7 +39,7 @@
       ],
       "front": "What does 'onboard' or soldered RAM mean for upgrades?",
       "back": "The memory is part of the motherboard and cannot be added to or replaced separately.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram"
@@ -53,7 +53,7 @@
       ],
       "front": "What should you do with a swollen lithium-ion battery?",
       "back": "Stop using the device, remove the battery carefully without puncturing or bending it, and recycle it through a proper battery recycling program.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "battery",
@@ -68,7 +68,7 @@
       ],
       "front": "Which Windows command produces a battery health report?",
       "back": "powercfg /batteryreport creates an HTML report showing design capacity, full-charge capacity, and usage history.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "battery",
@@ -83,7 +83,7 @@
       ],
       "front": "What is the first component to disconnect before replacing internal laptop parts?",
       "back": "The internal battery connector, after the device is fully shut down.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "procedure"
@@ -97,7 +97,7 @@
       ],
       "front": "M.2 SATA vs M.2 NVMe?",
       "back": "Both use the M.2 card form factor; NVMe uses PCIe lanes and is much faster. Not every M.2 slot supports both.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage"
@@ -111,7 +111,7 @@
       ],
       "front": "What form factor do most current laptop Wi-Fi cards use?",
       "back": "M.2. Older laptops used Mini PCIe cards.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wireless"
@@ -125,7 +125,7 @@
       ],
       "front": "Name two biometric sign-in components found on laptops.",
       "back": "A fingerprint reader and an infrared camera for face recognition, such as Windows Hello.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "security",
@@ -140,7 +140,7 @@
       ],
       "front": "Why might a whole top case be replaced to fix one laptop keyboard?",
       "back": "On many laptops the keyboard is riveted or glued to the palm rest, so the keyboard and top case are sold as one assembly.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "keyboard"
@@ -154,7 +154,7 @@
       ],
       "front": "Typical range of NFC?",
       "back": "A few centimeters; the devices practically touch.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "nfc"
@@ -168,7 +168,7 @@
       ],
       "front": "Typical range of consumer Bluetooth devices?",
       "back": "Roughly 10 meters, reduced by walls and interference.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "bluetooth"
@@ -182,7 +182,7 @@
       ],
       "front": "What kind of network does Bluetooth create?",
       "back": "A personal area network (PAN).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "bluetooth"
@@ -196,7 +196,7 @@
       ],
       "front": "Port replicator vs docking station?",
       "back": "A port replicator copies the laptop's existing ports; a docking station adds more capabilities such as charging, extra displays, or expansion.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "docking"
@@ -210,7 +210,7 @@
       ],
       "front": "Which iPhone generation moved from Lightning to USB-C?",
       "back": "The iPhone 15 series, released in 2023.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "connectors",
@@ -225,7 +225,7 @@
       ],
       "front": "Does a USB-C connector guarantee a particular speed?",
       "back": "No. USB-C is a connector shape; supported speed, video, and charging depend on the device and cable.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "usb-c"
@@ -239,7 +239,7 @@
       ],
       "front": "What lets a USB-C charger charge a laptop?",
       "back": "USB Power Delivery (USB PD), which negotiates higher voltage and power levels.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "usb-c",
@@ -254,7 +254,7 @@
       ],
       "front": "Which tethering method shares several devices but drains the phone's battery fastest?",
       "back": "A Wi-Fi hotspot.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "tethering"
@@ -268,7 +268,7 @@
       ],
       "front": "Active vs passive stylus?",
       "back": "A passive stylus is just a conductive tip; an active stylus has electronics for pressure sensitivity and buttons and needs a compatible device.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "stylus"
@@ -282,7 +282,7 @@
       ],
       "front": "What is a pointing stick (track point)?",
       "back": "A small rubber nub in the middle of some laptop keyboards that moves the pointer.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "input"
@@ -296,7 +296,7 @@
       ],
       "front": "What does airplane mode do?",
       "back": "Turns off all wireless radios at once; Wi-Fi and Bluetooth can usually be turned back on individually.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "connectivity"
@@ -310,7 +310,7 @@
       ],
       "front": "What is an eSIM?",
       "back": "A SIM built into the device that is provisioned digitally, often by scanning a carrier QR code.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "sim"
@@ -324,7 +324,7 @@
       ],
       "front": "What does the SIM identify?",
       "back": "The subscriber to the cellular carrier.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "sim"
@@ -338,7 +338,7 @@
       ],
       "front": "Why is GPS unreliable inside large buildings?",
       "back": "It relies on satellite signals that do not penetrate buildings well, so phones fall back to Wi-Fi and cellular location.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "location"
@@ -352,7 +352,7 @@
       ],
       "front": "What step comes right after enabling Bluetooth on the phone?",
       "back": "Put the accessory into pairing (discoverable) mode.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "bluetooth"
@@ -366,7 +366,7 @@
       ],
       "front": "What is a selective wipe?",
       "back": "An MDM action that removes only corporate apps and data from a device, leaving personal content.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mdm"
@@ -380,7 +380,7 @@
       ],
       "front": "BYOD vs corporate-owned under MDM?",
       "back": "Corporate devices can be fully managed and wiped; BYOD devices usually have only a work profile or container managed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mdm",
@@ -395,7 +395,7 @@
       ],
       "front": "How can you limit sync data usage for a user near their data cap?",
       "back": "Set large syncs and backups to Wi-Fi only and review per-app cellular data usage.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "sync"
@@ -409,7 +409,7 @@
       ],
       "front": "Which high-band 5G type is very fast but short range?",
       "back": "Millimeter wave (mmWave), which is easily blocked by walls and obstacles.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cellular"
@@ -423,7 +423,7 @@
       ],
       "front": "Name three types of data commonly synced to mobile devices.",
       "back": "Mail, calendar, and contacts (plus cloud storage files and business app data).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "sync"
@@ -437,7 +437,7 @@
       ],
       "front": "Type 1 hypervisor?",
       "back": "Runs directly on the hardware (bare metal), such as VMware ESXi, Hyper-V, or Proxmox VE.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "hypervisor"
@@ -451,7 +451,7 @@
       ],
       "front": "Type 2 hypervisor?",
       "back": "Runs on top of a host operating system, such as VirtualBox or VMware Workstation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "hypervisor"
@@ -465,7 +465,7 @@
       ],
       "front": "Which firmware settings must be enabled for hardware virtualization?",
       "back": "Intel VT-x or AMD-V, in BIOS/UEFI.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "requirements"
@@ -479,7 +479,7 @@
       ],
       "front": "What is VM escape?",
       "back": "An attack that breaks out of a guest VM to reach the hypervisor or host, which is why hypervisors must be patched.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "security"
@@ -493,7 +493,7 @@
       ],
       "front": "Bridged virtual networking?",
       "back": "The VM appears directly on the physical network with its own address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "network"
@@ -507,7 +507,7 @@
       ],
       "front": "Host-only or internal virtual networking?",
       "back": "VMs can reach each other and possibly the host but not the outside network; good for sandboxes.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "network"
@@ -521,7 +521,7 @@
       ],
       "front": "Thin vs thick virtual disk?",
       "back": "A thin (dynamically expanding) disk grows as data is written; a thick (fixed) disk reserves its full size up front.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage"
@@ -535,7 +535,7 @@
       ],
       "front": "What is VDI?",
       "back": "Virtual Desktop Infrastructure: desktops run as VMs in a data center or cloud and users connect remotely.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vdi"
@@ -549,7 +549,7 @@
       ],
       "front": "What do containers share with the host?",
       "back": "The operating system kernel.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "containers"
@@ -563,7 +563,7 @@
       ],
       "front": "What is a snapshot?",
       "back": "A saved point-in-time state of a VM that you can roll back to.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vm"
@@ -577,7 +577,7 @@
       ],
       "front": "IaaS: what does the customer manage?",
       "back": "The operating system, runtime, applications, and data; the provider manages hardware and virtualization.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "service-models"
@@ -591,7 +591,7 @@
       ],
       "front": "PaaS: what does the customer manage?",
       "back": "Their own application code and data; the provider runs the OS and runtime.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "service-models"
@@ -605,7 +605,7 @@
       ],
       "front": "SaaS example?",
       "back": "Web-based email or an online office suite used through a browser or app.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "service-models"
@@ -619,7 +619,7 @@
       ],
       "front": "Hybrid cloud?",
       "back": "One organization using a combination of private and public cloud resources.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "deployment"
@@ -633,7 +633,7 @@
       ],
       "front": "Community cloud?",
       "back": "Infrastructure shared by several organizations with common requirements, such as compliance rules.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "deployment"
@@ -647,7 +647,7 @@
       ],
       "front": "Ingress vs egress?",
       "back": "Ingress is data flowing into the cloud provider; egress is data flowing out, which is often the part that is billed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "metering"
@@ -661,7 +661,7 @@
       ],
       "front": "Metered utilization?",
       "back": "The provider measures resource use and bills for it, like a utility.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "metering"
@@ -675,7 +675,7 @@
       ],
       "front": "Elasticity?",
       "back": "Automatically adding resources when demand rises and releasing them when it falls.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "characteristics"
@@ -689,7 +689,7 @@
       ],
       "front": "Approximate yearly downtime allowed by 99.9% availability?",
       "back": "About 8.8 hours per year.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "availability"
@@ -703,7 +703,7 @@
       ],
       "front": "Is cloud file sync a backup?",
       "back": "No. Deletions and corruption sync to every device too, although version history can help recover.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "sync"
@@ -717,7 +717,7 @@
       ],
       "front": "What port and transport does SSH use?",
       "back": "TCP 22. SSH provides encrypted command-line access and also carries SFTP and SCP transfers.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -732,7 +732,7 @@
       ],
       "front": "Which ports does FTP use, and what is each for?",
       "back": "TCP 21 carries commands (control); TCP 20 carries data in active mode. FTP is unencrypted.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -747,7 +747,7 @@
       ],
       "front": "What port does Telnet use, and why is it discouraged?",
       "back": "TCP 23. It sends everything, including passwords, in clear text; SSH should replace it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -762,7 +762,7 @@
       ],
       "front": "Which port does SMTP use, and what is its job?",
       "back": "TCP 25. SMTP sends email and relays it between mail servers; it is not used to read a mailbox.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -777,7 +777,7 @@
       ],
       "front": "Why does DNS use both UDP and TCP on port 53?",
       "back": "Ordinary queries use UDP for speed; zone transfers and large responses use TCP.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -792,7 +792,7 @@
       ],
       "front": "POP3 vs. IMAP: ports and key difference?",
       "back": "POP3 (110) typically downloads mail to one device; IMAP (143) keeps mail on the server and syncs across devices.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -807,7 +807,7 @@
       ],
       "front": "What uses ports 137-139?",
       "back": "NetBIOS and NetBIOS over TCP/IP (NetBT): legacy Windows name (137), datagram (138), and session (139) services.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -822,7 +822,7 @@
       ],
       "front": "What port does SMB/CIFS use?",
       "back": "TCP 445, for Windows file and printer sharing directly over TCP.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -837,7 +837,7 @@
       ],
       "front": "What port does LDAP use, and what is it for?",
       "back": "Port 389. LDAP queries and updates directories of users, groups, and computers, such as Active Directory.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ports",
@@ -852,7 +852,7 @@
       ],
       "front": "Name three traits of TCP that UDP lacks.",
       "back": "A connection set up by the three-way handshake, acknowledgment with retransmission of lost data, and in-order delivery with flow control.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "tcp",
@@ -867,7 +867,7 @@
       ],
       "front": "Which 2.4 GHz channels do not overlap in North America?",
       "back": "Channels 1, 6, and 11 (using 20 MHz channels).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wifi",
@@ -882,7 +882,7 @@
       ],
       "front": "How does 2.4 GHz compare with 5 GHz for range and speed?",
       "back": "2.4 GHz reaches farther and penetrates walls better; 5 GHz offers more channels and higher speeds over shorter range.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wifi",
@@ -897,7 +897,7 @@
       ],
       "front": "What hardware is needed to use the 6 GHz Wi-Fi band?",
       "back": "Wi-Fi 6E or Wi-Fi 7 on both the access point and the client, in a country that permits 6 GHz Wi-Fi.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wifi",
@@ -912,7 +912,7 @@
       ],
       "front": "What is the trade-off of using wider Wi-Fi channels?",
       "back": "More throughput per channel, but fewer non-overlapping channels are left for neighbouring access points.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wifi",
@@ -927,7 +927,7 @@
       ],
       "front": "What is DFS?",
       "back": "Dynamic Frequency Selection: access points on certain 5 GHz channels must listen for radar and move to another channel if they detect it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wifi",
@@ -942,7 +942,7 @@
       ],
       "front": "Why does an access point ask for a country or region setting?",
       "back": "Regulators set which channels and power levels are legal, and these differ by country.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wifi",
@@ -957,7 +957,7 @@
       ],
       "front": "Wi-Fi 4, 5, 6, and 7 correspond to which 802.11 standards?",
       "back": "Wi-Fi 4 is 802.11n, Wi-Fi 5 is 802.11ac, Wi-Fi 6/6E is 802.11ax, and Wi-Fi 7 is 802.11be.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wifi",
@@ -972,7 +972,7 @@
       ],
       "front": "Which band does 802.11ac use?",
       "back": "5 GHz only.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wifi",
@@ -987,7 +987,7 @@
       ],
       "front": "Bluetooth: what kind of network and which band?",
       "back": "A personal area network (PAN) in the 2.4 GHz band; devices must be paired before use.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "bluetooth"
@@ -1001,7 +1001,7 @@
       ],
       "front": "Passive vs. active RFID tags?",
       "back": "Passive tags have no battery and are powered by the reader, so their range is short; active tags have a battery and longer range.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "rfid"
@@ -1015,7 +1015,7 @@
       ],
       "front": "Clients get 169.254.x.x addresses. Which server role is suspect?",
       "back": "DHCP. The clients failed to get a lease and assigned themselves APIPA addresses.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dhcp",
@@ -1030,7 +1030,7 @@
       ],
       "front": "Sites load by IP address but not by name. Which role is suspect?",
       "back": "DNS, which translates names into IP addresses.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dns",
@@ -1045,7 +1045,7 @@
       ],
       "front": "What does a syslog server do?",
       "back": "Collects log messages from routers, switches, firewalls, and servers in one central place, traditionally over UDP 514.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "syslog",
@@ -1060,7 +1060,7 @@
       ],
       "front": "What are the three A's of AAA?",
       "back": "Authentication (who you are), authorization (what you may do), and accounting (recording what you did).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "aaa"
@@ -1074,7 +1074,7 @@
       ],
       "front": "Name two common AAA protocols.",
       "back": "RADIUS and TACACS+.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "aaa"
@@ -1088,7 +1088,7 @@
       ],
       "front": "Why does accurate NTP time matter beyond showing the right clock?",
       "back": "Kerberos logins and certificate validity checks depend on correct time, and log correlation needs consistent timestamps.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ntp",
@@ -1103,7 +1103,7 @@
       ],
       "front": "What is a UTM appliance?",
       "back": "Unified threat management: one device combining functions such as firewall, intrusion prevention, malware scanning, content filtering, and VPN.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "appliances",
@@ -1118,7 +1118,7 @@
       ],
       "front": "Forward proxy vs. reverse proxy?",
       "back": "A forward proxy acts for internal clients reaching out to the internet; a reverse proxy sits in front of servers and accepts requests from outside on their behalf.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "appliances",
@@ -1133,7 +1133,7 @@
       ],
       "front": "What is SCADA used for?",
       "back": "Monitoring and controlling industrial processes such as utilities, pipelines, and manufacturing lines from a central location.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "scada",
@@ -1148,7 +1148,7 @@
       ],
       "front": "Name three ways to reduce the risk of IoT devices.",
       "back": "Change default passwords, keep firmware updated, and place the devices on their own network segment.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iot"
@@ -1162,7 +1162,7 @@
       ],
       "front": "A record vs. AAAA record?",
       "back": "An A record maps a hostname to an IPv4 address; an AAAA record maps it to an IPv6 address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dns"
@@ -1176,7 +1176,7 @@
       ],
       "front": "What does a CNAME record do?",
       "back": "It makes one name an alias for another name. It points to a name, not directly to an IP address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dns"
@@ -1190,7 +1190,7 @@
       ],
       "front": "Which MX record is tried first?",
       "back": "The one with the lowest priority number.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dns",
@@ -1205,7 +1205,7 @@
       ],
       "front": "Give a common use of DNS TXT records besides email security.",
       "back": "Proving domain ownership to cloud services by publishing a verification string.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dns"
@@ -1219,7 +1219,7 @@
       ],
       "front": "What does SPF do?",
       "back": "Sender Policy Framework lists which servers are allowed to send email for a domain, published as a DNS TXT record.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "email",
@@ -1234,7 +1234,7 @@
       ],
       "front": "What does DKIM do?",
       "back": "It signs outgoing messages with a private key; receivers check the signature using a public key published in DNS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "email",
@@ -1249,7 +1249,7 @@
       ],
       "front": "What does DMARC add on top of SPF and DKIM?",
       "back": "A policy telling receivers what to do when checks fail (none, quarantine, or reject) and where to send reports.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "email",
@@ -1264,7 +1264,7 @@
       ],
       "front": "DHCP scope vs. exclusion?",
       "back": "A scope is the range of addresses and options a server can hand out; an exclusion is an address within it that is never handed out.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dhcp"
@@ -1278,7 +1278,7 @@
       ],
       "front": "What identifies a device for a DHCP reservation?",
       "back": "Its MAC address. The server then always gives that device the same IP address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dhcp"
@@ -1292,7 +1292,7 @@
       ],
       "front": "Full-tunnel vs. split-tunnel VPN?",
       "back": "Full tunnel sends all of the user's traffic through the VPN; split tunnel sends only company-bound traffic through it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vpn"
@@ -1306,7 +1306,7 @@
       ],
       "front": "What is the main difference between a switch and a router?",
       "back": "A switch forwards frames within one network using MAC addresses. A router forwards packets between different networks using IP addresses.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1322,7 +1322,7 @@
       ],
       "front": "What does a managed switch offer that an unmanaged switch does not?",
       "back": "Configuration features such as VLANs, port mirroring, per-port settings, and monitoring. An unmanaged switch is plug-and-play with no settings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1337,7 +1337,7 @@
       ],
       "front": "What is a MAC address?",
       "back": "A 48-bit hardware address assigned to a network interface, usually written as six pairs of hexadecimal digits. It is used for delivery on the local network.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1353,7 +1353,7 @@
       ],
       "front": "What does a wireless access point do?",
       "back": "It connects Wi-Fi clients to the wired network it is plugged into. A standalone AP does not route or assign addresses by itself.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1368,7 +1368,7 @@
       ],
       "front": "What does a patch panel do?",
       "back": "It provides a passive termination point for permanent cable runs, with patch cables connecting its ports to the switch. It has no active electronics.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1383,7 +1383,7 @@
       ],
       "front": "What is a PoE injector used for?",
       "back": "It adds power to an Ethernet cable when the switch cannot supply Power over Ethernet, sending data and power together to the device.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1398,7 +1398,7 @@
       ],
       "front": "Roughly how much power does IEEE 802.3af (PoE) provide per port?",
       "back": "About 15.4 W at the source port.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1413,7 +1413,7 @@
       ],
       "front": "Roughly how much power does IEEE 802.3bt (PoE++) provide?",
       "back": "About 60 W for Type 3 and about 90 W for Type 4 at the source port, using all four wire pairs.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1428,7 +1428,7 @@
       ],
       "front": "Which ISP termination device connects to a coaxial cable line?",
       "back": "A cable modem, which uses the DOCSIS standard.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1443,7 +1443,7 @@
       ],
       "front": "What is an optical network terminal (ONT)?",
       "back": "The device at the customer premises that converts the ISP's fiber signal into Ethernet for the router.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1459,7 +1459,7 @@
       ],
       "front": "What address range does APIPA use?",
       "back": "169.254.0.0 to 169.254.255.255 with a 255.255.0.0 mask. It appears when a DHCP client gets no response.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1474,7 +1474,7 @@
       ],
       "front": "What are the three private IPv4 address ranges?",
       "back": "10.0.0.0/8, 172.16.0.0/12 (172.16.x.x through 172.31.x.x), and 192.168.0.0/16.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1490,7 +1490,7 @@
       ],
       "front": "What does the subnet mask tell a host?",
       "back": "Which part of the IP address is the network portion, so the host can tell whether a destination is local or must go through the gateway.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1505,7 +1505,7 @@
       ],
       "front": "What is the default gateway?",
       "back": "The router address a device sends traffic to when the destination is not on its local network. It must be on the device's own subnet.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1520,7 +1520,7 @@
       ],
       "front": "What is a DHCP reservation?",
       "back": "A router setting that always gives a specific device, identified by its MAC address, the same IP address through DHCP.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1535,7 +1535,7 @@
       ],
       "front": "Which devices typically get static IP addresses in a SOHO?",
       "back": "Devices others need to find at a fixed address, such as the router, printers, file servers, and NAS units.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1550,7 +1550,7 @@
       ],
       "front": "What lets many private addresses share one public IPv4 address?",
       "back": "Network address translation (NAT), performed by the SOHO router.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1565,7 +1565,7 @@
       ],
       "front": "What is the IPv6 loopback address?",
       "back": "::1, the IPv6 equivalent of 127.0.0.1.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1580,7 +1580,7 @@
       ],
       "front": "What does an IPv6 address beginning with fe80 indicate?",
       "back": "A link-local address, automatically created on every IPv6 interface and usable only on the local link.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1595,7 +1595,7 @@
       ],
       "front": "How many bits are in IPv4 and IPv6 addresses?",
       "back": "IPv4 addresses are 32 bits; IPv6 addresses are 128 bits.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1611,7 +1611,7 @@
       ],
       "front": "Which internet connection type commonly offers symmetrical upload and download speeds?",
       "back": "Fiber. Cable and most DSL plans are asymmetrical, with slower upload.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1626,7 +1626,7 @@
       ],
       "front": "Why can cable internet slow down in the evening?",
       "back": "Cable bandwidth is shared among subscribers in a neighborhood, so heavy use by others reduces available speed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1641,7 +1641,7 @@
       ],
       "front": "What limits DSL speed at a given address?",
       "back": "The length of the copper line to the provider's equipment; speed drops as distance increases.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1656,7 +1656,7 @@
       ],
       "front": "What is the main drawback of geostationary satellite internet?",
       "back": "High latency, commonly over half a second round trip, because the satellite orbits about 35,800 km away.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1671,7 +1671,7 @@
       ],
       "front": "What is a WISP?",
       "back": "A wireless internet service provider delivering fixed wireless service from towers to a customer's antenna, usually needing line of sight.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1686,7 +1686,7 @@
       ],
       "front": "Why might a business add a cellular connection when it already has wired internet?",
       "back": "As a failover link that keeps critical systems online if the wired connection goes down.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1701,7 +1701,7 @@
       ],
       "front": "What is a PAN?",
       "back": "A personal area network covering one person's nearby devices, such as a phone paired with Bluetooth earbuds.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1716,7 +1716,7 @@
       ],
       "front": "How does a MAN differ from a WAN?",
       "back": "A MAN covers a city or metropolitan area; a WAN spans larger regions, countries, or the globe.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1731,7 +1731,7 @@
       ],
       "front": "What is a SAN?",
       "back": "A storage area network: a dedicated network giving servers block-level access to shared storage, which appears to each server as a local disk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1746,7 +1746,7 @@
       ],
       "front": "How does a WLAN relate to a LAN?",
       "back": "A WLAN is a LAN that uses Wi-Fi as its medium. It covers the same local scope.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1761,7 +1761,7 @@
       ],
       "front": "What does a crimper do?",
       "back": "It attaches a connector, such as an RJ45 plug, to the end of a cable by pressing its contacts onto the wires.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1776,7 +1776,7 @@
       ],
       "front": "Why use a cable stripper instead of a knife?",
       "back": "It removes the outer jacket without nicking the conductors, which can cause intermittent faults.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1791,7 +1791,7 @@
       ],
       "front": "What is a punchdown tool used for?",
       "back": "Seating individual wires into punchdown blocks, patch panels, or keystone jacks and trimming the excess.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1806,7 +1806,7 @@
       ],
       "front": "What faults can a basic cable tester detect?",
       "back": "Opens, shorts, miswired pins, and crossed or split pairs.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1821,7 +1821,7 @@
       ],
       "front": "What are the two parts of a toner probe kit?",
       "back": "A tone generator connected to one end of a cable and a probe that detects the tone to find the other end.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1836,7 +1836,7 @@
       ],
       "front": "What does a loopback plug do?",
       "back": "It connects a port's transmit pins to its receive pins so the port can be tested by itself.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1851,7 +1851,7 @@
       ],
       "front": "What can a Wi-Fi analyzer show?",
       "back": "Nearby wireless networks, the channels they use, their signal strength, and their advertised security.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1866,7 +1866,7 @@
       ],
       "front": "Which is a stronger Wi-Fi signal: -45 dBm or -75 dBm?",
       "back": "-45 dBm. Values closer to zero are stronger.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1881,7 +1881,7 @@
       ],
       "front": "What is a network tap?",
       "back": "A hardware device placed inline on a link that copies all its traffic to a monitoring port for analysis.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1896,7 +1896,7 @@
       ],
       "front": "How does a network tap differ from port mirroring?",
       "back": "A tap is a dedicated physical device on the link; port mirroring is a feature configured on a managed switch.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "networking",
@@ -1911,7 +1911,7 @@
       ],
       "front": "What does an inverter do in a laptop display?",
       "back": "It converts the laptop's DC power into the high-voltage AC needed by a CCFL backlight. LED-backlit displays do not need one.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -1926,7 +1926,7 @@
       ],
       "front": "Which LCD panel type is known for the fastest response and lowest cost?",
       "back": "TN (twisted nematic). Its trade-offs are narrow viewing angles and weaker color.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -1941,7 +1941,7 @@
       ],
       "front": "Which LCD panel type is preferred for color accuracy and wide viewing angles?",
       "back": "IPS (in-plane switching).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -1956,7 +1956,7 @@
       ],
       "front": "Which LCD panel type offers the highest contrast of the three main types?",
       "back": "VA (vertical alignment), which produces deeper blacks than TN or IPS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -1971,7 +1971,7 @@
       ],
       "front": "Is Mini-LED a self-emissive display like OLED?",
       "back": "No. Mini-LED is an LCD whose backlight is made of many small LEDs in local dimming zones.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display"
@@ -1985,7 +1985,7 @@
       ],
       "front": "Why can OLED show true black?",
       "back": "Each OLED subpixel produces its own light, so a pixel that is off emits nothing; there is no backlight to leak through.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -2000,7 +2000,7 @@
       ],
       "front": "What is the main long-term risk of displaying static images on OLED?",
       "back": "Burn-in: subpixels age unevenly and leave a permanent ghost image.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -2015,7 +2015,7 @@
       ],
       "front": "What does a digitizer do?",
       "back": "It senses touch or stylus input on a screen and converts it into position coordinates.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -2030,7 +2030,7 @@
       ],
       "front": "Refresh rate vs. response time",
       "back": "Refresh rate (Hz) is how often the whole image is redrawn. Response time (ms) is how fast an individual pixel can change color.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -2045,7 +2045,7 @@
       ],
       "front": "What is native resolution, and why does it matter?",
       "back": "The physical pixel count of a flat panel. Running at any other resolution forces scaling, which often makes text look blurry.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "display",
@@ -2060,7 +2060,7 @@
       ],
       "front": "RJ45 vs. RJ11",
       "back": "RJ45 is the 8-pin (8P8C) Ethernet connector. RJ11 is the smaller telephone/DSL connector, usually with 2 or 4 wires.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2075,7 +2075,7 @@
       ],
       "front": "What makes a crossover cable?",
       "back": "T568A wiring on one end and T568B on the other. Same standard on both ends makes a straight-through cable.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2090,7 +2090,7 @@
       ],
       "front": "When is plenum-rated cable required?",
       "back": "In air-handling spaces such as above drop ceilings, because its jacket resists fire and produces less toxic smoke.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2105,7 +2105,7 @@
       ],
       "front": "Single-mode vs. multimode fiber",
       "back": "Single-mode has a very thin core and uses lasers for long (kilometer) distances. Multimode has a wider core and serves shorter runs inside buildings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2120,7 +2120,7 @@
       ],
       "front": "Which fiber connector is small form factor and common on SFP modules?",
       "back": "LC (Lucent connector), often used as a duplex pair.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2135,7 +2135,7 @@
       ],
       "front": "USB 2.0 vs. USB 3.0 speed",
       "back": "USB 2.0 runs at 480 Mbps; USB 3.0 (USB 3.2 Gen 1) runs at 5 Gbps.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2150,7 +2150,7 @@
       ],
       "front": "What connector do Thunderbolt 3 and 4 use?",
       "back": "USB-C. Thunderbolt 1 and 2 used the Mini DisplayPort connector.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2165,7 +2165,7 @@
       ],
       "front": "Which video connector is analog-only?",
       "back": "VGA, a 15-pin three-row (DE15) connector. It carries no audio.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2180,7 +2180,7 @@
       ],
       "front": "What does a 15-pin SATA connector supply?",
       "back": "Power from the power supply to the drive. The separate 7-pin connector carries SATA data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2195,7 +2195,7 @@
       ],
       "front": "What is a Molex connector used for?",
       "back": "A legacy 4-pin internal power connector providing 12 V and 5 V to older drives and fans.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cables",
@@ -2210,7 +2210,7 @@
       ],
       "front": "DIMM vs. SODIMM",
       "back": "DIMMs are full-length modules for desktops and servers. SODIMMs are roughly half as long and used in laptops and small systems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2225,7 +2225,7 @@
       ],
       "front": "Pin count of a DDR4 desktop DIMM",
       "back": "288 pins. DDR5 DIMMs also have 288 pins but a different notch position.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2240,7 +2240,7 @@
       ],
       "front": "Standard voltage of DDR4 and DDR5",
       "back": "DDR4 runs at 1.2 V and DDR5 at 1.1 V.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2255,7 +2255,7 @@
       ],
       "front": "Why can't a DDR4 module be installed in a DDR3 slot?",
       "back": "Each DDR generation places the key notch differently, so the module physically will not seat.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2270,7 +2270,7 @@
       ],
       "front": "How do you get the PC4 number from a DDR4 speed?",
       "back": "Multiply the MT/s rating by 8 bytes. DDR4-3200 x 8 = PC4-25600 (MB/s).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2285,7 +2285,7 @@
       ],
       "front": "Where does DDR5 handle voltage regulation?",
       "back": "On the module itself, using a power management IC, rather than on the motherboard.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2300,7 +2300,7 @@
       ],
       "front": "What does ECC memory correct?",
       "back": "Single-bit errors, on the fly. It can also detect many multi-bit errors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2315,7 +2315,7 @@
       ],
       "front": "What must support ECC for it to work?",
       "back": "Both the CPU (memory controller) and the motherboard.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2330,7 +2330,7 @@
       ],
       "front": "What happens when RAM modules of different speeds are mixed?",
       "back": "The system generally runs all modules at the speed of the slowest one.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram"
@@ -2344,7 +2344,7 @@
       ],
       "front": "How do you make sure two modules run in dual-channel mode?",
       "back": "Use a matched pair and install it in the slots the motherboard manual specifies, often color-coded.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram",
@@ -2359,7 +2359,7 @@
       ],
       "front": "Common HDD spindle speeds",
       "back": "5,400 and 7,200 RPM for laptops and desktops; 10,000 and 15,000 RPM for enterprise drives.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2374,7 +2374,7 @@
       ],
       "front": "Typical uses of 3.5-inch and 2.5-inch drives",
       "back": "3.5-inch drives are used in desktops, NAS units and servers; 2.5-inch in laptops, servers and SATA SSDs.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2389,7 +2389,7 @@
       ],
       "front": "Approximate maximum throughput of a SATA SSD",
       "back": "About 550 to 600 MB/s, limited by the 6 Gbps SATA link.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2404,7 +2404,7 @@
       ],
       "front": "What is NVMe?",
       "back": "A storage protocol designed for flash that runs directly over PCIe lanes, giving far higher speed and lower latency than SATA.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2419,7 +2419,7 @@
       ],
       "front": "What does the M.2 size code 2280 mean?",
       "back": "22 mm wide and 80 mm long.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2434,7 +2434,7 @@
       ],
       "front": "Is every M.2 SSD an NVMe drive?",
       "back": "No. M.2 is a form factor; M.2 drives can be SATA or NVMe, and slots may support one or both.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2449,7 +2449,7 @@
       ],
       "front": "Where is SAS typically used?",
       "back": "In enterprise servers and storage arrays. SAS controllers can usually also run SATA drives, but not the other way around.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2464,7 +2464,7 @@
       ],
       "front": "Minimum drives and fault tolerance for RAID 5",
       "back": "At least three drives; it survives one drive failure and loses one drive's worth of capacity to parity.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2479,7 +2479,7 @@
       ],
       "front": "Minimum drives and fault tolerance for RAID 6",
       "back": "At least four drives; it survives two drive failures and loses two drives' worth of capacity.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2494,7 +2494,7 @@
       ],
       "front": "Typical capacities of a single-layer DVD and Blu-ray disc",
       "back": "DVD: 4.7 GB. Blu-ray: 25 GB.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage",
@@ -2509,7 +2509,7 @@
       ],
       "front": "Which common desktop form factor is the smallest: ATX, microATX, or Mini-ITX?",
       "back": "Mini-ITX, at about 6.7 x 6.7 inches (170 x 170 mm). It usually has a single expansion slot.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "form-factor"
@@ -2523,7 +2523,7 @@
       ],
       "front": "Will a PCIe x4 card work in a PCIe x16 slot?",
       "back": "Yes. A smaller PCIe card fits and works in a larger slot; the link uses the lower lane count.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "pcie"
@@ -2537,7 +2537,7 @@
       ],
       "front": "What is the difference between Intel and older AMD desktop sockets in where the pins are located?",
       "back": "Intel LGA sockets put the pins in the socket; older AMD PGA sockets such as AM4 put the pins on the CPU. AMD's AM5 moved to LGA.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "socket"
@@ -2551,7 +2551,7 @@
       ],
       "front": "What does the 4-pin or 8-pin 12 V connector near the CPU socket do?",
       "back": "It supplies dedicated power to the CPU voltage regulators. If it is not connected, the system usually will not POST.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "power",
@@ -2566,7 +2566,7 @@
       ],
       "front": "What firmware feature allows only trusted, digitally signed boot loaders to run?",
       "back": "Secure Boot, a UEFI feature that helps block boot-level malware.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "uefi",
@@ -2581,7 +2581,7 @@
       ],
       "front": "What are the CPU virtualization extensions for Intel and AMD called?",
       "back": "Intel VT-x and AMD-V (sometimes labeled SVM). They are often disabled by default in UEFI.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "virtualization"
@@ -2595,7 +2595,7 @@
       ],
       "front": "How does a TPM differ from an HSM?",
       "back": "A TPM is built into one computer's motherboard to store keys and measure boot. An HSM is a dedicated tamper-resistant device that manages keys for many systems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "encryption"
@@ -2609,7 +2609,7 @@
       ],
       "front": "What is the difference between a boot password and a BIOS (setup) password?",
       "back": "A boot password must be entered before the computer starts. A BIOS or supervisor password only protects access to firmware settings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "uefi",
@@ -2624,7 +2624,7 @@
       ],
       "front": "Which CPU architecture is a RISC design common in phones, tablets, and many power-efficient laptops?",
       "back": "ARM. Software must be compiled for ARM or run under emulation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cpu"
@@ -2638,7 +2638,7 @@
       ],
       "front": "What does thermal paste do?",
       "back": "It fills microscopic gaps between the CPU and the heat sink so heat transfers efficiently. Replace it whenever the cooler is removed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cooling"
@@ -2652,7 +2652,7 @@
       ],
       "front": "What does a PC power supply convert?",
       "back": "AC from the wall outlet into the low-voltage DC that computer components use.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "psu"
@@ -2666,7 +2666,7 @@
       ],
       "front": "What are the two common wall voltage ranges a PSU may need to accept?",
       "back": "110-120 VAC (for example North America) and 220-240 VAC (for example most of Europe).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "input-voltage"
@@ -2680,7 +2680,7 @@
       ],
       "front": "What can happen if a PSU's manual input switch is set to 115 V and it is plugged into a 230 V outlet?",
       "back": "The power supply can be destroyed. Auto-switching PSUs avoid this risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "input-voltage"
@@ -2694,7 +2694,7 @@
       ],
       "front": "What are the three main positive DC output voltages of an ATX power supply?",
       "back": "+3.3 V, +5 V, and +12 V.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "output-voltage"
@@ -2708,7 +2708,7 @@
       ],
       "front": "Why is the main motherboard connector called 20+4 pin?",
       "back": "The extra 4 pins detach so it fits older 20-pin boards, while all 24 pins are used on current boards.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "connectors"
@@ -2722,7 +2722,7 @@
       ],
       "front": "What does the wattage rating of a PSU indicate?",
       "back": "The maximum continuous power it can deliver to components. Size it to total load plus headroom.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wattage"
@@ -2736,7 +2736,7 @@
       ],
       "front": "What does an 80 PLUS certification indicate?",
       "back": "The PSU meets minimum efficiency levels at specified loads, starting at 80 percent; higher tiers such as Gold and Platinum are more efficient.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "efficiency"
@@ -2750,7 +2750,7 @@
       ],
       "front": "What is the difference between semi-modular and fully modular power supplies?",
       "back": "Semi-modular units keep essential cables fixed and make the rest detachable; fully modular units make every cable detachable.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "modular"
@@ -2764,7 +2764,7 @@
       ],
       "front": "Why should you never reuse modular cables from a different PSU?",
       "back": "PSU-side pinouts are not standardized, so the wrong voltages can reach devices and damage them.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "modular",
@@ -2779,7 +2779,7 @@
       ],
       "front": "What is a redundant power supply?",
       "back": "Two or more PSUs, often hot-swappable, each able to power the system alone so it keeps running if one fails.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "redundancy"
@@ -2793,7 +2793,7 @@
       ],
       "front": "What should be removed from a new printer before it is powered on for the first time?",
       "back": "All packing tape, foam, and shipping or transport locks.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "setup"
@@ -2807,7 +2807,7 @@
       ],
       "front": "Which page description language was developed by Adobe and is device-independent?",
       "back": "PostScript, often preferred for graphics and publishing.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "drivers"
@@ -2821,7 +2821,7 @@
       ],
       "front": "Which page description language was developed by HP and is common for fast office printing?",
       "back": "PCL (Printer Control Language).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "drivers"
@@ -2835,7 +2835,7 @@
       ],
       "front": "Why should a network printer have a static IP address or DHCP reservation?",
       "back": "So its address does not change and break the print queues that point to it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "connectivity"
@@ -2849,7 +2849,7 @@
       ],
       "front": "What printer connection lets a phone or laptop connect directly to the printer without an access point?",
       "back": "Wi-Fi Direct.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "connectivity"
@@ -2863,7 +2863,7 @@
       ],
       "front": "What is the main advantage of a print server over a printer shared from a workstation?",
       "back": "It centralizes queues, drivers, and permissions and does not depend on a user's PC being on.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "sharing"
@@ -2877,7 +2877,7 @@
       ],
       "front": "What is a secured print (pull printing)?",
       "back": "The job is held until the user authenticates at the device, so confidential pages are not left in the tray.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "security"
@@ -2891,7 +2891,7 @@
       ],
       "front": "What is badging on an MFD?",
       "back": "Authenticating at the device by tapping an ID badge or card on a reader.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "security"
@@ -2905,7 +2905,7 @@
       ],
       "front": "What does an MFD need to scan to email?",
       "back": "SMTP server settings such as address, port, and often credentials.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "scanning"
@@ -2919,7 +2919,7 @@
       ],
       "front": "When should you use the flatbed scanner instead of the ADF?",
       "back": "For books, photos, fragile, or odd-sized originals; the ADF is for stacks of loose standard pages.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "scanning"
@@ -2933,7 +2933,7 @@
       ],
       "front": "What does a laser printer's fuser do?",
       "back": "It uses heat and pressure to melt toner permanently into the paper.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "laser"
@@ -2947,7 +2947,7 @@
       ],
       "front": "What does a typical laser printer maintenance kit contain?",
       "back": "A fuser assembly and paper-path rollers such as the pickup roller and separation pad, depending on the model.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "laser"
@@ -2961,7 +2961,7 @@
       ],
       "front": "What must you do after installing a laser printer maintenance kit?",
       "back": "Reset the maintenance page counter so the warning clears.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "laser"
@@ -2975,7 +2975,7 @@
       ],
       "front": "Why should you not use a regular vacuum on toner?",
       "back": "Toner is fine enough to pass through ordinary filters and can be ignited; use a toner-rated vacuum.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety",
@@ -2990,7 +2990,7 @@
       ],
       "front": "What does printhead alignment (calibration) fix on an inkjet?",
       "back": "Jagged vertical lines and misaligned colors, especially after replacing cartridges.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "inkjet"
@@ -3004,7 +3004,7 @@
       ],
       "front": "Which direction should you pull jammed paper out of a printer?",
       "back": "Gently, in the normal direction of the paper path, checking for torn scraps.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "inkjet",
@@ -3019,7 +3019,7 @@
       ],
       "front": "What kind of paper does a direct thermal printer require?",
       "back": "Special heat-sensitive thermal paper; it uses no ink, toner, or ribbon.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "thermal"
@@ -3033,7 +3033,7 @@
       ],
       "front": "How do you clean a thermal printer's heating element?",
       "back": "Power off, let it cool, and wipe it with isopropyl alcohol on a swab or cleaning pen.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "thermal"
@@ -3047,7 +3047,7 @@
       ],
       "front": "Which printer type can print carbon copies on multipart forms?",
       "back": "Impact (dot matrix) printers, because the pins physically strike the page.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "impact"
@@ -3061,7 +3061,7 @@
       ],
       "front": "What does a missing horizontal line through every row of characters indicate on an impact printer?",
       "back": "A broken or stuck printhead pin; replace the printhead.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "impact"
@@ -3075,7 +3075,7 @@
       ],
       "front": "What does a computer that loses its date and time whenever it is unplugged usually need?",
       "back": "A new CMOS battery. The coin-cell battery (commonly a CR2032) keeps the real-time clock running without external power.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cmos",
@@ -3090,7 +3090,7 @@
       ],
       "front": "Are POST beep codes the same on every motherboard?",
       "back": "No. Meanings depend on the firmware vendor and board maker, so look up the pattern in that board's documentation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "post",
@@ -3105,7 +3105,7 @@
       ],
       "front": "What should you do first if you smell burning from a PC?",
       "back": "Power the system off and unplug it immediately, then investigate. Continuing to run it risks fire and further damage.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety",
@@ -3120,7 +3120,7 @@
       ],
       "front": "What tools confirm whether a PSU is producing correct voltages?",
       "back": "A PSU tester or a multimeter. The main rails are +3.3 V, +5 V and +12 V.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "psu",
@@ -3135,7 +3135,7 @@
       ],
       "front": "Why is a failed power supply replaced instead of repaired?",
       "back": "Its capacitors can hold a dangerous charge even after it is unplugged, so technicians do not open it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "psu",
@@ -3150,7 +3150,7 @@
       ],
       "front": "What is thermal throttling?",
       "back": "A CPU lowering its own speed to reduce heat when it gets too hot. Continued overheating leads to shutdown.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cpu",
@@ -3165,7 +3165,7 @@
       ],
       "front": "What do swollen or leaking capacitors indicate?",
       "back": "A failing motherboard or power supply. In normal support work the board or PSU is replaced.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "motherboard",
@@ -3180,7 +3180,7 @@
       ],
       "front": "A PC's fans spin briefly and then everything stops. Name two likely causes.",
       "back": "A short circuit, such as a stray screw touching the board, or a missing CPU power connector. A failing PSU is also possible.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "no-power",
@@ -3195,7 +3195,7 @@
       ],
       "front": "What is the umbrella term for vendor-specific fatal error displays like the Windows BSOD and macOS kernel panic?",
       "back": "Proprietary crash screens. Record the stop code or message because it often identifies the failing driver or hardware.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "crash-screens",
@@ -3210,7 +3210,7 @@
       ],
       "front": "What does a system reporting less RAM than installed usually mean?",
       "back": "A module is not seated properly, a slot has failed, or the module is incompatible with the board.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ram"
@@ -3224,7 +3224,7 @@
       ],
       "front": "What does a clicking sound from a hard drive usually mean?",
       "back": "The read/write heads are failing to read the platters properly. Back up data immediately and replace the drive.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "hdd",
@@ -3239,7 +3239,7 @@
       ],
       "front": "Can an SSD make clicking or grinding noises when it fails?",
       "back": "No. SSDs have no moving parts, so noise points to a mechanical drive or a fan.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ssd",
@@ -3254,7 +3254,7 @@
       ],
       "front": "What does a S.M.A.R.T. warning mean?",
       "back": "The drive's own health monitoring predicts failure. Back up the data and plan to replace the drive.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "smart"
@@ -3268,7 +3268,7 @@
       ],
       "front": "What is a degraded RAID array?",
       "back": "An array that has lost a disk but still works because of redundancy. It has no remaining fault tolerance until the disk is replaced and rebuilt.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "raid"
@@ -3282,7 +3282,7 @@
       ],
       "front": "Minimum disks and failure tolerance for RAID 5?",
       "back": "Three disks minimum; it survives one disk failure.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "raid",
@@ -3297,7 +3297,7 @@
       ],
       "front": "Minimum disks and failure tolerance for RAID 6?",
       "back": "Four disks minimum; it survives two disk failures.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "raid",
@@ -3312,7 +3312,7 @@
       ],
       "front": "Is RAID a backup?",
       "back": "No. RAID protects against disk failure, not against deletion, corruption, ransomware, or disasters.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "raid",
@@ -3327,7 +3327,7 @@
       ],
       "front": "A new drive shows in firmware but not in File Explorer. Why?",
       "back": "It has not been initialized, partitioned, formatted, or given a drive letter yet. Fix it in Disk Management.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "missing-drive",
@@ -3342,7 +3342,7 @@
       ],
       "front": "Name a common, simple cause of \"bootable device not found.\"",
       "back": "Removable media such as a USB stick first in the boot order. Remove it and check the firmware boot order.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "boot"
@@ -3356,7 +3356,7 @@
       ],
       "front": "Why should you not recreate or initialize a missing RAID array to fix it?",
       "back": "Doing so can erase the existing data. Check the controller, its configuration, cables, and drivers first.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "raid",
@@ -3371,7 +3371,7 @@
       ],
       "front": "What is the first thing to check when a display shows \"No signal\"?",
       "back": "The input source selection on the display, then the cable.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "input",
@@ -3386,7 +3386,7 @@
       ],
       "front": "Why does text look blurry on an LCD set to a lower resolution?",
       "back": "Flat panels have a fixed native resolution; other resolutions are scaled, which softens the image.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resolution",
@@ -3401,7 +3401,7 @@
       ],
       "front": "Dead pixel versus stuck pixel?",
       "back": "A dead pixel never lights and looks black. A stuck pixel stays a single color.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "pixels"
@@ -3415,7 +3415,7 @@
       ],
       "front": "What is display burn-in?",
       "back": "A permanent faint ghost of a long-displayed static image, most associated with OLED (and older plasma and CRT) screens.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "burn-in",
@@ -3430,7 +3430,7 @@
       ],
       "front": "What does a faint image visible under a flashlight on a dark laptop screen mean?",
       "back": "The panel is working but the backlight (or its power circuit) has failed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backlight",
@@ -3445,7 +3445,7 @@
       ],
       "front": "Most common cause of a projector shutting down after running a while?",
       "back": "Overheating from a clogged air filter or blocked vents.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "projector",
@@ -3460,7 +3460,7 @@
       ],
       "front": "How do you fix a trapezoid-shaped projected image?",
       "back": "Use keystone correction or level the projector so it is square to the screen.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "projector",
@@ -3475,7 +3475,7 @@
       ],
       "front": "What should you do after replacing a projector lamp?",
       "back": "Reset the lamp-hour counter if the projector has one. Handle the new lamp by its housing.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "projector",
@@ -3490,7 +3490,7 @@
       ],
       "front": "Why might sound disappear from laptop speakers after connecting a monitor over HDMI?",
       "back": "HDMI carries audio, so the OS may switch the default playback device to the display.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "audio",
@@ -3505,7 +3505,7 @@
       ],
       "front": "What is overscan on a TV?",
       "back": "The TV enlarges the picture slightly so the edges are cut off. Turn it off with a setting such as \"just scan\" or \"screen fit.\"",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "sizing",
@@ -3520,7 +3520,7 @@
       ],
       "front": "What should a user do with a phone whose battery is swelling?",
       "back": "Stop using and charging it, do not press or puncture it, and have the battery replaced and recycled properly.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "battery",
@@ -3535,7 +3535,7 @@
       ],
       "front": "What is a common cause of a phone charging only at certain cable angles?",
       "back": "Lint or debris packed in the charging port. Clean it with a non-conductive tool.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "charging",
@@ -3550,7 +3550,7 @@
       ],
       "front": "What does the digitizer do?",
       "back": "It detects touch and stylus input. It is separate from the display that shows the image, though often fused to the same glass.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "digitizer",
@@ -3565,7 +3565,7 @@
       ],
       "front": "First steps after a phone is exposed to liquid?",
       "back": "Power it off, do not charge it, remove the case and cards, and have it inspected and dried properly.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "liquid-damage"
@@ -3579,7 +3579,7 @@
       ],
       "front": "Why might an active stylus not work with a new tablet?",
       "back": "It may need to be paired or charged, or it may not be compatible with that device's pen technology.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "stylus"
@@ -3593,7 +3593,7 @@
       ],
       "front": "What does poor battery health look like?",
       "back": "Short runtime, sudden shutdowns at a reported partial charge, or the device slowing to avoid shutdowns.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "battery"
@@ -3607,7 +3607,7 @@
       ],
       "front": "Quick first step for most mobile wireless connectivity problems?",
       "back": "Toggle airplane mode on and off to reset the radios.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "connectivity"
@@ -3621,7 +3621,7 @@
       ],
       "front": "What does resetting network settings on a phone remove?",
       "back": "Saved Wi-Fi networks and Bluetooth pairings, among other network configuration, so warn the user first.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "connectivity"
@@ -3635,7 +3635,7 @@
       ],
       "front": "Name three common reasons an app will not install on a phone.",
       "back": "Not enough free storage, an OS version that is too old, or MDM restrictions. App store account problems are another.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "apps"
@@ -3649,7 +3649,7 @@
       ],
       "front": "What symptoms suggest malware on a mobile device?",
       "back": "Pop-ups outside apps, unfamiliar apps, unexplained data or battery use, and overheating while idle.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "malware"
@@ -3663,7 +3663,7 @@
       ],
       "front": "What does a 169.254.x.x address on Windows indicate?",
       "back": "APIPA: the device could not get an address from a DHCP server.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "apipa",
@@ -3678,7 +3678,7 @@
       ],
       "front": "Latency versus jitter?",
       "back": "Latency is the delay for a packet to arrive. Jitter is the variation in that delay from packet to packet.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "latency",
@@ -3693,7 +3693,7 @@
       ],
       "front": "What network feature improves VoIP quality on a busy link?",
       "back": "QoS (Quality of Service), which prioritizes voice traffic over bulk data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "voip",
@@ -3708,7 +3708,7 @@
       ],
       "front": "What is port flapping?",
       "back": "A switch port repeatedly going up and down, usually from a bad cable, failing NIC or port, or negotiation problems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "port-flapping",
@@ -3723,7 +3723,7 @@
       ],
       "front": "Which 2.4 GHz channels are commonly used because they do not overlap (North America)?",
       "back": "Channels 1, 6, and 11.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wireless",
@@ -3738,7 +3738,7 @@
       ],
       "front": "Name a common household source of 2.4 GHz Wi-Fi interference.",
       "back": "Microwave ovens. Some cordless phones and Bluetooth devices can also interfere.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wireless",
@@ -3753,7 +3753,7 @@
       ],
       "front": "Ping by IP works but ping by name fails. What is the problem?",
       "back": "Name resolution (DNS).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "dns",
@@ -3768,7 +3768,7 @@
       ],
       "front": "Which command shows each router hop to a destination on Windows?",
       "back": "tracert (traceroute on Linux and macOS).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "tools"
@@ -3782,7 +3782,7 @@
       ],
       "front": "How do you tell a capacity problem from a fault when speeds are slow?",
       "back": "Test at different times. Slow only at busy times suggests capacity; slow all the time suggests a fault.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "slow-speeds"
@@ -3796,7 +3796,7 @@
       ],
       "front": "Why can a wrong client clock cause Wi-Fi authentication failures?",
       "back": "Enterprise (802.1X) authentication often uses certificates, and certificate validity checks fail if the date is wrong.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "authentication",
@@ -3811,7 +3811,7 @@
       ],
       "front": "What causes garbled printouts full of random characters?",
       "back": "A wrong or corrupted printer driver, or a corrupted print job.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "driver"
@@ -3825,7 +3825,7 @@
       ],
       "front": "How do you clear a frozen Windows print queue?",
       "back": "Cancel the job; if that fails, restart the Print Spooler service, clearing spool files while it is stopped.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "queue",
@@ -3840,7 +3840,7 @@
       ],
       "front": "Toner wipes off the page. Which part is at fault?",
       "back": "The fuser, which bonds toner to paper with heat and pressure.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "laser",
@@ -3855,7 +3855,7 @@
       ],
       "front": "What usually causes vertical lines on laser printer output?",
       "back": "A scratched or dirty imaging drum or a dirty charging component. Replacing the toner/drum unit often fixes it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "laser",
@@ -3870,7 +3870,7 @@
       ],
       "front": "What causes ghost or echo images on laser output?",
       "back": "The drum not being fully cleaned or discharged before the next rotation, or a fuser problem.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "laser",
@@ -3885,7 +3885,7 @@
       ],
       "front": "Paper not feeding at all usually points to which part?",
       "back": "A worn or dirty pickup roller, or the wrong tray selection.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "paper-feed"
@@ -3899,7 +3899,7 @@
       ],
       "front": "How do you fix streaks or missing lines on an inkjet?",
       "back": "Run the print-head cleaning and nozzle-check routines to clear clogged nozzles.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "inkjet"
@@ -3913,7 +3913,7 @@
       ],
       "front": "Why should network printers use static IPs or DHCP reservations?",
       "back": "So their address does not change and break the connection for computers pointing to the old address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "connectivity"
@@ -3927,7 +3927,7 @@
       ],
       "front": "A finisher stops hole-punching. What should you check first?",
       "back": "The hole-punch waste bin; a full bin often stops punching or triggers an error.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "finishing"
@@ -3941,7 +3941,7 @@
       ],
       "front": "An optional tray is installed but cannot be selected. What is the likely fix?",
       "back": "Enable the tray in the driver's device settings or installable options, and make sure it is fully seated.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "tray",

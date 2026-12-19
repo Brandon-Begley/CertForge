@@ -12,7 +12,7 @@
       "tags": [
         "defense-in-depth"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -26,7 +26,7 @@
       "tags": [
         "cia"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -40,7 +40,7 @@
       "tags": [
         "aaa"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -54,7 +54,7 @@
       "tags": [
         "aaa"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -68,7 +68,7 @@
       "tags": [
         "non-repudiation"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -82,7 +82,7 @@
       "tags": [
         "zero-trust"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -96,7 +96,7 @@
       "tags": [
         "least-privilege"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -110,7 +110,7 @@
       "tags": [
         "control-categories"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -124,7 +124,7 @@
       "tags": [
         "control-types"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -138,7 +138,7 @@
       "tags": [
         "control-types"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -152,7 +152,7 @@
       "tags": [
         "cab"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -166,7 +166,7 @@
       "tags": [
         "stakeholders"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -180,7 +180,7 @@
       "tags": [
         "backout"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -194,7 +194,7 @@
       "tags": [
         "fail-forward"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -208,7 +208,7 @@
       "tags": [
         "impact-analysis"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -222,7 +222,7 @@
       "tags": [
         "allow-list"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -236,7 +236,7 @@
       "tags": [
         "legacy"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -250,7 +250,7 @@
       "tags": [
         "change-types"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -264,7 +264,7 @@
       "tags": [
         "documentation"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -278,7 +278,7 @@
       "tags": [
         "version-control"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -292,7 +292,7 @@
       "tags": [
         "encryption"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -306,7 +306,7 @@
       "tags": [
         "key-exchange"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -320,7 +320,7 @@
       "tags": [
         "encryption-levels"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -334,7 +334,7 @@
       "tags": [
         "encryption-levels"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -348,7 +348,7 @@
       "tags": [
         "pki"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -362,7 +362,7 @@
       "tags": [
         "certificates"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -376,7 +376,7 @@
       "tags": [
         "revocation"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -390,7 +390,7 @@
       "tags": [
         "key-escrow"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -404,7 +404,7 @@
       "tags": [
         "digital-signatures"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -418,7 +418,7 @@
       "tags": [
         "tools"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -432,7 +432,7 @@
       "tags": [
         "threats"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -446,7 +446,7 @@
       "tags": [
         "risk"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -460,7 +460,7 @@
       "tags": [
         "threat-feeds"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -474,7 +474,7 @@
       "tags": [
         "threat-feeds"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -488,7 +488,7 @@
       "tags": [
         "intel-sources"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -502,7 +502,7 @@
       "tags": [
         "prioritization"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -516,7 +516,7 @@
       "tags": [
         "cve"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -530,7 +530,7 @@
       "tags": [
         "cvss"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -544,7 +544,7 @@
       "tags": [
         "cvss"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -558,7 +558,7 @@
       "tags": [
         "prioritization"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -572,7 +572,7 @@
       "tags": [
         "nation-state"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -586,7 +586,7 @@
       "tags": [
         "apt"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -600,7 +600,7 @@
       "tags": [
         "organized-crime"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -614,7 +614,7 @@
       "tags": [
         "hacktivist"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -628,7 +628,7 @@
       "tags": [
         "insider"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -642,7 +642,7 @@
       "tags": [
         "insider"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -656,7 +656,7 @@
       "tags": [
         "unskilled"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -670,7 +670,7 @@
       "tags": [
         "competitor"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -684,7 +684,7 @@
       "tags": [
         "attributes"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -698,7 +698,7 @@
       "tags": [
         "motivations"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -712,7 +712,7 @@
       "tags": [
         "attack-surface"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -726,7 +726,7 @@
       "tags": [
         "message-based"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -740,7 +740,7 @@
       "tags": [
         "image-based"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -754,7 +754,7 @@
       "tags": [
         "image-based"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -768,7 +768,7 @@
       "tags": [
         "attachment-based"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -782,7 +782,7 @@
       "tags": [
         "browser-based"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -796,7 +796,7 @@
       "tags": [
         "remote-access"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -810,7 +810,7 @@
       "tags": [
         "endpoint-based"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -824,7 +824,7 @@
       "tags": [
         "external-media"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -838,7 +838,7 @@
       "tags": [
         "physical"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -849,7 +849,7 @@
       ],
       "front": "What is the difference between an unpatched system and an unsupported system?",
       "back": "An unpatched system has a fix available that has not been applied. An unsupported system no longer receives security fixes from its vendor at all.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "lifecycle"
@@ -863,7 +863,7 @@
       ],
       "front": "What is an attack surface?",
       "back": "The total set of points where an attacker could interact with or try to enter an environment, such as open ports, applications, accounts, devices, and exposed cloud resources.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "attack-surface"
@@ -877,7 +877,7 @@
       ],
       "front": "What does TOCTOU stand for, and what kind of flaw is it?",
       "back": "Time-of-check to time-of-use. It is a race condition where an object changes between being checked and being used.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "race-condition",
@@ -892,7 +892,7 @@
       ],
       "front": "What is a malicious update?",
       "back": "A legitimate-looking software update that carries malware, often because the vendor's build or update infrastructure was compromised.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "supply-chain",
@@ -907,7 +907,7 @@
       ],
       "front": "Why are hardcoded secrets dangerous?",
       "back": "Anyone who can read the code or a leaked copy of it gets the password or key. Secrets belong in a secrets manager, and leaked ones must be rotated.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "code"
@@ -921,7 +921,7 @@
       ],
       "front": "What is VM escape?",
       "back": "An attack in which code running inside a virtual machine breaks out to the hypervisor, potentially reaching other VMs on the same host.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "virtualization"
@@ -935,7 +935,7 @@
       ],
       "front": "What is a zero-day vulnerability?",
       "back": "A flaw that is unknown to the vendor or has no available fix yet, so it cannot be patched.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "zero-day"
@@ -949,7 +949,7 @@
       ],
       "front": "Give two examples of cryptographic vulnerabilities.",
       "back": "Using deprecated algorithms such as DES or MD5 for security, and using keys that are too short. Poor random number generation and expired certificates are others.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cryptography"
@@ -963,7 +963,7 @@
       ],
       "front": "What is the difference between shadow IT and a rogue device?",
       "back": "Shadow IT is any system or service staff use without IT approval. A rogue device specifically is unauthorized hardware connected to the network.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "shadow-it",
@@ -978,7 +978,7 @@
       ],
       "front": "What is sideloading on a mobile device?",
       "back": "Installing apps from outside the official app store, which bypasses the store's vetting and increases malware risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mobile"
@@ -992,7 +992,7 @@
       ],
       "front": "What distinguishes a worm from a virus?",
       "back": "A worm spreads on its own across networks; a virus needs a user action, such as running a file, to spread.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "malware"
@@ -1006,7 +1006,7 @@
       ],
       "front": "What is a rootkit designed to do?",
       "back": "Hide itself and other malicious activity deep in the operating system, often by subverting the tools used to detect it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "malware"
@@ -1020,7 +1020,7 @@
       ],
       "front": "What is a logic bomb?",
       "back": "Malicious code that stays dormant until a specific trigger, such as a date or event, then performs its payload.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "malware"
@@ -1034,7 +1034,7 @@
       ],
       "front": "What is password spraying?",
       "back": "Trying a few common passwords against many accounts to avoid triggering per-account lockouts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "credential"
@@ -1048,7 +1048,7 @@
       ],
       "front": "What is quishing?",
       "back": "Phishing that hides a malicious link inside a QR code, often bypassing email link scanners.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "social-engineering"
@@ -1062,7 +1062,7 @@
       ],
       "front": "What is whaling?",
       "back": "A spear phishing attack aimed specifically at senior executives.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "social-engineering"
@@ -1076,7 +1076,7 @@
       ],
       "front": "Why is a cleared event log an indicator of compromise?",
       "back": "Attackers often delete or alter logs to hide their activity, so missing entries or time gaps suggest tampering.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ioc"
@@ -1090,7 +1090,7 @@
       ],
       "front": "What does a concurrent session indicator suggest?",
       "back": "One account is active from multiple places at the same time, which can mean stolen credentials or a hijacked session.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ioc"
@@ -1104,7 +1104,7 @@
       ],
       "front": "What is a replay attack?",
       "back": "Capturing valid traffic, such as an authentication exchange, and resending it to gain access. Nonces, timestamps, and session expiry defend against it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "application",
@@ -1119,7 +1119,7 @@
       ],
       "front": "What is a protocol downgrade attack?",
       "back": "Forcing a connection to use an older, weaker protocol version or cipher so it can be more easily attacked.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "network"
@@ -1133,7 +1133,7 @@
       ],
       "front": "What is prompt injection?",
       "back": "Supplying text that causes an LLM to follow attacker instructions instead of the application's intended instructions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "llm",
@@ -1148,7 +1148,7 @@
       ],
       "front": "What makes prompt injection indirect?",
       "back": "The malicious instructions are hidden in content the model reads, such as a web page, email, or document, rather than typed by the user.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "llm",
@@ -1163,7 +1163,7 @@
       ],
       "front": "How does jailbreaking differ from prompt injection?",
       "back": "Jailbreaking aims to bypass the model's own safety guardrails; prompt injection aims to override the application's instructions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "llm"
@@ -1177,7 +1177,7 @@
       ],
       "front": "What is data poisoning?",
       "back": "Corrupting the data a model is trained on or retrieves so that it learns attacker-chosen behavior or biases.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "model"
@@ -1191,7 +1191,7 @@
       ],
       "front": "What is an evasion attack on a model?",
       "back": "Crafting input that a trained model misclassifies, such as malware tweaked to look safe to an AI detector, without changing the model.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "model"
@@ -1205,7 +1205,7 @@
       ],
       "front": "What is an AI hallucination?",
       "back": "Confident, plausible output that is false or invented, such as a nonexistent citation or software package.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "output"
@@ -1219,7 +1219,7 @@
       ],
       "front": "What does explainability refer to in AI?",
       "back": "The ability to understand why a model produced a given result, which matters for auditing, troubleshooting, and compliance.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "output",
@@ -1234,7 +1234,7 @@
       ],
       "front": "Why should AI-generated code be sandboxed before running?",
       "back": "Model output can be manipulated or wrong, so running it with limited permissions contains any damage.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "code-execution"
@@ -1248,7 +1248,7 @@
       ],
       "front": "What is AI bias?",
       "back": "Systematically skewed or unfair output that reflects imbalances in the model's training data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ethics"
@@ -1262,7 +1262,7 @@
       ],
       "front": "What controls reduce data loss from employees using public AI tools?",
       "back": "An acceptable use policy, a list of approved enterprise AI tools, and DLP controls that detect sensitive data being submitted.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-loss",
@@ -1277,7 +1277,7 @@
       ],
       "front": "In the shared responsibility model, what does the customer always remain responsible for?",
       "back": "Its own data and the management of user identities and access, regardless of cloud service type.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cloud",
@@ -1292,7 +1292,7 @@
       ],
       "front": "Which cloud service type leaves the most security responsibility with the customer?",
       "back": "IaaS, where the customer manages the OS, applications, and configuration on top of the provider's infrastructure.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cloud",
@@ -1307,7 +1307,7 @@
       ],
       "front": "What is a community cloud?",
       "back": "Cloud infrastructure shared by several organizations with common requirements, such as similar compliance obligations.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cloud"
@@ -1321,7 +1321,7 @@
       ],
       "front": "What is a key security benefit of serverless computing?",
       "back": "The provider manages the underlying servers and OS, so the customer has no OS to patch, though it still secures its code and permissions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cloud",
@@ -1336,7 +1336,7 @@
       ],
       "front": "What is a security drawback of multicloud?",
       "back": "Each provider has different tools and settings, increasing complexity and the risk of inconsistent policies and misconfigurations.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cloud",
@@ -1351,7 +1351,7 @@
       ],
       "front": "What is a security trade-off of microservices?",
       "back": "Failures can be isolated, but many more APIs and service-to-service connections enlarge the attack surface.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "microservices"
@@ -1365,7 +1365,7 @@
       ],
       "front": "Why do OT environments often patch slowly?",
       "back": "They prioritize availability and safety, systems may run for decades, and patching can require a planned shutdown.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ot"
@@ -1379,7 +1379,7 @@
       ],
       "front": "What is the main remaining risk to an air-gapped network?",
       "back": "Physical bridging, especially removable media such as USB drives and maintenance laptops, plus insiders.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "air-gap"
@@ -1393,7 +1393,7 @@
       ],
       "front": "What is data sovereignty?",
       "back": "The principle that data is subject to the laws of the country where it is stored or processed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "business"
@@ -1407,7 +1407,7 @@
       ],
       "front": "Compare proprietary and open-source software on one security point.",
       "back": "Open-source code can be inspected by anyone, while proprietary software offers vendor accountability but cannot be independently reviewed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "technical"
@@ -1421,7 +1421,7 @@
       ],
       "front": "What is a screened subnet?",
       "back": "A network zone, often called a DMZ, that hosts public-facing services and is isolated from the internal network by firewall rules.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "zones",
@@ -1436,7 +1436,7 @@
       ],
       "front": "Why must an IPS be placed inline?",
       "back": "It has to sit in the traffic path to block malicious traffic; an IDS can sit on a tap or span port because it only alerts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "placement"
@@ -1450,7 +1450,7 @@
       ],
       "front": "What does diversity mean in security architecture?",
       "back": "Using different vendors or technologies at different layers so a single flaw cannot defeat every defense.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "infrastructure"
@@ -1464,7 +1464,7 @@
       ],
       "front": "What two device attributes does Zero Trust check besides user identity?",
       "back": "Inventory (it is a known, managed device) and health (it is patched and running required security controls).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "zero-trust"
@@ -1478,7 +1478,7 @@
       ],
       "front": "In Zero Trust, what is the role of the control plane?",
       "back": "It decides whether a request is allowed, using a policy engine; the data plane enforces that decision on traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "zero-trust"
@@ -1492,7 +1492,7 @@
       ],
       "front": "What is out-of-band management?",
       "back": "Administering devices over a separate network or connection, keeping management traffic off production networks and reachable during outages.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "access"
@@ -1506,7 +1506,7 @@
       ],
       "front": "What services does Security Service Edge (SSE) typically include?",
       "back": "A secure web gateway, a cloud access security broker (CASB), and Zero Trust network access (ZTNA), delivered from the cloud.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "sse"
@@ -1520,7 +1520,7 @@
       ],
       "front": "What is a Group Managed Service Account (gMSA)?",
       "back": "A Windows Active Directory service account whose complex password is managed and rotated automatically by the domain.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "identity"
@@ -1534,7 +1534,7 @@
       ],
       "front": "What is the difference between fail-open and fail-closed?",
       "back": "Fail-open allows traffic when a control fails, favoring availability. Fail-closed blocks traffic, favoring security.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "failure-modes"
@@ -1548,7 +1548,7 @@
       ],
       "front": "What is the trade-off of a split-tunnel VPN?",
       "back": "It saves bandwidth by sending only corporate traffic through the VPN, but the organization loses visibility into the user's other internet traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vpn"
@@ -1562,7 +1562,7 @@
       ],
       "front": "What is the difference between structured and unstructured data?",
       "back": "Structured data follows a fixed schema, such as database rows and columns. Unstructured data, such as email, documents, and images, has no fixed format and is harder to search and protect.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1576,7 +1576,7 @@
       ],
       "front": "Name the three data states.",
       "back": "Data at rest (stored), data in transit (moving across a network), and data in use (being processed in memory).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1590,7 +1590,7 @@
       ],
       "front": "Which data state is protected by secure enclaves or trusted execution environments?",
       "back": "Data in use, because the application must work on plaintext in memory.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1604,7 +1604,7 @@
       ],
       "front": "Is hashing reversible?",
       "back": "No. Hashing is one-way, which is why it suits integrity checks and password storage but not data you need to read back.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1618,7 +1618,7 @@
       ],
       "front": "Why is a stolen token useless to an attacker in a tokenization system?",
       "back": "The token has no mathematical relationship to the original value; only the secured token vault can map it back.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1632,7 +1632,7 @@
       ],
       "front": "What does data masking protect, and what does it not?",
       "back": "It hides part of a value from people viewing it. The full value is still stored underneath unless other controls protect it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1646,7 +1646,7 @@
       ],
       "front": "Who sets a data set's classification and approves access to it?",
       "back": "The data owner, a senior person accountable for that data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1660,7 +1660,7 @@
       ],
       "front": "What does a data steward focus on?",
       "back": "Data quality, metadata, correct labeling, and appropriate use of the data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1674,7 +1674,7 @@
       ],
       "front": "What is geofencing in data handling?",
       "back": "Restricting access or actions based on a device's physical location, for example blocking sign-ins from outside approved regions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1688,7 +1688,7 @@
       ],
       "front": "List the stages of the data management life cycle.",
       "back": "Creation, management, distribution, retention, and disposal.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "data-protection"
@@ -1702,7 +1702,7 @@
       ],
       "front": "Hot, warm, or cold: which site has only space, power, and basic connectivity?",
       "back": "A cold site. It is the cheapest option but takes the longest to bring into operation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1716,7 +1716,7 @@
       ],
       "front": "What is a warm site?",
       "back": "A recovery site with power, network, and some hardware ready, but systems and data must be restored or updated before use.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1730,7 +1730,7 @@
       ],
       "front": "Why put a recovery site far from the primary site?",
       "back": "So a single regional event, such as a flood, storm, or power outage, does not affect both sites.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1744,7 +1744,7 @@
       ],
       "front": "What is platform diversity?",
       "back": "Using different vendors, hardware, or virtualization platforms so a single flaw or bad update cannot take down everything at once.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1758,7 +1758,7 @@
       ],
       "front": "What does autoscaling do?",
       "back": "Automatically adds or removes compute instances as demand rises or falls.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1772,7 +1772,7 @@
       ],
       "front": "What does a surge protector do during a total power outage?",
       "back": "Nothing to keep systems running. It only absorbs voltage spikes; a UPS or generator is needed for outages.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1786,7 +1786,7 @@
       ],
       "front": "Is RAID a backup?",
       "back": "No. RAID protects against disk failure, but deletions, corruption, and ransomware encryption affect every copy on the array.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1800,7 +1800,7 @@
       ],
       "front": "What does the 3-2-1 backup rule recommend?",
       "back": "At least three copies of data, on two different types of media, with one copy offsite.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1814,7 +1814,7 @@
       ],
       "front": "Why perform restoration testing?",
       "back": "A backup is only proven when it restores successfully; tests reveal corrupt media, missing data, and undocumented steps.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1828,7 +1828,7 @@
       ],
       "front": "RTO vs RPO in one line each.",
       "back": "RTO is the maximum acceptable downtime. RPO is the maximum acceptable data loss, measured in time.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "resilience"
@@ -1842,7 +1842,7 @@
       ],
       "front": "What is network segmentation?",
       "back": "Dividing a network into zones with filtering between them so a compromise in one zone cannot easily spread to others.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1856,7 +1856,7 @@
       ],
       "front": "What is sandboxing?",
       "back": "Running untrusted code or files in an isolated environment so their behavior can be observed without risk to real systems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1870,7 +1870,7 @@
       ],
       "front": "What is a honeytoken?",
       "back": "Fake data, such as a dummy credential or API key, that triggers an alert when someone uses it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1884,7 +1884,7 @@
       ],
       "front": "EDR vs XDR?",
       "back": "EDR collects and responds to endpoint telemetry. XDR correlates endpoint data with network, email, identity, and cloud sources.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1898,7 +1898,7 @@
       ],
       "front": "Agent-based vs centralized proxy content filtering?",
       "back": "Agent-based filtering runs on each device and works off-network. A centralized proxy filters traffic that passes through it, usually on the corporate network.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1912,7 +1912,7 @@
       ],
       "front": "In 802.1X, what are the three roles?",
       "back": "The supplicant (device), the authenticator (switch or access point), and the authentication server, typically RADIUS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1926,7 +1926,7 @@
       ],
       "front": "What does SPF publish?",
       "back": "A DNS TXT record listing the mail servers authorized to send email for a domain.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1940,7 +1940,7 @@
       ],
       "front": "What does the HttpOnly cookie attribute do?",
       "back": "It prevents page scripts from reading the cookie, reducing the impact of cross-site scripting.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1954,7 +1954,7 @@
       ],
       "front": "What does code signing prove?",
       "back": "Who published the software and that it has not been modified since it was signed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1968,7 +1968,7 @@
       ],
       "front": "What does rate limiting defend against?",
       "back": "Abuse that relies on many rapid requests, such as brute-force login attempts, scraping, and some denial-of-service traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mitigation"
@@ -1982,7 +1982,7 @@
       ],
       "front": "Why is an asset inventory a security control?",
       "back": "You cannot patch, monitor, or protect systems you do not know exist; the inventory scopes scans, response, and compliance.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -1996,7 +1996,7 @@
       ],
       "front": "What is shadow IT?",
       "back": "Devices, software, or cloud services adopted without IT's knowledge or approval, which therefore are not managed or monitored.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2010,7 +2010,7 @@
       ],
       "front": "Why check support lifetimes during procurement?",
       "back": "A product that soon reaches end of support will stop receiving security updates, leaving an unpatchable system.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2024,7 +2024,7 @@
       ],
       "front": "Why does every asset need an assigned owner?",
       "back": "The owner is accountable for risk decisions and changes, and responders need to know whom to contact during incidents.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2038,7 +2038,7 @@
       ],
       "front": "Name two ways to track physical assets.",
       "back": "Asset tags or barcodes and RFID tags; endpoint management agents also report hardware details.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2052,7 +2052,7 @@
       ],
       "front": "Why are cloud resources hard to track?",
       "back": "They can be created and destroyed in minutes, so tagging policies and provider inventories are needed to keep records current.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2066,7 +2066,7 @@
       ],
       "front": "Why is overwriting unreliable for SSDs?",
       "back": "Wear leveling and spare blocks mean some cells are never reached by a normal overwrite.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2080,7 +2080,7 @@
       ],
       "front": "What is cryptographic erase?",
       "back": "Destroying the encryption key of an encrypted drive so the remaining ciphertext cannot be read.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2094,7 +2094,7 @@
       ],
       "front": "What should you check before destroying media that holds data?",
       "back": "Data retention requirements and any legal hold, which may require the data to be preserved.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2108,7 +2108,7 @@
       ],
       "front": "What is the most certain way to sanitize highly sensitive media?",
       "back": "Physical destruction, such as shredding, pulverizing, or incineration.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "asset-management"
@@ -2122,7 +2122,7 @@
       ],
       "front": "What is a false negative in vulnerability scanning?",
       "back": "A real vulnerability the scanner fails to report. It is more dangerous than a false positive because no one looks for it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2136,7 +2136,7 @@
       ],
       "front": "Intrusive vs non-intrusive scan?",
       "back": "An intrusive scan attempts actions that could disrupt a system; a non-intrusive scan only checks for signs of a weakness.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2150,7 +2150,7 @@
       ],
       "front": "Agent-based vs agentless scanning?",
       "back": "Agents run on each host and report continuously, even off-network. Agentless scanning probes hosts over the network from a central scanner.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2164,7 +2164,7 @@
       ],
       "front": "How does IPAM help vulnerability management?",
       "back": "It tracks which addresses and subnets are in use, which defines scan scope and reveals unknown devices.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2178,7 +2178,7 @@
       ],
       "front": "What does CVE provide?",
       "back": "A unique public identifier for each known vulnerability, such as CVE-2024-12345.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2192,7 +2192,7 @@
       ],
       "front": "What CVSS v3.x score range is rated High?",
       "back": "7.0 to 8.9.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2206,7 +2206,7 @@
       ],
       "front": "Why look at a penetration test report when prioritizing?",
       "back": "It shows which weaknesses were actually exploited and how they chain into attack paths, which raises their priority.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2220,7 +2220,7 @@
       ],
       "front": "What should follow every remediation?",
       "back": "Verification, usually a rescan or retest, to confirm the vulnerability is gone.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2234,7 +2234,7 @@
       ],
       "front": "What is a responsible disclosure policy?",
       "back": "A published process telling outside researchers how to report vulnerabilities, what is in scope, and how good-faith reports will be handled.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2248,7 +2248,7 @@
       ],
       "front": "How does a bug bounty program differ from a disclosure policy?",
       "back": "A bug bounty pays researchers for valid, in-scope findings; a disclosure policy only defines how to report.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "vulnerability-management"
@@ -2262,7 +2262,7 @@
       ],
       "front": "What is the difference between a false positive and a false negative alert?",
       "back": "A false positive fires when nothing is wrong. A false negative is a missed real attack and is the more dangerous outcome.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2276,7 +2276,7 @@
       ],
       "front": "What is alert fatigue?",
       "back": "When analysts receive so many low-value alerts that they start ignoring or rushing through them, increasing the chance of missing a real incident.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2290,7 +2290,7 @@
       ],
       "front": "Agent vs. agentless monitoring: main trade-off?",
       "back": "Agents give deep host visibility and can buffer data offline but must be installed and maintained. Agentless is easier to deploy but usually sees less detail.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2304,7 +2304,7 @@
       ],
       "front": "Which UDP ports does SNMP use?",
       "back": "UDP 161 for manager queries to devices and UDP 162 for traps sent from devices to the manager.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2318,7 +2318,7 @@
       ],
       "front": "Which port is traditionally used by syslog?",
       "back": "UDP 514. Syslog over TLS commonly uses TCP 6514.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2332,7 +2332,7 @@
       ],
       "front": "What does NetFlow record?",
       "back": "Flow metadata such as source and destination addresses, ports, protocol, byte and packet counts and timing, but not payload content.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2346,7 +2346,7 @@
       ],
       "front": "What are CIS Benchmarks and DISA STIGs examples of?",
       "back": "Published security configuration baselines (benchmarks) that scanners can compare systems against.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2360,7 +2360,7 @@
       ],
       "front": "Why is time synchronization important for log aggregation?",
       "back": "Correlation depends on putting events from many sources in the correct order; clock drift makes timelines misleading.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2374,7 +2374,7 @@
       ],
       "front": "Port mirroring vs. network TAP?",
       "back": "Mirroring (SPAN) is a switch feature that copies traffic but may drop packets under load. A TAP is a dedicated device that passively copies all traffic on a link.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2388,7 +2388,7 @@
       ],
       "front": "What does a network management system mainly track?",
       "back": "Availability and performance of network devices, typically using SNMP and flow data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "monitoring"
@@ -2402,7 +2402,7 @@
       ],
       "front": "What is identity proofing?",
       "back": "Verifying that a person is who they claim to be before issuing them an account or credential, for example by checking an ID or employment records.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2416,7 +2416,7 @@
       ],
       "front": "What is federation?",
       "back": "A trust relationship that lets one organization's identity provider authenticate users for another organization's applications, so the application does not hold the user's password.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2430,7 +2430,7 @@
       ],
       "front": "What does SAML exchange between an identity provider and a service provider?",
       "back": "Signed XML assertions stating that a user authenticated, often including attributes about them.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2444,7 +2444,7 @@
       ],
       "front": "What does OpenID Connect add to OAuth 2.0?",
       "back": "An identity (authentication) layer, so an application can learn who the user is, not just receive delegated authorization.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2458,7 +2458,7 @@
       ],
       "front": "Which ports do LDAP and LDAPS use?",
       "back": "LDAP uses 389; LDAP over TLS (LDAPS) uses 636.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2472,7 +2472,7 @@
       ],
       "front": "How should local administrator passwords be managed across many Windows machines?",
       "back": "Each machine should have a unique, random, regularly rotated password, for example with Windows LAPS, so one stolen password does not unlock every machine.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2486,7 +2486,7 @@
       ],
       "front": "Hard token vs. soft token?",
       "back": "A hard token is a dedicated physical device such as a key fob or security key. A soft token is software, such as an authenticator app on a phone.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2500,7 +2500,7 @@
       ],
       "front": "What is the purpose of MFA backup codes?",
       "back": "Pre-generated single-use codes that let a user sign in if their main second factor is lost; they must be stored securely.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2514,7 +2514,7 @@
       ],
       "front": "What does a minimum password age setting prevent?",
       "back": "Users changing their password several times in a row to cycle through history and reuse an old password.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2528,7 +2528,7 @@
       ],
       "front": "What is a passkey?",
       "back": "A FIDO2/WebAuthn credential: a key pair whose private key stays on the user's device and is unlocked by biometric or PIN, replacing a password.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "iam"
@@ -2542,7 +2542,7 @@
       ],
       "front": "Automation vs. orchestration?",
       "back": "Automation makes a single task run without a person. Orchestration coordinates many automated tasks across multiple tools into a workflow.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2556,7 +2556,7 @@
       ],
       "front": "What is a SOAR platform used for?",
       "back": "Security orchestration, automation and response: running playbooks that enrich alerts and take response actions across integrated tools.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2570,7 +2570,7 @@
       ],
       "front": "What is resource provisioning automation?",
       "back": "Building servers, networks and storage from templates or infrastructure as code so every build is consistent and secure.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2584,7 +2584,7 @@
       ],
       "front": "How can automation improve ticket management?",
       "back": "It creates, enriches, routes and escalates tickets automatically from alerts, so nothing is missed and there is a clear audit trail.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2598,7 +2598,7 @@
       ],
       "front": "What are integrations in a security workflow?",
       "back": "Connectors such as APIs and webhooks that let tools like the SIEM, EDR, firewall and ticketing system exchange data and actions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2612,7 +2612,7 @@
       ],
       "front": "Why is complexity a risk in automation?",
       "back": "Many interlocking scripts become hard to understand, troubleshoot and hand over, creating technical debt.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2626,7 +2626,7 @@
       ],
       "front": "Name a process risk of heavy automation.",
       "back": "A single point of failure, such as the orchestration server or its API account; others include technical debt and staff losing manual skills.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2640,7 +2640,7 @@
       ],
       "front": "What is a safe way to deploy a new automated response?",
       "back": "Test in non-production, run it in alert-only mode first, roll out gradually, and keep a rollback plan.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2654,7 +2654,7 @@
       ],
       "front": "Why do automation service accounts need special protection?",
       "back": "They usually hold broad privileges across many systems, so their compromise would let an attacker act at machine speed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2668,7 +2668,7 @@
       ],
       "front": "What is one risk of agentic AI in security operations?",
       "back": "It can be wrong or be manipulated by malicious input such as prompt injection, so its tool access should be limited and high-impact actions approved by a human.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "automation"
@@ -2682,7 +2682,7 @@
       ],
       "front": "What is an incident response playbook?",
       "back": "A step-by-step procedure for handling a specific type of incident, such as ransomware or business email compromise.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2696,7 +2696,7 @@
       ],
       "front": "Why should an IR plan define roles in advance?",
       "back": "So everyone knows who leads, who investigates, who communicates and who may take systems offline, avoiding confusion and delay during an incident.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2710,7 +2710,7 @@
       ],
       "front": "What is threat hunting?",
       "back": "Proactively searching for signs of attackers who have not triggered alerts, usually starting from a hypothesis.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2724,7 +2724,7 @@
       ],
       "front": "What is an external advisory?",
       "back": "A warning from outside the organization, such as a vendor bulletin, a government alert, a researcher or a customer report.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2738,7 +2738,7 @@
       ],
       "front": "What is e-discovery?",
       "back": "Identifying, collecting and producing electronic information such as emails and documents for legal proceedings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2752,7 +2752,7 @@
       ],
       "front": "What does a legal hold do?",
       "back": "It instructs people to preserve relevant data and suspends normal deletion or retention schedules.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2766,7 +2766,7 @@
       ],
       "front": "Containment vs. eradication?",
       "back": "Containment stops the incident from spreading. Eradication removes the cause, such as malware, attacker accounts and the exploited vulnerability.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2780,7 +2780,7 @@
       ],
       "front": "Name two concerns when deciding whether to pay a ransom.",
       "back": "Payment does not guarantee decryption or deletion of stolen data, and paying a sanctioned group may be illegal. Legal counsel and leadership should be involved.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2794,7 +2794,7 @@
       ],
       "front": "Who might need notification after a data breach?",
       "back": "Internal stakeholders, affected customers, regulators or others under mandatory reporting rules, and possibly law enforcement.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2808,7 +2808,7 @@
       ],
       "front": "What does a post-incident report contain?",
       "back": "The timeline, impact, actions taken, root cause, and improvement items with owners and due dates.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "incident-response"
@@ -2822,7 +2822,7 @@
       ],
       "front": "What does physical access and accounting data include?",
       "back": "Badge reader, door controller and visitor logs that show who entered which areas and when.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2836,7 +2836,7 @@
       ],
       "front": "What is metadata in an investigation?",
       "back": "Data about data, such as email headers, file timestamps and owners, and document author fields, which can reveal origin and timing.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2850,7 +2850,7 @@
       ],
       "front": "Why forward logs off the host in near real time?",
       "back": "Attackers often delete or alter local logs; a central copy preserves the record.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2864,7 +2864,7 @@
       ],
       "front": "What is IPFIX?",
       "back": "The IETF standard for exporting IP flow information, based on NetFlow version 9.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2878,7 +2878,7 @@
       ],
       "front": "What does a snapshot capture in a virtual or cloud environment?",
       "back": "The point-in-time state of a VM or volume, sometimes including memory, without taking the system offline.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2892,7 +2892,7 @@
       ],
       "front": "What does a bit-level copy capture that a normal backup does not?",
       "back": "Deleted files, slack space and unallocated space, giving a complete forensic picture of the drive.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2906,7 +2906,7 @@
       ],
       "front": "Which Windows event IDs record successful and failed logons?",
       "back": "Event ID 4624 is a successful logon and 4625 is a failed logon, in the Security log.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2920,7 +2920,7 @@
       ],
       "front": "Why involve Human Resources in an investigation?",
       "back": "When an employee is a suspect or witness, HR ensures interviews and discipline follow policy and employment law.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2934,7 +2934,7 @@
       ],
       "front": "Why involve Legal in an investigation?",
       "back": "Legal advises on evidence handling, privacy, legal holds, regulatory notification and law enforcement involvement.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2948,7 +2948,7 @@
       ],
       "front": "What is a timeline in log analysis?",
       "back": "Events from multiple sources merged in time order to reconstruct the sequence of an attack; it requires normalized, synchronized timestamps.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "investigation"
@@ -2966,7 +2966,7 @@
         "secplus",
         "governance"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2981,7 +2981,7 @@
         "secplus",
         "governance"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2997,7 +2997,7 @@
         "governance",
         "hardening"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3013,7 +3013,7 @@
         "governance",
         "hardening"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3029,7 +3029,7 @@
         "governance",
         "procedures"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3045,7 +3045,7 @@
         "governance",
         "procedures"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3061,7 +3061,7 @@
         "governance",
         "continuity"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3077,7 +3077,7 @@
         "governance",
         "policies"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3093,7 +3093,7 @@
         "governance",
         "policies"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3108,7 +3108,7 @@
         "secplus",
         "governance"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3124,7 +3124,7 @@
         "risk",
         "formulas"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3140,7 +3140,7 @@
         "risk",
         "formulas"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3156,7 +3156,7 @@
         "risk",
         "formulas"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3172,7 +3172,7 @@
         "risk",
         "treatment"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3188,7 +3188,7 @@
         "risk",
         "treatment"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3203,7 +3203,7 @@
         "secplus",
         "risk"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3218,7 +3218,7 @@
         "secplus",
         "risk"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3233,7 +3233,7 @@
         "secplus",
         "risk"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3249,7 +3249,7 @@
         "risk",
         "bia"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3264,7 +3264,7 @@
         "secplus",
         "risk"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3280,7 +3280,7 @@
         "third-party",
         "procurement"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3296,7 +3296,7 @@
         "third-party",
         "procurement"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3311,7 +3311,7 @@
         "secplus",
         "third-party"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3326,7 +3326,7 @@
         "secplus",
         "third-party"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3342,7 +3342,7 @@
         "third-party",
         "agreements"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3358,7 +3358,7 @@
         "third-party",
         "agreements"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3374,7 +3374,7 @@
         "third-party",
         "agreements"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3390,7 +3390,7 @@
         "third-party",
         "constraints"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3406,7 +3406,7 @@
         "third-party",
         "constraints"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3422,7 +3422,7 @@
         "third-party",
         "testing"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3438,7 +3438,7 @@
         "compliance",
         "privacy"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3454,7 +3454,7 @@
         "compliance",
         "privacy"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3470,7 +3470,7 @@
         "compliance",
         "privacy"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3486,7 +3486,7 @@
         "compliance",
         "legal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3502,7 +3502,7 @@
         "compliance",
         "training"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3518,7 +3518,7 @@
         "compliance",
         "privacy"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3533,7 +3533,7 @@
         "secplus",
         "compliance"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3549,7 +3549,7 @@
         "compliance",
         "privacy"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3565,7 +3565,7 @@
         "compliance",
         "legal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3581,7 +3581,7 @@
         "compliance",
         "legal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3597,7 +3597,7 @@
         "audit",
         "scoping"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3613,7 +3613,7 @@
         "audit",
         "data-gathering"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3629,7 +3629,7 @@
         "audit",
         "frameworks"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3645,7 +3645,7 @@
         "audit",
         "frameworks"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3661,7 +3661,7 @@
         "audit",
         "pentest"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3677,7 +3677,7 @@
         "audit",
         "pentest"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3693,7 +3693,7 @@
         "audit",
         "pentest"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3709,7 +3709,7 @@
         "audit",
         "engagements"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3725,7 +3725,7 @@
         "audit",
         "frameworks"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3740,7 +3740,7 @@
         "secplus",
         "audit"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3756,7 +3756,7 @@
         "awareness",
         "training-types"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3772,7 +3772,7 @@
         "awareness",
         "training-types"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3788,7 +3788,7 @@
         "awareness",
         "delivery"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3804,7 +3804,7 @@
         "awareness",
         "metrics"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3820,7 +3820,7 @@
         "awareness",
         "topics"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3836,7 +3836,7 @@
         "awareness",
         "topics"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3852,7 +3852,7 @@
         "awareness",
         "topics"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3868,7 +3868,7 @@
         "awareness",
         "topics"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3884,7 +3884,7 @@
         "awareness",
         "training-types"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3900,7 +3900,7 @@
         "awareness",
         "topics"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     }
   ]

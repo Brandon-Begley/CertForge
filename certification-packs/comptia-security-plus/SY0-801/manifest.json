@@ -36,9 +36,9 @@
       "checkedAt": "2026-12-18"
     }
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publishedAt": "2026-12-18",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "minAppVersion": "0.1.0",
   "license": {
     "content": "CC-BY-SA-4.0",
@@ -57,19 +57,19 @@
       "sha256": "09a7b7cd1197b40d6d18ef0ce6825fe7c1c8882c1acf0c7c363626b3a913bbcd"
     },
     "README.md": {
-      "sha256": "583425e509601831052472ece44b1b6449fb554c33dc953f43cc98ea7ca290aa"
+      "sha256": "0fccee1550d3d87a463c47959fd924047353e166277682d817a54f37675e7bf1"
     },
     "attribution.json": {
       "sha256": "ce4c231b25c6f7648406623ef668a0a3da7114342ac722726c2f19c39ee82d02"
     },
     "flashcards.json": {
-      "sha256": "3ac6f20d3be7d363db993cb7ede0138f3fefc4888f7e2f8088e96e5a24809943"
+      "sha256": "bac5a20bc1b75e4d9bf4d4e887781d4ac1d3fdce99d16db8a8dc8c67a30a2a6e"
     },
     "labs.json": {
-      "sha256": "56d231588a3fd64d69e3f43f0b79476b135de296148973789aafe4478214b9db"
+      "sha256": "163d6158dafea6ca52a7cbe23f502d8050b2c60dd5abc9cab9c083ff376aad34"
     },
     "lessons.json": {
-      "sha256": "b31e2e6b390a44e3bdcdaa9b20563d411daf755f3406cdd6a4cd0fb6b5a16ff9"
+      "sha256": "cb8ca5bd4c74068e2558ad6eb1dcb3af44f59b823eddadb7fbeae9187141c853"
     },
     "lessons/lesson-1-1.md": {
       "sha256": "5b4a5a09492163b567355e0d841e336a9381b9fd2c3ed61f8b85b556953b5589"
@@ -156,7 +156,7 @@
       "sha256": "5e5b8f31a399795a346f8115c08e3945059608949e7f85d77e553eb197653a99"
     },
     "questions.json": {
-      "sha256": "d4e4ad216ae0902968b1d17f6b431013d2628f422e22aa1201c6f65a2843b628"
+      "sha256": "fbca1a1c970e024b6c2dd89088de228df080ed52513f9ce4f5e7e2d3b58fa271"
     },
     "resources.json": {
       "sha256": "8c65f4695115bdc319c1f2e27db628b75a6046b6b0d8ec991a8e3e235ee00b39"

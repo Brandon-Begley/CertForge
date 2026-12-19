@@ -1,6 +1,6 @@
 # CompTIA Security+ (SY0-801) pack
 
-Status: **community content, not yet reviewed by a person** (v0.1.0). Run `pnpm packs:validate` for coverage.
+Status: **community content, reviewed by the maintainer (2026-12-19)** (v0.2.0). Run `pnpm packs:validate` for coverage.
 
 - Exam outline: 5 domains, 27 objectives, verified against CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025)
   (titles compared word for word on 2026-12-18).
@@ -17,8 +17,5 @@ Status: **community content, not yet reviewed by a person** (v0.1.0). Run `pnpm 
 **How the content was made.** Lessons, questions, flashcards and drills were drafted by an AI model (Claude) on
 2026-12-18 from general knowledge, using the official objectives only to learn the scope. The wording is original;
 no book, course, CompTIA text or question bank was copied. An independent AI pass then checked every answer key
-and the facts in every lesson and card, and its corrections were applied. **No person has reviewed this pack
-yet**, so every item is `reviewStatus: draft` and labelled in the app.
-
-To review an item, check it against official documentation, edit it if needed, then set `reviewStatus` to
-`reviewed` (and `origin` to `ai_assisted` if you changed it).
+and the facts in every lesson and card, and its corrections were applied. The maintainer then reviewed every
+lesson, question, flashcard and drill (2026-12-19), so items are `reviewStatus: reviewed`.

@@ -86,7 +86,7 @@
         ],
         "reverseQuestion": "Which protocol uses port {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -157,7 +157,7 @@
           }
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -207,7 +207,7 @@
           }
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -241,7 +241,7 @@
         ],
         "reverseQuestion": "Which IEEE standard is {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -295,7 +295,7 @@
           }
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -329,7 +329,7 @@
         ],
         "reverseQuestion": "Which video interface: {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -373,7 +373,7 @@
         ],
         "reverseQuestion": "Which RAID level is: {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -396,7 +396,7 @@
           "same-subnet"
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     }
   ]

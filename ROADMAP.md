@@ -59,7 +59,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
   reviewed by the maintainer (2026-12-18)
 - ◐ A+ Core 1 (220-1201), A+ Core 2 (220-1202) and Security+ (SY0-801) packs (2026-12-19): 90 lessons, 540
   questions, 900 flashcards, objective titles verified against the official PDFs, every answer key and fact
-  checked by an independent AI pass. **Not yet reviewed by a person** (labelled draft).
+  checked by an independent AI pass, then reviewed by the maintainer (2026-12-19).
 
 - ✅ Pack catalog: "Add a certification" with one-click, checksum-verified installs (`pnpm packs:catalog`)
 

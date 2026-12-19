@@ -6,9 +6,8 @@ CompTIA Network+ (N10-009), A+ Core 1 (220-1201), A+ Core 2 (220-1202) and Secur
 
 > **Project status: early (v0.1.0, unreleased).** Accounts, onboarding, study tracking, lessons, practice,
 > mock exams, flashcards, drills, study plans, progress, notifications, administration and the pack system
-> work and are tested. All pack content was **drafted by AI and is labelled so**. The Network+ lessons,
-> questions, flashcards and glossary have been reviewed by the maintainer; the A+ and Security+ packs and the
-> fact drills have not been reviewed by a person yet. Objective titles are verified word for word against
+> work and are tested. All pack content was **drafted by AI, checked by a second AI pass and then reviewed
+> by the maintainer**. Objective titles are verified word for word against
 > CompTIA's official objectives. See [ROADMAP.md](ROADMAP.md) for exactly what exists.
 
 CertForge is independent and not affiliated with or endorsed by CompTIA or any certification vendor.

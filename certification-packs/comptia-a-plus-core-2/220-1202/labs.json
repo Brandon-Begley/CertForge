@@ -72,7 +72,7 @@
         ],
         "reverseQuestion": "What do you type to open {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -170,7 +170,7 @@
         ],
         "reverseQuestion": "Which command would you use to: {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -284,7 +284,7 @@
         ],
         "reverseQuestion": "Which command would you use to: {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -322,7 +322,7 @@
         ],
         "reverseQuestion": "Which file holds: {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -360,7 +360,7 @@
         ],
         "reverseQuestion": "Which one: {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -389,7 +389,7 @@
           }
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     }
   ]

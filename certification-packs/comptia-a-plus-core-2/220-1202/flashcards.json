@@ -9,7 +9,7 @@
       ],
       "front": "What is the largest single file FAT32 can store?",
       "back": "Just under 4 GB (4 GB minus one byte). Larger files need exFAT or NTFS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "filesystems"
@@ -23,7 +23,7 @@
       ],
       "front": "Which filesystem is the usual choice for a USB drive shared between Windows and macOS?",
       "back": "exFAT. Both systems can read and write it, and it supports files larger than 4 GB.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "filesystems"
@@ -37,7 +37,7 @@
       ],
       "front": "Can macOS write to an NTFS drive out of the box?",
       "back": "No. macOS can read NTFS natively but needs extra software to write to it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "filesystems",
@@ -52,7 +52,7 @@
       ],
       "front": "What is ReFS?",
       "back": "Microsoft's Resilient File System, designed for data integrity and very large storage. It is not used for the Windows boot volume.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "filesystems"
@@ -66,7 +66,7 @@
       ],
       "front": "Which filesystem do current Apple devices use?",
       "back": "APFS (Apple File System), used on macOS, iOS, and iPadOS. It is optimized for SSDs and supports snapshots.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "filesystems",
@@ -81,7 +81,7 @@
       ],
       "front": "Name two filesystems native to Linux.",
       "back": "ext4 (the default on many distributions) and XFS (the default on Red Hat-family distributions).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "filesystems",
@@ -96,7 +96,7 @@
       ],
       "front": "What does end of life (EOL) mean for an operating system?",
       "back": "The vendor stops releasing security updates and fixes. The OS still runs, but new vulnerabilities stay unpatched.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "lifecycle"
@@ -110,7 +110,7 @@
       ],
       "front": "What kernel is ChromeOS built on?",
       "back": "The Linux kernel, though ChromeOS is used and managed very differently from a typical Linux desktop.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "chromeos"
@@ -124,7 +124,7 @@
       ],
       "front": "Who controls Android update timing for a given phone?",
       "back": "The device manufacturer, and sometimes the carrier, rather than Google alone.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mobile",
@@ -139,7 +139,7 @@
       ],
       "front": "Which file-sharing protocol is the common choice when Windows, macOS, and Linux need the same network share?",
       "back": "SMB, which all three operating systems support.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "compatibility"
@@ -153,7 +153,7 @@
       ],
       "front": "What is PXE boot?",
       "back": "Booting a computer over the network: the network card requests a boot image from a deployment server, so no local media is needed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "boot"
@@ -167,7 +167,7 @@
       ],
       "front": "What is multiboot?",
       "back": "Having more than one OS installed on a computer, with a boot manager that asks which one to start.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "boot"
@@ -181,7 +181,7 @@
       ],
       "front": "Clean install vs. in-place upgrade?",
       "back": "A clean install wipes and installs fresh, so apps and data must be restored. An in-place upgrade keeps files, settings, and most apps.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "installation"
@@ -195,7 +195,7 @@
       ],
       "front": "What is a repair installation in Windows?",
       "back": "Reinstalling Windows over itself to fix damaged system files while keeping files and apps, started by running setup from within Windows.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "installation"
@@ -209,7 +209,7 @@
       ],
       "front": "What does a manufacturer's recovery partition usually do?",
       "back": "Restores the computer to its factory image, which removes user data and reinstalls the original bundled software.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "installation"
@@ -223,7 +223,7 @@
       ],
       "front": "How many primary partitions can an MBR disk hold?",
       "back": "Four, or three primary plus one extended partition containing logical drives.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "partitioning"
@@ -237,7 +237,7 @@
       ],
       "front": "How many partitions does Windows support on a GPT disk?",
       "back": "Up to 128.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "partitioning"
@@ -251,7 +251,7 @@
       ],
       "front": "What is image deployment?",
       "back": "Capturing a configured reference computer as an image and copying it to many PCs so they all get an identical build.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "installation"
@@ -265,7 +265,7 @@
       ],
       "front": "How often does Windows 11 receive feature updates?",
       "back": "About once a year. Each feature update version has its own support period.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "updates",
@@ -280,7 +280,7 @@
       ],
       "front": "Quick format vs. full format?",
       "back": "A quick format writes a new empty filesystem; a full format also scans the volume for bad sectors and takes much longer.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "installation",
@@ -295,7 +295,7 @@
       ],
       "front": "What is missing from a Windows N edition?",
       "back": "Certain built-in media technologies, such as the media player and some codecs. Install the Media Feature Pack to add them.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "editions"
@@ -309,7 +309,7 @@
       ],
       "front": "Can Windows Home join an Active Directory domain?",
       "back": "No. Domain join requires Pro, Pro for Workstations, Enterprise, or Education.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "editions",
@@ -324,7 +324,7 @@
       ],
       "front": "Can a Windows Home PC use Remote Desktop?",
       "back": "Only as a client to connect out. Hosting incoming RDP sessions requires Pro or higher.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "editions",
@@ -339,7 +339,7 @@
       ],
       "front": "Maximum RAM for Windows 11 Pro?",
       "back": "2 TB on 64-bit hardware.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "editions",
@@ -354,7 +354,7 @@
       ],
       "front": "Maximum RAM for Windows Pro for Workstations and Enterprise?",
       "back": "6 TB on 64-bit hardware.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "editions",
@@ -369,7 +369,7 @@
       ],
       "front": "What TPM version does Windows 11 require?",
       "back": "TPM 2.0. On many PCs it can be enabled in firmware as fTPM (AMD) or PTT (Intel).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "hardware",
@@ -384,7 +384,7 @@
       ],
       "front": "Minimum RAM and storage for Windows 11?",
       "back": "4 GB of RAM and 64 GB of storage.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "hardware",
@@ -399,7 +399,7 @@
       ],
       "front": "What is a domain, compared with a workgroup?",
       "back": "A domain centrally manages users, computers, and policy through a directory (Active Directory). A workgroup is peer-to-peer, with local accounts on each PC.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "domain"
@@ -413,7 +413,7 @@
       ],
       "front": "How do you move a PC from Windows Home to Pro without reinstalling?",
       "back": "Perform an edition upgrade by entering a Pro product key or buying the upgrade from the Microsoft Store.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "upgrade"
@@ -427,7 +427,7 @@
       ],
       "front": "What extra features does Pro for Workstations add over Pro?",
       "back": "Support for more RAM and CPUs, ReFS, and server-grade hardware features for high-end workstations.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "editions"
@@ -441,7 +441,7 @@
       ],
       "front": "Keyboard shortcut to open Task Manager directly?",
       "back": "Ctrl+Shift+Esc.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "task-manager"
@@ -455,7 +455,7 @@
       ],
       "front": "Which four Windows logs are most commonly checked in Event Viewer?",
       "back": "Application, Security, Setup, and System.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "event-viewer"
@@ -469,7 +469,7 @@
       ],
       "front": "What does a yellow warning icon on a device in Device Manager mean?",
       "back": "The device has a problem, often a missing or faulty driver or a resource conflict.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "device-manager"
@@ -483,7 +483,7 @@
       ],
       "front": "What does certmgr.msc manage?",
       "back": "The current user's certificates, such as personal certificates and trusted root certificate authorities.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mmc"
@@ -497,7 +497,7 @@
       ],
       "front": "Task Manager vs. Performance Monitor?",
       "back": "Task Manager shows live, current activity. Performance Monitor can log detailed counters over time for later analysis.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "performance"
@@ -511,7 +511,7 @@
       ],
       "front": "What is a clean boot using msconfig?",
       "back": "Hiding all Microsoft services, disabling the rest, and restarting, then re-enabling services in groups to find the one causing a problem.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "msconfig"
@@ -525,7 +525,7 @@
       ],
       "front": "What does dfrgui.exe do on an SSD?",
       "back": "Optimize Drives sends TRIM to the SSD instead of defragmenting it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage"
@@ -539,7 +539,7 @@
       ],
       "front": "Which registry hive holds settings for the whole computer?",
       "back": "HKEY_LOCAL_MACHINE (HKLM). HKEY_CURRENT_USER (HKCU) holds the signed-in user's settings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "registry"
@@ -553,7 +553,7 @@
       ],
       "front": "What should you do before editing a registry key?",
       "back": "Export (back up) the key, because registry changes take effect immediately and there is no undo.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "registry"
@@ -567,7 +567,7 @@
       ],
       "front": "What can Disk Cleanup (cleanmgr.exe) remove?",
       "back": "Temporary files, Recycle Bin contents, old Windows Update files, and previous Windows installations.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage"
@@ -581,7 +581,7 @@
       ],
       "front": "What does ipconfig /flushdns do?",
       "back": "Clears the PC's local DNS resolver cache so names are looked up fresh.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "network"
@@ -595,7 +595,7 @@
       ],
       "front": "What does an IP address of 169.254.x.x from ipconfig indicate?",
       "back": "The PC could not reach a DHCP server and assigned itself an APIPA address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "network"
@@ -609,7 +609,7 @@
       ],
       "front": "What does netstat -b show, and what does it require?",
       "back": "The executable behind each connection or listening port. It requires an elevated (administrator) prompt.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "network"
@@ -623,7 +623,7 @@
       ],
       "front": "What does robocopy /mir do?",
       "back": "Mirrors a folder tree, including deleting files in the destination that no longer exist in the source.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "file-management"
@@ -637,7 +637,7 @@
       ],
       "front": "chkdsk /f vs. chkdsk /r?",
       "back": "/f fixes filesystem errors. /r also locates bad sectors and recovers readable data, and implies /f.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "disk"
@@ -651,7 +651,7 @@
       ],
       "front": "What does the diskpart clean command do?",
       "back": "Removes the partition table from the selected disk, effectively wiping it. Confirm the disk number with list disk first.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "disk"
@@ -665,7 +665,7 @@
       ],
       "front": "How do you delete a folder and everything in it without a prompt?",
       "back": "rmdir /s /q <folder> (rd works the same way).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "file-management"
@@ -679,7 +679,7 @@
       ],
       "front": "What does whoami /groups show?",
       "back": "The groups the signed-in account belongs to.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "informational"
@@ -693,7 +693,7 @@
       ],
       "front": "What does winver do?",
       "back": "Opens a small window showing the Windows version and build number.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "informational"
@@ -707,7 +707,7 @@
       ],
       "front": "What should you try if sfc /scannow cannot repair some files?",
       "back": "Run DISM /Online /Cleanup-Image /RestoreHealth to repair the component store, then run sfc /scannow again.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "os-management"
@@ -721,7 +721,7 @@
       ],
       "front": "Where do you turn Windows features such as Hyper-V on or off?",
       "back": "Programs and Features > Turn Windows features on or off. Settings also has an Optional features page (under System in current Windows 11, under Apps in earlier versions).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "control-panel"
@@ -735,7 +735,7 @@
       ],
       "front": "Sleep vs. hibernate?",
       "back": "Sleep keeps the session in RAM using a little power. Hibernate saves it to hiberfil.sys on disk and powers off completely.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "power"
@@ -749,7 +749,7 @@
       ],
       "front": "What is fast startup?",
       "back": "Shut down saves the Windows kernel session to disk so the next boot is faster. Restart always does a full boot.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "power"
@@ -763,7 +763,7 @@
       ],
       "front": "What is USB selective suspend?",
       "back": "A power setting that cuts power to idle USB devices. Disabling it can fix devices that keep disconnecting.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "power"
@@ -777,7 +777,7 @@
       ],
       "front": "Which File Explorer Options tab controls hidden files and file extensions?",
       "back": "The View tab.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "file-explorer"
@@ -791,7 +791,7 @@
       ],
       "front": "What does the File Explorer Options General tab control?",
       "back": "Where File Explorer opens, whether folders open in new windows, single vs. double click, and clearing recent file history.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "file-explorer"
@@ -805,7 +805,7 @@
       ],
       "front": "When does the Mail applet appear in Control Panel?",
       "back": "When the Outlook desktop app is installed; it manages Outlook profiles and data files.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "control-panel"
@@ -819,7 +819,7 @@
       ],
       "front": "What can you set in System > Advanced system settings?",
       "back": "Performance options and virtual memory, environment variables, System Protection (restore points), and Remote settings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "control-panel"
@@ -833,7 +833,7 @@
       ],
       "front": "Where is the UAC notification level changed?",
       "back": "In User Accounts > Change User Account Control settings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "control-panel",
@@ -848,7 +848,7 @@
       ],
       "front": "Where in Settings are app permissions for camera, microphone, and location managed?",
       "back": "Privacy & security (Privacy in Windows 10).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "settings-app"
@@ -862,7 +862,7 @@
       ],
       "front": "What is a UNC path?",
       "back": "A path to a network share in the form \\\\server\\share, used to reach shared folders and printers.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "unc",
@@ -877,7 +877,7 @@
       ],
       "front": "Which command maps a persistent drive letter from the Windows command line?",
       "back": "net use, for example net use H: \\\\fs01\\home /persistent:yes.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mapped-drives",
@@ -892,7 +892,7 @@
       ],
       "front": "What does a trailing $ on a share name do?",
       "back": "It hides the share from network browsing; users who know the name and have permission can still connect.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "file-sharing"
@@ -906,7 +906,7 @@
       ],
       "front": "What are the four core client IP settings?",
       "back": "IP address, subnet mask, default gateway and DNS server.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ip-config"
@@ -920,7 +920,7 @@
       ],
       "front": "What does a 169.254.x.x address indicate?",
       "back": "The client could not reach a DHCP server and assigned itself an APIPA (link-local) address.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "ip-config",
@@ -935,7 +935,7 @@
       ],
       "front": "How does the Private network profile differ from Public?",
       "back": "Private is for trusted networks and allows discovery and sharing; Public hides the PC and blocks sharing.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "network-profile"
@@ -949,7 +949,7 @@
       ],
       "front": "What is the console for detailed Windows firewall rules?",
       "back": "Windows Defender Firewall with Advanced Security (wf.msc), which builds rules by program, port, address and profile.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "firewall"
@@ -963,7 +963,7 @@
       ],
       "front": "Where are Windows proxy settings configured?",
       "back": "Settings > Network & internet > Proxy, either automatic (detection or a setup script) or manual address and port with exceptions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "proxy"
@@ -977,7 +977,7 @@
       ],
       "front": "What happens when a connection is marked metered?",
       "back": "Windows reduces background data, deferring most updates and limiting some app and sync traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "metered"
@@ -991,7 +991,7 @@
       ],
       "front": "Which Windows editions can join an Active Directory domain?",
       "back": "Pro, Enterprise and Education; Home editions cannot.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "domain",
@@ -1006,7 +1006,7 @@
       ],
       "front": "What is a .pkg file on macOS?",
       "back": "An installer package that runs a guided installer and can place files in several system locations.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "install"
@@ -1020,7 +1020,7 @@
       ],
       "front": "What is a .app on macOS?",
       "back": "An application bundle: a folder that Finder displays as a single launchable app.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "install"
@@ -1034,7 +1034,7 @@
       ],
       "front": "How do you remove a typical drag-installed Mac app?",
       "back": "Quit it, drag the .app from Applications to the Trash and empty the Trash.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "uninstall"
@@ -1048,7 +1048,7 @@
       ],
       "front": "What is stored in ~/Library on a Mac?",
       "back": "The current user's preferences, caches and application support data; it is hidden in Finder by default.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "folders"
@@ -1062,7 +1062,7 @@
       ],
       "front": "What does Keychain store?",
       "back": "Saved passwords, certificates, Wi-Fi keys and secure notes, optionally synced with iCloud Keychain.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "security"
@@ -1076,7 +1076,7 @@
       ],
       "front": "What is Disk Utility's First Aid used for?",
       "back": "Checking and repairing a disk or volume for errors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "disk"
@@ -1090,7 +1090,7 @@
       ],
       "front": "What is Spotlight and how do you open it?",
       "back": "System-wide search on macOS, opened with Command+Space.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "features"
@@ -1104,7 +1104,7 @@
       ],
       "front": "What is the Dock?",
       "back": "The macOS bar for launching, switching and pinning apps, similar to the Windows taskbar.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "features"
@@ -1118,7 +1118,7 @@
       ],
       "front": "What was System Preferences renamed to?",
       "back": "System Settings, starting with macOS Ventura.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "settings"
@@ -1132,7 +1132,7 @@
       ],
       "front": "What does Gatekeeper do?",
       "back": "It checks that downloaded apps are signed and notarized before allowing them to open.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "security"
@@ -1146,7 +1146,7 @@
       ],
       "front": "What does ls -l show?",
       "back": "A long listing including permissions, owner, group, size and modification date.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "files"
@@ -1160,7 +1160,7 @@
       ],
       "front": "What does chmod 640 grant?",
       "back": "Owner read and write, group read only, others no access.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "permissions"
@@ -1174,7 +1174,7 @@
       ],
       "front": "What does chown do?",
       "back": "Changes the owner and optionally the group of a file, for example chown maria:sales file.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "permissions"
@@ -1188,7 +1188,7 @@
       ],
       "front": "Which password does su ask for?",
       "back": "The password of the account being switched to, root by default.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "admin"
@@ -1202,7 +1202,7 @@
       ],
       "front": "Why should fsck be run on an unmounted filesystem?",
       "back": "Repairing a filesystem that is mounted and in use can corrupt it further.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "filesystem"
@@ -1216,7 +1216,7 @@
       ],
       "front": "What is /etc/hosts used for?",
       "back": "Static mappings of hostnames to IP addresses, typically checked before DNS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "config-files"
@@ -1230,7 +1230,7 @@
       ],
       "front": "What does /etc/resolv.conf contain?",
       "back": "The DNS nameservers and search domains the system uses.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "config-files"
@@ -1244,7 +1244,7 @@
       ],
       "front": "How do you save and exit in nano?",
       "back": "Ctrl+O writes the file and Ctrl+X exits.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "editors"
@@ -1258,7 +1258,7 @@
       ],
       "front": "What is systemd?",
       "back": "The init system on most modern distributions; it runs as PID 1 and starts and manages services.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "components"
@@ -1272,7 +1272,7 @@
       ],
       "front": "What does the bootloader do?",
       "back": "It runs after the firmware and loads the Linux kernel; GRUB is the most common one.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "components"
@@ -1286,7 +1286,7 @@
       ],
       "front": "Where does a 32-bit app install on 64-bit Windows?",
       "back": "C:\\Program Files (x86), and it runs through the WOW64 compatibility layer.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "architecture"
@@ -1300,7 +1300,7 @@
       ],
       "front": "Can 32-bit drivers be used on 64-bit Windows?",
       "back": "No. Drivers must match the operating system's architecture.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "architecture",
@@ -1315,7 +1315,7 @@
       ],
       "front": "What is VRAM?",
       "back": "Dedicated memory on a graphics card used to hold textures and frame data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "graphics"
@@ -1329,7 +1329,7 @@
       ],
       "front": "How do integrated graphics get video memory?",
       "back": "They share part of the system RAM.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "graphics"
@@ -1343,7 +1343,7 @@
       ],
       "front": "What is a hardware token in software licensing?",
       "back": "A physical device, often USB, that must be present for licensed software to run.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "licensing"
@@ -1357,7 +1357,7 @@
       ],
       "front": "What is the difference between minimum and recommended requirements?",
       "back": "Minimum means the app will run; recommended means it will run well.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "requirements"
@@ -1371,7 +1371,7 @@
       ],
       "front": "What Windows feature can help older apps run on a newer OS?",
       "back": "Compatibility mode, set on the program's Properties > Compatibility tab.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "compatibility"
@@ -1385,7 +1385,7 @@
       ],
       "front": "What are common Windows downloadable installer formats?",
       "back": ".exe and .msi installer files.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "distribution"
@@ -1399,7 +1399,7 @@
       ],
       "front": "What does an operational impact review consider?",
       "back": "Training, downtime or reboots, support availability and a rollback plan.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "impact"
@@ -1413,7 +1413,7 @@
       ],
       "front": "Why check an app's CPU architecture support?",
       "back": "An x86-64 build may not run natively on an ARM-based device without emulation or an ARM version.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "cpu"
@@ -1427,7 +1427,7 @@
       ],
       "front": "What is identity synchronization?",
       "back": "Copying user accounts and groups from an on-premises directory to a cloud identity service so the same credentials work in both.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "identity"
@@ -1441,7 +1441,7 @@
       ],
       "front": "In a typical identity sync setup, where are user changes made?",
       "back": "In the on-premises directory, which is the source of truth; changes flow to the cloud on the next sync.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "identity"
@@ -1455,7 +1455,7 @@
       ],
       "front": "What is group-based licensing?",
       "back": "Assigning licenses automatically to members of a group instead of one user at a time.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "licensing"
@@ -1469,7 +1469,7 @@
       ],
       "front": "What should happen to a departing employee's license?",
       "back": "Preserve the data per policy, then remove or reassign the license to avoid paying for an unused seat.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "licensing"
@@ -1483,7 +1483,7 @@
       ],
       "front": "What is selective sync?",
       "back": "A setting that chooses which cloud folders are synchronized to a particular device.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage"
@@ -1497,7 +1497,7 @@
       ],
       "front": "What is known folder backup?",
       "back": "Redirecting Desktop, Documents and Pictures into cloud storage so they are protected automatically.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "storage"
@@ -1511,7 +1511,7 @@
       ],
       "front": "What does autodiscover do for email clients?",
       "back": "Configures the client automatically from the user's email address and credentials.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "email"
@@ -1525,7 +1525,7 @@
       ],
       "front": "What is co-authoring?",
       "back": "Several people editing the same cloud document at the same time, with changes saved automatically.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "collaboration"
@@ -1539,7 +1539,7 @@
       ],
       "front": "What is a shared mailbox?",
       "back": "A mailbox that several users can access, often used for a team address such as support@.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "email"
@@ -1553,7 +1553,7 @@
       ],
       "front": "Why is MFA especially important for cloud suite accounts?",
       "back": "One identity unlocks email, files and collaboration tools, so a stolen password exposes everything.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "security"
@@ -1570,7 +1570,7 @@
       "tags": [
         "physical-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1584,7 +1584,7 @@
       "tags": [
         "physical-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1598,7 +1598,7 @@
       "tags": [
         "physical-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1612,7 +1612,7 @@
       "tags": [
         "physical-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1626,7 +1626,7 @@
       "tags": [
         "physical-access"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1640,7 +1640,7 @@
       "tags": [
         "biometrics"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1655,7 +1655,7 @@
         "logical-security",
         "zero-trust"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1670,7 +1670,7 @@
         "logical-security",
         "pam"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1684,7 +1684,7 @@
       "tags": [
         "mfa"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1698,7 +1698,7 @@
       "tags": [
         "sso"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1713,7 +1713,7 @@
         "ntfs",
         "permissions"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1728,7 +1728,7 @@
         "ntfs",
         "permissions"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1742,7 +1742,7 @@
       "tags": [
         "ntfs"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1756,7 +1756,7 @@
       "tags": [
         "ntfs"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1770,7 +1770,7 @@
       "tags": [
         "accounts"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1784,7 +1784,7 @@
       "tags": [
         "accounts"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1799,7 +1799,7 @@
         "encryption",
         "efs"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1814,7 +1814,7 @@
         "encryption",
         "bitlocker"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1829,7 +1829,7 @@
         "active-directory",
         "group-policy"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1844,7 +1844,7 @@
         "active-directory",
         "group-policy"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1859,7 +1859,7 @@
         "wpa2",
         "aes"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1873,7 +1873,7 @@
       "tags": [
         "tkip"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1887,7 +1887,7 @@
       "tags": [
         "wpa3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1901,7 +1901,7 @@
       "tags": [
         "wpa3"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1916,7 +1916,7 @@
         "wpa2",
         "802.1x"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1930,7 +1930,7 @@
       "tags": [
         "radius"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1944,7 +1944,7 @@
       "tags": [
         "radius"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1958,7 +1958,7 @@
       "tags": [
         "aaa"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1972,7 +1972,7 @@
       "tags": [
         "kerberos"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1986,7 +1986,7 @@
       "tags": [
         "kerberos"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2000,7 +2000,7 @@
       "tags": [
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2014,7 +2014,7 @@
       "tags": [
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2028,7 +2028,7 @@
       "tags": [
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2042,7 +2042,7 @@
       "tags": [
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2056,7 +2056,7 @@
       "tags": [
         "edr"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2070,7 +2070,7 @@
       "tags": [
         "xdr"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2084,7 +2084,7 @@
       "tags": [
         "prevention"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2099,7 +2099,7 @@
         "prevention",
         "training"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2114,7 +2114,7 @@
         "rootkit",
         "removal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2128,7 +2128,7 @@
       "tags": [
         "removal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2142,7 +2142,7 @@
       "tags": [
         "social-engineering"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2156,7 +2156,7 @@
       "tags": [
         "social-engineering"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2170,7 +2170,7 @@
       "tags": [
         "social-engineering"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2184,7 +2184,7 @@
       "tags": [
         "social-engineering"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2198,7 +2198,7 @@
       "tags": [
         "social-engineering"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2212,7 +2212,7 @@
       "tags": [
         "attacks"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2226,7 +2226,7 @@
       "tags": [
         "attacks"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2240,7 +2240,7 @@
       "tags": [
         "attacks"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2254,7 +2254,7 @@
       "tags": [
         "threats"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2269,7 +2269,7 @@
         "vulnerabilities",
         "byod"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2283,7 +2283,7 @@
       "tags": [
         "malware-removal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2297,7 +2297,7 @@
       "tags": [
         "malware-removal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2312,7 +2312,7 @@
         "malware-removal",
         "system-restore"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2326,7 +2326,7 @@
       "tags": [
         "malware-removal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2341,7 +2341,7 @@
         "malware-removal",
         "safe-mode"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2355,7 +2355,7 @@
       "tags": [
         "malware-removal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2370,7 +2370,7 @@
         "malware-removal",
         "reimage"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2384,7 +2384,7 @@
       "tags": [
         "malware-removal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2399,7 +2399,7 @@
         "malware-removal",
         "system-restore"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2413,7 +2413,7 @@
       "tags": [
         "malware-removal"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2424,7 +2424,7 @@
       ],
       "front": "Data at rest",
       "back": "Data stored on a drive or other media rather than moving across a network; full-volume encryption protects it if the device is stolen.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "encryption"
@@ -2438,7 +2438,7 @@
       ],
       "front": "BitLocker vs. EFS",
       "back": "BitLocker encrypts an entire volume; EFS encrypts individual files and folders on NTFS and is tied to the user's account.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "encryption",
@@ -2453,7 +2453,7 @@
       ],
       "front": "Most important factor in password strength",
       "back": "Length. Each extra character multiplies the number of guesses needed, so long passphrases beat short complex strings.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "passwords"
@@ -2467,7 +2467,7 @@
       ],
       "front": "Firmware supervisor (setup) password",
       "back": "Required to enter BIOS/UEFI setup and change settings such as boot order, preventing boots from unauthorized media.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "firmware"
@@ -2481,7 +2481,7 @@
       ],
       "front": "Firmware user (power-on) password",
       "back": "Must be entered before the computer will boot at all.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "firmware"
@@ -2495,7 +2495,7 @@
       ],
       "front": "Windows shortcut to lock the screen",
       "back": "Windows+L locks the session immediately so nobody can use it while the user is away.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "windows",
@@ -2510,7 +2510,7 @@
       ],
       "front": "Account lockout policy values",
       "back": "Lockout threshold (number of failed attempts), lockout duration, and the time after which the failed-attempt counter resets.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "accounts"
@@ -2524,7 +2524,7 @@
       ],
       "front": "When to use an account expiration date",
       "back": "For temporary users such as contractors or interns, so the account disables itself automatically on a set date.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "accounts"
@@ -2538,7 +2538,7 @@
       ],
       "front": "AutoRun",
       "back": "A Windows feature that automatically ran a program named in an autorun.inf file on inserted media; disabling it and AutoPlay blocks a common malware path.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "windows",
@@ -2553,7 +2553,7 @@
       ],
       "front": "Tool to disable an unneeded Windows service",
       "back": "The Services console (services.msc): stop the service and set its startup type to Disabled.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "windows",
@@ -2568,7 +2568,7 @@
       ],
       "front": "Weakest mobile screen lock",
       "back": "Swipe, because it requires no secret at all.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "screen-lock"
@@ -2582,7 +2582,7 @@
       ],
       "front": "Why biometrics still need a PIN or password",
       "back": "The device requires the knowledge factor after a restart or repeated biometric failures, and encryption is protected by it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "screen-lock",
@@ -2597,7 +2597,7 @@
       ],
       "front": "Mobile device encryption and the screen lock",
       "back": "Modern iOS and Android encrypt storage by default, but the protection depends on a lock-screen passcode being set.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "encryption"
@@ -2611,7 +2611,7 @@
       ],
       "front": "Configuration profile",
       "back": "A bundle of settings, often pushed by MDM, that can enforce passcodes and configure Wi-Fi, VPN, email, certificates, and restrictions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mdm"
@@ -2625,7 +2625,7 @@
       ],
       "front": "Risk of untrusted configuration profiles",
       "back": "They can install a rogue root certificate or VPN/proxy that lets an attacker intercept traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mdm",
@@ -2640,7 +2640,7 @@
       ],
       "front": "Selective wipe",
       "back": "Removes only company-managed apps and data from a device, leaving personal data, which suits BYOD devices.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "byod",
@@ -2655,7 +2655,7 @@
       ],
       "front": "Failed login attempt restriction",
       "back": "Adds delays or erases the device after too many wrong passcodes, making brute-force guessing impractical.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "screen-lock"
@@ -2669,7 +2669,7 @@
       ],
       "front": "Remote backup application",
       "back": "Copies device data to the cloud so a lost, replaced, or wiped device can be restored.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -2683,7 +2683,7 @@
       ],
       "front": "Mobile device management (MDM)",
       "back": "Software that enrolls devices and centrally enforces policy, deploys apps and profiles, reports compliance, and can lock or wipe devices.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "mdm"
@@ -2697,7 +2697,7 @@
       ],
       "front": "BYOD vs. corporate-owned",
       "back": "BYOD devices belong to employees, so IT control is limited; corporate-owned devices belong to the organization, which can fully manage and wipe them.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "byod"
@@ -2711,7 +2711,7 @@
       ],
       "front": "Degaussing",
       "back": "Uses a strong magnetic field to erase magnetic media such as HDDs and tapes; it has no effect on SSDs or flash.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "physical-destruction"
@@ -2725,7 +2725,7 @@
       ],
       "front": "Why deleting a file is not sanitization",
       "back": "Deletion only marks the space as free; the data remains until overwritten and can often be recovered.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wiping"
@@ -2739,7 +2739,7 @@
       ],
       "front": "Quick format",
       "back": "Rebuilds the file system structures without overwriting data, so old data stays recoverable.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "formatting"
@@ -2753,7 +2753,7 @@
       ],
       "front": "Low-level formatting today",
       "back": "True low-level formatting is done at the factory; utilities using that name now perform a full zero-fill overwrite.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "formatting"
@@ -2767,7 +2767,7 @@
       ],
       "front": "Sanitizing SSDs",
       "back": "Use the drive's secure erase or sanitize command, or cryptographic erase, because wear leveling can leave data that OS-level overwriting misses.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wiping",
@@ -2782,7 +2782,7 @@
       ],
       "front": "Cryptographic erase",
       "back": "Destroying the encryption key of a self-encrypting drive so the stored data can no longer be read.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wiping"
@@ -2796,7 +2796,7 @@
       ],
       "front": "Drilling vs. shredding",
       "back": "Drilling is quick and cheap but leaves platter fragments that may hold data; shredding to small pieces is more thorough.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "physical-destruction"
@@ -2810,7 +2810,7 @@
       ],
       "front": "Certificate of destruction",
       "back": "A vendor-issued record listing the destroyed devices, method, and date, kept as proof for audits.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "outsourcing"
@@ -2824,7 +2824,7 @@
       ],
       "front": "Chain of custody in disposal",
       "back": "Documentation of who handled each device and when, from collection to final destruction.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "outsourcing"
@@ -2838,7 +2838,7 @@
       ],
       "front": "Environmental rules for e-waste",
       "back": "Electronics and batteries contain hazardous materials, so they must go to proper e-waste recyclers under local regulations rather than ordinary trash.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "regulatory"
@@ -2852,7 +2852,7 @@
       ],
       "front": "First SOHO router hardening step",
       "back": "Change the default administrator password, because default credentials for most models are published.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "router"
@@ -2866,7 +2866,7 @@
       ],
       "front": "UPnP risk",
       "back": "Lets internal devices and malware open inbound ports on the router automatically; disable it unless required.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "router",
@@ -2881,7 +2881,7 @@
       ],
       "front": "Port forwarding",
       "back": "A rule sending traffic from a specific external port to an internal IP address and port, creating an inbound exception.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "firewall"
@@ -2895,7 +2895,7 @@
       ],
       "front": "Requirement for a reliable port forward",
       "back": "The internal device needs a static IP address or DHCP reservation so the rule keeps pointing to it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "firewall"
@@ -2909,7 +2909,7 @@
       ],
       "front": "Screened subnet",
       "back": "A separate network segment for internet-facing services, isolated from the internal LAN; formerly called a DMZ.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "router"
@@ -2923,7 +2923,7 @@
       ],
       "front": "SOHO 'DMZ host' setting",
       "back": "Forwards all unsolicited inbound traffic to one internal device, exposing it fully rather than isolating it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "router"
@@ -2937,7 +2937,7 @@
       ],
       "front": "Value of disabling SSID broadcast",
       "back": "Minimal: it hides the name from casual users, but hidden networks are still found with wireless tools.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wireless"
@@ -2951,7 +2951,7 @@
       ],
       "front": "Recommended SOHO wireless encryption",
       "back": "WPA3-Personal when all devices support it; otherwise WPA2-Personal with AES. Never WEP or TKIP.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wireless"
@@ -2965,7 +2965,7 @@
       ],
       "front": "Why disable WPS",
       "back": "Its PIN-based setup method has known weaknesses that can expose the network.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "wireless"
@@ -2979,7 +2979,7 @@
       ],
       "front": "Why router placement matters",
       "back": "Physical access allows a factory reset or direct connection, so keep it secured; central placement also limits signal leakage outside.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "router",
@@ -2994,7 +2994,7 @@
       ],
       "front": "Purpose of verifying a download's hash",
       "back": "Confirms the file matches the vendor's published version and was not altered or corrupted; it does not prove the publisher is trustworthy.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "downloads",
@@ -3009,7 +3009,7 @@
       ],
       "front": "PowerShell command to hash a file",
       "back": "Get-FileHash <file> -Algorithm SHA256",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "hashing"
@@ -3023,7 +3023,7 @@
       ],
       "front": "Trusted source for browser extensions",
       "back": "The browser's official extension store, preferably from well-known publishers with reasonable permission requests.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "extensions"
@@ -3037,7 +3037,7 @@
       ],
       "front": "Browser plug-ins today",
       "back": "Legacy components such as Flash and Java applets are retired and unsupported by modern browsers; a site demanding one is a warning sign.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "plug-ins"
@@ -3051,7 +3051,7 @@
       ],
       "front": "Three checks for a valid site certificate",
       "back": "Issued by a trusted CA, within its validity dates and not revoked, and the name matches the site's domain.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "certificates"
@@ -3065,7 +3065,7 @@
       ],
       "front": "Clearing cache vs. clearing cookies",
       "back": "Clearing cache fixes stale or broken page content; clearing cookies also signs the user out of websites.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "settings"
@@ -3079,7 +3079,7 @@
       ],
       "front": "What private browsing does not do",
       "back": "It does not hide activity from the network, the ISP, or websites, and it does not block malware; it only avoids saving local history and cookies.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "settings",
@@ -3094,7 +3094,7 @@
       ],
       "front": "Secure DNS",
       "back": "Encrypts the browser's DNS lookups, typically with DNS over HTTPS, so they cannot be easily read or altered on the network.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "settings",
@@ -3109,7 +3109,7 @@
       ],
       "front": "Browser sync risk",
       "back": "Signing in to sync on a shared computer can expose saved passwords, history, and bookmarks to other users.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "settings",
@@ -3124,7 +3124,7 @@
       ],
       "front": "Fix for fake virus pop-ups from a website",
       "back": "Revoke that site's notification permission in the browser's site settings and review installed extensions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "feature-management"
@@ -3141,7 +3141,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3155,7 +3155,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3169,7 +3169,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3183,7 +3183,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3197,7 +3197,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3211,7 +3211,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3225,7 +3225,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3239,7 +3239,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3253,7 +3253,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3267,7 +3267,7 @@
       "tags": [
         "windows-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3281,7 +3281,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3295,7 +3295,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3309,7 +3309,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3323,7 +3323,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3337,7 +3337,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3351,7 +3351,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3365,7 +3365,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3379,7 +3379,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3393,7 +3393,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3407,7 +3407,7 @@
       "tags": [
         "mobile-troubleshooting"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3421,7 +3421,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3435,7 +3435,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3449,7 +3449,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3463,7 +3463,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3477,7 +3477,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3491,7 +3491,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3505,7 +3505,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3519,7 +3519,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3533,7 +3533,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3547,7 +3547,7 @@
       "tags": [
         "mobile-security"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3562,7 +3562,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3577,7 +3577,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3592,7 +3592,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3607,7 +3607,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3622,7 +3622,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3637,7 +3637,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3652,7 +3652,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3667,7 +3667,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3682,7 +3682,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3697,7 +3697,7 @@
         "pc-security",
         "malware"
       ],
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3708,7 +3708,7 @@
       ],
       "front": "What three parts of a ticket deserve clear, concise writing?",
       "back": "The issue description, the progress notes, and the resolution. Each should let a stranger understand what happened without asking.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3722,7 +3722,7 @@
       ],
       "front": "Severity versus escalation level on a ticket",
       "back": "Severity is how badly the business is affected. Escalation level is which support tier currently owns the ticket.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3736,7 +3736,7 @@
       ],
       "front": "What does Tier 1 support typically handle?",
       "back": "Common, well-documented issues such as password resets and basic connectivity, often using scripts and knowledge base articles.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3750,7 +3750,7 @@
       ],
       "front": "What does a CMDB track that a basic inventory does not?",
       "back": "Configuration items and the relationships between them, such as which services depend on which servers.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3764,7 +3764,7 @@
       ],
       "front": "What is an asset tag?",
       "back": "A unique label, often a barcode or QR code, attached to a device so it can be matched to its asset record.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3778,7 +3778,7 @@
       ],
       "front": "Name the stages of the procurement life cycle.",
       "back": "Identify the need and approve it, purchase, receive and tag, deploy, maintain, and retire with proper data removal and disposal.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3792,7 +3792,7 @@
       ],
       "front": "Why track warranty and licensing information on assets?",
       "back": "To know whether failed hardware can be repaired or replaced by the vendor and whether software installs are within license limits.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3806,7 +3806,7 @@
       ],
       "front": "What is an SOP?",
       "back": "A standard operating procedure: step-by-step instructions so a routine task, such as a custom software install, is done the same way every time.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3820,7 +3820,7 @@
       ],
       "front": "Internal versus external knowledge base articles",
       "back": "Internal articles are for technicians and may include admin details. External articles are for users or customers and avoid sensitive information.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3834,7 +3834,7 @@
       ],
       "front": "Why are accounts usually disabled rather than deleted during offboarding?",
       "back": "Disabling removes access immediately while preserving data, mail, and audit history for transfer or retention.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "documentation"
@@ -3848,7 +3848,7 @@
       ],
       "front": "What is a rollback plan?",
       "back": "Documented steps to return a system to its state before a change, including when to decide to use it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3862,7 +3862,7 @@
       ],
       "front": "Why do sandbox testing before a change?",
       "back": "It exposes compatibility problems in an isolated environment that resembles production, without affecting real users.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3876,7 +3876,7 @@
       ],
       "front": "Standard change",
       "back": "A routine, low-risk change with a proven procedure that is pre-approved and does not need board review each time.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3890,7 +3890,7 @@
       ],
       "front": "Normal change",
       "back": "A planned change that is neither standard nor emergency; it goes through the full review and approval process, often a CAB.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3904,7 +3904,7 @@
       ],
       "front": "Emergency change",
       "back": "An urgent change to restore service or close a critical security hole, approved through an expedited path and documented afterward.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3918,7 +3918,7 @@
       ],
       "front": "What is a change freeze?",
       "back": "A period when non-emergency changes are not allowed, often around critical business events like fiscal year-end.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3932,7 +3932,7 @@
       ],
       "front": "What is a maintenance window?",
       "back": "A scheduled, communicated period, usually off-hours, set aside for approved changes and expected downtime.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3946,7 +3946,7 @@
       ],
       "front": "What does a change advisory board (CAB) do?",
       "back": "Reviews change requests for risk, timing, and conflicts, then approves, rejects, or asks for more information.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3960,7 +3960,7 @@
       ],
       "front": "Peer review versus end-user acceptance",
       "back": "Peer review has another technician check the technical work. End-user acceptance has the actual users confirm the system meets their needs.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3974,7 +3974,7 @@
       ],
       "front": "What should a technician do if a change grows beyond its approved scope?",
       "back": "Stop and seek approval for the additional work instead of improvising.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "change-management"
@@ -3988,7 +3988,7 @@
       ],
       "front": "Full backup",
       "back": "Copies all selected data. Slowest to run and largest, but a restore needs only that one backup.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4002,7 +4002,7 @@
       ],
       "front": "Incremental backup",
       "back": "Copies data changed since the last backup of any type and clears the changed flag. Restores need the full plus every incremental since.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4016,7 +4016,7 @@
       ],
       "front": "Differential backup",
       "back": "Copies data changed since the last full and does not clear the archive bit, so it grows each day until the next full.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4030,7 +4030,7 @@
       ],
       "front": "What restore set does a differential strategy need?",
       "back": "The most recent full backup plus the most recent differential.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4044,7 +4044,7 @@
       ],
       "front": "What is a synthetic full backup?",
       "back": "A full backup assembled on the backup system by combining the last full with later incrementals, without re-reading the source.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4058,7 +4058,7 @@
       ],
       "front": "In-place (overwrite) restore",
       "back": "Restores data to its original location, replacing whatever is currently there.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4072,7 +4072,7 @@
       ],
       "front": "When should you restore to an alternative location?",
       "back": "When the current data may still be needed, when versions must be compared, or when the original system is unavailable.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4086,7 +4086,7 @@
       ],
       "front": "Why test backups?",
       "back": "A backup is only proven when data has actually been restored and verified. Testing also measures how long recovery takes.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4100,7 +4100,7 @@
       ],
       "front": "What is the 3-2-1 backup rule?",
       "back": "Keep three copies of data, on two different media types, with one copy offsite.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4114,7 +4114,7 @@
       ],
       "front": "Onsite versus offsite backups",
       "back": "Onsite copies restore quickly but share the site's risks. Offsite copies survive site disasters but restore more slowly.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "backup"
@@ -4128,7 +4128,7 @@
       ],
       "front": "How does an ESD wrist strap protect components?",
       "back": "It connects you to a ground point so static charge drains continuously instead of discharging into a component.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4142,7 +4142,7 @@
       ],
       "front": "Where should an ESD strap be clipped?",
       "back": "To the ESD mat's ground snap or an unpainted metal part of the computer chassis.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4156,7 +4156,7 @@
       ],
       "front": "When should you NOT wear an ESD strap?",
       "back": "When working near high voltage, such as inside power supplies or monitors, because it gives current a path through your body.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4170,7 +4170,7 @@
       ],
       "front": "Shielding versus pink antistatic bags",
       "back": "Metallic shielding bags block external static fields. Pink bags only resist building up a charge themselves.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4184,7 +4184,7 @@
       ],
       "front": "How should you handle expansion cards and memory?",
       "back": "By the edges, avoiding gold contacts and chips, on an ESD mat or with a strap connected.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4198,7 +4198,7 @@
       ],
       "front": "What does the third prong on a power plug do?",
       "back": "It connects the device's metal case to earth ground so a fault trips the breaker instead of energizing the case.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4212,7 +4212,7 @@
       ],
       "front": "Why unplug a PC that is already shut down before working inside it?",
       "back": "The power supply can still provide standby power to the motherboard while plugged in.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4226,7 +4226,7 @@
       ],
       "front": "What US fire extinguisher class is for energized electrical equipment?",
       "back": "Class C. CO2 or a dry chemical rated for class C is appropriate; never use water.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4240,7 +4240,7 @@
       ],
       "front": "When should a technician wear safety goggles?",
       "back": "When using compressed air, cutting cables, removing spring clips, or handling chemicals such as leaking battery electrolyte.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4254,7 +4254,7 @@
       ],
       "front": "Why does cable management matter for safety?",
       "back": "Loose cables cause trips and can pull equipment off desks. Routing, covers, and straps reduce the hazard and improve airflow.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "safety"
@@ -4268,7 +4268,7 @@
       ],
       "front": "What is an SDS (formerly MSDS)?",
       "back": "A manufacturer's document describing a product's hazards, safe handling, protective equipment, spill cleanup, first aid, and disposal.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4282,7 +4282,7 @@
       ],
       "front": "How should lithium-ion batteries be disposed of?",
       "back": "Through a battery recycling program, never the regular trash, with terminals taped or bagged to prevent shorts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4296,7 +4296,7 @@
       ],
       "front": "How should toner spills be cleaned?",
       "back": "With a vacuum designed for toner and its fine particles. Use cold water on skin or clothing.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4310,7 +4310,7 @@
       ],
       "front": "What must happen before computers are recycled or donated?",
       "back": "Storage media must be securely wiped or destroyed, and asset records updated to show the device was retired.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4324,7 +4324,7 @@
       ],
       "front": "Effects of humidity that is too high",
       "back": "Condensation and corrosion on circuits and connectors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4338,7 +4338,7 @@
       ],
       "front": "Why let a cold laptop warm up before powering it on?",
       "back": "Condensation can form when cold equipment enters a warm room; powering on while wet can cause shorts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4352,7 +4352,7 @@
       ],
       "front": "Surge suppressor: what two ratings matter?",
       "back": "Joule rating (energy it can absorb; higher is better) and clamping voltage (where it starts diverting; lower is better).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4366,7 +4366,7 @@
       ],
       "front": "Standby (offline) UPS",
       "back": "Runs equipment from utility power and switches to battery when it detects a problem. Least expensive UPS type.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4380,7 +4380,7 @@
       ],
       "front": "Why are laser printers usually not connected to a UPS?",
       "back": "Their fusers draw large bursts of power that can overload the UPS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4394,7 +4394,7 @@
       ],
       "front": "Proper equipment placement",
       "back": "Off the floor, away from direct sun, heaters, vents, and water pipes, with clear airflow around vents.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "environment"
@@ -4408,7 +4408,7 @@
       ],
       "front": "What is chain of custody?",
       "back": "A documented record of everyone who handled a piece of evidence, when, where it was stored, and why it changed hands. It proves the evidence was not tampered with.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4424,7 +4424,7 @@
       ],
       "front": "What is a write blocker used for?",
       "back": "It allows a drive to be read while preventing any data from being written to it, protecting the original during forensic imaging.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4441,7 +4441,7 @@
       ],
       "front": "How do investigators prove a forensic image matches the original drive?",
       "back": "They compare hashes (such as SHA-256) of the original and the copy. Matching hashes show the copy is identical.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4458,7 +4458,7 @@
       ],
       "front": "Which is more volatile: RAM contents or data on the local disk?",
       "back": "RAM. Its contents are lost when power is removed, so it should be collected before disk data.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4474,7 +4474,7 @@
       ],
       "front": "What is a EULA?",
       "back": "The end-user license agreement: the contract a user accepts that defines how software may be used and what is prohibited.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4490,7 +4490,7 @@
       ],
       "front": "Perpetual license vs. subscription license",
       "back": "A perpetual license is paid once and that version can be used indefinitely; a subscription requires ongoing payments to keep using the software.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4506,7 +4506,7 @@
       ],
       "front": "What does a copyleft open-source license, such as the GPL, require?",
       "back": "Derived works that are distributed must be released under the same license terms.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4523,7 +4523,7 @@
       ],
       "front": "What is DRM?",
       "back": "Digital rights management: technology such as activation or copy restrictions that enforces license terms on software or media.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4539,7 +4539,7 @@
       ],
       "front": "Which industry standard governs the handling of credit card payment data?",
       "back": "PCI DSS (Payment Card Industry Data Security Standard).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4555,7 +4555,7 @@
       ],
       "front": "What is the purpose of a login splash screen (logon banner)?",
       "back": "It warns users that the system is for authorized use only and that activity may be monitored, supporting policy and compliance.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4572,7 +4572,7 @@
       ],
       "front": "How should a technician choose what to wear on a job?",
       "back": "Match the attire required by the environment, such as formal, business casual, or site-specific safety gear.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4588,7 +4588,7 @@
       ],
       "front": "What is an open-ended question?",
       "back": "A question that invites a detailed answer, such as \"What happened just before the error?\" It helps gather information.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4604,7 +4604,7 @@
       ],
       "front": "What is a closed-ended question used for?",
       "back": "Narrowing down or confirming details with a short or yes/no answer, such as \"Does it happen on every PC?\"",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4620,7 +4620,7 @@
       ],
       "front": "Why restate the customer's problem back to them?",
       "back": "It confirms you understood correctly before you start troubleshooting.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4636,7 +4636,7 @@
       ],
       "front": "What should a technician do if running late to an appointment?",
       "back": "Contact the customer before the appointment time, explain, and give a new arrival estimate.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4652,7 +4652,7 @@
       ],
       "front": "Name three distractions to avoid when with a customer.",
       "back": "Personal phone calls, texting or social media, and personal interruptions such as unrelated chats with coworkers.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4668,7 +4668,7 @@
       ],
       "front": "How should a technician respond to an angry customer?",
       "back": "Stay calm, listen, acknowledge the impact, and avoid arguing, being defensive, or dismissing the issue.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4684,7 +4684,7 @@
       ],
       "front": "What should be included when setting expectations with a customer?",
       "back": "A realistic timeline, regular status updates, and repair or replacement options when relevant.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4700,7 +4700,7 @@
       ],
       "front": "Why document services provided?",
       "back": "Documentation records the problem, cause, and fix for future technicians and protects both the customer and the technician.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4716,7 +4716,7 @@
       ],
       "front": "What should a technician do with confidential papers found on a customer's desk?",
       "back": "Leave them alone or set them face down without reading them, and never copy or comment on them.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4732,7 +4732,7 @@
       ],
       "front": "Which interpreter runs a .bat file?",
       "back": "The Windows Command Prompt (cmd.exe).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4748,7 +4748,7 @@
       ],
       "front": "What is a .ps1 file?",
       "back": "A PowerShell script, used for modern Windows administration and also runnable in cross-platform PowerShell 7.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4764,7 +4764,7 @@
       ],
       "front": "Which Windows component runs .vbs files?",
       "back": "Windows Script Host (wscript or cscript). VBScript is a legacy language that Microsoft has deprecated.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4780,7 +4780,7 @@
       ],
       "front": "What does the line #!/bin/bash at the top of a script do?",
       "back": "It is a shebang that tells a Unix-like system to run the script with the Bash interpreter.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4797,7 +4797,7 @@
       ],
       "front": "What must usually be set before a .sh script can be run directly on Linux?",
       "back": "Execute permission, for example with chmod +x.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4813,7 +4813,7 @@
       ],
       "front": "What is a loop in scripting?",
       "back": "A structure that repeats a set of commands, such as running the same action for every computer in a list.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4829,7 +4829,7 @@
       ],
       "front": "What is a variable in a script?",
       "back": "A named storage location for a value, such as a path or computer name, that the script can use and change.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4845,7 +4845,7 @@
       ],
       "front": "Which Windows and Linux tools commonly run scripts on a schedule?",
       "back": "Task Scheduler on Windows and cron on Linux.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4861,7 +4861,7 @@
       ],
       "front": "Why is running a script from an internet forum risky?",
       "back": "It may contain malware or harmful commands, and it runs with your permissions. Only run trusted, reviewed scripts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4877,7 +4877,7 @@
       ],
       "front": "How can a script crash a browser or system?",
       "back": "By mishandling resources, for example an infinite loop or opening objects without releasing them, which exhausts CPU or memory.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4893,7 +4893,7 @@
       ],
       "front": "What port does RDP use by default?",
       "back": "TCP 3389 (UDP 3389 can also be used).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4910,7 +4910,7 @@
       ],
       "front": "What is Network Level Authentication (NLA) in RDP?",
       "back": "A setting that requires the user to authenticate before a full remote desktop session is created, reducing exposure.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4927,7 +4927,7 @@
       ],
       "front": "Does a VPN by itself let you control a remote computer?",
       "back": "No. A VPN creates an encrypted tunnel into a network; another tool such as RDP or SSH is used to control a system.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4943,7 +4943,7 @@
       ],
       "front": "What default port does VNC use for its first display?",
       "back": "TCP 5900.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4960,7 +4960,7 @@
       ],
       "front": "Why is SSH preferred over Telnet?",
       "back": "SSH encrypts the session, including credentials, while Telnet sends everything in clear text.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4976,7 +4976,7 @@
       ],
       "front": "What does an RMM platform provide?",
       "back": "Agent-based remote monitoring and management: health alerts, inventory, patching, scripting, and remote control for many endpoints from one console.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -4992,7 +4992,7 @@
       ],
       "front": "What is SPICE used for?",
       "back": "Remote access to virtual machine consoles (display, input, and often audio and USB redirection), commonly with KVM/QEMU hypervisors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5009,7 +5009,7 @@
       ],
       "front": "Which ports does WinRM use?",
       "back": "TCP 5985 for HTTP and TCP 5986 for HTTPS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5026,7 +5026,7 @@
       ],
       "front": "What Windows feature depends on WinRM?",
       "back": "PowerShell remoting, such as Enter-PSSession and Invoke-Command.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5042,7 +5042,7 @@
       ],
       "front": "Name a built-in Windows tool for screen-sharing support sessions.",
       "back": "Quick Assist, which lets a helper view or control a user's screen after the user grants access.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5058,7 +5058,7 @@
       ],
       "front": "What is a hallucination in AI?",
       "back": "Output that sounds confident and plausible but is false or invented.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5074,7 +5074,7 @@
       ],
       "front": "Where does AI bias come from?",
       "back": "From imbalances or skew in the data the model was trained on, which the model can reproduce in its output.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5090,7 +5090,7 @@
       ],
       "front": "Why might an AI answer be outdated?",
       "back": "Models are trained on data up to a cutoff date and may not know about newer versions, changes, or events.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5106,7 +5106,7 @@
       ],
       "front": "What is a key data privacy concern with public AI tools?",
       "back": "Prompts may be stored by the provider and, depending on the terms, used to train future models.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5122,7 +5122,7 @@
       ],
       "front": "What is an advantage of private AI over public AI?",
       "back": "The organization keeps more control over data security, privacy, and which data sources the AI uses.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5138,7 +5138,7 @@
       ],
       "front": "Why does the data source matter for an AI assistant?",
       "back": "Output quality depends on the data behind it; an assistant connected to approved internal data can answer company-specific questions more reliably.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5154,7 +5154,7 @@
       ],
       "front": "How does AI relate to plagiarism?",
       "back": "Presenting AI-generated work as entirely your own can violate academic or company rules, so policies often require disclosure.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5170,7 +5170,7 @@
       ],
       "front": "What does AI application integration mean?",
       "back": "Building AI features directly into existing tools, such as office suites, help desk systems, or operating systems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5186,7 +5186,7 @@
       ],
       "front": "What data should never be entered into an unapproved AI tool?",
       "back": "Credentials, regulated data such as PII, health, or payment information, and confidential business information.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",
@@ -5202,7 +5202,7 @@
       ],
       "front": "What should a technician do before running an AI-generated script?",
       "back": "Review it, verify it against official documentation, and test it in a non-production environment.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated",
       "tags": [
         "core2",

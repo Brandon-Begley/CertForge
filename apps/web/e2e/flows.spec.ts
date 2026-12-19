@@ -469,7 +469,7 @@ test("drills: a subnetting round is checked with the working shown and saved; or
   await expect(page.getByRole("link", { name: /Subnetting basics/ })).toContainText(/Last round \d\/5/);
 
   await page.getByRole("link", { name: /Put it in order/ }).click();
-  await expect(page.getByText(/drafted by AI/)).toBeVisible();
+  await expect(page.getByText(/drafted by AI/)).toHaveCount(0);
   await page.getByRole("button", { name: "Start drill" }).click();
   await expect(page.getByRole("list").getByRole("listitem").first()).toBeVisible();
   await page.getByRole("button", { name: "Check" }).click();

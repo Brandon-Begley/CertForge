@@ -96,7 +96,7 @@
         ],
         "reverseQuestion": "Which service uses port {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -165,7 +165,7 @@
         ],
         "reverseQuestion": "Which of these is: {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -206,7 +206,7 @@
           }
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     }
   ]

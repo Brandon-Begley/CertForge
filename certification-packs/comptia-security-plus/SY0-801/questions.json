@@ -36,7 +36,7 @@
         "choiceId": "d"
       },
       "explanation": "When the normal control cannot be applied, an organization uses a compensating control that reduces the risk another way. Segmenting and closely watching a system that cannot be protected directly is a classic example.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -74,7 +74,7 @@
         "choiceId": "b"
       },
       "explanation": "Security policies, standards, and risk decisions are managerial controls. The policy is also directive in type, because it tells people what they may and may not do.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -112,7 +112,7 @@
         "choiceId": "c"
       },
       "explanation": "Non-repudiation relies on digital signatures. The signer hashes the message and signs the hash with her private key; recipients verify with her public key. Because no one else has that private key, she cannot credibly deny sending a validly signed message.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -158,7 +158,7 @@
         ]
       },
       "explanation": "Zero Trust means never trusting a request because of where it comes from. Every request is authenticated and authorized using context, access is granted per resource and per session, and the design assumes an attacker may already be present.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -239,7 +239,7 @@
         ]
       },
       "explanation": "A turnstile physically blocks entry (preventive). An IDS identifies activity (detective). Restoring from backup returns systems to normal (corrective). A warning sign discourages attempts (deterrent). A written requirement tells people what to do (directive).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -255,7 +255,7 @@
         "value": false
       },
       "explanation": "Training is carried out by people and changes behavior, so it is an operational control (its type is usually described as preventive or directive). Technical controls are enforced by hardware or software, such as firewalls, encryption, and MFA.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -293,7 +293,7 @@
         "choiceId": "a"
       },
       "explanation": "Every change needs a named owner who is accountable for it. Stakeholders are kept informed, and the CAB reviews and approves significant changes.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -331,7 +331,7 @@
         "choiceId": "b"
       },
       "explanation": "Allow lists often identify software by hash, path, or publisher. Updates can change those attributes, so impact analysis should identify allow list entries that need to change, and testing should catch the block before production.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -369,7 +369,7 @@
         "choiceId": "d"
       },
       "explanation": "A backout plan returns systems to their previous state, but some changes cannot be cleanly reversed once new data depends on them. Failing forward applies a further fix instead. It should still be documented and approved, typically through an emergency change process.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -416,7 +416,7 @@
         ]
       },
       "explanation": "A well-formed change request includes what is changing and why, an impact analysis, test results, a backout plan, the owner, and the proposed maintenance window. That lets the CAB weigh the risk of the change against its benefit.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -465,7 +465,7 @@
         ]
       },
       "explanation": "A change starts with a request, is analyzed and tested, then reviewed and approved by the CAB. It is implemented during an agreed window, and the process ends by updating documentation so records match the new reality.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -488,7 +488,7 @@
         "caseSensitive": false
       },
       "explanation": "A maintenance window is scheduled so that changes, restarts, and any short downtime affect as few users as possible. Stakeholders are told about the window in advance.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -526,7 +526,7 @@
         "choiceId": "c"
       },
       "explanation": "OCSP lets a client ask a responder about one certificate's status. A CRL contains all revoked serial numbers from a CA and is updated on a schedule. OCSP stapling goes a step further by letting the server include a signed OCSP response in the TLS handshake.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -564,7 +564,7 @@
         "choiceId": "d"
       },
       "explanation": "The asterisk in a wildcard certificate stands for exactly one label. *.example.com covers names like www.example.com and shop.example.com but not example.com itself or deeper names such as api.dev.example.com.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -602,7 +602,7 @@
         "choiceId": "a"
       },
       "explanation": "Rainbow tables are precomputed hash lookups. A unique per-user salt defeats them. Combining salts with a slow, purpose-built algorithm such as bcrypt, scrypt, Argon2, or PBKDF2 also slows brute-force guessing.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -653,7 +653,7 @@
         ]
       },
       "explanation": "Asymmetric algorithms use key pairs. RSA and ECC are the common examples, along with Diffie-Hellman for key agreement. AES, ChaCha20, and 3DES are symmetric ciphers, and SHA-256 is a hash function.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -697,7 +697,7 @@
         ]
       },
       "explanation": "The key pair is generated first, and the CSR is built from the public key. The CA validates the request and returns a signed certificate, which is installed with the private key that never left the server.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -713,7 +713,7 @@
         "value": false
       },
       "explanation": "A CSR contains the public key and identifying details, and it is signed with the private key to prove possession. The private key itself is never sent to the CA; if it were, it would no longer be private.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -751,7 +751,7 @@
         "choiceId": "b"
       },
       "explanation": "CVSS maps scores to ratings: 0.0 None, 0.1 to 3.9 Low, 4.0 to 6.9 Medium, 7.0 to 8.9 High, and 9.0 to 10.0 Critical.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -789,7 +789,7 @@
         "choiceId": "d"
       },
       "explanation": "CVE assigns identifiers such as CVE-2021-44228 so that vendors, scanners, and advisories refer to the same issue. CVSS is a separate system that rates severity.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -827,7 +827,7 @@
         "choiceId": "c"
       },
       "explanation": "Prioritization should weigh severity together with likelihood and impact: exposure to the internet, evidence of active exploitation, and how critical the asset is. A lower base score can outrank a higher one when those factors are present.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -873,7 +873,7 @@
         ]
       },
       "explanation": "OSINT is intelligence gathered from publicly available information such as advisories, news, blogs, social media, and public code repositories. Commercial feeds, internal logs, and restricted government material are other categories of intelligence source.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -922,7 +922,7 @@
         ]
       },
       "explanation": "Intelligence work starts by defining what needs to be known, then collects, processes, and analyzes data. Results are disseminated to consumers, whose feedback shapes the next round of requirements, making the process a cycle.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -948,7 +948,7 @@
         "caseSensitive": false
       },
       "explanation": "The Common Vulnerability Scoring System, maintained by FIRST, produces a numeric score from 0.0 to 10.0 that maps to ratings from None to Critical.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -986,7 +986,7 @@
         "choiceId": "b"
       },
       "explanation": "Organized criminal groups run ransomware operations for money, often combining encryption with threats to leak stolen data to increase pressure. The motivations are financial and extortion.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1024,7 +1024,7 @@
         "choiceId": "d"
       },
       "explanation": "Patience, stealth, custom capabilities, and espionage targets are characteristics of nation-state groups, often described as advanced persistent threats.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1062,7 +1062,7 @@
         "choiceId": "a"
       },
       "explanation": "A disgruntled insider acting after a perceived slight is the classic revenge scenario. Prompt offboarding, least privilege, and backups reduce the damage such an insider can do.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1108,7 +1108,7 @@
         ]
       },
       "explanation": "Unskilled attackers have low capability and few resources and usually go after easy targets with publicly available tools. Patching, MFA, and removing exposed default services stop most of their attempts.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1189,7 +1189,7 @@
         ]
       },
       "explanation": "Hacktivists act for causes, criminal groups for money, competitors for business advantage through trade secrets, disgruntled insiders for revenge, and unskilled attackers often for attention or bragging rights. Real actors can have more than one motivation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1205,7 +1205,7 @@
         "value": true
       },
       "explanation": "Insider threats include both malicious and unintentional actors. The employee has legitimate internal access, and the accidental disclosure still harms confidentiality. Training, DLP, and safe defaults address this risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1243,7 +1243,7 @@
         "choiceId": "c"
       },
       "explanation": "Session cookies and tokens prove that authentication already happened. Stealing one lets an attacker hijack the session without the password or MFA. Short session lifetimes, binding tokens to devices, and endpoint protection reduce this risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1281,7 +1281,7 @@
         "choiceId": "a"
       },
       "explanation": "In a watering hole attack, the attacker waits for victims at a site they already trust instead of reaching out to them. Keeping browsers patched and filtering web content are typical defenses.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1319,7 +1319,7 @@
         "choiceId": "d"
       },
       "explanation": "Living-off-the-land techniques use built-in tools rather than custom malware, which makes them harder to detect with signature-based tools. Logging script and command-line activity and limiting who can run administrative tools help.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1366,7 +1366,7 @@
         ]
       },
       "explanation": "Supply chain vectors reach a target through someone it trusts: software and hardware vendors, MSPs, logistics partners, and SaaS providers. Vendor assessments, least-privilege integrations, and verifying updates reduce the risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1447,7 +1447,7 @@
         ]
       },
       "explanation": "QR codes are image-based, dropped USB drives are external media, VPN gateways are remote access entry points, close-range badge cloning abuses NFC or RF signals, and macro-enabled documents are attachment-based vectors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1463,7 +1463,7 @@
         "value": false
       },
       "explanation": "Internet-exposed RDP is heavily scanned and brute-forced, and flaws in the service itself can be exploited regardless of passwords. Place remote access behind a VPN or gateway with MFA, restrict who can use it, and keep it patched.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1501,7 +1501,7 @@
         "choiceId": "b"
       },
       "explanation": "An unsupported system will never receive new security fixes. When it cannot be retired, compensating controls such as network isolation, restricted access, and closer monitoring limit how an attacker could reach it and how quickly a problem would be noticed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1539,7 +1539,7 @@
         "choiceId": "d"
       },
       "explanation": "This is a TOCTOU race condition. The program's check was valid at the moment it ran, but the attacker changed the object before the program used it, so the program acted on something it never checked. Defenses include atomic operations and re-validating at the point of use.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1577,7 +1577,7 @@
         "choiceId": "a"
       },
       "explanation": "Shadow IT is technology adopted by employees without the knowledge or approval of IT and security. The organization cannot apply its controls, monitoring, or contracts to a service it does not know about, which puts the customer data at risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1623,7 +1623,7 @@
         ]
       },
       "explanation": "Once a secret has been public, assume it is compromised. Rotate or revoke it, then check logs to see whether it was used. Going forward, secrets belong in a secrets manager, and secret scanning can block commits that contain them.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1692,7 +1692,7 @@
         ]
       },
       "explanation": "Public read access on cloud storage is a misconfiguration that exposes data. An enabled account for someone who has left is a stale credential. Unauthorized hardware on the network is a rogue device. Revealing internal details in error messages is unsafe exception handling.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1708,7 +1708,7 @@
         "value": false
       },
       "explanation": "False. A zero-day by definition has no vendor fix available yet. Defenses rely on layered controls, behavior-based detection, segmentation, and rapid incident response until a patch is released.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1746,7 +1746,7 @@
         "choiceId": "b"
       },
       "explanation": "Password spraying spreads a small number of common passwords across many accounts so that no single account sees enough failures to lock out. A large number of accounts with one or two failures each from one source is the classic pattern.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1784,7 +1784,7 @@
         "choiceId": "c"
       },
       "explanation": "Fileless malware abuses legitimate tools already on the system, such as scripting engines, and keeps its code in memory or in places like the registry. Because few files are written, hash-based detection struggles, and indicators come from behavior such as unusual command lines.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1822,7 +1822,7 @@
         "choiceId": "d"
       },
       "explanation": "Impossible travel flags logins from locations too far apart for the time between them. It often means the credentials or session token are being used by someone else, though VPNs can occasionally cause false positives, so it should be investigated.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1869,7 +1869,7 @@
         ]
       },
       "explanation": "Hashes, domains, and IP addresses are classic atomic IoCs: they are specific, easy to share, and easy to search for. Keep in mind attackers can change them quickly, which is why behavioral indicators are also important.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1950,7 +1950,7 @@
         ]
       },
       "explanation": "Repeated ../ sequences try to climb out of the web root (directory traversal). Quote characters and always-true conditions in input are a SQL injection probe. An AI-cloned executive voice is a deepfake. Phishing by text message is smishing. Mass encryption with ransom notes is ransomware.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -1976,7 +1976,7 @@
         "caseSensitive": false
       },
       "explanation": "Repeatedly sending push requests until a tired or annoyed user approves one is known as MFA fatigue (also push bombing or prompt bombing). Number matching, limits on push attempts, and phishing-resistant MFA reduce this risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2014,7 +2014,7 @@
         "choiceId": "a"
       },
       "explanation": "The malicious instruction arrived inside data the assistant was asked to read, so this is indirect prompt injection. It is dangerous because the AI could take real actions. Limiting the assistant's permissions and requiring approval for actions like forwarding data reduce the impact.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2052,7 +2052,7 @@
         "choiceId": "c"
       },
       "explanation": "Data poisoning manipulates training data so the model learns attacker-chosen behavior. A trigger that causes specific misbehavior while the model looks normal otherwise is a typical poisoning backdoor. Vetting data sources and testing models before deployment help catch it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2090,7 +2090,7 @@
         "choiceId": "d"
       },
       "explanation": "Submitting confidential data to an external AI service moves it outside the organization's control, where it may be stored or used according to the provider's terms. Acceptable use policies, approved enterprise AI tools, and DLP controls address this risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2136,7 +2136,7 @@
         ]
       },
       "explanation": "Model output must be treated as untrusted input. Sandboxing with least privilege limits what any generated code can do, and human review of sensitive actions catches harmful commands, whether they came from prompt injection or a hallucination.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2205,7 +2205,7 @@
         ]
       },
       "explanation": "Hallucinations are plausible but false outputs. Jailbreaking defeats a model's guardrails through prompts. Evasion uses crafted inputs to fool a finished model. Explainability is the challenge of understanding and auditing how a model reached its result.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2221,7 +2221,7 @@
         "value": false
       },
       "explanation": "False. LLMs cannot reliably separate instructions from data, so a system prompt alone does not stop prompt injection. Layered defenses are needed: least privilege for any tools the model can use, input and output filtering, human approval for sensitive actions, and monitoring.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2259,7 +2259,7 @@
         "choiceId": "b"
       },
       "explanation": "Under the shared responsibility model, SaaS shifts most of the stack to the provider, but data and identity and access management stay with the customer in every cloud model. Misconfigured access is a common cause of cloud data exposure.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2297,7 +2297,7 @@
         "choiceId": "b"
       },
       "explanation": "An air gap removes network paths but not physical ones. Removable media used for updates can carry malware across the gap, so media scanning, dedicated clean transfer devices, and strict media policies are still needed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2335,7 +2335,7 @@
         "choiceId": "c"
       },
       "explanation": "Data sovereignty means data is governed by the laws of the jurisdiction where it resides. It directly influences which cloud regions and providers an organization can use.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2381,7 +2381,7 @@
         ]
       },
       "explanation": "IaC brings consistency, version control, peer review, and the ability to scan configurations before deployment. The trade-off is that errors or embedded secrets in a template are reproduced everywhere it is applied, so templates need the same review as code.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2450,7 +2450,7 @@
         ]
       },
       "explanation": "Public cloud shares a provider's infrastructure among many customers. Private cloud is dedicated to one organization. Community cloud is shared by organizations with common requirements. Hybrid combines models, such as private systems connected to public cloud resources.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2466,7 +2466,7 @@
         "value": false
       },
       "explanation": "False. VLANs separate traffic through configuration on shared hardware, which is logical segmentation. Physical segmentation uses separate equipment, such as different switches and cabling.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2504,7 +2504,7 @@
         "choiceId": "c"
       },
       "explanation": "Public-facing services belong in a screened subnet (DMZ). Firewall rules allow the internet to reach the web server but tightly limit what the web server can reach inside, so a compromise does not give direct access to internal systems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2542,7 +2542,7 @@
         "choiceId": "b"
       },
       "explanation": "Zero Trust evaluates the device as well as the user. Even with correct credentials, a device that fails health checks such as patch level or security agent status can be denied or given limited access.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2580,7 +2580,7 @@
         "choiceId": "a"
       },
       "explanation": "gMSAs let Active Directory generate and automatically rotate long, complex passwords for service accounts, and only authorized computers can retrieve them. Administrators no longer need to know the passwords at all.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2626,7 +2626,7 @@
         ]
       },
       "explanation": "Fail-open keeps services running when a control fails and suits availability-first systems. Fail-closed blocks traffic and suits confidentiality-first systems. For physical doors, fail-safe unlocks to protect people while fail-secure stays locked to protect assets, and life safety comes first where people must exit.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2665,7 +2665,7 @@
         ]
       },
       "explanation": "The request comes first. The policy engine then evaluates it, verifying the user with MFA and checking the device against inventory and health requirements (the order of those two checks varies by product). If policy allows, the enforcement point grants access to that one application rather than the whole network, and the session continues to be evaluated because Zero Trust never grants permanent trust.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2686,7 +2686,7 @@
         "caseSensitive": false
       },
       "explanation": "Privilege creep is the gradual buildup of unneeded permissions as people change roles. Regular access reviews and role-based provisioning that removes old access when someone moves prevent it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2724,7 +2724,7 @@
         "choiceId": "c"
       },
       "explanation": "Tokenization replaces the sensitive value with a token that has no mathematical relationship to it. The real value lives only in a secured vault, which can detokenize when needed. That removes card numbers from most systems while keeping refunds possible, which hashing (irreversible) and masking or obfuscation (weak, data still present) cannot do.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2762,7 +2762,7 @@
         "choiceId": "d"
       },
       "explanation": "Masking alters what users see, typically replacing most characters with symbols and leaving a few visible. It suits display scenarios like this one. Encryption, hashing, and transposition solve different problems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2800,7 +2800,7 @@
         "choiceId": "b"
       },
       "explanation": "Owners decide, custodians protect. The custodian handles day-to-day technical safeguarding such as backups, encryption, and access configuration based on the owner's requirements.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2846,7 +2846,7 @@
         ]
       },
       "explanation": "Data in transit is protected by encrypting the communication channel, for example with TLS or IPsec. Disk and database encryption address data at rest, and secure enclaves address data in use.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2915,7 +2915,7 @@
         ]
       },
       "explanation": "Hashing cannot be reversed and is used for integrity checks and password storage. Encryption is designed to be reversed by holders of the key. Tokenization swaps the value for a token mapped in a vault. Deidentification strips or alters identifying details, often for research or analytics.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2931,7 +2931,7 @@
         "value": true
       },
       "explanation": "This is the core of data sovereignty. Because the location of storage determines which laws apply, organizations often restrict cloud data to specific regions to meet legal and regulatory obligations.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -2969,7 +2969,7 @@
         "choiceId": "c"
       },
       "explanation": "RPO answers 'how much data can we lose?' and drives how often backups or replication must happen. RTO answers 'how long can we be down?'",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3007,7 +3007,7 @@
         "choiceId": "a"
       },
       "explanation": "Generators handle long outages but are not instant. A UPS provides immediate battery power so systems stay up until the generator is ready, or long enough for a clean shutdown.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3045,7 +3045,7 @@
         "choiceId": "d"
       },
       "explanation": "Modern ransomware hunts for backups. Immutability (for example object-lock style retention) or offline copies keep at least one clean, unalterable copy available for restoration. Redundancy and replication protect availability against hardware failure, not against malicious changes.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3097,7 +3097,7 @@
         ]
       },
       "explanation": "RAID, clustering, and redundant power remove single points of hardware failure, but any deletion or corruption is applied to the live data they protect. Backups, snapshots, and immutable copies preserve earlier versions so data can be recovered.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3141,7 +3141,7 @@
         ]
       },
       "explanation": "Each incremental backup contains only changes since the previous backup of any kind, so you restore the last full backup first and then every incremental in the order they were taken. With differential backups you would instead need only the full backup plus the most recent differential.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3163,7 +3163,7 @@
         "caseSensitive": false
       },
       "explanation": "MTBF is the average operating time between failures of a repairable item; higher is better. Do not confuse it with MTTR, the average time to repair a failure.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3201,7 +3201,7 @@
         "choiceId": "b"
       },
       "explanation": "SPF authorizes sending servers, DKIM signs messages, and DMARC ties them together with a published policy and reporting. BIMI builds on an enforced DMARC policy but is not itself an enforcement control.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3239,7 +3239,7 @@
         "choiceId": "d"
       },
       "explanation": "Deception controls produce high-confidence alerts because legitimate users have no reason to touch them. A canary account is a decoy identity; honeypots, honeynets, and honeyfiles are decoy systems, networks, and files.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3277,7 +3277,7 @@
         "choiceId": "a"
       },
       "explanation": "For a fixed-purpose device, an allow list is the strongest and simplest control: anything not explicitly approved is denied. Block lists and signature tools always lag behind new threats.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3323,7 +3323,7 @@
         ]
       },
       "explanation": "Network access control commonly combines 802.1X (who or what is connecting) with posture assessment (whether the device is healthy enough to connect).",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3404,7 +3404,7 @@
         ]
       },
       "explanation": "A WAF inspects HTTP traffic for application attacks. A HIPS works on one host. A WIPS watches wireless airspace. Secrets scanning searches repositories and history for credentials. SELinux enforces mandatory access control labels on Linux.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3420,7 +3420,7 @@
         "value": false
       },
       "explanation": "That describes an intrusion prevention system (IPS). An IDS monitors traffic, usually from a copy such as a SPAN port or tap, and generates alerts, but it does not block traffic itself.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3458,7 +3458,7 @@
         "choiceId": "b"
       },
       "explanation": "SSDs remap writes across cells, so traditional overwrite tools cannot guarantee every copy is removed. Secure erase commands or cryptographic erase are preferred for reuse; physical destruction is used when reuse is not needed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3496,7 +3496,7 @@
         "choiceId": "d"
       },
       "explanation": "A certificate of destruction gives the organization documented proof for audits and compliance that media containing data were properly destroyed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3534,7 +3534,7 @@
         "choiceId": "c"
       },
       "explanation": "Asset management, including software inventory and clear ownership, is the foundation for fast vulnerability response. Without it, teams lose time just finding affected systems.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3586,7 +3586,7 @@
         ]
       },
       "explanation": "Decommissioning means removing access, rules, and records, handling data according to retention requirements before sanitization, and updating the inventory. Leaving accounts or firewall openings behind creates unmanaged risk.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3630,7 +3630,7 @@
         ]
       },
       "explanation": "The life cycle starts by defining scope, then acquiring assets, assigning and recording them, tracking them throughout their use, and finally decommissioning and disposing of them securely.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3646,7 +3646,7 @@
         "value": false
       },
       "explanation": "Degaussing disrupts magnetic media such as hard disks and tapes. SSDs use flash memory, so the right methods are secure erase, cryptographic erase, or physical destruction.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3684,7 +3684,7 @@
         "choiceId": "c"
       },
       "explanation": "Credentialed scans authenticate to the target and inspect it from the inside, producing more complete results with fewer false positives than non-credentialed scans.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3722,7 +3722,7 @@
         "choiceId": "b"
       },
       "explanation": "CVSS base scores describe a vulnerability in general. Prioritization should also weigh exposure, asset criticality, and whether exploitation is happening in the wild, which is why known-exploited lists are a strong input.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3760,7 +3760,7 @@
         "choiceId": "a"
       },
       "explanation": "When remediation is not possible, use compensating controls such as segmentation and strict access rules, and record a time-limited exception approved by the risk owner.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3806,7 +3806,7 @@
         ]
       },
       "explanation": "CSPM tools compare cloud account configurations against policies and best practices, flagging issues like public storage, excessive permissions, missing logging, and unencrypted resources.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3850,7 +3850,7 @@
         ]
       },
       "explanation": "Findings are identified, ranked, fixed, and then confirmed fixed before being reported as closed. The cycle then repeats with the next scan.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3871,7 +3871,7 @@
         "caseSensitive": false
       },
       "explanation": "CVSS v3.x bands are None (0.0), Low (0.1-3.9), Medium (4.0-6.9), High (7.0-8.9), and Critical (9.0-10.0). A score of 9.4 falls in the Critical range.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3909,7 +3909,7 @@
         "choiceId": "c"
       },
       "explanation": "Flow data such as NetFlow or IPFIX records conversation metadata (addresses, ports, protocol, byte counts and timing) and is far smaller than packet captures, making it the right tool for spotting large transfers over a long period. SNMP traps report device events, and SCAP is about configuration and vulnerability assessment.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3947,7 +3947,7 @@
         "choiceId": "b"
       },
       "explanation": "This is alert fatigue caused by false positives. Alert tuning, such as excluding the known backup behaviour or adjusting thresholds, restores the rule's usefulness without creating a blind spot. Disabling the rule would trade false positives for false negatives.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -3985,7 +3985,7 @@
         "choiceId": "d"
       },
       "explanation": "Only SNMPv3 adds authentication and encryption. SNMPv1 and v2c rely on community strings that cross the network in clear text. Syslog is a different protocol and would not satisfy an SNMP requirement.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4037,7 +4037,7 @@
         ]
       },
       "explanation": "A SIEM ingests and normalizes logs, correlates events, alerts and reports. Port mirroring is a network switch feature, and patching or encryption are handled by other tools.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4118,7 +4118,7 @@
         ]
       },
       "explanation": "Packet analyzers inspect traffic contents, vulnerability scanners find weaknesses, DLP watches sensitive data, syslog transports log messages, and SCAP provides machine-readable standards so tools can check configurations and vulnerabilities consistently.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4134,7 +4134,7 @@
         "value": false
       },
       "explanation": "Port mirroring only copies traffic from selected ports or VLANs to a monitoring port so a sensor or analyzer can inspect it. The original traffic is still delivered normally; blocking requires an inline device such as a firewall or IPS.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4172,7 +4172,7 @@
         "choiceId": "b"
       },
       "explanation": "Keeping old permissions after changing roles is privilege creep. Regular access reviews (recertification) by managers or resource owners are the standard detective control, combined with removing access as part of the role-change process.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4210,7 +4210,7 @@
         "choiceId": "c"
       },
       "explanation": "Delegated, scoped authorization with tokens is the purpose of OAuth. SAML exchanges XML assertions for single sign-on, and LDAP is a directory protocol. OpenID Connect can add identity information on top of OAuth when login is also needed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4248,7 +4248,7 @@
         "choiceId": "d"
       },
       "explanation": "Just-in-time privileged access removes standing admin rights and grants elevation only for a short, approved period, often through a privileged access management tool. Emergency access accounts serve a different purpose and should rarely be used.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4294,7 +4294,7 @@
         ]
       },
       "explanation": "FIDO2 security keys and passkeys use public-key cryptography tied to the legitimate site, so credentials captured by a fake site are useless. OTP codes (SMS or app) and simple push approvals can be phished or abused.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4375,7 +4375,7 @@
         ]
       },
       "explanation": "MAC relies on system-enforced labels and clearances, DAC lets owners decide, RBAC ties permissions to job roles, rule-based applies administrator-defined rules to everyone, and time-based limits access to defined windows.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4399,7 +4399,7 @@
         "caseSensitive": false
       },
       "explanation": "This is an emergency access, or break-glass, account. It exists for when normal administrative paths are unavailable, so its credentials are tightly protected and every use is alerted on and reviewed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4437,7 +4437,7 @@
         "choiceId": "b"
       },
       "explanation": "Desired state management defines how a system should look and continuously enforces it, correcting configuration drift such as a disabled firewall. This directly supports enforcing baselines.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4475,7 +4475,7 @@
         "choiceId": "a"
       },
       "explanation": "Guardrails bound what automation may do without a human, for example capping how many accounts can be disabled per minute, excluding critical accounts, or requiring approval above a threshold. Testing the logic before deployment would also have helped.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4513,7 +4513,7 @@
         "choiceId": "c"
       },
       "explanation": "Adding automated security checks to the continuous integration and continuous deployment pipeline catches problems before release, a practice often called shifting security left.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4565,7 +4565,7 @@
         ]
       },
       "explanation": "Automation aims to save time, enforce baselines, reduce downtime, improve productivity and enable more proactive work. It does not replace people, eliminate false positives, or remove the need for documentation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4634,7 +4634,7 @@
         ]
       },
       "explanation": "Agentic AI plans and takes multi-step actions with tools; a chatbot is a conversational interface; predictive analysis forecasts from history; AI-augmented baselines learn normal behaviour per entity and flag deviations.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4650,7 +4650,7 @@
         "value": false
       },
       "explanation": "Automation repeats whatever logic it is given, so a broken process simply produces errors faster and at larger scale. Process engineering, meaning defining and improving the process first, should come before automating it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4688,7 +4688,7 @@
         "choiceId": "b"
       },
       "explanation": "Tabletop exercises are discussion-only walk-throughs that test roles, decisions and communication at low cost and risk. Simulations and failover tests involve more realistic or live activity.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4726,7 +4726,7 @@
         "choiceId": "c"
       },
       "explanation": "Containment should limit spread without destroying evidence. Isolating the host (for example, through EDR network isolation) keeps it powered on so memory can be captured, following the order of volatility.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4764,7 +4764,7 @@
         "choiceId": "d"
       },
       "explanation": "Chain of custody records who handled each piece of evidence, when and for what purpose. Gaps can make evidence unreliable or inadmissible. Hashing the drive image complements this by proving the data did not change.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4808,7 +4808,7 @@
         ]
       },
       "explanation": "Preparation comes first, then identification, containment, eradication and recovery, and finally post-incident activities such as lessons learned and root cause analysis. Investigation and notification run alongside these steps as needed.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4855,7 +4855,7 @@
         ]
       },
       "explanation": "Identification draws on detections, internal advisories such as staff reports, external advisories from vendors, governments or researchers, and proactive threat hunting. Restoration and lessons learned belong to later phases.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4878,7 +4878,7 @@
         "caseSensitive": false
       },
       "explanation": "Root cause analysis looks past the symptom (malware ran) to the underlying reason (an unmanaged, unpatched server). Fixing the root cause, such as improving asset inventory, prevents recurrence.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4916,7 +4916,7 @@
         "choiceId": "a"
       },
       "explanation": "With dynamic addressing, the DHCP lease history tells you which device held an address at a given time. Authentication logs can then link that device to a user.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4954,7 +4954,7 @@
         "choiceId": "c"
       },
       "explanation": "Fileless and injected malware lives in memory, so a memory dump captured before shutdown is the key artifact. It is also the most volatile, which is why it is collected first.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -4992,7 +4992,7 @@
         "choiceId": "b"
       },
       "explanation": "Hash comparison verifies integrity: any change to the image would produce a different hash. It complements, but does not replace, chain of custody documentation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5038,7 +5038,7 @@
         ]
       },
       "explanation": "Aggregating by target account and by source reveals the pattern: password spraying tries a few common passwords against many accounts, while brute force hammers one account. Never discard successful logons, as they reveal whether the attack succeeded.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5119,7 +5119,7 @@
         ]
       },
       "explanation": "Physical access logs show presence, EDR telemetry shows process activity, flow data shows traffic volumes between hosts, email headers reveal the sending path, and only a packet capture shows the actual contents of traffic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5135,7 +5135,7 @@
         "value": false
       },
       "explanation": "A normal file copy captures only active files. It misses deleted files, slack space and unallocated space, and it can change metadata such as access times. A bit-level image, taken through a write blocker and verified by hash, captures the entire drive.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5173,7 +5173,7 @@
         "choiceId": "b"
       },
       "explanation": "Standards translate policy goals into precise, testable requirements. Naming an algorithm, key length, and verification schedule makes this a standard. The policy above it might simply say that sensitive data must be encrypted at rest.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5211,7 +5211,7 @@
         "choiceId": "c"
       },
       "explanation": "The disaster recovery plan is the technical part of resilience: restoring infrastructure, applications, and data. The business continuity plan is broader and keeps critical functions running, often with non-technical workarounds, while recovery is under way.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5249,7 +5249,7 @@
         "choiceId": "d"
       },
       "explanation": "A vulnerability disclosure policy gives external researchers a safe, clear channel for reporting flaws, describes what testing is in scope, and sets expectations for acknowledgement and remediation.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5295,7 +5295,7 @@
         ]
       },
       "explanation": "Benchmarks, advisories, implementation guides, and reference architectures are sources of good practice. They guide decisions but do not bind staff until the organization turns them into its own standards, baselines, or procedures.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5364,7 +5364,7 @@
         ]
       },
       "explanation": "Policies say what must be achieved and why; procedures say exactly how a task is done; guidelines offer recommended practice; and a baseline is a configuration standard describing the minimum secure state for a type of system.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5380,7 +5380,7 @@
         "value": true
       },
       "explanation": "A clean desk policy reduces the chance that visitors, cleaners, or other staff see or take sensitive information left unattended. It typically covers paper documents, removable media, notes with passwords, and unlocked screens.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5418,7 +5418,7 @@
         "choiceId": "d"
       },
       "explanation": "SLE equals asset value times exposure factor, and ALE equals SLE times ARO. A once-in-ten-years event has an ARO of 0.1, so the expected yearly loss is $4,000.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5456,7 +5456,7 @@
         "choiceId": "a"
       },
       "explanation": "Buying insurance transfers the financial burden of a risk. It does not transfer accountability; the company still suffers reputational harm and remains responsible to its customers and regulators.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5494,7 +5494,7 @@
         "choiceId": "b"
       },
       "explanation": "Controls rarely remove a risk completely. The leftover, residual risk is compared with the organization's risk appetite; if it is still too high, more treatment is needed, and otherwise the residual risk is formally accepted.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5540,7 +5540,7 @@
         ]
       },
       "explanation": "Quantitative analysis supports cost/benefit decisions by putting risk in financial terms, but it depends on good data. Qualitative analysis is quicker and works when data is scarce, at the cost of being more subjective.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5584,7 +5584,7 @@
         ]
       },
       "explanation": "You cannot assess risk to assets you have not identified, so the cycle starts with the inventory and ownership. Threats and weaknesses are then identified, risks are analyzed and scored, a treatment is chosen, and the register is reviewed regularly as conditions change, which feeds the next round of identification.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5606,7 +5606,7 @@
         "caseSensitive": false
       },
       "explanation": "ALE = SLE x ARO. The annualized rate of occurrence is how many times per year an event is expected, so an event every four years has an ARO of 0.25.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5644,7 +5644,7 @@
         "choiceId": "c"
       },
       "explanation": "When requirements are fully specified and the main question is price, an RFQ is the right tool. RFIs explore the market, and RFPs ask vendors to design and price a solution.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5682,7 +5682,7 @@
         "choiceId": "d"
       },
       "explanation": "Using an MSA avoids renegotiating legal terms for every engagement. Each SOW under it spells out scope, deliverables, schedule, and price for one piece of work.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5720,7 +5720,7 @@
         "choiceId": "a"
       },
       "explanation": "Without a right-to-audit clause, a vendor can refuse inspection. Many large providers instead offer independent attestation reports, which is why reviewing those reports, and their scope, is also part of vendor monitoring.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5767,7 +5767,7 @@
         ]
       },
       "explanation": "Monitoring continues for the life of the relationship: tracking service levels, keeping an accurate inventory of vendors, periodically assessing them, and reviewing attestations or test results. RFIs and EOIs belong to the selection phase.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5848,7 +5848,7 @@
         ]
       },
       "explanation": "SLAs carry contractual service commitments, SLOs are the individual measurable targets, NDAs protect confidential information, MOUs record intent, and SOWs define a particular piece of work.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5864,7 +5864,7 @@
         "value": false
       },
       "explanation": "Testing systems you do not own requires written authorization from the owner and agreed rules of engagement covering scope, timing, and methods. Being a customer does not grant permission to attack a provider's infrastructure; many providers publish specific testing policies.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5902,7 +5902,7 @@
         "choiceId": "c"
       },
       "explanation": "The retailer is the controller because it determines why and how customer data is used. The email platform is a processor acting on the retailer's instructions. Controllers remain primarily responsible for compliance, and contracts with processors should reflect that.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5940,7 +5940,7 @@
         "choiceId": "d"
       },
       "explanation": "Once litigation is reasonably anticipated, relevant data must be preserved. Automated retention jobs that would delete it must be suspended for that data, because destroying it can lead to court sanctions.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -5978,7 +5978,7 @@
         "choiceId": "a"
       },
       "explanation": "Non-compliance can cost more than fines. Losing a license or authorization can stop an organization from doing business in that area at all, and it usually brings financial and reputational damage too.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6025,7 +6025,7 @@
         ]
       },
       "explanation": "Common privacy rights include correction, erasure, restriction, and objection to processing. They are not absolute: legal holds and retention laws can require an organization to keep data despite a request.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6094,7 +6094,7 @@
         ]
       },
       "explanation": "Acknowledgements record awareness; attestations make a formal claim of compliance and carry accountability. Opt-in requires affirmative consent before processing, while opt-out assumes consent until the person declines.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6110,7 +6110,7 @@
         "value": true
       },
       "explanation": "Anti-money laundering and counter-terrorism financing training helps employees, especially in finance-related roles, spot suspicious transactions and customer behavior, perform required checks, and escalate concerns correctly without alerting the subject.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6148,7 +6148,7 @@
         "choiceId": "b"
       },
       "explanation": "Known-environment testing gives the tester complete information so they can test thoroughly and efficiently. Unknown-environment testing better simulates an outside attacker, and partially known testing sits in between.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6186,7 +6186,7 @@
         "choiceId": "a"
       },
       "explanation": "Passive reconnaissance uses public and third-party sources, so the target is unlikely to detect it. Active reconnaissance, such as scanning or banner grabbing, touches the target's systems and can be logged.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6224,7 +6224,7 @@
         "choiceId": "c"
       },
       "explanation": "A gap analysis is a common first step before certification. It shows where the organization falls short so it can remediate before the independent third-party audit.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6270,7 +6270,7 @@
         ]
       },
       "explanation": "The Diamond Model links adversary, capability, infrastructure, and victim for each event so analysts can pivot between them. Weaponization belongs to the Cyber Kill Chain, and persistence is an ATT&CK tactic.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6319,7 +6319,7 @@
         ]
       },
       "explanation": "The Lockheed Martin Cyber Kill Chain runs reconnaissance, weaponization, delivery, exploitation, installation, command and control, and finally actions on objectives. Defenders aim to break the chain as early as possible.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6335,7 +6335,7 @@
         "value": false
       },
       "explanation": "Management makes an assertion, such as \"all terminated users are disabled within 24 hours,\" but the auditor's job is to gather evidence, for example by sampling terminations, to test whether the assertion is true.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6373,7 +6373,7 @@
         "choiceId": "d"
       },
       "explanation": "Corrective training responds to a specific mistake. Delivering it quickly and constructively helps the lesson stick and keeps people willing to report their own errors.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6411,7 +6411,7 @@
         "choiceId": "b"
       },
       "explanation": "Business email compromise relies on convincing payment-change requests. Verifying through a separate, previously known contact method is the most effective procedural defense.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6449,7 +6449,7 @@
         "choiceId": "c"
       },
       "explanation": "Behavioral metrics such as phishing report rates, click rates, and time-to-report show whether the program reduces risk. Completion rates are still useful for compliance evidence but do not measure effectiveness.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6495,7 +6495,7 @@
         ]
       },
       "explanation": "Unknown USB devices are a classic attack vector, and malicious cables exist that look normal. Staff should use approved media only and hand anything found to security rather than connecting it.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6564,7 +6564,7 @@
         ]
       },
       "explanation": "An LMS handles assignment and tracking at scale, a self-service portal offers guidance on demand, one-to-one sessions suit sensitive or corrective coaching, and one-to-many formats reach large audiences quickly.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -6580,7 +6580,7 @@
         "value": true
       },
       "explanation": "OPSEC focuses on protecting individual pieces of information that seem unimportant alone but help an attacker build a convincing pretext or plan physical access when combined.",
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     }
   ]

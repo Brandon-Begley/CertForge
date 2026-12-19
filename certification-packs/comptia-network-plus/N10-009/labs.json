@@ -23,7 +23,7 @@
           "prefix-from-mask"
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -39,7 +39,7 @@
         "minPrefix": 16,
         "maxPrefix": 30
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -60,7 +60,7 @@
           "same-subnet"
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -73,7 +73,7 @@
       "difficulty": 2,
       "instructions": "Convert octets between decimal, binary and hexadecimal: the skill underneath subnetting and IPv6.",
       "params": {},
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -86,7 +86,7 @@
       "difficulty": 2,
       "instructions": "Shorten and expand IPv6 addresses and recognise address types by their prefix.",
       "params": {},
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -204,7 +204,7 @@
         ],
         "reverseQuestion": "Which protocol uses port {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -246,7 +246,7 @@
         ],
         "reverseQuestion": "Which protocol is IP protocol number {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -342,7 +342,7 @@
         ],
         "reverseQuestion": "Which of these belongs at {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -392,7 +392,7 @@
           }
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -426,7 +426,7 @@
         ],
         "reverseQuestion": "Which IEEE standard is {answer}?"
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     },
     {
@@ -485,7 +485,7 @@
           }
         ]
       },
-      "reviewStatus": "draft",
+      "reviewStatus": "reviewed",
       "origin": "ai_generated"
     }
   ]
