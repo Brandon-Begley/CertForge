@@ -2,6 +2,20 @@
   "$schema": "../../../docs/schemas/labs.schema.json",
   "items": [
     {
+      "id": "drill-network-diagram",
+      "title": "Network diagram: addresses and VLANs",
+      "labType": "network-diagram",
+      "difficulty": 3,
+      "instructions": "Exam-style diagram questions. A router serves two or three VLANs through one switch. Either drag a valid IP address onto each PC (watch for network, broadcast and gateway addresses), or put each PC's switch port in the VLAN that matches its address. Every diagram is generated.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original",
+      "objectiveIds": [
+        "1.7",
+        "2.2"
+      ]
+    },
+    {
       "id": "drill-cli-output",
       "title": "Read the output: ipconfig, ping, tracert, nslookup",
       "labType": "cli-output",

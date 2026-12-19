@@ -8,7 +8,7 @@
       "examCode": "220-1201",
       "name": "CompTIA A+ Core 1",
       "vendor": "CompTIA",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "description": "Study pack for the CompTIA A+ Core 1 (220-1201) exam: mobile devices, networking, hardware, virtualization and cloud, and hardware and network troubleshooting. Original, community-maintained content mapped to the published exam objectives.",
       "contentNote": "Lessons, questions, flashcards and drills drafted with AI; all 466 items reviewed by a person.",
       "counts": {
@@ -19,9 +19,9 @@
         "resources": 68
       },
       "archive": {
-        "url": "packs/comptia-a-plus-core-1-220-1201-0.4.0.zip",
-        "sha256": "f1cc5f580c17f40d98a2a97184f0dc0c48b4f8f38e887138d2bda578ba77d2c8",
-        "bytes": 177602
+        "url": "packs/comptia-a-plus-core-1-220-1201-0.5.0.zip",
+        "sha256": "344d14e95686ab738a39d7499cbd6f158581d16c61ec873f1c41e6af22316ac6",
+        "bytes": 177768
       }
     },
     {
@@ -50,7 +50,7 @@
       "examCode": "N10-009",
       "name": "CompTIA Network+",
       "vendor": "CompTIA",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "description": "Study pack for the CompTIA Network+ N10-009 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
       "contentNote": "Lessons, questions, flashcards, glossary and drills drafted with AI; all 635 items reviewed by a person.",
       "counts": {
@@ -61,9 +61,9 @@
         "resources": 94
       },
       "archive": {
-        "url": "packs/comptia-network-plus-n10-009-0.8.0.zip",
-        "sha256": "00113dc8ae91eeec4ca475d6f8c89c53f41077dcf20e38cdc3566a0c9f1dbbd2",
-        "bytes": 216650
+        "url": "packs/comptia-network-plus-n10-009-0.9.0.zip",
+        "sha256": "1191a436508616b58ca41ecc46c2d438374202a3e2bd48ef7f6a80c6ecb99180",
+        "bytes": 216825
       }
     },
     {

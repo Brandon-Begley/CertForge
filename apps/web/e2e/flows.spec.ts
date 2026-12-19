@@ -542,6 +542,28 @@ test("drills: command output and firewall rules show an exhibit and explain the 
   await expect(page.getByLabel("Exhibit")).toContainText("Packet:");
 });
 
+test("drills: network diagram, filled by tapping items then places, checked with per-PC reasons", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/drills");
+  await page.getByRole("link", { name: /Network diagram/ }).click();
+  await page.getByRole("button", { name: "Start drill" }).click();
+  const board = page.getByRole("group", { name: "Network diagram" });
+  await expect(board).toContainText("R1");
+  await expect(board).toContainText("SW1");
+  const tray = page.getByRole("group", { name: "Items to place" });
+  const places = board.getByRole("button");
+  const n = await places.count();
+  expect(n).toBe(4);
+  for (let i = 0; i < n; i++) {
+    await tray.getByRole("button").first().click();
+    await places.nth(i).click();
+  }
+  await expect(page.getByRole("button", { name: "Check" })).toBeEnabled();
+  await page.screenshot({ path: `${SHOTS}/app-desktop-drill-diagram.png` });
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.getByRole("status").filter({ hasText: /Correct|Not quite/ })).toContainText(/PC1 /);
+});
+
 test("admin creates an invitation", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/admin/registration");

@@ -1,5 +1,5 @@
 "use client";
-import { checkAnswer, generateRound, type CheckResult, type LabTypeName, type Problem, type Response } from "@certforge/drills";
+import { checkAnswer, generateRound, wrongSlots, type CheckResult, type LabTypeName, type Problem, type Response } from "@certforge/drills";
 import { Check, RotateCcw, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -7,15 +7,27 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { OrderingInput } from "../../practice/ordering-input";
 import { recordLabRound } from "../actions";
+import { DiagramBoard } from "./diagram-board";
 
-type Draft = { kind: "text"; value: string } | { kind: "choice"; index: number | null } | { kind: "order"; order: string[] };
+type Draft =
+  | { kind: "text"; value: string }
+  | { kind: "choice"; index: number | null }
+  | { kind: "order"; order: string[] }
+  | { kind: "assign"; placements: Record<string, string | null> };
 
 const emptyDraft = (p: Problem): Draft =>
-  p.kind === "text" ? { kind: "text", value: "" } : p.kind === "choice" ? { kind: "choice", index: null } : { kind: "order", order: p.items.map((_, i) => `s${i}`) };
+  p.kind === "text"
+    ? { kind: "text", value: "" }
+    : p.kind === "choice"
+      ? { kind: "choice", index: null }
+      : p.kind === "assign"
+        ? { kind: "assign", placements: {} }
+        : { kind: "order", order: p.items.map((_, i) => `s${i}`) };
 
 function toResponse(p: Problem, d: Draft): Response | null {
   if (d.kind === "text") return d.value.trim() ? { kind: "text", value: d.value } : null;
   if (d.kind === "choice") return d.index === null ? null : { kind: "choice", index: d.index };
+  if (d.kind === "assign") return p.kind === "assign" && p.slots.every((s) => d.placements[s.id]) ? { kind: "assign", placements: d.placements } : null;
   if (p.kind !== "order") return null;
   return { kind: "order", items: d.order.map((id) => p.items[Number(id.slice(1))]!) };
 }
@@ -209,6 +221,16 @@ export function DrillRunner({ labKey, labType, params, sizes }: { labKey: string
         />
       ) : null}
 
+      {problem.kind === "assign" && draft.kind === "assign" ? (
+        <DiagramBoard
+          problem={problem}
+          placements={draft.placements}
+          onChange={(placements) => setDraft({ kind: "assign", placements })}
+          locked={!!result}
+          wrong={result ? wrongSlots(problem, draft.placements) : []}
+        />
+      ) : null}
+
       {result ? (
         <div className={cn("flex flex-col gap-2 rounded-xl border-l-4 bg-surface-2 px-4 py-3", result.correct ? "border-success" : "border-danger")} role="status">
           <p className="text-[15px] font-medium">{result.correct ? "Correct" : "Not quite"}</p>
@@ -217,6 +239,13 @@ export function DrillRunner({ labKey, labType, params, sizes }: { labKey: string
             <p className="text-[14px]">
               Answer: <span className="font-mono">{problem.answer}</span>
             </p>
+          ) : null}
+          {problem.kind === "assign" ? (
+            <ul className="flex list-disc flex-col gap-1 pl-5 text-[14px] text-text-2">
+              {problem.slots.map((s) => (
+                <li key={s.id}>{problem.slotExplanations[s.id]}</li>
+              ))}
+            </ul>
           ) : null}
           <p className="whitespace-pre-line text-[14px] text-text-2">{problem.explanation}</p>
         </div>

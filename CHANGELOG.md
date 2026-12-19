@@ -5,6 +5,9 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Network diagram drills** (Network+ 0.9.0, A+ Core 1 0.5.0): a generated router, switch and PCs. Drag or
+  tap a valid address onto each PC, or put each switch port in the right VLAN; wrong places are marked with
+  the right answer and a reason per PC.
 - **Exam-style drills:** "Read the output" (ipconfig, ping, tracert and nslookup output with one fault to
   find) and "Firewall rules" (which ACL rule handles a packet), generated fresh each time with the reasoning
   shown. Network+ 0.8.0, A+ Core 1 0.4.0, Security+ 0.4.0.

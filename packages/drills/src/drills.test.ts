@@ -12,6 +12,16 @@ const ip = (s: string) => toInt(s)!;
 function rightAnswer(p: Problem): Response {
   if (p.kind === "choice") return { kind: "choice", index: p.answerIndex };
   if (p.kind === "order") return { kind: "order", items: p.answer };
+  if (p.kind === "assign") {
+    const used = new Set<string>();
+    const placements: Record<string, string | null> = {};
+    for (const s of p.slots) {
+      const pickId = p.accepted[s.id]!.find((x) => p.reusable || !used.has(x))!;
+      used.add(pickId);
+      placements[s.id] = pickId;
+    }
+    return { kind: "assign", placements };
+  }
   return { kind: "text", value: p.answer };
 }
 

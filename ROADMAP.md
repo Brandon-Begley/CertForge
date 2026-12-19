@@ -81,7 +81,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ☐ Teams, Matrix; quiet hours
 - ◐ PWA: installable (manifest, icons, service worker for push); ☐ offline shell
 
-## Phase 5: Labs and interactive practice ◐
+## Phase 5: Labs and interactive practice ✅ (device placement still open)
 
 - ✅ Drills (built-in lab types; packs only supply data): subnetting, binary/hex conversion and IPv6, with
   generated problems and calculated answers that show the working; fact recall (ports, OSI, commands,
@@ -91,7 +91,10 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
   fault to diagnose) and firewall rules (first-match ACLs); answers calculated and tested against independent
   parsing of the exhibit
 - ✅ Drill rounds feed readiness (model 1.1: mastery evidence for the drill's objectives, never the gates)
-- ☐ Topology/diagram questions (drag devices, assign VLANs and addresses)
+- ✅ Network diagram drills (2026-12-19): drag or tap valid IP addresses onto PCs (with network, broadcast,
+  gateway and out-of-range traps) or set switch-port VLANs to match addressing; generated, answers checked
+  against the drawn diagram
+- ☐ Device-placement diagrams (which device goes where) as pack-authored drills
 
 ## Phase 6: Identity and operations ☐
 

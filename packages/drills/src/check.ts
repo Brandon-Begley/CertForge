@@ -63,5 +63,27 @@ export function checkAnswer(problem: Problem, response: Response): CheckResult {
       return {
         correct: response.kind === "order" && response.items.length === problem.answer.length && response.items.every((x, i) => x === problem.answer[i]),
       };
+    case "assign": {
+      if (response.kind !== "assign") return { correct: false };
+      const wrong = wrongSlots(problem, response.placements);
+      const right = problem.slots.length - wrong.length;
+      return wrong.length === 0 ? { correct: true } : { correct: false, note: `${right} of ${problem.slots.length} placed correctly.` };
+    }
   }
+}
+
+/** Slot ids whose placement is missing, not accepted, or (when items can't repeat) used twice. */
+export function wrongSlots(problem: Extract<Problem, { kind: "assign" }>, placements: Record<string, string | null>): string[] {
+  const used = new Map<string, number>();
+  for (const s of problem.slots) {
+    const v = placements[s.id];
+    if (v) used.set(v, (used.get(v) ?? 0) + 1);
+  }
+  return problem.slots
+    .filter((s) => {
+      const v = placements[s.id];
+      if (!v || !(problem.accepted[s.id] ?? []).includes(v)) return true;
+      return !problem.reusable && (used.get(v) ?? 0) > 1;
+    })
+    .map((s) => s.id);
 }

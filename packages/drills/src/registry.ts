@@ -3,6 +3,7 @@ import { CONVERSION_KINDS, conversionProblem, SUBNET_TASKS, subnetProblem } from
 import { IPV6_TASKS, ipv6Problem } from "./ipv6";
 import { shuffle, shuffleChanged } from "./rng";
 import { CLI_SCENARIOS, cliProblem, firewallProblem } from "./troubleshoot";
+import { TOPOLOGY_TASKS, topologyProblem } from "./topology";
 import type { Problem, Rng } from "./types";
 
 const short = z.string().trim().min(1).max(200);
@@ -23,6 +24,8 @@ export const ipv6Params = z.object({ tasks: z.array(z.enum(IPV6_TASKS)).min(1).d
 export const cliParams = z.object({ scenarios: z.array(z.enum(CLI_SCENARIOS)).min(1).default([...CLI_SCENARIOS]) }).strict();
 
 export const firewallParams = z.object({}).strict();
+
+export const topologyParams = z.object({ tasks: z.array(z.enum(TOPOLOGY_TASKS)).min(1).default([...TOPOLOGY_TASKS]) }).strict();
 
 /** Fact recall: "Which port does {prompt} use?" with the other items' answers as distractors. */
 export const recallParams = z
@@ -72,7 +75,7 @@ const repeat = (count: number, make: (id: string) => Problem): Problem[] => {
   const seen = new Set<string>();
   for (let i = 0; out.length < count && i < count * 20; i++) {
     const p = make(`p${out.length + 1}`);
-    const key = `${p.prompt}\n${p.exhibit ?? ""}`;
+    const key = `${p.prompt}\n${p.exhibit ?? ""}\n${p.kind === "assign" ? JSON.stringify(p.diagram) : ""}`;
     if (seen.has(key)) continue;
     seen.add(key);
     out.push(p);
@@ -112,6 +115,12 @@ export const LAB_TYPES = {
     computed: true,
     params: firewallParams,
     generate: (rng, _p, count) => repeat(count, (id) => firewallProblem(rng, id)),
+  }),
+  "network-diagram": define({
+    title: "Network diagram",
+    computed: true,
+    params: topologyParams,
+    generate: (rng, p, count) => repeat(count, (id) => topologyProblem(rng, p.tasks, id)),
   }),
   recall: define({
     title: "Fact drill",
