@@ -1,6 +1,7 @@
 import "server-only";
 import { computeStreak, dailySeries, daysBetween, localDateKey, dayOfWeek } from "@certforge/core";
 import type { LearningStatus } from "@certforge/database";
+import { isLabType, LAB_TYPES } from "@certforge/drills";
 import { computeReadiness, readinessTrend, type ReadinessInput, type ReadinessReport } from "@certforge/readiness-engine";
 import { cache } from "react";
 import { db } from "./db";
@@ -168,7 +169,14 @@ export async function readinessEvidence(study: ActiveStudy): Promise<Omit<Readin
     where: { enrollmentId: study.enrollment.id },
     select: { score: true, answeredAt: true, question: { select: { key: true, difficulty: true, reviewStatus: true, objectives: { select: { objective: { select: { key: true } } } } } } },
   });
-  const [mockExams, reviews] = await Promise.all([mockEvidence(study.enrollment.id), reviewEvidence(study.enrollment.id)]);
+  const [mockExams, reviews, rounds] = await Promise.all([
+    mockEvidence(study.enrollment.id),
+    reviewEvidence(study.enrollment.id),
+    db().labRound.findMany({
+      where: { enrollmentId: study.enrollment.id, lab: { retiredAt: null } },
+      select: { id: true, correct: true, total: true, finishedAt: true, lab: { select: { labType: true, objectiveKeys: true, reviewStatus: true } } },
+    }),
+  ]);
   return {
     domains: study.domains.map((d) => ({ id: d.key, title: d.title, weight: d.weight, objectiveIds: d.objectives.map((o) => o.key) })),
     attempts: attemptRows.map((a) => ({
@@ -178,6 +186,14 @@ export async function readinessEvidence(study: ActiveStudy): Promise<Omit<Readin
       answeredAt: a.answeredAt,
       difficulty: a.question.difficulty,
       reviewed: a.question.reviewStatus === "reviewed",
+    })),
+    drillRounds: rounds.map((r) => ({
+      roundId: r.id,
+      objectiveIds: r.lab.objectiveKeys,
+      correct: r.correct,
+      total: r.total,
+      finishedAt: r.finishedAt,
+      reviewed: r.lab.reviewStatus === "reviewed" || (isLabType(r.lab.labType) && LAB_TYPES[r.lab.labType].computed),
     })),
     mockExams,
     reviews,

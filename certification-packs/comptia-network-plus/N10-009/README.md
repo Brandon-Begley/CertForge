@@ -1,6 +1,6 @@
 # CompTIA Network+ (N10-009) pack
 
-Status: **community content** (v0.7.0). Run `pnpm packs:validate` for the current coverage report.
+Status: **community content** (v0.8.0). Run `pnpm packs:validate` for the current coverage report.
 
 - Exam outline: 5 domains, 25 objectives, learning paths.
 - 88 links to Professor Messer's free N10-009 videos (linked, never copied; each checked on 2026-12-17).

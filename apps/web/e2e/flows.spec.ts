@@ -322,6 +322,23 @@ test("mock exam: timed, resumable after a reload, handed in when time runs out, 
   await expect(page.getByText(/Recency-weighted average of your last 1 qualifying mock exam/)).toBeVisible();
 });
 
+test("diagnostic: one question per objective; missed objectives are listed with links; not a mock score", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/practice?mode=mock");
+  await page.getByText(/^Diagnostic: 25 questions/).click();
+  await expect(page.getByText(/one question from every objective/)).toBeVisible();
+  await page.getByRole("button", { name: "Start the clock" }).click();
+  const exam = page.getByRole("dialog", { name: "Mock exam" });
+  await expect(exam.getByText("Question 1", { exact: false }).first()).toBeVisible();
+  // Hand in blank: every objective's question counts as missed, so all of them are listed.
+  await exam.getByRole("button", { name: "Hand in or leave this exam" }).click();
+  await page.getByRole("button", { name: "Hand in", exact: true }).last().click();
+  await expect(page.getByRole("heading", { name: "Diagnostic result" })).toBeVisible({ timeout: 30_000 });
+  await expect(page.getByRole("heading", { name: /^Start with these 25 objectives$/ })).toBeVisible();
+  await expect(page.locator("div").filter({ has: page.getByRole("heading", { name: /^Start with these/ }) }).last().getByRole("link", { name: /^1\.1 / })).toHaveAttribute("href", "/learn/1.1");
+  await expect(page.getByText(/Diagnostics don't count as a mock exam score/)).toBeVisible();
+});
+
 test("flashcards: your own card comes first, ratings reschedule, keyboard works, and reviews persist", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/flashcards");
@@ -507,6 +524,22 @@ test("video plays in the app and counts as watched once most of it has played (f
   await expect(item.getByRole("status")).toContainText(/Watched \(\d+% played in the app\)/, { timeout: 20_000 });
   await page.reload();
   await expect(page.getByText("watched in the app").first()).toBeVisible();
+});
+
+test("drills: command output and firewall rules show an exhibit and explain the answer", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/drills");
+  await page.getByRole("link", { name: /Read the output/ }).click();
+  await page.getByRole("button", { name: "Start drill" }).click();
+  await expect(page.getByLabel("Exhibit")).toContainText(/C:\\> (ipconfig|ping|tracert|nslookup)/);
+  await page.locator("label").filter({ has: page.locator('input[name="choice"]') }).first().click();
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.getByRole("status").filter({ hasText: /Correct|Not quite/ })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/app-desktop-drill-cli.png`, fullPage: true });
+  await page.goto("/drills");
+  await page.getByRole("link", { name: /Firewall rules/ }).click();
+  await page.getByRole("button", { name: "Start drill" }).click();
+  await expect(page.getByLabel("Exhibit")).toContainText("Packet:");
 });
 
 test("admin creates an invitation", async ({ page }) => {

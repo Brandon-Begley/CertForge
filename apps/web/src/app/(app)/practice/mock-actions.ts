@@ -30,6 +30,8 @@ export interface MockResult {
   counted: boolean;
   unseenCount: number;
   questionCount: number;
+  /** Diagnostics only: objectives whose question was missed or left blank, in exam order. */
+  weakObjectives?: Array<{ key: string; title: string }>;
 }
 
 async function payload(exam: { id: string; questionIds: string[]; deadlineAt: Date; timeLimitSec: number; unseenCount: number }): Promise<MockStart> {
@@ -45,9 +47,9 @@ async function openExam(study: ActiveStudy) {
   });
 }
 
-export async function startMockExam(input: { size: "short" | "full" }): Promise<MockStart | { error: string }> {
+export async function startMockExam(input: { size: "diagnostic" | "short" | "full" }): Promise<MockStart | { error: string }> {
   const user = await requireUser();
-  const size = z.enum(["short", "full"]).safeParse(input?.size);
+  const size = z.enum(["diagnostic", "short", "full"]).safeParse(input?.size);
   if (!size.success) return { error: "Choose a length." };
   const study = await getActiveStudy(user.id);
   if (!study) return { error: "Choose a certification first." };
@@ -56,18 +58,24 @@ export async function startMockExam(input: { size: "short" | "full" }): Promise<
     where: { packRowId: study.pack.id, retiredAt: null },
     select: {
       id: true,
-      objectives: { select: { objective: { select: { domain: { select: { key: true } } } } }, take: 1 },
+      objectives: { select: { objective: { select: { key: true, domain: { select: { key: true } } } } }, take: 1 },
       attempts: { where: { enrollmentId: study.enrollment.id }, orderBy: { answeredAt: "desc" }, take: 1, select: { answeredAt: true } },
     },
   });
   const option = mockSizes(study, pool.length).find((o) => o.key === size.data);
   if (!option || option.questions === 0) return { error: "There aren't enough questions for a mock exam yet." };
 
-  const selection = selectMockQuestions(
-    pool.map((q) => ({ id: q.id, domainKey: q.objectives[0]?.objective.domain.key ?? "", lastAnsweredAt: q.attempts[0]?.answeredAt ?? null })),
-    study.domains.map((d) => ({ key: d.key, weight: d.weight })),
-    option.questions,
-  );
+  const diagnostic = size.data === "diagnostic";
+  const selection = diagnostic
+    ? selectDiagnostic(
+        pool.map((q) => ({ id: q.id, objectiveKey: q.objectives[0]?.objective.key ?? "", seen: q.attempts.length > 0 })),
+        study.domains.flatMap((d) => d.objectives.map((o) => o.key)),
+      )
+    : selectMockQuestions(
+        pool.map((q) => ({ id: q.id, domainKey: q.objectives[0]?.objective.domain.key ?? "", lastAnsweredAt: q.attempts[0]?.answeredAt ?? null })),
+        study.domains.map((d) => ({ key: d.key, weight: d.weight })),
+        option.questions,
+      );
   const now = Date.now();
   const timeLimitSec = option.minutes * 60;
   // Starting a new exam abandons any unfinished one (it was never submitted, so it never counts).
@@ -77,6 +85,7 @@ export async function startMockExam(input: { size: "short" | "full" }): Promise<
       questionIds: selection.questionIds,
       questionCount: selection.questionIds.length,
       unseenCount: selection.unseenCount,
+      diagnostic,
       timeLimitSec,
       deadlineAt: new Date(now + timeLimitSec * 1000),
     },
@@ -118,7 +127,7 @@ export async function submitMockExam(input: z.infer<typeof submitSchema>): Promi
   const answers = new Map(parsed.data.answers.map((a) => [a.questionId, a.response]));
   const rows = await db().packQuestion.findMany({
     where: { id: { in: exam.questionIds } },
-    select: { id: true, revision: true, data: true, objectives: { select: { objectiveId: true, objective: { select: { domain: { select: { key: true, title: true } } } } } } },
+    select: { id: true, revision: true, data: true, objectives: { select: { objectiveId: true, objective: { select: { key: true, title: true, domain: { select: { key: true, title: true } } } } } } },
   });
   const byId = new Map(rows.map((r) => [r.id, r]));
   const feedback: Array<AnswerFeedback | null> = [];
@@ -126,6 +135,7 @@ export async function submitMockExam(input: z.infer<typeof submitSchema>): Promi
   const domains = new Map<string, { key: string; title: string; points: number; count: number }>();
   let points = 0;
   let answered = 0;
+  const weak: Array<{ key: string; title: string }> = [];
   for (const id of exam.questionIds) {
     const row = byId.get(id);
     if (!row) {
@@ -144,9 +154,11 @@ export async function submitMockExam(input: z.infer<typeof submitSchema>): Promi
       points += f.score;
       dRow.points += f.score;
       answered += 1;
+      if (f.score < 1 && row.objectives[0]) weak.push({ key: row.objectives[0].objective.key, title: row.objectives[0].objective.title });
     } else {
       feedback.push(null);
       revealed.push(reveal(questionSchema.parse(row.data)));
+      if (row.objectives[0]) weak.push({ key: row.objectives[0].objective.key, title: row.objectives[0].objective.title });
     }
     domains.set(dRow.key, dRow);
   }
@@ -162,8 +174,25 @@ export async function submitMockExam(input: z.infer<typeof submitSchema>): Promi
     score,
     late,
     // Mirrors the readiness model: on time, and at least half the questions new to the learner.
-    counted: !late && exam.questionCount > 0 && exam.unseenCount / exam.questionCount >= 0.5,
+    counted: !exam.diagnostic && !late && exam.questionCount > 0 && exam.unseenCount / exam.questionCount >= 0.5,
     unseenCount: exam.unseenCount,
     questionCount: exam.questionCount,
+    ...(exam.diagnostic ? { weakObjectives: weak } : {}),
   };
+}
+
+/** One question per objective, in objective order: a new one where possible, else one already seen. */
+function selectDiagnostic(pool: Array<{ id: string; objectiveKey: string; seen: boolean }>, objectiveKeys: string[]) {
+  const ids: string[] = [];
+  let unseenCount = 0;
+  for (const key of objectiveKeys) {
+    const mine = pool.filter((q) => q.objectiveKey === key);
+    if (!mine.length) continue;
+    const fresh = mine.filter((q) => !q.seen);
+    const from = fresh.length ? fresh : mine;
+    const q = from[Math.floor(Math.random() * from.length)]!;
+    ids.push(q.id);
+    if (!q.seen) unseenCount++;
+  }
+  return { questionIds: ids, unseenCount };
 }

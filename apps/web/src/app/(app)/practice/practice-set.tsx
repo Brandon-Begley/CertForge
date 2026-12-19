@@ -27,7 +27,7 @@ interface Slot {
 }
 
 export interface MockOptions {
-  sizes: Array<{ key: "short" | "full"; label: string; questions: number; minutes: number }>;
+  sizes: Array<{ key: "diagnostic" | "short" | "full"; label: string; questions: number; minutes: number }>;
   /** An exam still running (e.g. after a reload): seconds left. */
   resumable: number | null;
 }
@@ -54,10 +54,10 @@ export function PracticeSet({ objectives, initialObjective, certification, mock 
   const [reviewOnlyWrong, setReviewOnlyWrong] = useState(false);
   const headingRef = useRef<HTMLDivElement>(null);
   const isMock = Boolean(mock);
-  const [mockSize, setMockSize] = useState<"short" | "full">(mock?.sizes[0]?.key ?? "short");
+  const [mockSize, setMockSize] = useState<"diagnostic" | "short" | "full">(mock?.sizes.find((o) => o.key === "short")?.key ?? mock?.sizes[0]?.key ?? "short");
   const [examId, setExamId] = useState<string | null>(null);
   const [deadline, setDeadline] = useState(0);
-  const [mockOutcome, setMockOutcome] = useState<{ late: boolean; counted: boolean; unseenCount: number; questionCount: number } | null>(null);
+  const [mockOutcome, setMockOutcome] = useState<{ late: boolean; counted: boolean; unseenCount: number; questionCount: number; weakObjectives?: Array<{ key: string; title: string }> } | null>(null);
   const finishing = useRef(false);
 
   const domainOf = useMemo(() => new Map(objectives.map((o) => [o.key, o])), [objectives]);
@@ -157,7 +157,7 @@ export function PracticeSet({ objectives, initialObjective, certification, mock 
         return;
       }
       setSlots(slots.map((s, i) => ({ ...s, feedback: r.feedback[i] ?? null, revealed: r.revealed[i] ?? null })));
-      setMockOutcome({ late: r.late, counted: r.counted, unseenCount: r.unseenCount, questionCount: r.questionCount });
+      setMockOutcome({ late: r.late, counted: r.counted, unseenCount: r.unseenCount, questionCount: r.questionCount, weakObjectives: r.weakObjectives });
       setElapsed(Math.floor((Date.now() - startedAt) / 1000));
       setPhase("results");
       window.scrollTo({ top: 0 });
@@ -222,6 +222,11 @@ export function PracticeSet({ objectives, initialObjective, certification, mock 
               </div>
             </fieldset>
           )}
+          {mockSize === "diagnostic" ? (
+            <p className="rounded-xl border border-border bg-surface-2 px-4 py-3 text-[14px] text-text-2">
+              <strong className="font-medium text-text">Diagnostic:</strong> one question from every objective, to find your weak areas at the start. Afterwards you get a list of the objectives you missed, each linking to its lesson. It doesn&apos;t count as a mock exam score; your answers still count as practice.
+            </p>
+          ) : null}
           <ul className="flex list-disc flex-col gap-1 pl-5 text-[14px] text-text-2">
             <li>The clock starts now and keeps running even if you close the page. Keep this page open: when the clock reaches zero, your answers are handed in automatically.</li>
             <li>You can move between questions and flag them. Unanswered questions count as wrong.</li>
@@ -319,7 +324,7 @@ export function PracticeSet({ objectives, initialObjective, certification, mock 
       <div className="mx-auto flex max-w-[960px] flex-col gap-6">
         <div className={cn("flex flex-col items-center gap-3 rounded-3xl px-6 py-8 text-center", strong ? "cfx-feature" : "cfx-card")}>
           {strong ? <BadgeArt className="size-24" /> : <CompassArt className="size-24" />}
-          <h1 className="text-[24px] font-semibold tracking-tight">{isMock ? "Mock exam result" : strong ? "Strong set" : pct >= 50 ? "Good progress" : "Now you know where to focus"}</h1>
+          <h1 className="text-[24px] font-semibold tracking-tight">{isMock ? (mockOutcome?.weakObjectives ? "Diagnostic result" : "Mock exam result") : strong ? "Strong set" : pct >= 50 ? "Good progress" : "Now you know where to focus"}</h1>
           <p className={cn("text-[44px] leading-none font-semibold tabular", !strong && "text-text")}>{pct}%</p>
           <p className={cn("max-w-md text-[15px]", strong ? "text-white" : "text-text-2")}>
             {strong
@@ -342,9 +347,32 @@ export function PracticeSet({ objectives, initialObjective, certification, mock 
         </div>
 
         {error ? <p role="alert" className="text-[14px] text-[#ff8a87]">Some answers could not be saved: {error}</p> : null}
+        {mockOutcome?.weakObjectives ? (
+          <div className="cfx-card flex flex-col gap-3 p-5">
+            <h3 className="text-[16px] font-semibold">{mockOutcome.weakObjectives.length ? `Start with these ${mockOutcome.weakObjectives.length} objectives` : "No weak spots found"}</h3>
+            {mockOutcome.weakObjectives.length ? (
+              <ul className="flex flex-col divide-y divide-border">
+                {mockOutcome.weakObjectives.map((o) => (
+                  <li key={o.key}>
+                    <a href={`/learn/${encodeURIComponent(o.key)}`} className="flex min-h-11 items-center justify-between gap-3 py-2 text-[14px] hover:text-accent">
+                      <span>
+                        <span className="font-medium">{o.key}</span> {o.title}
+                      </span>
+                      <ArrowRight className="size-4 shrink-0 text-text-3" aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="text-[14px] text-text-2">You answered every objective&apos;s question correctly. One question each is a small sample, so keep practising, but no objective stands out as weak.</p>
+            )}
+          </div>
+        ) : null}
         {mockOutcome ? (
           <p role="status" className="cfx-card px-5 py-4 text-[14px] text-text-2">
-            {mockOutcome.late
+            {mockOutcome.weakObjectives
+              ? "Diagnostics don't count as a mock exam score in your readiness. Your answers count as practice for each objective."
+              : mockOutcome.late
               ? "This exam was handed in after time ran out, so it isn't counted towards your readiness."
               : mockOutcome.counted
                 ? `Counted towards your readiness: ${mockOutcome.unseenCount} of ${mockOutcome.questionCount} questions were new to you.`

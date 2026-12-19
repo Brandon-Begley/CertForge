@@ -123,3 +123,25 @@ describe("estimated readiness", () => {
     expect(old.objectives[0]!.evidence).toBeLessThan(fresh.objectives[0]!.evidence);
   });
 });
+
+describe("drill rounds", () => {
+  const now = new Date("2026-12-19T12:00:00Z");
+  const domains = [{ id: "1.0", title: "D1", weight: 100, objectiveIds: ["1.1", "1.2"] }];
+  const round = (i: number, correct: number, reviewed = true) => ({ roundId: `r${i}`, objectiveIds: ["1.1"], correct, total: 10, finishedAt: now, reviewed });
+
+  it("add mastery evidence to their objectives, but do not count as distinct questions", () => {
+    const r = computeReadiness({ now, domains, attempts: [], mockExams: [], reviews: [], drillRounds: [round(1, 9), round(2, 10)] });
+    const o = r.objectives.find((x) => x.objectiveId === "1.1")!;
+    expect(o.mastery).not.toBeNull();
+    expect(o.mastery!).toBeCloseTo((1.9 + 1) / (2 + 2), 5); // Beta prior: two strong rounds -> 72.5%
+    expect(r.evidence.distinctQuestions).toBe(0);
+    expect(r.status).toBe("insufficient_evidence");
+  });
+
+  it("weak drill rounds pull an objective down; unreviewed fact drills count half", () => {
+    const strong = computeReadiness({ now, domains, attempts: [], mockExams: [], reviews: [], drillRounds: [round(1, 2), round(2, 3)] });
+    expect(strong.objectives.find((x) => x.objectiveId === "1.1")!.mastery!).toBeLessThan(0.4);
+    const unreviewed = computeReadiness({ now, domains, attempts: [], mockExams: [], reviews: [], drillRounds: [round(1, 9, false), round(2, 9, false)] });
+    expect(unreviewed.objectives.find((x) => x.objectiveId === "1.1")!.evidence).toBeCloseTo(1, 5);
+  });
+});

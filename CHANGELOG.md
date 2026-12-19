@@ -5,6 +5,12 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Exam-style drills:** "Read the output" (ipconfig, ping, tracert and nslookup output with one fault to
+  find) and "Firewall rules" (which ACL rule handles a packet), generated fresh each time with the reasoning
+  shown. Network+ 0.8.0, A+ Core 1 0.4.0, Security+ 0.4.0.
+- **Drills count toward readiness** (model 1.1): each round adds evidence to its objectives' mastery.
+- **Diagnostic test** (Practice → Mock exam → Diagnostic): one question per objective, then a list of the
+  objectives you missed with links to them. It does not count as a mock exam score.
 - **Certification badges:** every certification shows a CertForge-made badge (its short mark, such as N+, A+ 1
   or S+, on a colour per vendor) in setup, the certification switcher, Home, Study, the certification
   pages and the catalog. These are deliberately not vendor logos, which are trademarks CertForge has no

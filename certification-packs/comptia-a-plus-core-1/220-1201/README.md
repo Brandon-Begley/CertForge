@@ -1,6 +1,6 @@
 # CompTIA A+ Core 1 (220-1201) pack
 
-Status: **community content, reviewed by the maintainer (2026-12-19)** (v0.3.0). Run `pnpm packs:validate` for coverage.
+Status: **community content, reviewed by the maintainer (2026-12-19)** (v0.4.0). Run `pnpm packs:validate` for coverage.
 
 - Exam outline: 5 domains, 27 objectives, verified against CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024)
   (titles compared word for word on 2026-12-18).

@@ -48,7 +48,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
   page (2026-12-17); all 25 objective titles verified word for word against the official N10-009 exam
   objectives (V9, document version 6.0) on 2026-12-18.
 
-## Phase 2: Study content and practice ☐
+## Phase 2: Study content and practice ✅ (review workflow still open)
 
 - ✅ Curated resource links per objective, with watched tracking (Network+: 88 free videos)
 - ✅ Lesson reader (sanitised Markdown) with "read" tracking; glossary (204 terms, in search and on each objective)
@@ -63,9 +63,9 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 
 - ✅ Pack catalog: "Add a certification" with one-click, checksum-verified installs (`pnpm packs:catalog`)
 
-## Phase 3: Assessment and readiness ☐
+## Phase 3: Assessment and readiness ✅
 
-- ✅ Timed mock exams (domain-weighted selection, unseen-first, auto hand-in, resumable, feed readiness). A separate diagnostic exam is still ☐.
+- ✅ Timed mock exams (domain-weighted selection, unseen-first, auto hand-in, resumable, feed readiness). A diagnostic (one question per objective, lists weak objectives; not counted as a mock score) ✅ (2026-12-19).
 - ✅ Flashcards with spaced repetition (FSRS-7 via ts-fsrs): 250 pack cards (AI-drafted, AI fact-checked, reviewed by the maintainer), your own cards, daily new-card limit, feeds the retention component of readiness
 - ✅ Readiness from real evidence, with a trend chart (replayed from the evidence each day had, so no stored snapshots and no gaps)
 - ✅ Personal study plan from exam date, study days, domain weights and weak areas, with a pace check
@@ -87,7 +87,11 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
   generated problems and calculated answers that show the working; fact recall (ports, OSI, commands,
   RAID, crypto…) and put-in-order (troubleshooting, malware removal, incident response). 28 drills across
   the four packs; rounds are saved.
-- ☐ CLI output reading, topology/diagram questions; drill results feeding readiness
+- ✅ Exam-style drills (2026-12-19): read the output (generated ipconfig, ping, tracert, nslookup with one
+  fault to diagnose) and firewall rules (first-match ACLs); answers calculated and tested against independent
+  parsing of the exhibit
+- ✅ Drill rounds feed readiness (model 1.1: mastery evidence for the drill's objectives, never the gates)
+- ☐ Topology/diagram questions (drag devices, assign VLANs and addresses)
 
 ## Phase 6: Identity and operations ☐
 

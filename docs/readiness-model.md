@@ -30,6 +30,12 @@ For each answer, weight = recency × difficulty × repeat × review, where:
   little evidence.
 - **Review:** questions not marked `reviewed` in the pack count 0.5.
 
+**Drill rounds** (model 1.1) also count toward the objectives a drill covers: one round of 10 problems
+weighs as much as one fresh question (shorter rounds count proportionally), with the same recency half-life;
+fact drills nobody has reviewed count 0.5, and calculated drills (subnetting, command output, firewall rules)
+count as reviewed. Each round counts as one piece of evidence toward the 2-distinct rule below. Rounds never
+count toward the 25-question or coverage minimums, so drills alone cannot unlock a score.
+
 An objective is *assessed* once it has at least 2.0 total weight from at least 2 distinct questions.
 Mastery = (weighted correct + 1) / (weight + 2): a Beta(1,1) prior that pulls sparse evidence toward 50%.
 Domain mastery is the mean across assessed objectives, and overall mastery is weighted by the exam's domain

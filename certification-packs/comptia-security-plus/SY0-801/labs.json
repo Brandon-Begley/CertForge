@@ -2,6 +2,20 @@
   "$schema": "../../../docs/schemas/labs.schema.json",
   "items": [
     {
+      "id": "drill-firewall-rules",
+      "title": "Firewall rules: which rule wins?",
+      "labType": "firewall-rules",
+      "difficulty": 3,
+      "instructions": "An access control list is read from the top and the first matching rule wins; anything not allowed falls to the final deny. Work out which rule handles each packet and whether it gets through. Rule sets are generated, so there is always a new one.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original",
+      "objectiveIds": [
+        "3.2",
+        "4.1"
+      ]
+    },
+    {
       "id": "drill-secure-ports",
       "title": "Ports for secure and common services",
       "labType": "recall",

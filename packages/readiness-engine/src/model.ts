@@ -5,7 +5,7 @@
  * Pure function: evidence in, explainable report out. No I/O.
  */
 
-export const READINESS_MODEL_VERSION = "1.0.0";
+export const READINESS_MODEL_VERSION = "1.1.0";
 
 export interface ReadinessModelConfig {
   weights: { mastery: number; mock: number; retention: number; coverage: number };
@@ -21,6 +21,8 @@ export interface ReadinessModelConfig {
   repeatAttemptWeight: number;
   /** Weight of attempts on content that has not been human-reviewed. */
   unreviewedContentWeight: number;
+  /** Mastery evidence of one drill round of 10 problems, relative to one fresh question attempt. */
+  drillRoundWeight: number;
   /** A mock exam counts only if at least this share of its questions were unseen. */
   minMockUnseenShare: number;
   /** Minimum retention observations (flashcard reviews + delayed re-tests). */
@@ -38,6 +40,7 @@ export const DEFAULT_MODEL: ReadinessModelConfig = {
   recencyHalfLifeDays: 30,
   repeatAttemptWeight: 0.3,
   unreviewedContentWeight: 0.5,
+  drillRoundWeight: 1,
   minMockUnseenShare: 0.5,
   minRetentionObservations: 20,
   delayedRecallDays: 7,
@@ -65,6 +68,20 @@ export interface QuestionAttemptInput {
   inMockExam?: boolean;
 }
 
+/**
+ * A finished drill round. Rounds add to objective mastery (never to the distinct-question count or
+ * coverage gates, so drills alone cannot unlock a score).
+ */
+export interface DrillRoundInput {
+  roundId: string;
+  objectiveIds: string[];
+  correct: number;
+  total: number;
+  finishedAt: Date;
+  /** False for fact drills nobody has reviewed; calculated drills count as reviewed. */
+  reviewed: boolean;
+}
+
 export interface MockExamInput {
   completedAt: Date;
   /** 0–1 raw share of points earned. */
@@ -86,6 +103,8 @@ export interface ReadinessInput {
   now: Date;
   domains: DomainInput[];
   attempts: QuestionAttemptInput[];
+  /** Optional for callers that predate drills. */
+  drillRounds?: DrillRoundInput[];
   mockExams: MockExamInput[];
   reviews: RetentionReviewInput[];
 }
@@ -175,6 +194,22 @@ export function computeReadiness(input: ReadinessInput, config: ReadinessModelCo
       cur.w += w;
       cur.ws += w * clamp01(a.score);
       cur.questions.add(a.questionId);
+      acc.set(oid, cur);
+    }
+  }
+
+  // --- Drill rounds: extra mastery evidence for their objectives ---------------------------------
+  for (const r of input.drillRounds ?? []) {
+    if (r.total <= 0) continue;
+    const ageDays = Math.max(0, (input.now.getTime() - r.finishedAt.getTime()) / DAY);
+    const recency = Math.pow(0.5, ageDays / config.recencyHalfLifeDays);
+    const w = recency * config.drillRoundWeight * Math.min(1, r.total / 10) * (r.reviewed ? 1 : config.unreviewedContentWeight);
+    for (const oid of r.objectiveIds) {
+      if (!objectiveToDomain.has(oid)) continue;
+      const cur = acc.get(oid) ?? { w: 0, ws: 0, questions: new Set<string>() };
+      cur.w += w;
+      cur.ws += w * clamp01(r.correct / r.total);
+      cur.questions.add(`drill:${r.roundId}`);
       acc.set(oid, cur);
     }
   }

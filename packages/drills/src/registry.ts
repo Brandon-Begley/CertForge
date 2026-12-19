@@ -2,6 +2,7 @@ import { z } from "zod";
 import { CONVERSION_KINDS, conversionProblem, SUBNET_TASKS, subnetProblem } from "./ipv4";
 import { IPV6_TASKS, ipv6Problem } from "./ipv6";
 import { shuffle, shuffleChanged } from "./rng";
+import { CLI_SCENARIOS, cliProblem, firewallProblem } from "./troubleshoot";
 import type { Problem, Rng } from "./types";
 
 const short = z.string().trim().min(1).max(200);
@@ -18,6 +19,10 @@ export const subnettingParams = z
 export const conversionParams = z.object({ kinds: z.array(z.enum(CONVERSION_KINDS)).min(1).default([...CONVERSION_KINDS]) }).strict();
 
 export const ipv6Params = z.object({ tasks: z.array(z.enum(IPV6_TASKS)).min(1).default([...IPV6_TASKS]) }).strict();
+
+export const cliParams = z.object({ scenarios: z.array(z.enum(CLI_SCENARIOS)).min(1).default([...CLI_SCENARIOS]) }).strict();
+
+export const firewallParams = z.object({}).strict();
 
 /** Fact recall: "Which port does {prompt} use?" with the other items' answers as distractors. */
 export const recallParams = z
@@ -67,8 +72,9 @@ const repeat = (count: number, make: (id: string) => Problem): Problem[] => {
   const seen = new Set<string>();
   for (let i = 0; out.length < count && i < count * 20; i++) {
     const p = make(`p${out.length + 1}`);
-    if (seen.has(p.prompt)) continue;
-    seen.add(p.prompt);
+    const key = `${p.prompt}\n${p.exhibit ?? ""}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
     out.push(p);
   }
   return out;
@@ -94,6 +100,18 @@ export const LAB_TYPES = {
     computed: true,
     params: ipv6Params,
     generate: (rng, p, count) => repeat(count, (id) => ipv6Problem(rng, p.tasks, id)),
+  }),
+  "cli-output": define({
+    title: "Read the output",
+    computed: true,
+    params: cliParams,
+    generate: (rng, p, count) => repeat(count, (id) => cliProblem(rng, p.scenarios, id)),
+  }),
+  "firewall-rules": define({
+    title: "Firewall rules",
+    computed: true,
+    params: firewallParams,
+    generate: (rng, _p, count) => repeat(count, (id) => firewallProblem(rng, id)),
   }),
   recall: define({
     title: "Fact drill",

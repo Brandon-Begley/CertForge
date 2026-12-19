@@ -144,6 +144,14 @@ export function DrillRunner({ labKey, labType, params, sizes }: { labKey: string
       <div className="h-1.5 overflow-hidden rounded-full bg-surface-2" aria-hidden="true">
         <div className="h-full rounded-full bg-brand transition-[width]" style={{ width: `${(index / problems.length) * 100}%` }} />
       </div>
+      {problem.exhibit ? (
+        <figure className="m-0">
+          <figcaption className="sr-only">Exhibit</figcaption>
+          <pre tabIndex={0} aria-label="Exhibit" className="max-h-[420px] overflow-auto rounded-xl border border-border bg-[#0b0d12] p-4 font-mono text-[12.5px] leading-[1.45] whitespace-pre text-[#d7dde8]">
+            {problem.exhibit}
+          </pre>
+        </figure>
+      ) : null}
       <h2 className="text-[18px] font-medium leading-snug" id="drill-prompt">
         {problem.prompt}
       </h2>

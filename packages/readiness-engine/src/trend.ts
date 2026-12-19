@@ -21,6 +21,7 @@ export function readinessTrend(input: Omit<ReadinessInput, "now">, instants: Dat
         now: at,
         domains: input.domains,
         attempts: input.attempts.filter((a) => a.answeredAt.getTime() <= t),
+        drillRounds: (input.drillRounds ?? []).filter((r) => r.finishedAt.getTime() <= t),
         mockExams: input.mockExams.filter((m) => m.completedAt.getTime() <= t),
         reviews: input.reviews.filter((r) => r.reviewedAt.getTime() <= t),
       },

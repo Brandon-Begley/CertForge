@@ -642,6 +642,8 @@ model MockExam {
   late          Boolean    @default(false)
   /// [{ key, title, points, count }]
   domainScores  Json?
+  /// A diagnostic: one question per objective, to find weak areas at the start.
+  diagnostic    Boolean    @default(false)
 
   @@index([enrollmentId, submittedAt])
   @@map("mock_exam")

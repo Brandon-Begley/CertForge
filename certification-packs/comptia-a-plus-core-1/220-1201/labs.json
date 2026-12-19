@@ -2,6 +2,19 @@
   "$schema": "../../../docs/schemas/labs.schema.json",
   "items": [
     {
+      "id": "drill-cli-output",
+      "title": "Read the output: ipconfig, ping, tracert, nslookup",
+      "labType": "cli-output",
+      "difficulty": 3,
+      "instructions": "Each question shows real-looking command output with one problem in it. Find the clue (an APIPA address, a gateway on the wrong network, an empty DNS line, where a tracert stops) and pick the diagnosis. Every output is generated, so there is always a new one.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "original",
+      "objectiveIds": [
+        "5.5"
+      ]
+    },
+    {
       "id": "drill-ports",
       "title": "Ports and protocols",
       "labType": "recall",

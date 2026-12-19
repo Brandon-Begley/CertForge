@@ -18,6 +18,8 @@ interface ProblemBase {
   /** Unique within a round. */
   id: string;
   prompt: string;
+  /** Preformatted exhibit shown above the question (command output, a rule table). */
+  exhibit?: string;
   /** Worked explanation shown after answering. */
   explanation: string;
 }
