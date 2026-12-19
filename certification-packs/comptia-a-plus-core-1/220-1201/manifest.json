@@ -1,0 +1,165 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "comptia-a-plus-core-1",
+  "name": "CompTIA A+ Core 1",
+  "description": "Study pack for the CompTIA A+ Core 1 (220-1201) exam: mobile devices, networking, hardware, virtualization and cloud, and hardware and network troubleshooting. Original, community-maintained content mapped to the published exam objectives.",
+  "vendor": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/"
+  },
+  "certification": {
+    "name": "CompTIA A+",
+    "level": "Core"
+  },
+  "exam": {
+    "code": "220-1201",
+    "revision": "V15",
+    "status": "current",
+    "launchDate": "2025-03-25",
+    "retirementNote": "No fixed date published; CompTIA page says \"Usually three years after launch (estimated 2028)\". Predecessor 220-1101 retired 2025-09-25 (English) per third-party reports, not confirmed on a CompTIA...",
+    "durationMinutes": 90,
+    "maxQuestions": 90,
+    "questionFormats": [
+      "multiple-choice",
+      "performance-based"
+    ],
+    "passingScore": {
+      "score": 675,
+      "scaleMin": 100,
+      "scaleMax": 900
+    },
+    "officialUrl": "https://www.comptia.org/en-us/certifications/a/core-1-v15/",
+    "verification": {
+      "status": "verified",
+      "source": "https://www.comptia.org/en-us/certifications/a/core-1-v15/ (exam details) and CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024)",
+      "checkedAt": "2026-12-18"
+    }
+  },
+  "version": "0.1.0",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by CompTIA. CompTIA and A+ are trademarks of CompTIA, Inc. Practice content in this pack is original and is not taken from any CompTIA exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "09a7b7cd1197b40d6d18ef0ce6825fe7c1c8882c1acf0c7c363626b3a913bbcd"
+    },
+    "README.md": {
+      "sha256": "ab9a471565f6a76b51a5f1ed1a7e4221af3695e499a4b6177bc6405748d9a74e"
+    },
+    "attribution.json": {
+      "sha256": "156dba7cedb84eea4ab00a347ecc77b001e0017f58900e2fb87e6957a23eb291"
+    },
+    "flashcards.json": {
+      "sha256": "80a93265c2b8f3709b30bdd31f99de7b41d60d6c45ac8c681ee2a01efe4a5855"
+    },
+    "labs.json": {
+      "sha256": "9a7bfd81f95d8bb2ad609854c9e3a05e99b7b0e4edeedb12ce9aacf90c07a5bc"
+    },
+    "lessons.json": {
+      "sha256": "c36ef8d1102049109814948e54101a3f5781d1ab06c9c3d0fac26e9c14649097"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "18574724a3f06a0b7f2776daa7d87bf94e5310939618f7f3c9a9038a14f3923f"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "351b5f0383878743169aed16fe9168aa16426b15f5e29d74dfe8ada962ac77d4"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "84cd34be05e9565359244796e5daabf91b727dd2ae7f130bb50d1b095678d083"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "8e95a51ca8719bd961b7fbcc194146df6c47cefc8cf26e91bad03a3a4c152969"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "7318bb4d06f66b3f84ae59ee36578158aac1ef8197357483305c0d606e1ef4c2"
+    },
+    "lessons/lesson-2-3.md": {
+      "sha256": "570b17934bf4373a4aef29931a52c9dfc23f18596162328f49282de019cb0914"
+    },
+    "lessons/lesson-2-4.md": {
+      "sha256": "46cb8f238c044885cc3b4bf271d4563c72acea5144aa978e3443b8b1cfc835f1"
+    },
+    "lessons/lesson-2-5.md": {
+      "sha256": "3a6b200ccf41d8fba6f35f3b987bb87c9ca5498eaec1f7f7ff31d17e5657e297"
+    },
+    "lessons/lesson-2-6.md": {
+      "sha256": "75796a415f2a640b622bb27aadaee5c3783437f1fb6181bbbb2ea629ee464372"
+    },
+    "lessons/lesson-2-7.md": {
+      "sha256": "04674fed01c8a0fbd4d2e66bb700a720984cf70efb5c043a294410c372b69bd0"
+    },
+    "lessons/lesson-2-8.md": {
+      "sha256": "1fca4748b3004e0aba23e1a642fc451acdf34ec24034eb8f5aac13a07ba0df99"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "2ede73e990c87d75491c6843a691b25063dac953b44162440c2f1833abdb5596"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "0b7713c211511da52e21961b7ad3b2e39a7eab9a7a764c2024a61977dd6e2515"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "6919254032e79c94a28ffdf801b2cb3b05308d2916a946bdea6f61508be04fca"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "94d9cb6574393b258807da13fed54b8a71ab67f14481d3ca6002582187737947"
+    },
+    "lessons/lesson-3-5.md": {
+      "sha256": "e93994b053de68d599e0d64c5b200fb3bac751a95a22c69ad957088f950b9c77"
+    },
+    "lessons/lesson-3-6.md": {
+      "sha256": "f3157147691c5befc1315e32045085f9ce52af3639f9fee8342689f80aa7deed"
+    },
+    "lessons/lesson-3-7.md": {
+      "sha256": "5ef53e437b1b1cc174710a57ecb04b3552540257f4e362b173689c01581377c1"
+    },
+    "lessons/lesson-3-8.md": {
+      "sha256": "a608cd844420fc8d72692dd2010427e1b654fa630ee6e7dfffe19cfc3c52c782"
+    },
+    "lessons/lesson-4-1.md": {
+      "sha256": "fa80278b20365411001366d2abdfc0b54c03758d9735075192e3819e73850af2"
+    },
+    "lessons/lesson-4-2.md": {
+      "sha256": "8cd1716f8a82da65e0fa221c13cb1cc4a23fad49a1b87eb8c8a720c7205b766d"
+    },
+    "lessons/lesson-5-1.md": {
+      "sha256": "2545eb716bcbb10c0eba084ba5191c594f51a0d7c1b5e1d14ba90e4e2345da03"
+    },
+    "lessons/lesson-5-2.md": {
+      "sha256": "b7aa3f4fb05d8d2f17706bc1d326dbf8cdbd1acf4dc18343572827bf4b9f46b2"
+    },
+    "lessons/lesson-5-3.md": {
+      "sha256": "fe96b1f7397e4aa404fc69a87f7a2aec0bcef2728125090fcea0a8ad8b8e05b4"
+    },
+    "lessons/lesson-5-4.md": {
+      "sha256": "1e6ae2f1accf7892329e5bf3149492f4e58bb6884fef6e92b402271deba8648c"
+    },
+    "lessons/lesson-5-5.md": {
+      "sha256": "4d090976d8cdeb0270920b1380084f41c5fd12fe0bbeecf12475a1d92f1c4cff"
+    },
+    "lessons/lesson-5-6.md": {
+      "sha256": "e35d56856ef4e7f63a49a0ac6a560a675275841ccdb684081ae3fa3ac9be29b4"
+    },
+    "objectives.json": {
+      "sha256": "96067f9927164b4fe3f86b1d1d07b87b2c1de2001378161d47610059b7a51f26"
+    },
+    "questions.json": {
+      "sha256": "fe801f41dda40ac0f491db7bbd2754c06631159fc4e96532400b69e3a1c1a57f"
+    },
+    "resources.json": {
+      "sha256": "a06197aa27ffa6c081145cf0749361cdd64a814e4783d2ab465a04a816617671"
+    }
+  }
+}

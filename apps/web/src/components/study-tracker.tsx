@@ -21,7 +21,7 @@ export function StudyTracker({
   initialMinutes,
   className,
 }: {
-  kind: "reading" | "practice" | "flashcards";
+  kind: "reading" | "practice" | "flashcards" | "lab";
   objectiveKey: string | null;
   enabled: boolean;
   initialMinutes: number;

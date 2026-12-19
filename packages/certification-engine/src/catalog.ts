@@ -1,3 +1,4 @@
+import { isLabType, LAB_TYPES } from "@certforge/drills";
 import type { CatalogEntry } from "@certforge/schemas";
 import { zipSync, type Zippable } from "fflate";
 import { createHash } from "node:crypto";
@@ -19,10 +20,12 @@ export function packArchive(files: PackFiles): Uint8Array {
 /** The catalog entry describing a validated pack and its archive. */
 export function catalogEntry(pack: ParsedPack, archive: Uint8Array, url: string): CatalogEntry {
   const m = pack.manifest;
-  const items = [...pack.lessons, ...pack.questions, ...pack.flashcards, ...pack.glossary];
+  // Calculated drills hold no facts to review; fact and sequence drills do.
+  const factDrills = pack.labs.filter((l) => !(isLabType(l.labType) && LAB_TYPES[l.labType].computed));
+  const items = [...pack.lessons, ...pack.questions, ...pack.flashcards, ...pack.glossary, ...factDrills];
   const ai = items.some((i) => i.origin === "ai_generated" || i.origin === "ai_assisted");
   const unreviewed = items.filter((i) => i.reviewStatus !== "reviewed").length;
-  const kinds = [pack.lessons.length && "lessons", pack.questions.length && "questions", pack.flashcards.length && "flashcards", pack.glossary.length && "glossary"].filter(Boolean).join(", ").replace(/, ([^,]*)$/, " and $1");
+  const kinds = [pack.lessons.length && "lessons", pack.questions.length && "questions", pack.flashcards.length && "flashcards", pack.glossary.length && "glossary", factDrills.length && "drills"].filter(Boolean).join(", ").replace(/, ([^,]*)$/, " and $1");
   return {
     id: m.id,
     examCode: m.exam.code,

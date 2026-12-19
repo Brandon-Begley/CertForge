@@ -2,6 +2,7 @@
  * Full validation of a certification pack held in memory.
  * Produces a report with errors (pack rejected) and warnings (pack accepted, shown to admins).
  */
+import { parseLabParams } from "@certforge/drills";
 import { APP_VERSION, compareSemver, sha256Hex } from "@certforge/core";
 import {
   manifestSchema,
@@ -237,6 +238,8 @@ export function validatePack(files: PackFiles, options: ValidateOptions = {}): V
   for (const lab of labs) {
     seen(labIds, lab.id, "labs.json", "lab");
     checkObjectiveRefs("labs.json", lab.id, lab.objectiveIds);
+    const params = parseLabParams(lab.labType, lab.params);
+    if (!params.ok) errors.push({ file: "labs.json", path: lab.id, message: params.error });
   }
 
   if (errors.length) return { ok: false, errors, warnings };

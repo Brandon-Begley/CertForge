@@ -1,0 +1,329 @@
+{
+  "$schema": "../../../docs/schemas/lessons.schema.json",
+  "items": [
+    {
+      "id": "lesson-1-1",
+      "revision": 1,
+      "title": "Mobile Device Hardware and Replacement",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "file": "lessons/lesson-1-1.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-2",
+      "revision": 1,
+      "title": "Mobile Accessories and Connectivity",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "file": "lessons/lesson-1-2.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-1-3",
+      "revision": 1,
+      "title": "Mobile Network Connectivity and App Support",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "file": "lessons/lesson-1-3.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-1",
+      "revision": 1,
+      "title": "Virtualization Concepts",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "file": "lessons/lesson-4-1.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-4-2",
+      "revision": 1,
+      "title": "Cloud Computing Concepts",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "file": "lessons/lesson-4-2.md",
+      "estimatedMinutes": 6,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-1",
+      "revision": 1,
+      "title": "TCP and UDP Ports and Protocols",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "file": "lessons/lesson-2-1.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-2",
+      "revision": 1,
+      "title": "Wireless Networking Technologies",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "file": "lessons/lesson-2-2.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-3",
+      "revision": 1,
+      "title": "Services Provided by Networked Hosts",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "file": "lessons/lesson-2-3.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-4",
+      "revision": 1,
+      "title": "DNS, DHCP, VLAN, and VPN Configuration",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "file": "lessons/lesson-2-4.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-5",
+      "revision": 1,
+      "title": "Networking Hardware Devices",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "file": "lessons/lesson-2-5.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-6",
+      "revision": 1,
+      "title": "SOHO IP Addressing and Configuration",
+      "objectiveIds": [
+        "2.6"
+      ],
+      "file": "lessons/lesson-2-6.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-7",
+      "revision": 1,
+      "title": "Internet Connection and Network Types",
+      "objectiveIds": [
+        "2.7"
+      ],
+      "file": "lessons/lesson-2-7.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-2-8",
+      "revision": 1,
+      "title": "Networking Tools",
+      "objectiveIds": [
+        "2.8"
+      ],
+      "file": "lessons/lesson-2-8.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-1",
+      "revision": 1,
+      "title": "Display types and attributes",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "file": "lessons/lesson-3-1.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-2",
+      "revision": 1,
+      "title": "Cables, connectors, and adapters",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "file": "lessons/lesson-3-2.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-3",
+      "revision": 1,
+      "title": "RAM form factors, generations, and channels",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "file": "lessons/lesson-3-3.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-4",
+      "revision": 1,
+      "title": "Storage devices and RAID",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "file": "lessons/lesson-3-4.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-5",
+      "revision": 1,
+      "title": "Motherboards, CPUs, firmware, and add-on cards",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "file": "lessons/lesson-3-5.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-6",
+      "revision": 1,
+      "title": "Choosing and installing a power supply",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "file": "lessons/lesson-3-6.md",
+      "estimatedMinutes": 6,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-7",
+      "revision": 1,
+      "title": "Deploying multifunction devices and printers",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "file": "lessons/lesson-3-7.md",
+      "estimatedMinutes": 6,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-3-8",
+      "revision": 1,
+      "title": "Printer maintenance by printer type",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "file": "lessons/lesson-3-8.md",
+      "estimatedMinutes": 6,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-1",
+      "revision": 1,
+      "title": "Troubleshooting Motherboards, RAM, CPUs, and Power",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "file": "lessons/lesson-5-1.md",
+      "estimatedMinutes": 8,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-2",
+      "revision": 1,
+      "title": "Troubleshooting Drives and RAID",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "file": "lessons/lesson-5-2.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-3",
+      "revision": 1,
+      "title": "Troubleshooting Video, Projectors, and Displays",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "file": "lessons/lesson-5-3.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-4",
+      "revision": 1,
+      "title": "Troubleshooting Mobile Devices",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "file": "lessons/lesson-5-4.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-5",
+      "revision": 1,
+      "title": "Troubleshooting Network Issues",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "file": "lessons/lesson-5-5.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "lesson-5-6",
+      "revision": 1,
+      "title": "Troubleshooting Printers",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "file": "lessons/lesson-5-6.md",
+      "estimatedMinutes": 7,
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

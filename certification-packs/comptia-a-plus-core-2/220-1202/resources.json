@@ -1,0 +1,905 @@
+{
+  "$schema": "../../../docs/schemas/resources.schema.json",
+  "items": [
+    {
+      "id": "messer-220-1202-course",
+      "title": "Professor Messer's free 220-1202 A+ Core 2 training course (all videos)",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/220-1202-training-course/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [],
+      "difficulty": "beginner",
+      "verifiedAt": "2026-12-18",
+      "notes": "Free video course. Linked, not embedded."
+    },
+    {
+      "id": "messer-operating-systems-overview-220-1202",
+      "title": "Operating Systems Overview",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/operating-systems-overview-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-file-systems-220-1202",
+      "title": "File Systems",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/file-systems-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-installing-operating-systems-220-1202",
+      "title": "Installing Operating Systems",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/installing-operating-systems-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-upgrading-windows-220-1202",
+      "title": "Upgrading Windows",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/upgrading-windows-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-an-overview-of-windows-220-1202",
+      "title": "An Overview of Windows",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/an-overview-of-windows-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-windows-features-220-1202",
+      "title": "Windows Features",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-features-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-task-manager-220-1202",
+      "title": "Task Manager",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/task-manager-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-the-microsoft-management-console-220-1202",
+      "title": "The Microsoft Management Console",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/the-microsoft-management-console-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-additional-windows-tools-220-1202",
+      "title": "Additional Windows Tools",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/additional-windows-tools-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-windows-command-line-tools-220-1202",
+      "title": "Windows Command Line Tools",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-command-line-tools-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-the-windows-network-command-line-220-1202",
+      "title": "The Windows Network Command Line",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/the-windows-network-command-line-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-the-windows-control-panel-220-1202",
+      "title": "The Windows Control Panel",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/the-windows-control-panel-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-windows-settings-220-1202",
+      "title": "Windows Settings",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-settings-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-windows-network-technologies-220-1202",
+      "title": "Windows Network Technologies",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-network-technologies-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-configuring-windows-firewall-220-1202",
+      "title": "Configuring Windows Firewall",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/configuring-windows-firewall-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-windows-ip-address-configuration-220-1202",
+      "title": "Windows IP Address Configuration",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-ip-address-configuration-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-windows-network-connections-220-1202",
+      "title": "Windows Network Connections",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-network-connections-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-macos-overview-220-1202",
+      "title": "macOS Overview",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/macos-overview-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-macos-system-preferences-220-1202",
+      "title": "macOS System Preferences",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/macos-system-preferences-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-macos-features-220-1202",
+      "title": "macOS Features",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/macos-features-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-linux-220-1202",
+      "title": "Linux",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/linux-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.9"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-linux-commands-part-1-220-1202",
+      "title": "Linux Commands Part 1",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/linux-commands-part-1-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.9"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-linux-commands-part-2-220-1202",
+      "title": "Linux Commands Part 2",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/linux-commands-part-2-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.9"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-installing-applications-220-1202",
+      "title": "Installing Applications",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/installing-applications-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.10"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-cloud-productivity-tools-220-1202",
+      "title": "Cloud Productivity Tools",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/cloud-productivity-tools-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.11"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-physical-security-220-1202",
+      "title": "Physical Security",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/physical-security-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-physical-access-security-220-1202",
+      "title": "Physical Access Security",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/physical-access-security-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-logical-security-220-1202",
+      "title": "Logical Security",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/logical-security-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-authentication-and-access-220-1202",
+      "title": "Authentication and Access",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/authentication-and-access-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-defender-antivirus-220-1202",
+      "title": "Defender Antivirus",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/defender-antivirus-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-windows-firewall-220-1202",
+      "title": "Windows Firewall",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-firewall-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-windows-security-settings-220-1202",
+      "title": "Windows Security Settings",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-security-settings-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-active-directory-220-1202",
+      "title": "Active Directory",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/active-directory-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-wireless-encryption-220-1202",
+      "title": "Wireless Encryption",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/wireless-encryption-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-authentication-methods-220-1202",
+      "title": "Authentication Methods",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/authentication-methods-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-malware-220-1202",
+      "title": "Malware",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/malware-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-anti-malware-tools-220-1202",
+      "title": "Anti-malware Tools",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/anti-malware-tools-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-social-engineering-220-1202",
+      "title": "Social Engineering",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/social-engineering-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-denial-of-service-220-1202",
+      "title": "Denial of Service",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/denial-of-service-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-on-path-attacks-220-1202",
+      "title": "On-Path Attacks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/on-path-attacks-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-zero-day-attacks-220-1202",
+      "title": "Zero-Day Attacks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/zero-day-attacks-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-password-attacks-220-1202",
+      "title": "Password Attacks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/password-attacks-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-insider-threats-220-1202",
+      "title": "Insider Threats",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/insider-threats-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-sql-injection-attacks-220-1202",
+      "title": "SQL Injection Attacks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/sql-injection-attacks-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-cross-site-scripting-220-1202",
+      "title": "Cross-site Scripting",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/cross-site-scripting-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-business-email-compromise-220-1202",
+      "title": "Business Email Compromise",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/business-email-compromise-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-supply-chain-attacks-220-1202",
+      "title": "Supply Chain Attacks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/supply-chain-attacks-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-security-vulnerabilities-220-1202",
+      "title": "Security Vulnerabilities",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/security-vulnerabilities-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-removing-malware-220-1202",
+      "title": "Removing Malware",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/removing-malware-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-security-best-practices-220-1202",
+      "title": "Security Best Practices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/security-best-practices-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-mobile-device-security-220-1202",
+      "title": "Mobile Device Security",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/mobile-device-security-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-data-destruction-220-1202",
+      "title": "Data Destruction",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/data-destruction-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.9"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-securing-a-soho-network-220-1202",
+      "title": "Securing a SOHO Network",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/securing-a-soho-network-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.10"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-browser-security-220-1202",
+      "title": "Browser Security",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/browser-security-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.11"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-windows-220-1202",
+      "title": "Troubleshooting Windows",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/troubleshooting-windows-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-mobile-devices-220-1202",
+      "title": "Troubleshooting Mobile Devices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/troubleshooting-mobile-devices-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-mobile-device-security-220-1202",
+      "title": "Troubleshooting Mobile Device Security",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/troubleshooting-mobile-device-security-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-security-issues-220-1202",
+      "title": "Troubleshooting Security Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/troubleshooting-security-issues-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-ticketing-systems-220-1202",
+      "title": "Ticketing Systems",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/ticketing-systems-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-asset-management-220-1202",
+      "title": "Asset Management",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/asset-management-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-document-types-220-1202",
+      "title": "Document Types",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/document-types-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-change-management-220-1202",
+      "title": "Change Management",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/change-management-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-managing-backups-220-1202",
+      "title": "Managing Backups",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/managing-backups-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-managing-electrostatic-discharge-220-1202",
+      "title": "Managing Electrostatic Discharge",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/managing-electrostatic-discharge-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-safety-procedures-220-1202",
+      "title": "Safety Procedures",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/safety-procedures-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-environmental-impacts-220-1202",
+      "title": "Environmental Impacts",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/environmental-impacts-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-incident-response-220-1202",
+      "title": "Incident Response",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/incident-response-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-privacy-licensing-and-policies-220-1202",
+      "title": "Privacy, Licensing, and Policies",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/privacy-licensing-and-policies-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-professionalism-220-1202",
+      "title": "Professionalism",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/professionalism-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-communication-220-1202",
+      "title": "Communication",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/communication-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-scripting-languages-220-1202",
+      "title": "Scripting Languages",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/scripting-languages-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-scripting-use-cases-220-1202",
+      "title": "Scripting Use Cases",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/scripting-use-cases-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-remote-access-220-1202",
+      "title": "Remote Access",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/remote-access-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.9"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-managing-ai-220-1202",
+      "title": "Managing AI",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/managing-ai-220-1202/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.10"
+      ],
+      "verifiedAt": "2026-12-18"
+    }
+  ]
+}

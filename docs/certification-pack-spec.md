@@ -9,10 +9,9 @@ same rules apply to bundled packs, uploaded packs and packs in CI.
 - Validator: `pnpm packs:validate [dir…]`. Hash helper: `pnpm packs:hash <dir>`
 - Decision record: [ADR-0005](adr/0005-declarative-packs.md)
 
-> **Status, honestly:** the format, validator and installer are implemented and tested. In Phase 1 the
-> installer stores the **manifest, domains, objectives, learning paths and coverage report**. Questions,
-> flashcards, lessons, resources, glossary, assessments and labs are validated in full, but the learner
-> features that use them arrive in later phases (see ROADMAP.md).
+> **Status:** the installer imports objectives, learning paths, lessons, questions, flashcards, resources,
+> glossary terms and drills, and the app uses all of them. `assessments.json` is validated but not used yet;
+> mock exams are built from the question pool (see ROADMAP.md).
 
 ## Layout
 
@@ -79,6 +78,22 @@ last answered it.
   whatever their claimed origin.
 - `resources[].verifiedAt` is required: the date someone opened the link and confirmed that it matches the
   title and description. Embeds are allowed only where the provider permits them (`youtube` today).
+
+## Drills (labs.json)
+
+Packs never ship code. A drill names a built-in **lab type** and gives it parameters, which are validated
+against that type when the pack is checked (`@certforge/drills`):
+
+| `labType` | Params | Notes |
+|---|---|---|
+| `subnetting` | `minPrefix`, `maxPrefix` (8–30), `tasks` (subset of network, broadcast, first-host, last-host, usable-hosts, mask, prefix-from-mask, same-subnet, subnets-for-hosts, subnet-count) | Generated problems; answers calculated |
+| `number-conversion` | `kinds` (dec-to-bin, bin-to-dec, dec-to-hex, hex-to-dec, bin-to-hex) | Generated |
+| `ipv6` | `tasks` (compress, expand, type) | Generated; RFC 5952 short form |
+| `recall` | `question` with `{prompt}`, optional `reverseQuestion` with `{answer}`, `items: [{prompt, answer, note?}]` (≥ 4 different answers) | Multiple choice; distractors are other items' answers, never a second correct one |
+| `sequence` | `sequences: [{question, steps (3–12, in order), note?}]` | Put in order |
+
+Generated drills hold no facts, so there is nothing to review; `recall` and `sequence` drills carry a
+`reviewStatus` like any other content.
 
 ## Markdown rules
 

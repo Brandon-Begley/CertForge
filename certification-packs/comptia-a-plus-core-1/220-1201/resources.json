@@ -1,0 +1,771 @@
+{
+  "$schema": "../../../docs/schemas/resources.schema.json",
+  "items": [
+    {
+      "id": "messer-220-1201-course",
+      "title": "Professor Messer's free 220-1201 A+ Core 1 training course (all videos)",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/220-1201-training-course/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [],
+      "difficulty": "beginner",
+      "verifiedAt": "2026-12-18",
+      "notes": "Free video course. Linked, not embedded."
+    },
+    {
+      "id": "messer-how-to-pass-your-a-plus-220-1101-and-220-1102-exams",
+      "title": "How to Pass Your A+ 220-1201 and 220-1202 Exams",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/how-to-pass-your-a-plus-220-1101-and-220-1102-exams/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-laptop-hardware-220-1201",
+      "title": "Laptop Hardware",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/laptop-hardware-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-connecting-mobile-devices-220-1201",
+      "title": "Connecting Mobile Devices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/connecting-mobile-devices-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-mobile-device-accessories-220-1201",
+      "title": "Mobile Device Accessories",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/mobile-device-accessories-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-mobile-device-networks-220-1201",
+      "title": "Mobile Device Networks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/mobile-device-networks-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-mobile-device-management-220-1201",
+      "title": "Mobile Device Management",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/mobile-device-management-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-introduction-to-ip-220-1201",
+      "title": "Introduction to IP",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/introduction-to-ip-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-common-ports-220-1201",
+      "title": "Common Ports",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/common-ports-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-wireless-network-technologies-220-1201",
+      "title": "Wireless Network Technologies",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/wireless-network-technologies-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-network-services-220-1201",
+      "title": "Network Services",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/network-services-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-dns-configuration-220-1201",
+      "title": "DNS Configuration",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/dns-configuration-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-dhcp-220-1201",
+      "title": "DHCP",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/dhcp-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-vlans-and-vpns-220-1201",
+      "title": "VLANs and VPNs",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/vlans-and-vpns-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-network-devices-220-1201",
+      "title": "Network Devices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/network-devices-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-ipv4-and-ipv6-220-1201",
+      "title": "IPv4 and IPv6",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/ipv4-and-ipv6-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-assigning-ip-addresses-220-1201",
+      "title": "Assigning IP Addresses",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/assigning-ip-addresses-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-internet-connection-types-220-1201",
+      "title": "Internet Connection Types",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/internet-connection-types-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-network-types-220-1201",
+      "title": "Network Types",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/network-types-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-network-tools-220-1201",
+      "title": "Network Tools",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/network-tools-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-display-types-220-1201",
+      "title": "Display Types",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/display-types-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-display-attributes-220-1201",
+      "title": "Display Attributes",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/display-attributes-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-network-cables-220-1201",
+      "title": "Network Cables",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/network-cables-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-568a-and-568b-colors-220-1201",
+      "title": "568A and 568B Colors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/568a-and-568b-colors-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-optical-fiber-220-1201",
+      "title": "Optical Fiber",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/optical-fiber-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-peripheral-cables-220-1201",
+      "title": "Peripheral Cables",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/peripheral-cables-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-video-cables-220-1201",
+      "title": "Video Cables",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/video-cables-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-storage-cables-220-1201",
+      "title": "Storage Cables",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/storage-cables-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-adapters-and-converters-220-1201",
+      "title": "Adapters and Converters",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/adapters-and-converters-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-copper-connectors-220-1201",
+      "title": "Copper Connectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/copper-connectors-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-fiber-connectors-220-1201",
+      "title": "Fiber Connectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/fiber-connectors-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-an-overview-of-memory-220-1201",
+      "title": "An Overview of Memory",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/an-overview-of-memory-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-memory-technologies-220-1201",
+      "title": "Memory Technologies",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/memory-technologies-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-storage-devices-220-1201",
+      "title": "Storage Devices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/storage-devices-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-raid-220-1201",
+      "title": "RAID",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/raid-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-motherboard-form-factors-220-1201",
+      "title": "Motherboard Form Factors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/motherboard-form-factors-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-motherboard-expansion-slots-220-1201",
+      "title": "Motherboard Expansion Slots",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/motherboard-expansion-slots-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-motherboard-connections-220-1201",
+      "title": "Motherboard Connections",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/motherboard-connections-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-motherboard-compatibility-220-1201",
+      "title": "Motherboard Compatibility",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/motherboard-compatibility-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-the-bios-220-1201",
+      "title": "The BIOS",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/the-bios-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-bios-settings-220-1201",
+      "title": "BIOS Settings",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/bios-settings-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-hsm-and-tpm-220-1201",
+      "title": "HSM and TPM",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/hsm-and-tpm-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-cpu-features-220-1201",
+      "title": "CPU Features",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/cpu-features-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-expansion-cards-220-1201",
+      "title": "Expansion Cards",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/expansion-cards-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-cooling-220-1201",
+      "title": "Cooling",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/cooling-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-computer-power-220-1201",
+      "title": "Computer Power",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/computer-power-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-multifunction-devices-220-1201",
+      "title": "Multifunction Devices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/multifunction-devices-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.7"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-laser-printer-maintenance-220-1201",
+      "title": "Laser Printer Maintenance",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/laser-printer-maintenance-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-inkjet-printers-220-1201",
+      "title": "Inkjet Printers",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/inkjet-printers-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-inkjet-printer-maintenance-220-1201",
+      "title": "Inkjet Printer Maintenance",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/inkjet-printer-maintenance-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-thermal-printers-220-1201",
+      "title": "Thermal Printers",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/thermal-printers-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-thermal-printer-maintenance-220-1201",
+      "title": "Thermal Printer Maintenance",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/thermal-printer-maintenance-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-impact-printers-220-1201",
+      "title": "Impact Printers",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/impact-printers-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-impact-printer-maintenance-220-1201",
+      "title": "Impact Printer Maintenance",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/impact-printer-maintenance-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "3.8"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-virtualization-concepts-220-1201",
+      "title": "Virtualization Concepts",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/virtualization-concepts-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-virtualization-services-220-1201",
+      "title": "Virtualization Services",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/virtualization-services-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-cloud-models-220-1201",
+      "title": "Cloud Models",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/cloud-models-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-cloud-characteristics-220-1201",
+      "title": "Cloud Characteristics",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/cloud-characteristics-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "4.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-hardware-220-1201",
+      "title": "Troubleshooting Hardware",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/troubleshooting-hardware-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-storage-devices-220-1201",
+      "title": "Troubleshooting Storage Devices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/troubleshooting-storage-devices-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-display-issues-220-1201",
+      "title": "Troubleshooting Display Issues",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/troubleshooting-display-issues-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-mobile-devices-220-1201",
+      "title": "Troubleshooting Mobile Devices",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/troubleshooting-mobile-devices-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.4"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-networks-220-1201",
+      "title": "Troubleshooting Networks",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/troubleshooting-networks-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.5"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-troubleshooting-printers-220-1201",
+      "title": "Troubleshooting Printers",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/free-a-plus-training/220-1201/220-1201-video/troubleshooting-printers-220-1201/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "5.6"
+      ],
+      "verifiedAt": "2026-12-18"
+    }
+  ]
+}

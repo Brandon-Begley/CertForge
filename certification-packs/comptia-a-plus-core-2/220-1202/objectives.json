@@ -1,0 +1,403 @@
+{
+  "$schema": "../../../docs/schemas/objectives.schema.json",
+  "domains": [
+    {
+      "id": "1.0",
+      "title": "Operating Systems",
+      "weight": 28,
+      "objectives": [
+        {
+          "id": "1.1",
+          "title": "Explain common operating system (OS) types and their purposes.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.2",
+          "title": "Given a scenario, perform OS installations and upgrades in a diverse environment.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Compare and contrast basic features of Microsoft Windows editions.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.4",
+          "title": "Given a scenario, use Microsoft Windows operating system features and tools.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.5",
+          "title": "Given a scenario, use the appropriate Microsoft command-line tools.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.6",
+          "title": "Given a scenario, configure Microsoft Windows settings.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.7",
+          "title": "Given a scenario, configure Microsoft Windows networking features on a client/desktop.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.8",
+          "title": "Explain common features and tools of the macOS/desktop operating system.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.9",
+          "title": "Identify common features and tools of the Linux client/desktop operating system.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.10",
+          "title": "Given a scenario, install applications according to requirements.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.11",
+          "title": "Given a scenario, install and configure cloud-based productivity tools.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.0",
+      "title": "Security",
+      "weight": 28,
+      "objectives": [
+        {
+          "id": "2.1",
+          "title": "Summarize various security measures and their purposes.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.2",
+          "title": "Given a scenario, configure and apply basic Microsoft Windows OS security settings.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.3",
+          "title": "Compare and contrast wireless security protocols and authentication methods.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.4",
+          "title": "Summarize types of malware and tools/methods for detection, removal, and prevention.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.5",
+          "title": "Compare and contrast common social engineering attacks, threats, and vulnerabilities.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.6",
+          "title": "Given a scenario, implement procedures for basic small office/home office (SOHO) malware removal.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.7",
+          "title": "Given a scenario, apply workstation security options and hardening techniques.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.8",
+          "title": "Given a scenario, apply common methods for securing mobile devices.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.9",
+          "title": "Compare and contrast common data destruction and disposal methods.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.10",
+          "title": "Given a scenario, apply security settings on SOHO wireless and wired networks.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.11",
+          "title": "Given a scenario, configure relevant security settings in a browser.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.0",
+      "title": "Software Troubleshooting",
+      "weight": 23,
+      "objectives": [
+        {
+          "id": "3.1",
+          "title": "Given a scenario, troubleshoot common Windows OS issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.2",
+          "title": "Given a scenario, troubleshoot common mobile OS and application issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.3",
+          "title": "Given a scenario, troubleshoot common mobile OS and application security issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.4",
+          "title": "Given a scenario, troubleshoot common personal computer (PC) security issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.0",
+      "title": "Operational Procedures",
+      "weight": 21,
+      "objectives": [
+        {
+          "id": "4.1",
+          "title": "Given a scenario, implement best practices associated with documentation and support systems information management.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.2",
+          "title": "Given a scenario, apply change management procedures.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.3",
+          "title": "Given a scenario, implement workstation backup and recovery methods.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.4",
+          "title": "Given a scenario, use common safety procedures.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.5",
+          "title": "Summarize environmental impacts and local environment controls.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.6",
+          "title": "Explain the importance of prohibited content/activity and privacy, licensing, and policy concepts.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.7",
+          "title": "Given a scenario, use proper communication techniques and professionalism.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.8",
+          "title": "Explain the basics of scripting.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.9",
+          "title": "Given a scenario, use remote access technologies.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.10",
+          "title": "Explain basic concepts related to artificial intelligence (AI).",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    }
+  ],
+  "learningPaths": [
+    {
+      "id": "sequential",
+      "title": "Full exam, in order",
+      "description": "Every objective in the order of the published exam outline.",
+      "audience": "any",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "1.10",
+        "1.11",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "4.10"
+      ]
+    }
+  ]
+}

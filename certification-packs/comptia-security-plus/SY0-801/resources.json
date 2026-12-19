@@ -1,0 +1,317 @@
+{
+  "$schema": "../../../docs/schemas/resources.schema.json",
+  "items": [
+    {
+      "id": "messer-sy0-801-course",
+      "title": "Professor Messer's free SY0-801 Security+ training course (in production)",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/",
+      "format": "course",
+      "cost": "free",
+      "objectiveIds": [],
+      "difficulty": "beginner",
+      "verifiedAt": "2026-12-18",
+      "notes": "Free video course. Linked, not embedded."
+    },
+    {
+      "id": "messer-defense-in-depth-sy0-801",
+      "title": "Defense in Depth",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/defense-in-depth-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-the-cia-triad-sy0-801",
+      "title": "The CIA Triad",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/the-cia-triad-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-authentication-authorization-and-accounting-sy0-801",
+      "title": "Authentication, Authorization, and Accounting",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/authentication-authorization-and-accounting-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-non-repudiation-sy0-801",
+      "title": "Non-repudiation",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/non-repudiation-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-zero-trust-sy0-801",
+      "title": "Zero Trust",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/zero-trust-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-security-controls-sy0-801",
+      "title": "Security Controls",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/security-controls-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-change-management-sy0-801",
+      "title": "Change Management",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/change-management-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-technical-change-management-sy0-801",
+      "title": "Technical Change Management",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/technical-change-management-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-public-key-infrastructure-sy0-801",
+      "title": "Public Key Infrastructure",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/public-key-infrastructure-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-certificates-sy0-801",
+      "title": "Certificates",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/certificates-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-encrypting-data-sy0-801",
+      "title": "Encrypting Data",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/encrypting-data-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-key-exchange-sy0-801",
+      "title": "Key Exchange",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/key-exchange-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-hashing-and-digital-signatures-sy0-801",
+      "title": "Hashing and Digital Signatures",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/hashing-and-digital-signatures-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-obfuscation-sy0-801",
+      "title": "Obfuscation",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/obfuscation-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-threat-intelligence-sy0-801",
+      "title": "Threat Intelligence",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/threat-intelligence-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-analyzing-vulnerabilities-sy0-801",
+      "title": "Analyzing Vulnerabilities",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/analyzing-vulnerabilities-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-threat-actors-sy0-801",
+      "title": "Threat Actors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/threat-actors-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-advanced-persistent-threats-sy0-801",
+      "title": "Advanced Persistent Threats",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/advanced-persistent-threats-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-message-threat-vectors-sy0-801",
+      "title": "Message Threat Vectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/message-threat-vectors-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-image-threat-vectors-sy0-801",
+      "title": "Image Threat Vectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/image-threat-vectors-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-attachment-threat-vectors-sy0-801",
+      "title": "Attachment Threat Vectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/attachment-threat-vectors-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-browser-threat-vectors-sy0-801",
+      "title": "Browser Threat Vectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/browser-threat-vectors-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-network-threat-vectors-sy0-801",
+      "title": "Network Threat Vectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/network-threat-vectors-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-remote-access-threat-vectors-sy0-801",
+      "title": "Remote Access Threat Vectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/remote-access-threat-vectors-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "messer-endpoint-threat-vectors-sy0-801",
+      "title": "Endpoint Threat Vectors",
+      "provider": "Professor Messer",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/endpoint-threat-vectors-sy0-801/",
+      "format": "video",
+      "cost": "free",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "verifiedAt": "2026-12-18"
+    }
+  ]
+}

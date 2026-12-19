@@ -1,0 +1,492 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-subnet-basics",
+      "title": "Subnetting basics (/24 to /30)",
+      "labType": "subnetting",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "difficulty": 2,
+      "instructions": "Network, broadcast, host range, host counts and masks within one octet. Answers are calculated, and each one shows the working.",
+      "params": {
+        "minPrefix": 24,
+        "maxPrefix": 30,
+        "tasks": [
+          "network",
+          "broadcast",
+          "first-host",
+          "last-host",
+          "usable-hosts",
+          "mask",
+          "prefix-from-mask"
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-subnet-full",
+      "title": "Subnetting, /16 to /30",
+      "labType": "subnetting",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "difficulty": 4,
+      "instructions": "Every kind of subnetting question across the second, third and fourth octets.",
+      "params": {
+        "minPrefix": 16,
+        "maxPrefix": 30
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-subnet-design",
+      "title": "Subnet design",
+      "labType": "subnetting",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "difficulty": 3,
+      "instructions": "Pick a prefix for a host count, count subnets, and decide whether two hosts share a subnet.",
+      "params": {
+        "minPrefix": 16,
+        "maxPrefix": 30,
+        "tasks": [
+          "subnets-for-hosts",
+          "subnet-count",
+          "same-subnet"
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-binary-hex",
+      "title": "Binary and hex conversion",
+      "labType": "number-conversion",
+      "objectiveIds": [
+        "1.7"
+      ],
+      "difficulty": 2,
+      "instructions": "Convert octets between decimal, binary and hexadecimal: the skill underneath subnetting and IPv6.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ipv6",
+      "title": "IPv6 addresses",
+      "labType": "ipv6",
+      "objectiveIds": [
+        "1.8"
+      ],
+      "difficulty": 2,
+      "instructions": "Shorten and expand IPv6 addresses and recognise address types by their prefix.",
+      "params": {},
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ports",
+      "title": "Ports and protocols",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 2,
+      "instructions": "The well-known ports to know by heart.",
+      "params": {
+        "question": "Which port number(s) does {prompt} use?",
+        "items": [
+          {
+            "prompt": "FTP",
+            "answer": "20, 21",
+            "note": "TCP. 21 is control, 20 is data in active mode."
+          },
+          {
+            "prompt": "SSH",
+            "answer": "22",
+            "note": "TCP."
+          },
+          {
+            "prompt": "SFTP",
+            "answer": "22",
+            "note": "TCP; SFTP runs over SSH."
+          },
+          {
+            "prompt": "Telnet",
+            "answer": "23",
+            "note": "TCP, unencrypted."
+          },
+          {
+            "prompt": "SMTP",
+            "answer": "25",
+            "note": "TCP, mail relay between servers."
+          },
+          {
+            "prompt": "DNS",
+            "answer": "53",
+            "note": "UDP for most queries, TCP for zone transfers and large replies."
+          },
+          {
+            "prompt": "DHCP",
+            "answer": "67, 68",
+            "note": "UDP; 67 server, 68 client."
+          },
+          {
+            "prompt": "TFTP",
+            "answer": "69",
+            "note": "UDP."
+          },
+          {
+            "prompt": "HTTP",
+            "answer": "80",
+            "note": "TCP."
+          },
+          {
+            "prompt": "NTP",
+            "answer": "123",
+            "note": "UDP."
+          },
+          {
+            "prompt": "SNMP",
+            "answer": "161, 162",
+            "note": "UDP; 162 receives traps."
+          },
+          {
+            "prompt": "LDAP",
+            "answer": "389",
+            "note": "TCP (and UDP)."
+          },
+          {
+            "prompt": "HTTPS",
+            "answer": "443",
+            "note": "TCP."
+          },
+          {
+            "prompt": "SMB",
+            "answer": "445",
+            "note": "TCP."
+          },
+          {
+            "prompt": "Syslog",
+            "answer": "514",
+            "note": "UDP."
+          },
+          {
+            "prompt": "SMTPS (mail submission with TLS)",
+            "answer": "587",
+            "note": "TCP."
+          },
+          {
+            "prompt": "LDAPS",
+            "answer": "636",
+            "note": "TCP."
+          },
+          {
+            "prompt": "Microsoft SQL Server",
+            "answer": "1433",
+            "note": "TCP."
+          },
+          {
+            "prompt": "RDP",
+            "answer": "3389",
+            "note": "TCP (also UDP)."
+          },
+          {
+            "prompt": "SIP",
+            "answer": "5060, 5061",
+            "note": "5061 is SIP over TLS."
+          }
+        ],
+        "reverseQuestion": "Which protocol uses port {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ip-protocols",
+      "title": "IP protocol numbers",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 3,
+      "instructions": "Protocol numbers you meet in ACLs and firewall rules.",
+      "params": {
+        "question": "What is the IP protocol number of {prompt}?",
+        "items": [
+          {
+            "prompt": "ICMP",
+            "answer": "1"
+          },
+          {
+            "prompt": "TCP",
+            "answer": "6"
+          },
+          {
+            "prompt": "UDP",
+            "answer": "17"
+          },
+          {
+            "prompt": "GRE",
+            "answer": "47"
+          },
+          {
+            "prompt": "IPsec ESP",
+            "answer": "50"
+          },
+          {
+            "prompt": "IPsec AH",
+            "answer": "51"
+          }
+        ],
+        "reverseQuestion": "Which protocol is IP protocol number {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-osi",
+      "title": "OSI layers",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.1"
+      ],
+      "difficulty": 1,
+      "instructions": "Place devices, units and protocols at the right layer.",
+      "params": {
+        "question": "At which OSI layer does {prompt} belong?",
+        "items": [
+          {
+            "prompt": "a hub",
+            "answer": "Layer 1 (Physical)",
+            "note": "Hubs repeat bits out of every port."
+          },
+          {
+            "prompt": "a repeater",
+            "answer": "Layer 1 (Physical)"
+          },
+          {
+            "prompt": "bits on the wire",
+            "answer": "Layer 1 (Physical)"
+          },
+          {
+            "prompt": "a switch (forwarding by MAC address)",
+            "answer": "Layer 2 (Data Link)",
+            "note": "Multilayer switches can also route at Layer 3."
+          },
+          {
+            "prompt": "a bridge",
+            "answer": "Layer 2 (Data Link)"
+          },
+          {
+            "prompt": "a MAC address",
+            "answer": "Layer 2 (Data Link)"
+          },
+          {
+            "prompt": "a frame",
+            "answer": "Layer 2 (Data Link)"
+          },
+          {
+            "prompt": "a router",
+            "answer": "Layer 3 (Network)"
+          },
+          {
+            "prompt": "an IP address",
+            "answer": "Layer 3 (Network)"
+          },
+          {
+            "prompt": "a packet",
+            "answer": "Layer 3 (Network)"
+          },
+          {
+            "prompt": "TCP",
+            "answer": "Layer 4 (Transport)"
+          },
+          {
+            "prompt": "UDP",
+            "answer": "Layer 4 (Transport)"
+          },
+          {
+            "prompt": "a port number",
+            "answer": "Layer 4 (Transport)"
+          },
+          {
+            "prompt": "a segment",
+            "answer": "Layer 4 (Transport)"
+          },
+          {
+            "prompt": "setting up, managing and ending sessions between applications",
+            "answer": "Layer 5 (Session)"
+          },
+          {
+            "prompt": "data formatting, encryption and compression",
+            "answer": "Layer 6 (Presentation)"
+          },
+          {
+            "prompt": "HTTP",
+            "answer": "Layer 7 (Application)"
+          },
+          {
+            "prompt": "DNS",
+            "answer": "Layer 7 (Application)"
+          },
+          {
+            "prompt": "SMTP",
+            "answer": "Layer 7 (Application)"
+          }
+        ],
+        "reverseQuestion": "Which of these belongs at {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-wifi-bands",
+      "title": "Wi-Fi standards and bands",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 2,
+      "instructions": "Which 802.11 standard uses which band.",
+      "params": {
+        "question": "Which frequency band(s) does {prompt} use?",
+        "items": [
+          {
+            "prompt": "802.11a",
+            "answer": "5 GHz"
+          },
+          {
+            "prompt": "802.11b",
+            "answer": "2.4 GHz"
+          },
+          {
+            "prompt": "802.11g",
+            "answer": "2.4 GHz"
+          },
+          {
+            "prompt": "802.11n (Wi-Fi 4)",
+            "answer": "2.4 GHz and 5 GHz"
+          },
+          {
+            "prompt": "802.11ac (Wi-Fi 5)",
+            "answer": "5 GHz"
+          },
+          {
+            "prompt": "802.11ax (Wi-Fi 6)",
+            "answer": "2.4 GHz and 5 GHz"
+          },
+          {
+            "prompt": "802.11ax (Wi-Fi 6E)",
+            "answer": "2.4 GHz, 5 GHz and 6 GHz",
+            "note": "Wi-Fi 6E is 802.11ax extended into the 6 GHz band."
+          },
+          {
+            "prompt": "802.11be (Wi-Fi 7)",
+            "answer": "2.4 GHz, 5 GHz and 6 GHz"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-wifi-names",
+      "title": "Wi-Fi generation names",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 1,
+      "instructions": "Match 802.11 standards to their Wi-Fi names.",
+      "params": {
+        "question": "Which Wi-Fi generation name goes with {prompt}?",
+        "items": [
+          {
+            "prompt": "802.11n",
+            "answer": "Wi-Fi 4"
+          },
+          {
+            "prompt": "802.11ac",
+            "answer": "Wi-Fi 5"
+          },
+          {
+            "prompt": "802.11ax",
+            "answer": "Wi-Fi 6 (6E in the 6 GHz band)"
+          },
+          {
+            "prompt": "802.11be",
+            "answer": "Wi-Fi 7"
+          }
+        ],
+        "reverseQuestion": "Which IEEE standard is {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-sequences",
+      "title": "Put it in order",
+      "labType": "sequence",
+      "objectiveIds": [
+        "5.1",
+        "1.1",
+        "1.4",
+        "3.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Troubleshooting methodology, DHCP DORA, the TCP handshake and encapsulation.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the network troubleshooting steps in order.",
+            "steps": [
+              "Identify the problem",
+              "Establish a theory of probable cause",
+              "Test the theory to determine the cause",
+              "Establish a plan of action and identify potential effects",
+              "Implement the solution or escalate",
+              "Verify full system functionality and add preventive measures",
+              "Document findings, actions, outcomes and lessons learned"
+            ],
+            "note": "Step 1 includes gathering information, questioning users, finding symptoms and asking what changed."
+          },
+          {
+            "question": "Put the DHCP lease process (DORA) in order.",
+            "steps": [
+              "Discover (client broadcast)",
+              "Offer (server)",
+              "Request (client)",
+              "Acknowledge (server)"
+            ]
+          },
+          {
+            "question": "Put the TCP three-way handshake in order.",
+            "steps": [
+              "SYN from the client",
+              "SYN-ACK from the server",
+              "ACK from the client"
+            ]
+          },
+          {
+            "question": "Put encapsulation on a sending host in order, top to bottom.",
+            "steps": [
+              "Application data is created",
+              "Transport header with ports is added (segment)",
+              "IP header with addresses is added (packet)",
+              "Frame header and trailer with MAC addresses and FCS are added (frame)",
+              "Bits are sent on the medium"
+            ]
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

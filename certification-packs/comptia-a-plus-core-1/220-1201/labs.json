@@ -1,0 +1,403 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-ports",
+      "title": "Ports and protocols",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.1"
+      ],
+      "difficulty": 2,
+      "instructions": "The ports in the A+ objectives, both directions.",
+      "params": {
+        "question": "Which port number(s) does {prompt} use?",
+        "items": [
+          {
+            "prompt": "FTP",
+            "answer": "20, 21",
+            "note": "TCP."
+          },
+          {
+            "prompt": "SSH",
+            "answer": "22",
+            "note": "TCP."
+          },
+          {
+            "prompt": "Telnet",
+            "answer": "23",
+            "note": "TCP, unencrypted."
+          },
+          {
+            "prompt": "SMTP",
+            "answer": "25",
+            "note": "TCP."
+          },
+          {
+            "prompt": "DNS",
+            "answer": "53",
+            "note": "UDP and TCP."
+          },
+          {
+            "prompt": "DHCP",
+            "answer": "67, 68",
+            "note": "UDP."
+          },
+          {
+            "prompt": "HTTP",
+            "answer": "80",
+            "note": "TCP."
+          },
+          {
+            "prompt": "POP3",
+            "answer": "110",
+            "note": "TCP."
+          },
+          {
+            "prompt": "NetBIOS / NetBT",
+            "answer": "137–139",
+            "note": "UDP 137–138, TCP 139."
+          },
+          {
+            "prompt": "IMAP",
+            "answer": "143",
+            "note": "TCP."
+          },
+          {
+            "prompt": "LDAP",
+            "answer": "389",
+            "note": "TCP and UDP."
+          },
+          {
+            "prompt": "HTTPS",
+            "answer": "443",
+            "note": "TCP."
+          },
+          {
+            "prompt": "SMB / CIFS",
+            "answer": "445",
+            "note": "TCP."
+          },
+          {
+            "prompt": "RDP",
+            "answer": "3389",
+            "note": "TCP."
+          }
+        ],
+        "reverseQuestion": "Which protocol uses port {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-ip-kinds",
+      "title": "Private, public, APIPA or loopback?",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.6"
+      ],
+      "difficulty": 2,
+      "instructions": "Recognise address types at a glance, including the tricky edges of the private ranges.",
+      "params": {
+        "question": "What kind of IPv4 address is {prompt}?",
+        "items": [
+          {
+            "prompt": "10.20.30.40",
+            "answer": "Private",
+            "note": "10.0.0.0/8."
+          },
+          {
+            "prompt": "172.16.5.4",
+            "answer": "Private",
+            "note": "172.16.0.0/12 covers 172.16–172.31."
+          },
+          {
+            "prompt": "172.31.200.1",
+            "answer": "Private",
+            "note": "172.16.0.0/12 covers 172.16–172.31."
+          },
+          {
+            "prompt": "192.168.0.25",
+            "answer": "Private",
+            "note": "192.168.0.0/16."
+          },
+          {
+            "prompt": "172.32.0.10",
+            "answer": "Public",
+            "note": "Just outside 172.16.0.0/12, which ends at 172.31.255.255."
+          },
+          {
+            "prompt": "192.169.1.1",
+            "answer": "Public",
+            "note": "Only 192.168.x.x is private, not 192.169."
+          },
+          {
+            "prompt": "11.0.0.1",
+            "answer": "Public",
+            "note": "Only 10.x.x.x is private in that range."
+          },
+          {
+            "prompt": "8.8.8.8",
+            "answer": "Public"
+          },
+          {
+            "prompt": "169.254.10.20",
+            "answer": "APIPA (link-local)",
+            "note": "Windows assigns 169.254.x.x when no DHCP server answers."
+          },
+          {
+            "prompt": "169.254.200.7",
+            "answer": "APIPA (link-local)",
+            "note": "Seeing this usually means DHCP failed."
+          },
+          {
+            "prompt": "127.0.0.1",
+            "answer": "Loopback",
+            "note": "127.0.0.0/8 always points back to the host itself."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-wifi-bands",
+      "title": "Wi-Fi standards and bands",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 2,
+      "instructions": "Which 802.11 standard uses which band.",
+      "params": {
+        "question": "Which frequency band(s) does {prompt} use?",
+        "items": [
+          {
+            "prompt": "802.11a",
+            "answer": "5 GHz"
+          },
+          {
+            "prompt": "802.11b",
+            "answer": "2.4 GHz"
+          },
+          {
+            "prompt": "802.11g",
+            "answer": "2.4 GHz"
+          },
+          {
+            "prompt": "802.11n (Wi-Fi 4)",
+            "answer": "2.4 GHz and 5 GHz"
+          },
+          {
+            "prompt": "802.11ac (Wi-Fi 5)",
+            "answer": "5 GHz"
+          },
+          {
+            "prompt": "802.11ax (Wi-Fi 6)",
+            "answer": "2.4 GHz and 5 GHz"
+          },
+          {
+            "prompt": "802.11ax (Wi-Fi 6E)",
+            "answer": "2.4 GHz, 5 GHz and 6 GHz",
+            "note": "Wi-Fi 6E is 802.11ax extended into the 6 GHz band."
+          },
+          {
+            "prompt": "802.11be (Wi-Fi 7)",
+            "answer": "2.4 GHz, 5 GHz and 6 GHz"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-wifi-names",
+      "title": "Wi-Fi generation names",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.2"
+      ],
+      "difficulty": 1,
+      "instructions": "Match 802.11 standards to their Wi-Fi names.",
+      "params": {
+        "question": "Which Wi-Fi generation name goes with {prompt}?",
+        "items": [
+          {
+            "prompt": "802.11n",
+            "answer": "Wi-Fi 4"
+          },
+          {
+            "prompt": "802.11ac",
+            "answer": "Wi-Fi 5"
+          },
+          {
+            "prompt": "802.11ax",
+            "answer": "Wi-Fi 6 (6E in the 6 GHz band)"
+          },
+          {
+            "prompt": "802.11be",
+            "answer": "Wi-Fi 7"
+          }
+        ],
+        "reverseQuestion": "Which IEEE standard is {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-interface-speeds",
+      "title": "USB, Thunderbolt and SATA speeds",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.2",
+        "3.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Maximum data rates of common interfaces.",
+      "params": {
+        "question": "What is the maximum data rate of {prompt}?",
+        "items": [
+          {
+            "prompt": "USB 2.0",
+            "answer": "480 Mbps"
+          },
+          {
+            "prompt": "USB 3.0 (USB 3.2 Gen 1)",
+            "answer": "5 Gbps"
+          },
+          {
+            "prompt": "USB 3.2 Gen 2",
+            "answer": "10 Gbps"
+          },
+          {
+            "prompt": "USB 3.2 Gen 2x2",
+            "answer": "20 Gbps"
+          },
+          {
+            "prompt": "USB4 (version 1)",
+            "answer": "40 Gbps"
+          },
+          {
+            "prompt": "Thunderbolt 3",
+            "answer": "40 Gbps"
+          },
+          {
+            "prompt": "Thunderbolt 4",
+            "answer": "40 Gbps"
+          },
+          {
+            "prompt": "SATA revision 3 (SATA III)",
+            "answer": "6 Gbps"
+          },
+          {
+            "prompt": "SATA revision 2",
+            "answer": "3 Gbps"
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-video",
+      "title": "Video connectors",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.2"
+      ],
+      "difficulty": 1,
+      "instructions": "What each video interface carries.",
+      "params": {
+        "question": "Which statement fits {prompt}?",
+        "items": [
+          {
+            "prompt": "VGA",
+            "answer": "Analog video only, 15-pin DE-15 connector"
+          },
+          {
+            "prompt": "DVI",
+            "answer": "Digital video (DVI-I also carries analog), no audio"
+          },
+          {
+            "prompt": "HDMI",
+            "answer": "Digital video and audio in one consumer cable"
+          },
+          {
+            "prompt": "DisplayPort",
+            "answer": "Digital video and audio, common on PCs and monitors, supports daisy-chaining"
+          }
+        ],
+        "reverseQuestion": "Which video interface: {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-raid",
+      "title": "RAID levels",
+      "labType": "recall",
+      "objectiveIds": [
+        "3.4",
+        "5.2"
+      ],
+      "difficulty": 2,
+      "instructions": "What each RAID level does and how many drives it needs.",
+      "params": {
+        "question": "Which description matches {prompt}?",
+        "items": [
+          {
+            "prompt": "RAID 0",
+            "answer": "Striping with no redundancy; at least 2 drives",
+            "note": "Fast, but one failed drive loses the whole array."
+          },
+          {
+            "prompt": "RAID 1",
+            "answer": "Mirroring; at least 2 drives",
+            "note": "Survives one drive failure; half the raw capacity is usable."
+          },
+          {
+            "prompt": "RAID 5",
+            "answer": "Striping with distributed parity; at least 3 drives",
+            "note": "Survives one drive failure; one drive's worth of capacity holds parity."
+          },
+          {
+            "prompt": "RAID 6",
+            "answer": "Striping with double parity; at least 4 drives",
+            "note": "Survives two drive failures."
+          },
+          {
+            "prompt": "RAID 10",
+            "answer": "A stripe of mirrors; at least 4 drives",
+            "note": "Survives one failure per mirror pair."
+          }
+        ],
+        "reverseQuestion": "Which RAID level is: {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-subnet-basics",
+      "title": "Subnet masks and host ranges",
+      "labType": "subnetting",
+      "objectiveIds": [
+        "2.6"
+      ],
+      "difficulty": 2,
+      "instructions": "Subnet masks, network addresses and host counts for small networks. Answers are calculated.",
+      "params": {
+        "minPrefix": 24,
+        "maxPrefix": 30,
+        "tasks": [
+          "network",
+          "usable-hosts",
+          "mask",
+          "prefix-from-mask",
+          "same-subnet"
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

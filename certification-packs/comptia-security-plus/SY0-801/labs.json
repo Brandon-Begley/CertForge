@@ -1,0 +1,213 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-secure-ports",
+      "title": "Ports for secure and common services",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.4"
+      ],
+      "difficulty": 2,
+      "instructions": "Ports you need when closing unused services or writing firewall rules.",
+      "params": {
+        "question": "Which port does {prompt} use?",
+        "items": [
+          {
+            "prompt": "SSH / SFTP",
+            "answer": "22",
+            "note": "TCP."
+          },
+          {
+            "prompt": "DNS",
+            "answer": "53",
+            "note": "UDP and TCP; DNS over TLS uses 853."
+          },
+          {
+            "prompt": "HTTPS",
+            "answer": "443",
+            "note": "TCP."
+          },
+          {
+            "prompt": "LDAPS",
+            "answer": "636",
+            "note": "TCP."
+          },
+          {
+            "prompt": "FTPS (implicit)",
+            "answer": "989, 990",
+            "note": "TCP."
+          },
+          {
+            "prompt": "IMAPS",
+            "answer": "993",
+            "note": "TCP."
+          },
+          {
+            "prompt": "POP3S",
+            "answer": "995",
+            "note": "TCP."
+          },
+          {
+            "prompt": "SMTP submission with STARTTLS",
+            "answer": "587",
+            "note": "TCP. Port 465 is SMTP with implicit TLS."
+          },
+          {
+            "prompt": "SNMP (v3 recommended)",
+            "answer": "161, 162",
+            "note": "UDP."
+          },
+          {
+            "prompt": "RDP",
+            "answer": "3389",
+            "note": "TCP."
+          },
+          {
+            "prompt": "Kerberos",
+            "answer": "88",
+            "note": "UDP and TCP."
+          },
+          {
+            "prompt": "RADIUS (authentication, accounting)",
+            "answer": "1812, 1813",
+            "note": "UDP."
+          },
+          {
+            "prompt": "TACACS+",
+            "answer": "49",
+            "note": "TCP."
+          },
+          {
+            "prompt": "Syslog over TLS",
+            "answer": "6514",
+            "note": "TCP."
+          },
+          {
+            "prompt": "NTP",
+            "answer": "123",
+            "note": "UDP."
+          },
+          {
+            "prompt": "Telnet (insecure)",
+            "answer": "23",
+            "note": "TCP; replace with SSH."
+          }
+        ],
+        "reverseQuestion": "Which service uses port {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-crypto",
+      "title": "Cryptographic algorithms",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.3"
+      ],
+      "difficulty": 2,
+      "instructions": "Symmetric, asymmetric, hashing and key stretching.",
+      "params": {
+        "question": "What kind of algorithm is {prompt}?",
+        "items": [
+          {
+            "prompt": "AES",
+            "answer": "Symmetric encryption"
+          },
+          {
+            "prompt": "ChaCha20",
+            "answer": "Symmetric encryption"
+          },
+          {
+            "prompt": "3DES",
+            "answer": "Symmetric encryption",
+            "note": "Deprecated."
+          },
+          {
+            "prompt": "RSA",
+            "answer": "Asymmetric (public-key)"
+          },
+          {
+            "prompt": "ECC / ECDSA",
+            "answer": "Asymmetric (public-key)"
+          },
+          {
+            "prompt": "Diffie-Hellman (DH/ECDHE)",
+            "answer": "Asymmetric key exchange",
+            "note": "Agrees a shared secret without sending it."
+          },
+          {
+            "prompt": "SHA-256",
+            "answer": "Hash function"
+          },
+          {
+            "prompt": "SHA-3",
+            "answer": "Hash function"
+          },
+          {
+            "prompt": "MD5",
+            "answer": "Hash function",
+            "note": "Broken for collision resistance; avoid for security."
+          },
+          {
+            "prompt": "HMAC",
+            "answer": "Keyed hash (message authentication)"
+          },
+          {
+            "prompt": "PBKDF2",
+            "answer": "Key stretching"
+          },
+          {
+            "prompt": "bcrypt",
+            "answer": "Key stretching"
+          }
+        ],
+        "reverseQuestion": "Which of these is: {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-sequences",
+      "title": "Incident response and evidence order",
+      "labType": "sequence",
+      "objectiveIds": [
+        "4.7",
+        "4.8"
+      ],
+      "difficulty": 3,
+      "instructions": "The incident response flow and the order of volatility.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the main incident response activities in their usual order.",
+            "steps": [
+              "Preparation",
+              "Identification (detection)",
+              "Investigation",
+              "Containment",
+              "Eradication and recovery",
+              "Post-incident review (lessons learned)"
+            ],
+            "note": "Negotiation and notification/external reporting happen when they apply, often alongside containment and recovery."
+          },
+          {
+            "question": "Order evidence from most to least volatile (collect the most volatile first).",
+            "steps": [
+              "CPU registers and cache",
+              "RAM: routing and ARP tables, process table, memory contents",
+              "Temporary file systems and swap",
+              "Disk",
+              "Remote logging and monitoring data",
+              "Archival media and backups"
+            ],
+            "note": "Based on RFC 3227's order of volatility."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

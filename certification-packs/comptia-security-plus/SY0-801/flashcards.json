@@ -1,0 +1,3907 @@
+{
+  "$schema": "../../../docs/schemas/flashcards.schema.json",
+  "items": [
+    {
+      "id": "fc-1.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What does defense in depth mean?",
+      "back": "Layering multiple independent safeguards so that if one control fails, others still protect the asset.",
+      "tags": [
+        "defense-in-depth"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which part of the CIA triad does a hash primarily support?",
+      "back": "Integrity. A hash shows whether data has been changed.",
+      "tags": [
+        "cia"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is the difference between authentication and authorization?",
+      "back": "Authentication proves who you are; authorization determines what you are allowed to do once identified.",
+      "tags": [
+        "aaa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What does accounting mean in AAA?",
+      "back": "Recording what users did and when, through logs and audit trails, so actions can be reviewed and traced.",
+      "tags": [
+        "aaa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Why do shared administrator accounts weaken non-repudiation?",
+      "back": "Because no one can prove which individual performed an action with the shared account.",
+      "tags": [
+        "non-repudiation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "In Zero Trust, what does the control plane do?",
+      "back": "It makes access decisions: a policy engine evaluates requests and a policy administrator establishes or ends sessions. The data plane enforces and carries the traffic.",
+      "tags": [
+        "zero-trust"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is least privilege?",
+      "back": "Granting each user, service, or process only the access it needs for its task, for only as long as needed.",
+      "tags": [
+        "least-privilege"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Managerial vs. operational control: which is a security policy and which is a guard patrol?",
+      "back": "A policy is managerial (sets direction). A guard patrol is operational (carried out by people day to day).",
+      "tags": [
+        "control-categories"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What distinguishes a deterrent control from a preventive control?",
+      "back": "A deterrent only discourages an attacker, like a warning sign. A preventive control actually blocks the action, like a locked door.",
+      "tags": [
+        "control-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is a directive control? Give an example.",
+      "back": "A control that tells people what to do or not do, such as a written policy or an 'Authorized personnel only' sign.",
+      "tags": [
+        "control-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is the role of a change advisory board (CAB)?",
+      "back": "To review significant change requests and approve, reject, or request more information based on risk and impact.",
+      "tags": [
+        "cab"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Who are stakeholders in a change?",
+      "back": "Anyone affected by the change, such as application owners, users, the help desk, or customers, who need to be informed or consulted.",
+      "tags": [
+        "stakeholders"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is a backout plan?",
+      "back": "Documented steps to return a system to its previous known-good state if a change fails.",
+      "tags": [
+        "backout"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What does it mean to fail forward?",
+      "back": "Fixing a failed change by applying a further correction rather than reverting, used when rolling back is impossible or riskier.",
+      "tags": [
+        "fail-forward"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What does an impact analysis consider?",
+      "back": "What could break, who and what is affected, the security effect of the change, and the risk of not making it.",
+      "tags": [
+        "impact-analysis"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Why can an application update break application allow listing?",
+      "back": "The new version may have a different hash or signing details, so the allow list rule must be updated or the program is blocked.",
+      "tags": [
+        "allow-list"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Why do legacy applications complicate changes?",
+      "back": "They may not support newer protocols, ciphers, or OS versions, so a security improvement can break them.",
+      "tags": [
+        "legacy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is a standard change?",
+      "back": "A pre-approved, low-risk change that follows a documented procedure and does not need individual CAB review.",
+      "tags": [
+        "change-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What documentation must be updated after a change?",
+      "back": "Network and architecture diagrams, plus any affected policies, procedures, and runbooks.",
+      "tags": [
+        "documentation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "How does version control support security?",
+      "back": "It records who changed what and when, enables review before changes are merged, and allows rollback to a known-good version.",
+      "tags": [
+        "version-control"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Why do protocols like TLS use both asymmetric and symmetric encryption?",
+      "back": "Asymmetric methods authenticate and agree on a shared key; fast symmetric encryption then protects the bulk data.",
+      "tags": [
+        "encryption"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is perfect forward secrecy?",
+      "back": "Using fresh ephemeral keys per session so that a later compromise of the server's long-term private key cannot decrypt past sessions.",
+      "tags": [
+        "key-exchange"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What does full disk encryption protect against, and what does it not?",
+      "back": "It protects data on a powered-off or stolen device. Once the system is booted and unlocked, the data is readable to the logged-in user and running software.",
+      "tags": [
+        "encryption-levels"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is record-level encryption?",
+      "back": "Encrypting specific rows or fields in a database, such as a card number column, while leaving other data readable.",
+      "tags": [
+        "encryption-levels"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is a root of trust in PKI?",
+      "back": "The trusted anchor, usually a root CA certificate in a trust store, that every certificate chain must lead back to.",
+      "tags": [
+        "pki"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "When is a self-signed certificate appropriate?",
+      "back": "For testing or private internal systems where the certificate can be distributed and trusted manually; not for public websites.",
+      "tags": [
+        "certificates"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is OCSP stapling?",
+      "back": "The server obtains a signed OCSP response about its own certificate and presents it during the TLS handshake, so clients need not query the CA.",
+      "tags": [
+        "revocation"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is key escrow?",
+      "back": "Storing copies of encryption keys with a trusted party so data can be recovered if keys are lost; the escrow must be tightly protected.",
+      "tags": [
+        "key-escrow"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Which key creates a digital signature and which verifies it?",
+      "back": "The signer's private key creates the signature; anyone with the signer's public key can verify it.",
+      "tags": [
+        "digital-signatures"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-1.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "TPM vs. HSM: what is the difference?",
+      "back": "A TPM is a chip in a single computer that stores keys for that device. An HSM is a dedicated, tamper-resistant device or service that manages keys at scale.",
+      "tags": [
+        "tools"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is the difference between a threat and a vulnerability?",
+      "back": "A threat is something that could cause harm; a vulnerability is a weakness that a threat could exploit.",
+      "tags": [
+        "threats"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "How is risk commonly expressed in terms of likelihood and impact?",
+      "back": "Risk is the combination of how likely a threat is to exploit a vulnerability and how severe the outcome would be.",
+      "tags": [
+        "risk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is a threat feed?",
+      "back": "A continuously updated, often machine-readable stream of indicators such as malicious IPs, domains, and file hashes, used by security tools.",
+      "tags": [
+        "threat-feeds"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What are STIX and TAXII?",
+      "back": "STIX is a standard format for describing threat intelligence; TAXII is a protocol for exchanging it.",
+      "tags": [
+        "threat-feeds"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is an ISAC?",
+      "back": "An Information Sharing and Analysis Center: a sector-based group where organizations share threat intelligence.",
+      "tags": [
+        "intel-sources"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What does CISA's KEV catalog list?",
+      "back": "Vulnerabilities known to have been exploited in the wild, useful for prioritizing patching.",
+      "tags": [
+        "prioritization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is the format of a CVE identifier?",
+      "back": "CVE, then the year, then a sequence number, for example CVE-2021-44228.",
+      "tags": [
+        "cve"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What CVSS score range is rated Medium?",
+      "back": "4.0 to 6.9.",
+      "tags": [
+        "cvss"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What does the CVSS base score describe?",
+      "back": "The intrinsic severity of a vulnerability, such as attack vector, complexity, privileges required, and CIA impact, not the risk in your specific environment.",
+      "tags": [
+        "cvss"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Name three factors besides CVSS that affect patch priority.",
+      "back": "Whether it is actively exploited, whether the system is internet-facing, and how critical the asset is. Compensating controls and deadlines also matter.",
+      "tags": [
+        "prioritization"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which threat actor typically has the most resources and sophistication?",
+      "back": "Nation-state (state-sponsored) actors.",
+      "tags": [
+        "nation-state"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does APT stand for, and what does it describe?",
+      "back": "Advanced persistent threat: a well-resourced attacker that gains stealthy, long-term access, often linked to nation-states.",
+      "tags": [
+        "apt"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is the primary motivation of organized crime groups?",
+      "back": "Financial gain, through ransomware, extortion, fraud, and selling stolen data or access.",
+      "tags": [
+        "organized-crime"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What tactics are typical of hacktivists?",
+      "back": "Website defacement, denial-of-service attacks, and leaking documents to promote a cause or embarrass a target.",
+      "tags": [
+        "hacktivist"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Why are insider threats hard to detect?",
+      "back": "Insiders use legitimate access and their activity often looks like normal work.",
+      "tags": [
+        "insider"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What controls help reduce malicious insider risk?",
+      "back": "Least privilege, separation of duties, user behavior monitoring, data loss prevention, and prompt offboarding.",
+      "tags": [
+        "insider"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is an unskilled attacker?",
+      "back": "An individual with little capability who uses tools and exploits written by others, often called a script kiddie.",
+      "tags": [
+        "unskilled"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does a competitor usually want from an attack?",
+      "back": "Business advantage: trade secrets, designs, bid information, or customer lists.",
+      "tags": [
+        "competitor"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What three attributes are used to compare threat actors?",
+      "back": "Internal or external position, resources and funding, and level of sophistication or capability.",
+      "tags": [
+        "attributes"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is the ethical motivation?",
+      "back": "Acting to expose wrongdoing or report flaws for the public good; unauthorized testing can still be illegal.",
+      "tags": [
+        "motivations"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is an attack surface?",
+      "back": "The total set of vectors an attacker could use against an organization, such as exposed services, users, devices, and vendor connections.",
+      "tags": [
+        "attack-surface"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is smishing?",
+      "back": "Phishing delivered by SMS text message.",
+      "tags": [
+        "message-based"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Why are QR codes useful to phishers?",
+      "back": "The link is hidden in an image that some filters do not inspect, and victims often scan it on a phone with fewer protections.",
+      "tags": [
+        "image-based"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "How can a fake CAPTCHA be used in an attack?",
+      "back": "It can hide a phishing page from automated scanners, or trick users into copying and running a malicious command as a fake verification step.",
+      "tags": [
+        "image-based"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What makes RTF and PDF files risky attachments?",
+      "back": "They can carry embedded objects, links, or exploits targeting the software that opens them.",
+      "tags": [
+        "attachment-based"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Why are malicious browser extensions dangerous?",
+      "back": "They can read page contents, capture input, and steal data across sites the user visits.",
+      "tags": [
+        "browser-based"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What default port does VNC commonly use?",
+      "back": "TCP 5900.",
+      "tags": [
+        "remote-access"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is a trusted device as a threat vector?",
+      "back": "A device already accepted by the network or MFA system; if compromised, other systems trust it without further checks.",
+      "tags": [
+        "endpoint-based"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "How can a malicious USB device act without the user opening a file?",
+      "back": "It can present itself as a keyboard and automatically type commands when plugged in.",
+      "tags": [
+        "external-media"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is an access vestibule?",
+      "back": "A small space with two doors where only one opens at a time, preventing tailgating into a secure area.",
+      "tags": [
+        "physical"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is the difference between an unpatched system and an unsupported system?",
+      "back": "An unpatched system has a fix available that has not been applied. An unsupported system no longer receives security fixes from its vendor at all.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "fc-2.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is an attack surface?",
+      "back": "The total set of points where an attacker could interact with or try to enter an environment, such as open ports, applications, accounts, devices, and exposed cloud resources.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "attack-surface"
+      ]
+    },
+    {
+      "id": "fc-2.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does TOCTOU stand for, and what kind of flaw is it?",
+      "back": "Time-of-check to time-of-use. It is a race condition where an object changes between being checked and being used.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "race-condition",
+        "application"
+      ]
+    },
+    {
+      "id": "fc-2.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is a malicious update?",
+      "back": "A legitimate-looking software update that carries malware, often because the vendor's build or update infrastructure was compromised.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "supply-chain",
+        "application"
+      ]
+    },
+    {
+      "id": "fc-2.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Why are hardcoded secrets dangerous?",
+      "back": "Anyone who can read the code or a leaked copy of it gets the password or key. Secrets belong in a secrets manager, and leaked ones must be rotated.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "code"
+      ]
+    },
+    {
+      "id": "fc-2.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is VM escape?",
+      "back": "An attack in which code running inside a virtual machine breaks out to the hypervisor, potentially reaching other VMs on the same host.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "virtualization"
+      ]
+    },
+    {
+      "id": "fc-2.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is a zero-day vulnerability?",
+      "back": "A flaw that is unknown to the vendor or has no available fix yet, so it cannot be patched.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "zero-day"
+      ]
+    },
+    {
+      "id": "fc-2.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Give two examples of cryptographic vulnerabilities.",
+      "back": "Using deprecated algorithms such as DES or MD5 for security, and using keys that are too short. Poor random number generation and expired certificates are others.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "fc-2.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is the difference between shadow IT and a rogue device?",
+      "back": "Shadow IT is any system or service staff use without IT approval. A rogue device specifically is unauthorized hardware connected to the network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "shadow-it",
+        "rogue"
+      ]
+    },
+    {
+      "id": "fc-2.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is sideloading on a mobile device?",
+      "back": "Installing apps from outside the official app store, which bypasses the store's vetting and increases malware risk.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mobile"
+      ]
+    },
+    {
+      "id": "fc-2.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What distinguishes a worm from a virus?",
+      "back": "A worm spreads on its own across networks; a virus needs a user action, such as running a file, to spread.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "malware"
+      ]
+    },
+    {
+      "id": "fc-2.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is a rootkit designed to do?",
+      "back": "Hide itself and other malicious activity deep in the operating system, often by subverting the tools used to detect it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "malware"
+      ]
+    },
+    {
+      "id": "fc-2.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is a logic bomb?",
+      "back": "Malicious code that stays dormant until a specific trigger, such as a date or event, then performs its payload.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "malware"
+      ]
+    },
+    {
+      "id": "fc-2.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is password spraying?",
+      "back": "Trying a few common passwords against many accounts to avoid triggering per-account lockouts.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "credential"
+      ]
+    },
+    {
+      "id": "fc-2.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is quishing?",
+      "back": "Phishing that hides a malicious link inside a QR code, often bypassing email link scanners.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "social-engineering"
+      ]
+    },
+    {
+      "id": "fc-2.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is whaling?",
+      "back": "A spear phishing attack aimed specifically at senior executives.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "social-engineering"
+      ]
+    },
+    {
+      "id": "fc-2.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "Why is a cleared event log an indicator of compromise?",
+      "back": "Attackers often delete or alter logs to hide their activity, so missing entries or time gaps suggest tampering.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ioc"
+      ]
+    },
+    {
+      "id": "fc-2.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What does a concurrent session indicator suggest?",
+      "back": "One account is active from multiple places at the same time, which can mean stolen credentials or a hijacked session.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ioc"
+      ]
+    },
+    {
+      "id": "fc-2.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is a replay attack?",
+      "back": "Capturing valid traffic, such as an authentication exchange, and resending it to gain access. Nonces, timestamps, and session expiry defend against it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "application",
+        "credential"
+      ]
+    },
+    {
+      "id": "fc-2.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is a protocol downgrade attack?",
+      "back": "Forcing a connection to use an older, weaker protocol version or cipher so it can be more easily attacked.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "network"
+      ]
+    },
+    {
+      "id": "fc-2.6-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is prompt injection?",
+      "back": "Supplying text that causes an LLM to follow attacker instructions instead of the application's intended instructions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "llm",
+        "prompt-injection"
+      ]
+    },
+    {
+      "id": "fc-2.6-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What makes prompt injection indirect?",
+      "back": "The malicious instructions are hidden in content the model reads, such as a web page, email, or document, rather than typed by the user.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "llm",
+        "prompt-injection"
+      ]
+    },
+    {
+      "id": "fc-2.6-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "How does jailbreaking differ from prompt injection?",
+      "back": "Jailbreaking aims to bypass the model's own safety guardrails; prompt injection aims to override the application's instructions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "fc-2.6-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is data poisoning?",
+      "back": "Corrupting the data a model is trained on or retrieves so that it learns attacker-chosen behavior or biases.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "model"
+      ]
+    },
+    {
+      "id": "fc-2.6-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is an evasion attack on a model?",
+      "back": "Crafting input that a trained model misclassifies, such as malware tweaked to look safe to an AI detector, without changing the model.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "model"
+      ]
+    },
+    {
+      "id": "fc-2.6-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is an AI hallucination?",
+      "back": "Confident, plausible output that is false or invented, such as a nonexistent citation or software package.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "output"
+      ]
+    },
+    {
+      "id": "fc-2.6-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What does explainability refer to in AI?",
+      "back": "The ability to understand why a model produced a given result, which matters for auditing, troubleshooting, and compliance.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "output",
+        "governance"
+      ]
+    },
+    {
+      "id": "fc-2.6-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "Why should AI-generated code be sandboxed before running?",
+      "back": "Model output can be manipulated or wrong, so running it with limited permissions contains any damage.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "code-execution"
+      ]
+    },
+    {
+      "id": "fc-2.6-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is AI bias?",
+      "back": "Systematically skewed or unfair output that reflects imbalances in the model's training data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ethics"
+      ]
+    },
+    {
+      "id": "fc-2.6-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What controls reduce data loss from employees using public AI tools?",
+      "back": "An acceptable use policy, a list of approved enterprise AI tools, and DLP controls that detect sensitive data being submitted.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-loss",
+        "policy"
+      ]
+    },
+    {
+      "id": "fc-3.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "In the shared responsibility model, what does the customer always remain responsible for?",
+      "back": "Its own data and the management of user identities and access, regardless of cloud service type.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "fc-3.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Which cloud service type leaves the most security responsibility with the customer?",
+      "back": "IaaS, where the customer manages the OS, applications, and configuration on top of the provider's infrastructure.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "fc-3.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is a community cloud?",
+      "back": "Cloud infrastructure shared by several organizations with common requirements, such as similar compliance obligations.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "fc-3.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is a key security benefit of serverless computing?",
+      "back": "The provider manages the underlying servers and OS, so the customer has no OS to patch, though it still secures its code and permissions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "serverless"
+      ]
+    },
+    {
+      "id": "fc-3.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is a security drawback of multicloud?",
+      "back": "Each provider has different tools and settings, increasing complexity and the risk of inconsistent policies and misconfigurations.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cloud",
+        "multicloud"
+      ]
+    },
+    {
+      "id": "fc-3.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is a security trade-off of microservices?",
+      "back": "Failures can be isolated, but many more APIs and service-to-service connections enlarge the attack surface.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "microservices"
+      ]
+    },
+    {
+      "id": "fc-3.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Why do OT environments often patch slowly?",
+      "back": "They prioritize availability and safety, systems may run for decades, and patching can require a planned shutdown.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ot"
+      ]
+    },
+    {
+      "id": "fc-3.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is the main remaining risk to an air-gapped network?",
+      "back": "Physical bridging, especially removable media such as USB drives and maintenance laptops, plus insiders.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "air-gap"
+      ]
+    },
+    {
+      "id": "fc-3.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is data sovereignty?",
+      "back": "The principle that data is subject to the laws of the country where it is stored or processed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "id": "fc-3.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Compare proprietary and open-source software on one security point.",
+      "back": "Open-source code can be inspected by anyone, while proprietary software offers vendor accountability but cannot be independently reviewed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "technical"
+      ]
+    },
+    {
+      "id": "fc-3.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is a screened subnet?",
+      "back": "A network zone, often called a DMZ, that hosts public-facing services and is isolated from the internal network by firewall rules.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "zones",
+        "placement"
+      ]
+    },
+    {
+      "id": "fc-3.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Why must an IPS be placed inline?",
+      "back": "It has to sit in the traffic path to block malicious traffic; an IDS can sit on a tap or span port because it only alerts.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "placement"
+      ]
+    },
+    {
+      "id": "fc-3.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What does diversity mean in security architecture?",
+      "back": "Using different vendors or technologies at different layers so a single flaw cannot defeat every defense.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "fc-3.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What two device attributes does Zero Trust check besides user identity?",
+      "back": "Inventory (it is a known, managed device) and health (it is patched and running required security controls).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "zero-trust"
+      ]
+    },
+    {
+      "id": "fc-3.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "In Zero Trust, what is the role of the control plane?",
+      "back": "It decides whether a request is allowed, using a policy engine; the data plane enforces that decision on traffic.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "zero-trust"
+      ]
+    },
+    {
+      "id": "fc-3.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is out-of-band management?",
+      "back": "Administering devices over a separate network or connection, keeping management traffic off production networks and reachable during outages.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "access"
+      ]
+    },
+    {
+      "id": "fc-3.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What services does Security Service Edge (SSE) typically include?",
+      "back": "A secure web gateway, a cloud access security broker (CASB), and Zero Trust network access (ZTNA), delivered from the cloud.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "sse"
+      ]
+    },
+    {
+      "id": "fc-3.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is a Group Managed Service Account (gMSA)?",
+      "back": "A Windows Active Directory service account whose complex password is managed and rotated automatically by the domain.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "identity"
+      ]
+    },
+    {
+      "id": "fc-3.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is the difference between fail-open and fail-closed?",
+      "back": "Fail-open allows traffic when a control fails, favoring availability. Fail-closed blocks traffic, favoring security.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "failure-modes"
+      ]
+    },
+    {
+      "id": "fc-3.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is the trade-off of a split-tunnel VPN?",
+      "back": "It saves bandwidth by sending only corporate traffic through the VPN, but the organization loses visibility into the user's other internet traffic.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vpn"
+      ]
+    },
+    {
+      "id": "fc-3.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is the difference between structured and unstructured data?",
+      "back": "Structured data follows a fixed schema, such as database rows and columns. Unstructured data, such as email, documents, and images, has no fixed format and is harder to search and protect.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Name the three data states.",
+      "back": "Data at rest (stored), data in transit (moving across a network), and data in use (being processed in memory).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Which data state is protected by secure enclaves or trusted execution environments?",
+      "back": "Data in use, because the application must work on plaintext in memory.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Is hashing reversible?",
+      "back": "No. Hashing is one-way, which is why it suits integrity checks and password storage but not data you need to read back.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Why is a stolen token useless to an attacker in a tokenization system?",
+      "back": "The token has no mathematical relationship to the original value; only the secured token vault can map it back.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does data masking protect, and what does it not?",
+      "back": "It hides part of a value from people viewing it. The full value is still stored underneath unless other controls protect it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Who sets a data set's classification and approves access to it?",
+      "back": "The data owner, a senior person accountable for that data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does a data steward focus on?",
+      "back": "Data quality, metadata, correct labeling, and appropriate use of the data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is geofencing in data handling?",
+      "back": "Restricting access or actions based on a device's physical location, for example blocking sign-ins from outside approved regions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "List the stages of the data management life cycle.",
+      "back": "Creation, management, distribution, retention, and disposal.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "data-protection"
+      ]
+    },
+    {
+      "id": "fc-3.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Hot, warm, or cold: which site has only space, power, and basic connectivity?",
+      "back": "A cold site. It is the cheapest option but takes the longest to bring into operation.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is a warm site?",
+      "back": "A recovery site with power, network, and some hardware ready, but systems and data must be restored or updated before use.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Why put a recovery site far from the primary site?",
+      "back": "So a single regional event, such as a flood, storm, or power outage, does not affect both sites.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is platform diversity?",
+      "back": "Using different vendors, hardware, or virtualization platforms so a single flaw or bad update cannot take down everything at once.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does autoscaling do?",
+      "back": "Automatically adds or removes compute instances as demand rises or falls.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does a surge protector do during a total power outage?",
+      "back": "Nothing to keep systems running. It only absorbs voltage spikes; a UPS or generator is needed for outages.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Is RAID a backup?",
+      "back": "No. RAID protects against disk failure, but deletions, corruption, and ransomware encryption affect every copy on the array.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What does the 3-2-1 backup rule recommend?",
+      "back": "At least three copies of data, on two different types of media, with one copy offsite.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Why perform restoration testing?",
+      "back": "A backup is only proven when it restores successfully; tests reveal corrupt media, missing data, and undocumented steps.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-3.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "RTO vs RPO in one line each.",
+      "back": "RTO is the maximum acceptable downtime. RPO is the maximum acceptable data loss, measured in time.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "resilience"
+      ]
+    },
+    {
+      "id": "fc-4.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What is network segmentation?",
+      "back": "Dividing a network into zones with filtering between them so a compromise in one zone cannot easily spread to others.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What is sandboxing?",
+      "back": "Running untrusted code or files in an isolated environment so their behavior can be observed without risk to real systems.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What is a honeytoken?",
+      "back": "Fake data, such as a dummy credential or API key, that triggers an alert when someone uses it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "EDR vs XDR?",
+      "back": "EDR collects and responds to endpoint telemetry. XDR correlates endpoint data with network, email, identity, and cloud sources.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Agent-based vs centralized proxy content filtering?",
+      "back": "Agent-based filtering runs on each device and works off-network. A centralized proxy filters traffic that passes through it, usually on the corporate network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "In 802.1X, what are the three roles?",
+      "back": "The supplicant (device), the authenticator (switch or access point), and the authentication server, typically RADIUS.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does SPF publish?",
+      "back": "A DNS TXT record listing the mail servers authorized to send email for a domain.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does the HttpOnly cookie attribute do?",
+      "back": "It prevents page scripts from reading the cookie, reducing the impact of cross-site scripting.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does code signing prove?",
+      "back": "Who published the software and that it has not been modified since it was signed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does rate limiting defend against?",
+      "back": "Abuse that relies on many rapid requests, such as brute-force login attempts, scraping, and some denial-of-service traffic.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mitigation"
+      ]
+    },
+    {
+      "id": "fc-4.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Why is an asset inventory a security control?",
+      "back": "You cannot patch, monitor, or protect systems you do not know exist; the inventory scopes scans, response, and compliance.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is shadow IT?",
+      "back": "Devices, software, or cloud services adopted without IT's knowledge or approval, which therefore are not managed or monitored.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Why check support lifetimes during procurement?",
+      "back": "A product that soon reaches end of support will stop receiving security updates, leaving an unpatchable system.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Why does every asset need an assigned owner?",
+      "back": "The owner is accountable for risk decisions and changes, and responders need to know whom to contact during incidents.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Name two ways to track physical assets.",
+      "back": "Asset tags or barcodes and RFID tags; endpoint management agents also report hardware details.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Why are cloud resources hard to track?",
+      "back": "They can be created and destroyed in minutes, so tagging policies and provider inventories are needed to keep records current.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Why is overwriting unreliable for SSDs?",
+      "back": "Wear leveling and spare blocks mean some cells are never reached by a normal overwrite.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is cryptographic erase?",
+      "back": "Destroying the encryption key of an encrypted drive so the remaining ciphertext cannot be read.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What should you check before destroying media that holds data?",
+      "back": "Data retention requirements and any legal hold, which may require the data to be preserved.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is the most certain way to sanitize highly sensitive media?",
+      "back": "Physical destruction, such as shredding, pulverizing, or incineration.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "asset-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What is a false negative in vulnerability scanning?",
+      "back": "A real vulnerability the scanner fails to report. It is more dangerous than a false positive because no one looks for it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Intrusive vs non-intrusive scan?",
+      "back": "An intrusive scan attempts actions that could disrupt a system; a non-intrusive scan only checks for signs of a weakness.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Agent-based vs agentless scanning?",
+      "back": "Agents run on each host and report continuously, even off-network. Agentless scanning probes hosts over the network from a central scanner.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "How does IPAM help vulnerability management?",
+      "back": "It tracks which addresses and subnets are in use, which defines scan scope and reveals unknown devices.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What does CVE provide?",
+      "back": "A unique public identifier for each known vulnerability, such as CVE-2024-12345.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What CVSS v3.x score range is rated High?",
+      "back": "7.0 to 8.9.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Why look at a penetration test report when prioritizing?",
+      "back": "It shows which weaknesses were actually exploited and how they chain into attack paths, which raises their priority.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What should follow every remediation?",
+      "back": "Verification, usually a rescan or retest, to confirm the vulnerability is gone.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What is a responsible disclosure policy?",
+      "back": "A published process telling outside researchers how to report vulnerabilities, what is in scope, and how good-faith reports will be handled.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "How does a bug bounty program differ from a disclosure policy?",
+      "back": "A bug bounty pays researchers for valid, in-scope findings; a disclosure policy only defines how to report.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "vulnerability-management"
+      ]
+    },
+    {
+      "id": "fc-4.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "What is the difference between a false positive and a false negative alert?",
+      "back": "A false positive fires when nothing is wrong. A false negative is a missed real attack and is the more dangerous outcome.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "What is alert fatigue?",
+      "back": "When analysts receive so many low-value alerts that they start ignoring or rushing through them, increasing the chance of missing a real incident.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Agent vs. agentless monitoring: main trade-off?",
+      "back": "Agents give deep host visibility and can buffer data offline but must be installed and maintained. Agentless is easier to deploy but usually sees less detail.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Which UDP ports does SNMP use?",
+      "back": "UDP 161 for manager queries to devices and UDP 162 for traps sent from devices to the manager.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Which port is traditionally used by syslog?",
+      "back": "UDP 514. Syslog over TLS commonly uses TCP 6514.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "What does NetFlow record?",
+      "back": "Flow metadata such as source and destination addresses, ports, protocol, byte and packet counts and timing, but not payload content.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "What are CIS Benchmarks and DISA STIGs examples of?",
+      "back": "Published security configuration baselines (benchmarks) that scanners can compare systems against.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Why is time synchronization important for log aggregation?",
+      "back": "Correlation depends on putting events from many sources in the correct order; clock drift makes timelines misleading.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Port mirroring vs. network TAP?",
+      "back": "Mirroring (SPAN) is a switch feature that copies traffic but may drop packets under load. A TAP is a dedicated device that passively copies all traffic on a link.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "What does a network management system mainly track?",
+      "back": "Availability and performance of network devices, typically using SNMP and flow data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "monitoring"
+      ]
+    },
+    {
+      "id": "fc-4.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What is identity proofing?",
+      "back": "Verifying that a person is who they claim to be before issuing them an account or credential, for example by checking an ID or employment records.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What is federation?",
+      "back": "A trust relationship that lets one organization's identity provider authenticate users for another organization's applications, so the application does not hold the user's password.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What does SAML exchange between an identity provider and a service provider?",
+      "back": "Signed XML assertions stating that a user authenticated, often including attributes about them.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What does OpenID Connect add to OAuth 2.0?",
+      "back": "An identity (authentication) layer, so an application can learn who the user is, not just receive delegated authorization.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Which ports do LDAP and LDAPS use?",
+      "back": "LDAP uses 389; LDAP over TLS (LDAPS) uses 636.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "How should local administrator passwords be managed across many Windows machines?",
+      "back": "Each machine should have a unique, random, regularly rotated password, for example with Windows LAPS, so one stolen password does not unlock every machine.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Hard token vs. soft token?",
+      "back": "A hard token is a dedicated physical device such as a key fob or security key. A soft token is software, such as an authenticator app on a phone.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What is the purpose of MFA backup codes?",
+      "back": "Pre-generated single-use codes that let a user sign in if their main second factor is lost; they must be stored securely.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What does a minimum password age setting prevent?",
+      "back": "Users changing their password several times in a row to cycle through history and reuse an old password.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What is a passkey?",
+      "back": "A FIDO2/WebAuthn credential: a key pair whose private key stays on the user's device and is unlocked by biometric or PIN, replacing a password.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "iam"
+      ]
+    },
+    {
+      "id": "fc-4.6-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Automation vs. orchestration?",
+      "back": "Automation makes a single task run without a person. Orchestration coordinates many automated tasks across multiple tools into a workflow.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is a SOAR platform used for?",
+      "back": "Security orchestration, automation and response: running playbooks that enrich alerts and take response actions across integrated tools.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is resource provisioning automation?",
+      "back": "Building servers, networks and storage from templates or infrastructure as code so every build is consistent and secure.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "How can automation improve ticket management?",
+      "back": "It creates, enriches, routes and escalates tickets automatically from alerts, so nothing is missed and there is a clear audit trail.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What are integrations in a security workflow?",
+      "back": "Connectors such as APIs and webhooks that let tools like the SIEM, EDR, firewall and ticketing system exchange data and actions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Why is complexity a risk in automation?",
+      "back": "Many interlocking scripts become hard to understand, troubleshoot and hand over, creating technical debt.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Name a process risk of heavy automation.",
+      "back": "A single point of failure, such as the orchestration server or its API account; others include technical debt and staff losing manual skills.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is a safe way to deploy a new automated response?",
+      "back": "Test in non-production, run it in alert-only mode first, roll out gradually, and keep a rollback plan.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Why do automation service accounts need special protection?",
+      "back": "They usually hold broad privileges across many systems, so their compromise would let an attacker act at machine speed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.6-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is one risk of agentic AI in security operations?",
+      "back": "It can be wrong or be manipulated by malicious input such as prompt injection, so its tool access should be limited and high-impact actions approved by a human.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.7-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What is an incident response playbook?",
+      "back": "A step-by-step procedure for handling a specific type of incident, such as ransomware or business email compromise.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Why should an IR plan define roles in advance?",
+      "back": "So everyone knows who leads, who investigates, who communicates and who may take systems offline, avoiding confusion and delay during an incident.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What is threat hunting?",
+      "back": "Proactively searching for signs of attackers who have not triggered alerts, usually starting from a hypothesis.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What is an external advisory?",
+      "back": "A warning from outside the organization, such as a vendor bulletin, a government alert, a researcher or a customer report.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What is e-discovery?",
+      "back": "Identifying, collecting and producing electronic information such as emails and documents for legal proceedings.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What does a legal hold do?",
+      "back": "It instructs people to preserve relevant data and suspends normal deletion or retention schedules.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Containment vs. eradication?",
+      "back": "Containment stops the incident from spreading. Eradication removes the cause, such as malware, attacker accounts and the exploited vulnerability.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Name two concerns when deciding whether to pay a ransom.",
+      "back": "Payment does not guarantee decryption or deletion of stolen data, and paying a sanctioned group may be illegal. Legal counsel and leadership should be involved.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Who might need notification after a data breach?",
+      "back": "Internal stakeholders, affected customers, regulators or others under mandatory reporting rules, and possibly law enforcement.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.7-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What does a post-incident report contain?",
+      "back": "The timeline, impact, actions taken, root cause, and improvement items with owners and due dates.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.8-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What does physical access and accounting data include?",
+      "back": "Badge reader, door controller and visitor logs that show who entered which areas and when.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What is metadata in an investigation?",
+      "back": "Data about data, such as email headers, file timestamps and owners, and document author fields, which can reveal origin and timing.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "Why forward logs off the host in near real time?",
+      "back": "Attackers often delete or alter local logs; a central copy preserves the record.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What is IPFIX?",
+      "back": "The IETF standard for exporting IP flow information, based on NetFlow version 9.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What does a snapshot capture in a virtual or cloud environment?",
+      "back": "The point-in-time state of a VM or volume, sometimes including memory, without taking the system offline.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What does a bit-level copy capture that a normal backup does not?",
+      "back": "Deleted files, slack space and unallocated space, giving a complete forensic picture of the drive.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "Which Windows event IDs record successful and failed logons?",
+      "back": "Event ID 4624 is a successful logon and 4625 is a failed logon, in the Security log.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "Why involve Human Resources in an investigation?",
+      "back": "When an employee is a suspect or witness, HR ensures interviews and discipline follow policy and employment law.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "Why involve Legal in an investigation?",
+      "back": "Legal advises on evidence handling, privacy, legal holds, regulatory notification and law enforcement involvement.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-4.8-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What is a timeline in log analysis?",
+      "back": "Events from multiple sources merged in time order to reconstruct the sequence of an attack; it requires normalized, synchronized timestamps.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "investigation"
+      ]
+    },
+    {
+      "id": "fc-5.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "How does a standard differ from a policy?",
+      "back": "A policy states broad, mandatory intent. A standard sets a specific, measurable requirement that supports the policy, such as an exact encryption algorithm.",
+      "tags": [
+        "secplus",
+        "governance"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "Is a guideline mandatory?",
+      "back": "No. A guideline offers recommended practice and leaves room for judgment, unlike policies, standards, and procedures.",
+      "tags": [
+        "secplus",
+        "governance"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What is a security benchmark?",
+      "back": "Product-specific, consensus hardening recommendations, such as the CIS Benchmarks. Organizations often adopt selected items as their own baseline.",
+      "tags": [
+        "secplus",
+        "governance",
+        "hardening"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What is a security baseline?",
+      "back": "The organization's minimum required secure configuration for a type of system. Drift from it is a finding.",
+      "tags": [
+        "secplus",
+        "governance",
+        "hardening"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What is a runbook?",
+      "back": "A set of concrete steps for handling a specific operational situation, such as a suspected phishing email, sometimes partly automated.",
+      "tags": [
+        "secplus",
+        "governance",
+        "procedures"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What does an SOP describe?",
+      "back": "A standard operating procedure describes how a routine, recurring task is performed the same way every time.",
+      "tags": [
+        "secplus",
+        "governance",
+        "procedures"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "BCP vs. DRP in one sentence each?",
+      "back": "A BCP keeps critical business functions running during a disruption. A DRP restores IT systems and data after a major outage.",
+      "tags": [
+        "secplus",
+        "governance",
+        "continuity"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What does an acceptable use policy cover?",
+      "back": "What users may and may not do with the organization's systems, networks, and data. Users usually acknowledge it.",
+      "tags": [
+        "secplus",
+        "governance",
+        "policies"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What does a data classification and retention policy define?",
+      "back": "The labels used for data, how each label must be handled, and how long each type of record is kept.",
+      "tags": [
+        "secplus",
+        "governance",
+        "policies"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.1"
+      ],
+      "front": "What is an RFC in the context of standards?",
+      "back": "A Request for Comments: a document published through the IETF that defines internet protocols and practices, often referenced in technical standards.",
+      "tags": [
+        "secplus",
+        "governance"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Formula for single loss expectancy (SLE)?",
+      "back": "SLE = asset value (AV) x exposure factor (EF). It is the expected loss from one occurrence.",
+      "tags": [
+        "secplus",
+        "risk",
+        "formulas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Formula for annualized loss expectancy (ALE)?",
+      "back": "ALE = SLE x annualized rate of occurrence (ARO). It is the expected loss per year.",
+      "tags": [
+        "secplus",
+        "risk",
+        "formulas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What ARO represents an event expected once every five years?",
+      "back": "0.2. ARO is occurrences per year, so one in five years is 1/5.",
+      "tags": [
+        "secplus",
+        "risk",
+        "formulas"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What is risk avoidance?",
+      "back": "Eliminating a risk by not doing, or stopping, the activity that creates it.",
+      "tags": [
+        "secplus",
+        "risk",
+        "treatment"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Does transferring risk transfer accountability?",
+      "back": "No. Insurance or contracts shift financial impact, but the organization remains accountable and still suffers reputational harm.",
+      "tags": [
+        "secplus",
+        "risk",
+        "treatment"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What is risk appetite?",
+      "back": "The amount and type of risk an organization is willing to take on to pursue its objectives.",
+      "tags": [
+        "secplus",
+        "risk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Inherent vs. residual risk?",
+      "back": "Inherent risk is the level before controls. Residual risk is what remains after controls are applied.",
+      "tags": [
+        "secplus",
+        "risk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What does a risk register contain?",
+      "back": "A record of each risk with its owner, likelihood, impact, score, existing controls, treatment, actions, and status.",
+      "tags": [
+        "secplus",
+        "risk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "What is the purpose of a business impact analysis (BIA)?",
+      "back": "To identify critical business functions, the impact of their disruption, and recovery targets such as RTO and RPO.",
+      "tags": [
+        "secplus",
+        "risk",
+        "bia"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.2"
+      ],
+      "front": "Who should own a business risk?",
+      "back": "A business leader with authority to approve how the risk is treated and fund the response, not necessarily the technician who implements controls.",
+      "tags": [
+        "secplus",
+        "risk"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "What is the purpose of an RFP?",
+      "back": "A request for proposal asks vendors to propose a detailed solution, approach, and price for defined requirements.",
+      "tags": [
+        "secplus",
+        "third-party",
+        "procurement"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "What is an RFI used for?",
+      "back": "A request for information gathers general details about vendors and their capabilities when needs are still being explored.",
+      "tags": [
+        "secplus",
+        "third-party",
+        "procurement"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "What is vendor due diligence?",
+      "back": "Investigating a vendor before committing, such as its finances, security practices, past breaches, certifications, and subcontractors.",
+      "tags": [
+        "secplus",
+        "third-party"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "What is a conflict of interest in vendor selection?",
+      "back": "When someone involved in the decision has a personal stake, or a vendor's other relationships could bias its work. It should be disclosed and managed.",
+      "tags": [
+        "secplus",
+        "third-party"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "SLA vs. SLO?",
+      "back": "An SLA is the contractual commitment to service levels. An SLO is a specific measurable target for one metric that supports it.",
+      "tags": [
+        "secplus",
+        "third-party",
+        "agreements"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "What does an MSA establish?",
+      "back": "The general legal and commercial terms for an ongoing relationship, under which individual SOWs are issued.",
+      "tags": [
+        "secplus",
+        "third-party",
+        "agreements"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "How does an MOA differ from an MOU?",
+      "back": "An MOA is more formal and spells out specific responsibilities each party agrees to; an MOU usually records shared intent and is not legally binding.",
+      "tags": [
+        "secplus",
+        "third-party",
+        "agreements"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "What is vendor lock-in?",
+      "back": "Dependence on one provider's proprietary technology or formats that makes switching costly and weakens your bargaining position.",
+      "tags": [
+        "secplus",
+        "third-party",
+        "constraints"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "Why does geography matter in third-party risk?",
+      "back": "Data held in another country falls under that country's laws, and legal action against a foreign vendor can be harder.",
+      "tags": [
+        "secplus",
+        "third-party",
+        "constraints"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.3"
+      ],
+      "front": "What do rules of engagement define?",
+      "back": "The authorized scope, methods, timing, contacts, and stop conditions for a test or assessment.",
+      "tags": [
+        "secplus",
+        "third-party",
+        "testing"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What is a data controller?",
+      "back": "The organization that decides why and how personal data is processed and carries primary responsibility for compliance.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "privacy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What is a data processor?",
+      "back": "An organization that processes personal data on a controller's behalf, following its instructions.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "privacy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What is the right to be forgotten?",
+      "back": "A person's right to request erasure of their personal data when there is no longer a valid reason to keep it, subject to legal retention duties.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "privacy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What does a legal hold do?",
+      "back": "Requires preservation of data relevant to expected litigation or investigation, suspending normal deletion for that data.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "legal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What is anti-bribery training about?",
+      "back": "Recognizing and refusing improper offers of value meant to influence business decisions, and handling gifts and hospitality correctly.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "training"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What is a processing restriction?",
+      "back": "A request that an organization limit use of someone's personal data, for example storing but not using it while accuracy is disputed.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "privacy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "Name four consequences of non-compliance.",
+      "back": "Any four of: reputational damage, financial penalties, legal action, contractual breach, sanctions, and loss of license.",
+      "tags": [
+        "secplus",
+        "compliance"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What is data ownership within an organization?",
+      "back": "A senior data owner is accountable for a data set, including its classification and who may access it.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "privacy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "How should an organization handle a subpoena for data?",
+      "back": "Route it to legal counsel to verify it is genuine and limit disclosure to what the order actually requires.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "legal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.4"
+      ],
+      "front": "What tension do data retention requirements create with privacy?",
+      "back": "Laws may require keeping some records for minimum periods, while privacy principles push to keep personal data no longer than needed.",
+      "tags": [
+        "secplus",
+        "compliance",
+        "legal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What is an audit charter?",
+      "back": "A document approved by the board or audit committee that sets internal audit's purpose, authority, independence, and access.",
+      "tags": [
+        "secplus",
+        "audit",
+        "scoping"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What is sampling in an audit?",
+      "back": "Testing a representative subset of items instead of the entire population to draw a conclusion efficiently.",
+      "tags": [
+        "secplus",
+        "audit",
+        "data-gathering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What is MITRE ATT&CK?",
+      "back": "A public knowledge base of adversary tactics and techniques observed in real attacks, used to map and improve detections.",
+      "tags": [
+        "secplus",
+        "audit",
+        "frameworks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What is the final stage of the Cyber Kill Chain?",
+      "back": "Actions on objectives, where the attacker achieves its goal such as stealing or encrypting data.",
+      "tags": [
+        "secplus",
+        "audit",
+        "frameworks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What is a partially known environment test?",
+      "back": "A penetration test in which the tester receives limited information, such as a user account or IP ranges. Formerly called gray box.",
+      "tags": [
+        "secplus",
+        "audit",
+        "pentest"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What does active reconnaissance involve?",
+      "back": "Directly interacting with the target's systems, such as port scanning or banner grabbing, which can be detected.",
+      "tags": [
+        "secplus",
+        "audit",
+        "pentest"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What is integrated (purple team) testing?",
+      "back": "Offensive and defensive teams working together and sharing findings in real time so detections improve during the exercise.",
+      "tags": [
+        "secplus",
+        "audit",
+        "pentest"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "What is a self-assessment?",
+      "back": "An internal review in which a team evaluates its own controls; inexpensive and frequent but less independent.",
+      "tags": [
+        "secplus",
+        "audit",
+        "engagements"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Give an example of an industry-based security standard.",
+      "back": "PCI DSS, which applies to organizations that store, process, or transmit payment card data.",
+      "tags": [
+        "secplus",
+        "audit",
+        "frameworks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.5"
+      ],
+      "front": "Functional vs. behavioral testing?",
+      "back": "Functional testing checks that a control works as designed. Behavioral testing checks how people or systems act in realistic conditions, such as phishing simulations.",
+      "tags": [
+        "secplus",
+        "audit"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-01",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "When is onboarding security training delivered?",
+      "back": "When someone joins the organization, ideally before or soon after they receive system access.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "training-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-02",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "What is targeted security training?",
+      "back": "Training aimed at a specific role or group facing particular risks, such as invoice fraud training for finance staff.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "training-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-03",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "What does a learning management system (LMS) do?",
+      "back": "Assigns training, tracks completion and scores, sends reminders, and produces reports for compliance evidence.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "delivery"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-04",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "What is personnel behavior risk scoring?",
+      "back": "Rating individuals or groups by risky behavior, such as simulation failures, to target training or extra controls.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "metrics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-05",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "What is business email compromise (BEC)?",
+      "back": "Using a compromised or spoofed business email account to trick staff into sending money or changing payment details.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "topics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-06",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "What is an MFA fatigue attack?",
+      "back": "Sending repeated MFA push prompts hoping the user approves one to make them stop. Users should approve only prompts they started.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "topics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-07",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "What is situational awareness in security training?",
+      "back": "Noticing your surroundings, such as tailgaters, strangers in secure areas, or shoulder surfers, and reporting or challenging them.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "topics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-08",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Name two security practices for remote workers.",
+      "back": "Examples: secure home Wi-Fi, use the VPN where required, lock screens, and avoid viewing sensitive data where others can see it.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "topics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-09",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "Why should corrective training be non-punitive?",
+      "back": "Fear of punishment discourages people from reporting mistakes, and unreported mistakes are more dangerous.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "training-types"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-5.6-10",
+      "revision": 1,
+      "objectiveIds": [
+        "5.6"
+      ],
+      "front": "What is an example of an emerging security awareness topic?",
+      "back": "AI-generated deepfake voice or video used to impersonate executives, or QR-code phishing.",
+      "tags": [
+        "secplus",
+        "awareness",
+        "topics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

@@ -300,6 +300,7 @@ export const labSchema = z.object({
   /** Parameters validated by the lab type's own schema at install time. */
   params: z.record(z.string(), z.unknown()).default({}),
   reviewStatus,
+  origin: origin.default("original"),
 });
 
 export const attributionSchema = z.object({

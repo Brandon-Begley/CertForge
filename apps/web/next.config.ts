@@ -17,6 +17,7 @@ const config: NextConfig = {
   transpilePackages: [
     "@certforge/core",
     "@certforge/database",
+    "@certforge/drills",
     "@certforge/schemas",
     "@certforge/certification-engine",
     "@certforge/readiness-engine",

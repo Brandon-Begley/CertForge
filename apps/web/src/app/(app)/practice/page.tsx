@@ -53,6 +53,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
           { href: `/practice?mode=quick${keep ? `&${keep}` : ""}`, label: "Quick practice", on: quick },
           { href: "/practice?mode=mock", label: "Mock exam", on: isMock },
           { href: "/flashcards", label: "Flashcards", on: false },
+          { href: "/drills", label: "Drills", on: false },
         ].map((m) => (
           <Link
             key={m.label}

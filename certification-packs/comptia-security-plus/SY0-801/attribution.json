@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../docs/schemas/attribution.schema.json",
+  "entries": [
+    {
+      "subject": "Exam code, launch date, format, passing score, domain names and domain weights",
+      "source": "CompTIA, CompTIA Security+ exam page",
+      "url": "https://www.comptia.org/en/certifications/security/v8/",
+      "license": "Factual information © CompTIA, Inc.; used for identification and study organization only",
+      "notes": "Checked 2026-12-18."
+    },
+    {
+      "subject": "Objective numbers and titles in objectives.json",
+      "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025)",
+      "url": "https://lecbyo.files.cmp.optimizely.com/download/77f3bd3223ac11f180820e495f189928",
+      "license": "© CompTIA, Inc. Objective titles reproduced for identification only; detailed sub-objective lists are not reproduced.",
+      "notes": "Checked word for word against the official exam objectives on 2026-12-18."
+    },
+    {
+      "subject": "Video links in resources.json",
+      "source": "Professor Messer (professormesser.com)",
+      "url": "https://www.professormesser.com/sy0-801-certification-course/sy0-801-security-plus-course/",
+      "license": "Linked only; not copied, embedded or re-hosted"
+    },
+    {
+      "subject": "All other pack content (lessons, questions, flashcards, glossary, labs)",
+      "source": "CertForge contributors (original work)",
+      "license": "CC-BY-SA-4.0"
+    }
+  ]
+}

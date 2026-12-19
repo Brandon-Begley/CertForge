@@ -15,6 +15,7 @@
     "@certforge/certification-engine": "workspace:*",
     "@certforge/core": "workspace:*",
     "@certforge/database": "workspace:*",
+    "@certforge/drills": "workspace:*",
     "@certforge/notifications": "workspace:*",
     "@certforge/readiness-engine": "workspace:*",
     "@certforge/schemas": "workspace:*",

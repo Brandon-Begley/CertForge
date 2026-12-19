@@ -1,0 +1,165 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "comptia-security-plus",
+  "name": "CompTIA Security+",
+  "description": "Study pack for the CompTIA Security+ SY0-801 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
+  "vendor": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/"
+  },
+  "certification": {
+    "name": "CompTIA Security+",
+    "level": "Core"
+  },
+  "exam": {
+    "code": "SY0-801",
+    "revision": "V8",
+    "status": "current",
+    "launchDate": "2026-11-17",
+    "retirementNote": "SY0-801: 'Estimated 3 years after launch' per CompTIA (no fixed date). SY0-701 English retires 2027-06-11; translated SY0-701 exams retire 2027-08-13.",
+    "durationMinutes": 90,
+    "maxQuestions": 90,
+    "questionFormats": [
+      "multiple-choice",
+      "performance-based"
+    ],
+    "passingScore": {
+      "score": 750,
+      "scaleMin": 100,
+      "scaleMax": 900
+    },
+    "officialUrl": "https://www.comptia.org/en/certifications/security/v8/",
+    "verification": {
+      "status": "verified",
+      "source": "https://www.comptia.org/en/certifications/security/v8/ (exam details) and CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025)",
+      "checkedAt": "2026-12-18"
+    }
+  },
+  "version": "0.1.0",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by CompTIA. CompTIA and Security+ are trademarks of CompTIA, Inc. Practice content in this pack is original and is not taken from any CompTIA exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "09a7b7cd1197b40d6d18ef0ce6825fe7c1c8882c1acf0c7c363626b3a913bbcd"
+    },
+    "README.md": {
+      "sha256": "583425e509601831052472ece44b1b6449fb554c33dc953f43cc98ea7ca290aa"
+    },
+    "attribution.json": {
+      "sha256": "ce4c231b25c6f7648406623ef668a0a3da7114342ac722726c2f19c39ee82d02"
+    },
+    "flashcards.json": {
+      "sha256": "3ac6f20d3be7d363db993cb7ede0138f3fefc4888f7e2f8088e96e5a24809943"
+    },
+    "labs.json": {
+      "sha256": "56d231588a3fd64d69e3f43f0b79476b135de296148973789aafe4478214b9db"
+    },
+    "lessons.json": {
+      "sha256": "b31e2e6b390a44e3bdcdaa9b20563d411daf755f3406cdd6a4cd0fb6b5a16ff9"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "5b4a5a09492163b567355e0d841e336a9381b9fd2c3ed61f8b85b556953b5589"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "164a10c67147c8a955db235b21609ec962e09164bf90607d927fea770492a4a5"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "4ec5531af27ce6888f6a9cb6e1461de4d15d7332ec48bf243c5f67fe3a7f5ca5"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "e14df3948a9747439ab428ee506135c2f7045c198fea77796b41227ecaad92dd"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "6bec07782e0a94afbb78d72d56ee9e244f92ab3aeb9227cfedb6c6196b9923c3"
+    },
+    "lessons/lesson-2-3.md": {
+      "sha256": "ecda3ae14b03ec69424694c07ee50532ae9132f0622f69639ce821cdaa312e6d"
+    },
+    "lessons/lesson-2-4.md": {
+      "sha256": "7ed3f5f13fda5b6282b338c7392b768d24279663cfc45db4d3b3152a9027238f"
+    },
+    "lessons/lesson-2-5.md": {
+      "sha256": "d6aa381b46975ee8499c2316d08e501aa7d6ab3fa7f288f799e2e24af98a3d85"
+    },
+    "lessons/lesson-2-6.md": {
+      "sha256": "93c67c82e38305e9b5d3c0360f5ef98b62ea5a13d033dae5bc6ca5961e8575ac"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "2655dcf34aeeeb30893d4b756204a35d2605a82a44ab2b417bd176e97e256fa3"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "035ba7944525a55ecce071ecd079d72ffb12e80dc1e1644407816182f2fc3e77"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "3b2598f4f7434fc02b0b79f2f5fd20f14ba8cb4e94fc46e1606597783de21bac"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "0b908bfc1762abe7f2dd83a53430da51525d04b7ec590efd42652304ab73817e"
+    },
+    "lessons/lesson-4-1.md": {
+      "sha256": "c1cb807dc61b76b43ec4b3cea18173b4bd04eb0f12156eb681d070c61e623914"
+    },
+    "lessons/lesson-4-2.md": {
+      "sha256": "9da5f47c61244d96bf2c8fe2413147a5bb95d38701f0256bf7773cb8341b0885"
+    },
+    "lessons/lesson-4-3.md": {
+      "sha256": "3968e14b87fdfa0e2f75225d9d7991b2391bbb4c036b52e50b94aca5d58c5b93"
+    },
+    "lessons/lesson-4-4.md": {
+      "sha256": "34a45b145fd06151337bfde5461f5720c81535145e9f630c9f3c24f1d13573f4"
+    },
+    "lessons/lesson-4-5.md": {
+      "sha256": "6321fe37a995cf3c1cb2e501abbbc6c22a0564423200752a1b92c4ecca52c5fa"
+    },
+    "lessons/lesson-4-6.md": {
+      "sha256": "e442ec87e232c12519b77aab846763daad3209e8914fd044db4ae3ba5074c6c3"
+    },
+    "lessons/lesson-4-7.md": {
+      "sha256": "b47e3ab67afc253bbd9256dd84a7b0c9b605d46c49f97010f6314259069a4a17"
+    },
+    "lessons/lesson-4-8.md": {
+      "sha256": "68a0b49f78993ec3105b281f3cbd1e9f276d51753edba6ce0f395aa5e986287b"
+    },
+    "lessons/lesson-5-1.md": {
+      "sha256": "3d66a5917a270997fc29457e14999782213ae57ba6d5092670ebb444da086100"
+    },
+    "lessons/lesson-5-2.md": {
+      "sha256": "ac1d8ddcce20882752330817c6f7cdd4528a354a6831e45baea8a6e549ba0176"
+    },
+    "lessons/lesson-5-3.md": {
+      "sha256": "8054adcfc3c5f5824c7b72ea8dbae4f872731c587ee94bd64c80d68e025031fc"
+    },
+    "lessons/lesson-5-4.md": {
+      "sha256": "295065a117f73f78f8af00f1cc3e9ba2b70f586066c7cb97f7a0a5b70dd45b6c"
+    },
+    "lessons/lesson-5-5.md": {
+      "sha256": "2b979802da9461418e75325d270dcfd0582a233f12519caaaf3f538b15605300"
+    },
+    "lessons/lesson-5-6.md": {
+      "sha256": "94e56b4f2bf8a5247e90ce1cc964c2d9e5106c61d51ce09c3aad423dac4ec0e0"
+    },
+    "objectives.json": {
+      "sha256": "5e5b8f31a399795a346f8115c08e3945059608949e7f85d77e553eb197653a99"
+    },
+    "questions.json": {
+      "sha256": "d4e4ad216ae0902968b1d17f6b431013d2628f422e22aa1201c6f65a2843b628"
+    },
+    "resources.json": {
+      "sha256": "8c65f4695115bdc319c1f2e27db628b75a6046b6b0d8ec991a8e3e235ee00b39"
+    }
+  }
+}

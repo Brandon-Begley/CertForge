@@ -1,11 +1,15 @@
 # CompTIA Network+ (N10-009) pack
 
-Status: **community content** (v0.5.1). Run `pnpm packs:validate` for the current coverage report.
+Status: **community content** (v0.6.0). Run `pnpm packs:validate` for the current coverage report.
 
 - Exam outline: 5 domains, 25 objectives, learning paths.
 - 88 links to Professor Messer's free N10-009 videos (linked, never copied; each checked on 2026-12-17).
 - 25 lessons (one per objective), 150 practice questions (six per objective, all six question types) and
   250 flashcards (ten per objective), and a 204-term glossary.
+- 11 drills: subnetting (three kinds, answers calculated with the working shown), binary/hex conversion and
+  IPv6 (calculated), plus ports, IP protocol numbers, OSI layers, Wi-Fi bands and names, and put-in-order
+  sequences (troubleshooting steps, DORA, TCP handshake, encapsulation). The fact and sequence drills were
+  written with AI on 2026-12-18 and are `reviewStatus: draft` until a person reviews them.
 
 **How the content was made.** Lessons, questions, flashcards and the glossary were drafted by an AI model (Claude) in
 December 2026 from general networking knowledge, in original wording, without copying any book, course,

@@ -1,0 +1,192 @@
+{
+  "$schema": "../../../docs/schemas/manifest.schema.json",
+  "formatVersion": 1,
+  "id": "comptia-a-plus-core-2",
+  "name": "CompTIA A+ Core 2",
+  "description": "Study pack for the CompTIA A+ Core 2 (220-1202) exam: operating systems, security, software troubleshooting and operational procedures. Original, community-maintained content mapped to the published exam objectives.",
+  "vendor": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/"
+  },
+  "certification": {
+    "name": "CompTIA A+",
+    "level": "Core"
+  },
+  "exam": {
+    "code": "220-1202",
+    "revision": "V15",
+    "status": "current",
+    "launchDate": "2025-03-25",
+    "retirementNote": "No fixed date published; CompTIA page says \"Usually three years after launch (estimated 2028)\". Predecessor 220-1102 retired 2025-09-25 (English) per third-party reports, not confirmed on a CompTIA...",
+    "durationMinutes": 90,
+    "maxQuestions": 90,
+    "questionFormats": [
+      "multiple-choice",
+      "performance-based"
+    ],
+    "passingScore": {
+      "score": 700,
+      "scaleMin": 100,
+      "scaleMax": 900
+    },
+    "officialUrl": "https://www.comptia.org/en-us/certifications/a/core-2-v15/",
+    "verification": {
+      "status": "verified",
+      "source": "https://www.comptia.org/en-us/certifications/a/core-2-v15/ (exam details) and CompTIA A+ 220-1202 V15 Exam Objectives Document Version 4.0 (copyright 2024)",
+      "checkedAt": "2026-12-18"
+    }
+  },
+  "version": "0.1.0",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "minAppVersion": "0.1.0",
+  "license": {
+    "content": "CC-BY-SA-4.0",
+    "file": "LICENSE"
+  },
+  "authors": [
+    {
+      "name": "CertForge contributors"
+    }
+  ],
+  "maintainers": [],
+  "disclaimer": "CertForge is an independent community project and is not affiliated with, endorsed by, or sponsored by CompTIA. CompTIA and A+ are trademarks of CompTIA, Inc. Practice content in this pack is original and is not taken from any CompTIA exam.",
+  "dependencies": [],
+  "files": {
+    "LICENSE": {
+      "sha256": "09a7b7cd1197b40d6d18ef0ce6825fe7c1c8882c1acf0c7c363626b3a913bbcd"
+    },
+    "README.md": {
+      "sha256": "93b277f372338f2015a5f85cb2c409e2e6c24f3177cb18fa361c542f356a0573"
+    },
+    "attribution.json": {
+      "sha256": "5afa8b17df0dbad8bf33e72eaa2fdf38632e0cfb77db8358d12b966c2d772511"
+    },
+    "flashcards.json": {
+      "sha256": "371ce948639b4527b7a542b19d814c2b611a621387a05fc39c8349e29501470e"
+    },
+    "labs.json": {
+      "sha256": "7960781fd245dccc071d0e5fd3c6b3b4e91cf826db7f9ed2766f62514f0e93d4"
+    },
+    "lessons.json": {
+      "sha256": "313609987e504a048ee5e898788e1edd26ab222d9480b352bf6b57d4f77cbb1c"
+    },
+    "lessons/lesson-1-1.md": {
+      "sha256": "319d74baf4d3696e480936c46f7b0c45930ad6d65d7981a01f590e3de2045f50"
+    },
+    "lessons/lesson-1-10.md": {
+      "sha256": "202300d4ee85ebae736a65cdfe4741efce4e57bd99c2eee5075cca5b09c722ac"
+    },
+    "lessons/lesson-1-11.md": {
+      "sha256": "c3d177f5c2cce34a8775ff6e0c93355830af15700ac53fdf811f90b2b60f7a8a"
+    },
+    "lessons/lesson-1-2.md": {
+      "sha256": "0dd7cc3a11b24c70860b4c3da181f32726afdcc5f4625f6ccb25d0671cdec956"
+    },
+    "lessons/lesson-1-3.md": {
+      "sha256": "3fef5d11f5ba841994a0b4e535b0cf5478d0c641bb29f68c8c1c2ccd38f10807"
+    },
+    "lessons/lesson-1-4.md": {
+      "sha256": "361509d7bf4bd4ead978fd7474fd88e11d12d09de5583464ba4512baceae918b"
+    },
+    "lessons/lesson-1-5.md": {
+      "sha256": "7f1fe9348efd9f976530f8eec8e6882b2b3d3f827ad5b453bc65b34b42908484"
+    },
+    "lessons/lesson-1-6.md": {
+      "sha256": "81994433a78ea7764dc5bdf3bc8ab9641992be4648776a2d35ff68bf12ddfa09"
+    },
+    "lessons/lesson-1-7.md": {
+      "sha256": "87261117380adf05ff270e1f614421f47a1c52b129e34eaebce394c3804e9664"
+    },
+    "lessons/lesson-1-8.md": {
+      "sha256": "eebd9919e2e14857a63012f04ac1e61cfd1578ef100bd82d3fa9277142995e6f"
+    },
+    "lessons/lesson-1-9.md": {
+      "sha256": "54ffd772ad4f5f444a18f9bcadb1bc8e914467bba72201251a708ae088ff6074"
+    },
+    "lessons/lesson-2-1.md": {
+      "sha256": "88eef72580c3ab824ef78990a95b9bee9c695de963a431b72a22df20fc382dc8"
+    },
+    "lessons/lesson-2-10.md": {
+      "sha256": "839e6b036a3bb6d95c32a7e3fc7a05c75700cccee1840f751c598d60543a9c20"
+    },
+    "lessons/lesson-2-11.md": {
+      "sha256": "a828a4f0654b87eabc4630a4923047f0606ee4cd0dcb5b4b89bceff8956546d2"
+    },
+    "lessons/lesson-2-2.md": {
+      "sha256": "ebd535c277e346d87a08b852f2a5c11980bc26362b6438b235352f7c0262d21b"
+    },
+    "lessons/lesson-2-3.md": {
+      "sha256": "2d81e76b3526f2124ee74b8285665e07246ee1b74eb39e1bd33402c84ed19995"
+    },
+    "lessons/lesson-2-4.md": {
+      "sha256": "d64f637c54e8d98e05f7377f310fdd667c526dfc45dff00b2d69477df30be52c"
+    },
+    "lessons/lesson-2-5.md": {
+      "sha256": "0fada17bb221b477ba547451e537ae52861c53f900befd97a6acedf0b48fcf29"
+    },
+    "lessons/lesson-2-6.md": {
+      "sha256": "2a81f9acde1b548282796fb2195caa3bbb6a5d926b55d5c7a0071cc5fd47b168"
+    },
+    "lessons/lesson-2-7.md": {
+      "sha256": "eb33a762fdcd358c7be2ce624621dfe35e56f9ec7184d1040d6d996c3268d4f2"
+    },
+    "lessons/lesson-2-8.md": {
+      "sha256": "d9845ac2f7a209e7a6bcc4f76ccd5d386a73c29a66f64d4f7bb989139d6fbaad"
+    },
+    "lessons/lesson-2-9.md": {
+      "sha256": "5fc386bce1a9bb36d8f2ec1607a3a8a8c2000d4539c21fdf3e426d9e32e8bf35"
+    },
+    "lessons/lesson-3-1.md": {
+      "sha256": "e9317a13de29d87327591c528f5d2df0e176defee403be47255aa91d8647fc91"
+    },
+    "lessons/lesson-3-2.md": {
+      "sha256": "761a891ff497d0c7e899a91b89f235095e2c674c1deda25367ba1b7c977b78ae"
+    },
+    "lessons/lesson-3-3.md": {
+      "sha256": "6560a15fcad1cc784235b30bd63dcae954f4395d5afbee69a5f345c739b5b826"
+    },
+    "lessons/lesson-3-4.md": {
+      "sha256": "5ca53b5924919c883dc8c2c7a262c9520c49119d83160ae8a6f2067e7a1c5686"
+    },
+    "lessons/lesson-4-1.md": {
+      "sha256": "092fd9fbf77ed1a24a83e8957f5dd35dbe51e63bb9c7020ccc7170d6364d6479"
+    },
+    "lessons/lesson-4-10.md": {
+      "sha256": "3fc9438ae0a7041e60dee1ace64e8209655ffcb7ab338ffe6f71e48220761d4c"
+    },
+    "lessons/lesson-4-2.md": {
+      "sha256": "ffc84abf43a8d37a7ecac54dca8ef7cd655b34a1669f5133c22c6a41c913a47a"
+    },
+    "lessons/lesson-4-3.md": {
+      "sha256": "c9807e8275f27098f9359e35796cbcb3e68a0b302a529912514746c29acf3f4f"
+    },
+    "lessons/lesson-4-4.md": {
+      "sha256": "c7c356e39c089be7372598c5c55658245856863c7867b7037dab12a194901799"
+    },
+    "lessons/lesson-4-5.md": {
+      "sha256": "b6291bab3c4082bc3570e04a1d0b55374fcd5e9e5035fa7170274505d0300257"
+    },
+    "lessons/lesson-4-6.md": {
+      "sha256": "9f4107b5fbd40fe830c8eda48b8e1b83bc62a673e8ccfcedf9a74d489d7b6c0a"
+    },
+    "lessons/lesson-4-7.md": {
+      "sha256": "348268ae44ddc72ea7f7b0d34f41b3e9c4ed518c301b5e5ba28f6a6a8eed4060"
+    },
+    "lessons/lesson-4-8.md": {
+      "sha256": "66d10ac48a852dd6dbd421b764933a11948331e0107709b64172d2c19128c855"
+    },
+    "lessons/lesson-4-9.md": {
+      "sha256": "2ede7291f13fc590bad18edcb6962d864b54f7c2bf1915dfca594bd6b072be05"
+    },
+    "objectives.json": {
+      "sha256": "a234a2fa1330b7aae31162cae9581e71b5690a26fe36ad2f1ca92e52648e25ce"
+    },
+    "questions.json": {
+      "sha256": "74b791a74437762f3969b62205beeff9acd107947c4c8b3f278a05b30c9451eb"
+    },
+    "resources.json": {
+      "sha256": "46d231ec10fb49f2b21cc58b1152bfa083933aa4376b626888482b2f05178a0e"
+    }
+  }
+}

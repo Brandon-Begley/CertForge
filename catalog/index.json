@@ -1,16 +1,58 @@
 {
   "formatVersion": 1,
   "name": "CertForge pack catalog",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "packs": [
+    {
+      "id": "comptia-a-plus-core-1",
+      "examCode": "220-1201",
+      "name": "CompTIA A+ Core 1",
+      "vendor": "CompTIA",
+      "version": "0.1.0",
+      "description": "Study pack for the CompTIA A+ Core 1 (220-1201) exam: mobile devices, networking, hardware, virtualization and cloud, and hardware and network troubleshooting. Original, community-maintained content mapped to the published exam objectives.",
+      "contentNote": "Lessons, questions, flashcards and drills drafted with AI; 466 of 466 items not yet reviewed by a person.",
+      "counts": {
+        "objectives": 27,
+        "lessons": 27,
+        "questions": 162,
+        "flashcards": 270,
+        "resources": 64
+      },
+      "archive": {
+        "url": "packs/comptia-a-plus-core-1-220-1201-0.1.0.zip",
+        "sha256": "5a84e0eb4a91dbf04d3d9fbe8545d3c64b865f4c4e810625789498311c45d39d",
+        "bytes": 176114
+      }
+    },
+    {
+      "id": "comptia-a-plus-core-2",
+      "examCode": "220-1202",
+      "name": "CompTIA A+ Core 2",
+      "vendor": "CompTIA",
+      "version": "0.1.0",
+      "description": "Study pack for the CompTIA A+ Core 2 (220-1202) exam: operating systems, security, software troubleshooting and operational procedures. Original, community-maintained content mapped to the published exam objectives.",
+      "contentNote": "Lessons, questions, flashcards and drills drafted with AI; 618 of 618 items not yet reviewed by a person.",
+      "counts": {
+        "objectives": 36,
+        "lessons": 36,
+        "questions": 216,
+        "flashcards": 360,
+        "resources": 75
+      },
+      "archive": {
+        "url": "packs/comptia-a-plus-core-2-220-1202-0.1.0.zip",
+        "sha256": "35ebfb3a6854e09110bfed410284c1b6bcbe4e5cde4800bd76c2723a4f031144",
+        "bytes": 227065
+      }
+    },
     {
       "id": "comptia-network-plus",
       "examCode": "N10-009",
       "name": "CompTIA Network+",
       "vendor": "CompTIA",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "description": "Study pack for the CompTIA Network+ N10-009 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
-      "contentNote": "Lessons, questions, flashcards and glossary drafted with AI; all 629 items reviewed by a person.",
+      "contentNote": "Lessons, questions, flashcards, glossary and drills drafted with AI; 6 of 635 items not yet reviewed by a person.",
       "counts": {
         "objectives": 25,
         "lessons": 25,
@@ -19,9 +61,30 @@
         "resources": 88
       },
       "archive": {
-        "url": "packs/comptia-network-plus-n10-009-0.5.1.zip",
-        "sha256": "e28af2b0d854c063be961f258688ead95963cdfdcb7dc6743f672d8555d60828",
-        "bytes": 211610
+        "url": "packs/comptia-network-plus-n10-009-0.6.0.zip",
+        "sha256": "cbc1670f43293d7305f5114d468f37a787e0174e3e6817a76cf5df86b9fb4f40",
+        "bytes": 214619
+      }
+    },
+    {
+      "id": "comptia-security-plus",
+      "examCode": "SY0-801",
+      "name": "CompTIA Security+",
+      "vendor": "CompTIA",
+      "version": "0.1.0",
+      "description": "Study pack for the CompTIA Security+ SY0-801 exam. Original, community-maintained content mapped to the published exam domains and objectives.",
+      "contentNote": "Lessons, questions, flashcards and drills drafted with AI; 462 of 462 items not yet reviewed by a person.",
+      "counts": {
+        "objectives": 27,
+        "lessons": 27,
+        "questions": 162,
+        "flashcards": 270,
+        "resources": 26
+      },
+      "archive": {
+        "url": "packs/comptia-security-plus-sy0-801-0.1.0.zip",
+        "sha256": "b16fcd9dd6731bae5aca04426172e04c195e373791e189b255d93394b3414a3f",
+        "bytes": 181618
       }
     }
   ]

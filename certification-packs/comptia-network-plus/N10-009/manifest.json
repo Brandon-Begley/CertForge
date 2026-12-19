@@ -36,9 +36,9 @@
       "checkedAt": "2026-12-17"
     }
   },
-  "version": "0.5.1",
+  "version": "0.6.0",
   "publishedAt": "2026-12-17",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "minAppVersion": "0.1.0",
   "license": {
     "content": "CC-BY-SA-4.0",
@@ -54,10 +54,10 @@
   "dependencies": [],
   "files": {
     "LICENSE": {
-      "sha256": "30cb28964c031384f47d81b83202adc564fda4ee438c06161a66cdcca64b9282"
+      "sha256": "09a7b7cd1197b40d6d18ef0ce6825fe7c1c8882c1acf0c7c363626b3a913bbcd"
     },
     "README.md": {
-      "sha256": "cd6f1c76907bb873016f7fdc4ab4dc1f47f9d64ef1b30d5794a78f054038caa8"
+      "sha256": "a7af261857cf008e875102b76ed8014be7ea900fa17a034bbdd77684f005353a"
     },
     "attribution.json": {
       "sha256": "67f46d3e728710889d7173d72681b61e7c74cedb98140cca09d37eae43bdc3f8"
@@ -67,6 +67,9 @@
     },
     "glossary.json": {
       "sha256": "476ab9347d2c691609a49c61660fd6331f2a0accc5f4190dcfcfcd8f3b0e8a88"
+    },
+    "labs.json": {
+      "sha256": "490a066a9118e6467516ca7549946c62357324c851ea84ff17264e76a225d142"
     },
     "lessons.json": {
       "sha256": "71c193ebc638c795920aa7aa37d23ddb23721e969a454701629f0c18f03f55dc"

@@ -55,9 +55,11 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ✅ Question engine for all six question types, with explanations; answers never sent before submitting
 - ✅ Practice by objective or domain (missed questions first); attempts feed the readiness estimate; practice history page
 - ☐ Content review workflow (draft → in review → reviewed, with a named reviewer)
-- ◐ Network+ content: 25 original lessons and 150 questions, **drafted by AI and labelled so**; answer keys
-  checked by a second AI pass (6 fixes, no wrong keys). Still needs review by a person before any item
-  is marked `reviewed`.
+- ✅ Network+ content: 25 lessons, 150 questions, 250 flashcards, 204 glossary terms; AI-drafted, AI-checked,
+  reviewed by the maintainer (2026-12-18)
+- ◐ A+ Core 1 (220-1201), A+ Core 2 (220-1202) and Security+ (SY0-801) packs (2026-12-19): 90 lessons, 540
+  questions, 900 flashcards, objective titles verified against the official PDFs, every answer key and fact
+  checked by an independent AI pass. **Not yet reviewed by a person** (labelled draft).
 
 - ✅ Pack catalog: "Add a certification" with one-click, checksum-verified installs (`pnpm packs:catalog`)
 
@@ -79,16 +81,21 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ☐ Teams, Matrix; quiet hours
 - ◐ PWA: installable (manifest, icons, service worker for push); ☐ offline shell
 
-## Phase 5: Labs and interactive practice ☐
+## Phase 5: Labs and interactive practice ◐
 
-- ☐ Built-in lab types (subnetting, port and protocol matching, OSI placement, CLI output reading)
+- ✅ Drills (built-in lab types; packs only supply data): subnetting, binary/hex conversion and IPv6, with
+  generated problems and calculated answers that show the working; fact recall (ports, OSI, commands,
+  RAID, crypto…) and put-in-order (troubleshooting, malware removal, incident response). 28 drills across
+  the four packs; rounds are saved.
+- ☐ CLI output reading, topology/diagram questions; drill results feeding readiness
 
 ## Phase 6: Identity and operations ☐
 
-- ☐ OIDC sign-in (Authentik, Keycloak, Authelia), 2FA
+- ✖ OIDC sign-in and 2FA: dropped by the owner (2026-12-18); username and password only
 - ☐ Data export (per-user JSON), account deletion, admin backup helper
 - ☐ Published multi-arch images
 
 ## Phase 7: Community packs ☐
 
-- ☐ Pack authoring guide and template repository; signed packs; a second certification
+- ✅ More certifications: A+ Core 1, A+ Core 2, Security+ (2026-12-19)
+- ☐ Pack authoring guide and template repository; signed packs

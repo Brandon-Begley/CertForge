@@ -1,14 +1,15 @@
 # CertForge
 
 A self-hosted, open-source study platform for IT certifications. You run it on your own hardware for
-yourself, your household or a small team. Certifications come as **packs** of declarative data. CompTIA
-Network+ (N10-009) is the first.
+yourself, your household or a small team. Certifications come as **packs** of declarative data. Four ship with it:
+CompTIA Network+ (N10-009), A+ Core 1 (220-1201), A+ Core 2 (220-1202) and Security+ (SY0-801).
 
 > **Project status: early (v0.1.0, unreleased).** Accounts, onboarding, study tracking, lessons, practice,
-> progress, notifications, administration and the pack system work and are tested. The Network+ pack has 25
-> lessons and 150 questions that were **drafted by AI and are labelled so; no person has reviewed them
-> yet**. Objective titles are verified against CompTIA's official list. There are no flashcards or timed
-> mock exams yet. See [ROADMAP.md](ROADMAP.md) for exactly what exists.
+> mock exams, flashcards, drills, study plans, progress, notifications, administration and the pack system
+> work and are tested. All pack content was **drafted by AI and is labelled so**. The Network+ lessons,
+> questions, flashcards and glossary have been reviewed by the maintainer; the A+ and Security+ packs and the
+> fact drills have not been reviewed by a person yet. Objective titles are verified word for word against
+> CompTIA's official objectives. See [ROADMAP.md](ROADMAP.md) for exactly what exists.
 
 CertForge is independent and not affiliated with or endorsed by CompTIA or any certification vendor.
 

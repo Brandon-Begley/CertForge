@@ -177,7 +177,7 @@ export async function toggleLessonRead(form: FormData): Promise<void> {
 }
 
 const heartbeatSchema = z.object({
-  kind: z.enum(["reading", "practice", "flashcards"]),
+  kind: z.enum(["reading", "practice", "flashcards", "lab"]),
   objectiveKey: z.string().max(20).nullable(),
 });
 
@@ -192,7 +192,7 @@ export interface HeartbeatResult {
  * to a single row per (local day, kind, objective). A per-user lock and a 50-second floor stop two open
  * tabs from counting the same minute twice. Nothing is revalidated, so the page does not re-render.
  */
-export async function studyHeartbeat(input: { kind: "reading" | "practice" | "flashcards"; objectiveKey: string | null }): Promise<HeartbeatResult> {
+export async function studyHeartbeat(input: { kind: "reading" | "practice" | "flashcards" | "lab"; objectiveKey: string | null }): Promise<HeartbeatResult> {
   const user = await requireUser();
   const parsed = heartbeatSchema.safeParse(input);
   const study = await getActiveStudy(user.id);

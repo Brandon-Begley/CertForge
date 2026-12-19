@@ -1,0 +1,320 @@
+{
+  "$schema": "../../../docs/schemas/objectives.schema.json",
+  "domains": [
+    {
+      "id": "1.0",
+      "title": "Mobile Devices",
+      "weight": 13,
+      "objectives": [
+        {
+          "id": "1.1",
+          "title": "Given a scenario, monitor mobile device hardware and use appropriate replacement techniques.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.2",
+          "title": "Compare and contrast accessories and connectivity options for mobile devices.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Given a scenario, configure basic mobile device network connectivity and provide application support.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.0",
+      "title": "Networking",
+      "weight": 23,
+      "objectives": [
+        {
+          "id": "2.1",
+          "title": "Compare and contrast Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) ports, protocols, and their purposes.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.2",
+          "title": "Explain wireless networking technologies.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.3",
+          "title": "Summarize services provided by networked hosts.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.4",
+          "title": "Explain common network configuration concepts.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.5",
+          "title": "Compare and contrast common networking hardware devices.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.6",
+          "title": "Given a scenario, configure basic wired/wireless small office/home office (SOHO) networks.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.7",
+          "title": "Compare and contrast internet connection types, network types, and their characteristics.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.8",
+          "title": "Explain networking tools and their purposes.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.0",
+      "title": "Hardware",
+      "weight": 25,
+      "objectives": [
+        {
+          "id": "3.1",
+          "title": "Compare and contrast display components and attributes.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.2",
+          "title": "Summarize basic cable types and their connectors, features, and purposes.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.3",
+          "title": "Compare and contrast RAM characteristics.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.4",
+          "title": "Compare and contrast storage devices.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.5",
+          "title": "Given a scenario, install and configure motherboards, central processing units (CPUs), and add-on cards.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.6",
+          "title": "Given a scenario, install the appropriate power supply.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.7",
+          "title": "Given a scenario, deploy and configure multifunction devices/printers and settings.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.8",
+          "title": "Given a scenario, perform appropriate printer maintenance.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.0",
+      "title": "Virtualization and Cloud Computing",
+      "weight": 11,
+      "objectives": [
+        {
+          "id": "4.1",
+          "title": "Explain virtualization concepts.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.2",
+          "title": "Summarize cloud computing concepts.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.0",
+      "title": "Hardware and Network Troubleshooting",
+      "weight": 28,
+      "objectives": [
+        {
+          "id": "5.1",
+          "title": "Given a scenario, troubleshoot motherboards, RAM, CPUs, and power.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.2",
+          "title": "Given a scenario, troubleshoot drive and RAID issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.3",
+          "title": "Given a scenario, troubleshoot video, projector, and display issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.4",
+          "title": "Given a scenario, troubleshoot common mobile device issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.5",
+          "title": "Given a scenario, troubleshoot network issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.6",
+          "title": "Given a scenario, troubleshoot printer issues.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA A+ 220-1201 V15 Exam Objectives Document Version 4.0 (copyright 2024): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    }
+  ],
+  "learningPaths": [
+    {
+      "id": "sequential",
+      "title": "Full exam, in order",
+      "description": "Every objective in the order of the published exam outline.",
+      "audience": "any",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "4.1",
+        "4.2",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "$schema": "../../../docs/schemas/labs.schema.json",
+  "items": [
+    {
+      "id": "drill-win-tools",
+      "title": "Windows tools and their commands",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.4"
+      ],
+      "difficulty": 2,
+      "instructions": "The .msc and .exe names for the Windows management tools.",
+      "params": {
+        "question": "Which Windows tool opens with {prompt}?",
+        "items": [
+          {
+            "prompt": "eventvwr.msc",
+            "answer": "Event Viewer"
+          },
+          {
+            "prompt": "diskmgmt.msc",
+            "answer": "Disk Management"
+          },
+          {
+            "prompt": "taskschd.msc",
+            "answer": "Task Scheduler"
+          },
+          {
+            "prompt": "devmgmt.msc",
+            "answer": "Device Manager"
+          },
+          {
+            "prompt": "certmgr.msc",
+            "answer": "Certificate Manager"
+          },
+          {
+            "prompt": "lusrmgr.msc",
+            "answer": "Local Users and Groups"
+          },
+          {
+            "prompt": "perfmon.msc",
+            "answer": "Performance Monitor"
+          },
+          {
+            "prompt": "gpedit.msc",
+            "answer": "Group Policy Editor"
+          },
+          {
+            "prompt": "cleanmgr.exe",
+            "answer": "Disk Cleanup"
+          },
+          {
+            "prompt": "dfrgui.exe",
+            "answer": "Disk Defragment (Optimize Drives)"
+          },
+          {
+            "prompt": "regedit.exe",
+            "answer": "Registry Editor"
+          },
+          {
+            "prompt": "msinfo32.exe",
+            "answer": "System Information"
+          },
+          {
+            "prompt": "resmon.exe",
+            "answer": "Resource Monitor"
+          },
+          {
+            "prompt": "msconfig.exe",
+            "answer": "System Configuration"
+          }
+        ],
+        "reverseQuestion": "What do you type to open {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-win-cmd",
+      "title": "Windows command line",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.5"
+      ],
+      "difficulty": 2,
+      "instructions": "What each command does, and which command to use.",
+      "params": {
+        "question": "What is `{prompt}` used for?",
+        "items": [
+          {
+            "prompt": "ipconfig",
+            "answer": "Show (and renew or release) IP configuration"
+          },
+          {
+            "prompt": "ping",
+            "answer": "Test reachability of a host"
+          },
+          {
+            "prompt": "tracert",
+            "answer": "List the routers on the path to a host"
+          },
+          {
+            "prompt": "pathping",
+            "answer": "Trace a path and measure loss at each hop"
+          },
+          {
+            "prompt": "nslookup",
+            "answer": "Query DNS"
+          },
+          {
+            "prompt": "netstat",
+            "answer": "List network connections and listening ports"
+          },
+          {
+            "prompt": "net use",
+            "answer": "Map or disconnect a network share"
+          },
+          {
+            "prompt": "net user",
+            "answer": "Manage user accounts"
+          },
+          {
+            "prompt": "chkdsk",
+            "answer": "Check a disk's file system and fix errors"
+          },
+          {
+            "prompt": "format",
+            "answer": "Create a file system on a volume"
+          },
+          {
+            "prompt": "diskpart",
+            "answer": "Manage disks, partitions and volumes from the command line"
+          },
+          {
+            "prompt": "md",
+            "answer": "Make a directory"
+          },
+          {
+            "prompt": "rmdir",
+            "answer": "Remove a directory"
+          },
+          {
+            "prompt": "robocopy",
+            "answer": "Robust file copy that can mirror folders and resume"
+          },
+          {
+            "prompt": "gpupdate",
+            "answer": "Apply Group Policy changes now"
+          },
+          {
+            "prompt": "gpresult",
+            "answer": "Show which Group Policy settings apply"
+          },
+          {
+            "prompt": "sfc",
+            "answer": "Scan and repair protected Windows system files"
+          },
+          {
+            "prompt": "hostname",
+            "answer": "Show the computer's name"
+          },
+          {
+            "prompt": "winver",
+            "answer": "Show the Windows version and build"
+          },
+          {
+            "prompt": "whoami",
+            "answer": "Show the signed-in user"
+          }
+        ],
+        "reverseQuestion": "Which command would you use to: {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-linux-cmd",
+      "title": "Linux commands",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.9"
+      ],
+      "difficulty": 2,
+      "instructions": "The Linux commands in the objectives.",
+      "params": {
+        "question": "What is `{prompt}` used for?",
+        "items": [
+          {
+            "prompt": "ls",
+            "answer": "List directory contents"
+          },
+          {
+            "prompt": "pwd",
+            "answer": "Print the current directory"
+          },
+          {
+            "prompt": "mv",
+            "answer": "Move or rename files"
+          },
+          {
+            "prompt": "cp",
+            "answer": "Copy files"
+          },
+          {
+            "prompt": "rm",
+            "answer": "Delete files"
+          },
+          {
+            "prompt": "chmod",
+            "answer": "Change file permissions"
+          },
+          {
+            "prompt": "chown",
+            "answer": "Change a file's owner"
+          },
+          {
+            "prompt": "grep",
+            "answer": "Search text for a pattern"
+          },
+          {
+            "prompt": "find",
+            "answer": "Search for files by name or attributes"
+          },
+          {
+            "prompt": "fsck",
+            "answer": "Check and repair a file system"
+          },
+          {
+            "prompt": "mount",
+            "answer": "Attach a file system to a directory"
+          },
+          {
+            "prompt": "su",
+            "answer": "Switch to another user (often root)"
+          },
+          {
+            "prompt": "sudo",
+            "answer": "Run one command with elevated privileges"
+          },
+          {
+            "prompt": "apt",
+            "answer": "Install packages on Debian/Ubuntu"
+          },
+          {
+            "prompt": "dnf",
+            "answer": "Install packages on Fedora/Red Hat"
+          },
+          {
+            "prompt": "ip",
+            "answer": "Show and configure network interfaces and routes"
+          },
+          {
+            "prompt": "dig",
+            "answer": "Query DNS"
+          },
+          {
+            "prompt": "curl",
+            "answer": "Transfer data to or from a URL"
+          },
+          {
+            "prompt": "man",
+            "answer": "Read a command's manual"
+          },
+          {
+            "prompt": "top",
+            "answer": "Live view of running processes and resource use"
+          },
+          {
+            "prompt": "ps",
+            "answer": "List running processes"
+          },
+          {
+            "prompt": "du",
+            "answer": "Show disk space used by files and folders"
+          },
+          {
+            "prompt": "df",
+            "answer": "Show free space on file systems"
+          },
+          {
+            "prompt": "nano",
+            "answer": "Edit a text file in the terminal"
+          }
+        ],
+        "reverseQuestion": "Which command would you use to: {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-linux-files",
+      "title": "Linux configuration files",
+      "labType": "recall",
+      "objectiveIds": [
+        "1.9"
+      ],
+      "difficulty": 2,
+      "instructions": "What each common /etc file holds.",
+      "params": {
+        "question": "What does {prompt} hold?",
+        "items": [
+          {
+            "prompt": "/etc/passwd",
+            "answer": "User account list (no password hashes on modern systems)"
+          },
+          {
+            "prompt": "/etc/shadow",
+            "answer": "Password hashes, readable only by root"
+          },
+          {
+            "prompt": "/etc/hosts",
+            "answer": "Static hostname-to-IP mappings"
+          },
+          {
+            "prompt": "/etc/fstab",
+            "answer": "File systems to mount at boot"
+          },
+          {
+            "prompt": "/etc/resolv.conf",
+            "answer": "DNS resolver settings"
+          }
+        ],
+        "reverseQuestion": "Which file holds: {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-wireless-security",
+      "title": "Wireless security protocols",
+      "labType": "recall",
+      "objectiveIds": [
+        "2.3"
+      ],
+      "difficulty": 2,
+      "instructions": "WEP, WPA2, WPA3 and Enterprise mode.",
+      "params": {
+        "question": "Which statement fits {prompt}?",
+        "items": [
+          {
+            "prompt": "WEP",
+            "answer": "Obsolete; its RC4-based encryption is easily cracked"
+          },
+          {
+            "prompt": "WPA2",
+            "answer": "AES encryption (CCMP); Personal mode uses a pre-shared key"
+          },
+          {
+            "prompt": "WPA3",
+            "answer": "SAE replaces the pre-shared key handshake, resisting offline password guessing"
+          },
+          {
+            "prompt": "WPA2/WPA3-Enterprise",
+            "answer": "Authenticates each user through 802.1X and a RADIUS server"
+          },
+          {
+            "prompt": "TKIP",
+            "answer": "Legacy WPA encryption protocol, deprecated"
+          }
+        ],
+        "reverseQuestion": "Which one: {answer}?"
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "drill-malware-removal",
+      "title": "Malware removal steps",
+      "labType": "sequence",
+      "objectiveIds": [
+        "2.6"
+      ],
+      "difficulty": 2,
+      "instructions": "The removal procedure, in order.",
+      "params": {
+        "sequences": [
+          {
+            "question": "Put the malware removal steps in order.",
+            "steps": [
+              "Investigate and verify the malware symptoms",
+              "Quarantine the infected system",
+              "Disable System Restore (Windows Home)",
+              "Remediate: update anti-malware, then scan and remove (or reimage)",
+              "Schedule scans and run updates",
+              "Enable System Restore and create a restore point",
+              "Educate the end user"
+            ],
+            "note": "Turning off System Restore before cleaning stops the malware hiding in old restore points."
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    }
+  ]
+}

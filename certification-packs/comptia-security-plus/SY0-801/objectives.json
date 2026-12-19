@@ -1,0 +1,320 @@
+{
+  "$schema": "../../../docs/schemas/objectives.schema.json",
+  "domains": [
+    {
+      "id": "1.0",
+      "title": "General Security Concepts",
+      "weight": 16,
+      "objectives": [
+        {
+          "id": "1.1",
+          "title": "Explain security concepts and controls.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.2",
+          "title": "Given a scenario, demonstrate the impact of change management processes on security.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Explain the importance of using appropriate cryptographic solutions.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.0",
+      "title": "Threats, Vulnerabilities, and Attacks",
+      "weight": 24,
+      "objectives": [
+        {
+          "id": "2.1",
+          "title": "Explain characteristics of threats and vulnerabilities.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.2",
+          "title": "Describe common threat actors and motivations.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.3",
+          "title": "Describe threat vectors and sources.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.4",
+          "title": "Explain types of vulnerabilities and attack surfaces.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.5",
+          "title": "Given a scenario, analyze indicators of malicious activity.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "2.6",
+          "title": "Summarize threats and vulnerabilities associated with artificial intelligence (AI) usage.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.0",
+      "title": "Security Architecture",
+      "weight": 19,
+      "objectives": [
+        {
+          "id": "3.1",
+          "title": "Compare and contrast security implications of different architecture models.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.2",
+          "title": "Given a scenario, manage the security architecture to best protect the infrastructure.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.3",
+          "title": "Summarize concepts and strategies used to protect data.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "3.4",
+          "title": "Explain the importance of resilience and recovery in security architecture.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.0",
+      "title": "Security Operations",
+      "weight": 27,
+      "objectives": [
+        {
+          "id": "4.1",
+          "title": "Given a scenario, apply mitigating controls, techniques, and solutions to secure the environment.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.2",
+          "title": "Explain the security implications of proper hardware, software, and data asset management.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.3",
+          "title": "Given a scenario, perform tasks associated with vulnerability management.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.4",
+          "title": "Explain security alerting and monitoring concepts and tools.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.5",
+          "title": "Given a scenario, apply concepts related to identity and access management.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.6",
+          "title": "Given a scenario, apply automation and orchestration solutions to secure operations.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.7",
+          "title": "Summarize concepts associated with incident response activities.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "4.8",
+          "title": "Given a scenario, use data, artifacts and sources to support a security investigation.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.0",
+      "title": "Security Program Management and Oversight",
+      "weight": 14,
+      "objectives": [
+        {
+          "id": "5.1",
+          "title": "Explain the importance of governance, risk, and compliance artifacts.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.2",
+          "title": "Explain the impact of risk management processes on the security of the organization.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.3",
+          "title": "Explain the assessment and management processes associated with third-party risk.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.4",
+          "title": "Summarize elements of effective security compliance.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.5",
+          "title": "Explain concepts associated with audit and assessment activities.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        },
+        {
+          "id": "5.6",
+          "title": "Given a scenario, apply security awareness concepts to improve organizational security.",
+          "verification": {
+            "status": "verified",
+            "source": "CompTIA Security+ SY0-801 V8 Exam Objectives, Document Version 2.0 (copyright 2025): titles compared word for word",
+            "checkedAt": "2026-12-18"
+          }
+        }
+      ]
+    }
+  ],
+  "learningPaths": [
+    {
+      "id": "sequential",
+      "title": "Full exam, in order",
+      "description": "Every objective in the order of the published exam outline.",
+      "audience": "any",
+      "objectiveIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6"
+      ]
+    }
+  ]
+}

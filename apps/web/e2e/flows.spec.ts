@@ -444,6 +444,38 @@ test("study plan: weeks up to the exam date, with mock exams at the end; glossar
   await expect(page.getByRole("link", { name: "DHCP", exact: true })).toBeVisible();
 });
 
+test("drills: a subnetting round is checked with the working shown and saved; ordering drill works", async ({ page }) => {
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/practice");
+  await page.getByRole("navigation", { name: "Practice mode" }).getByRole("link", { name: "Drills" }).click();
+  await expect(page.getByRole("heading", { name: "Drills", level: 1 })).toBeVisible();
+  await page.getByRole("link", { name: /Subnetting basics/ }).click();
+  await expect(page.getByText(/Answers are calculated/)).toBeVisible();
+  await page.getByText("5", { exact: true }).click();
+  await page.getByRole("button", { name: "Start drill" }).click();
+  for (let i = 1; i <= 5; i++) {
+    await expect(page.getByText(`Question ${i} of 5`)).toBeVisible();
+    const box = page.locator("input[aria-labelledby=drill-prompt]");
+    if (await box.count()) await box.fill("0");
+    else await page.locator("label").filter({ has: page.locator("input[type=radio][name=choice]") }).first().click();
+    await page.getByRole("button", { name: "Check" }).click();
+    await expect(page.getByRole("status").filter({ hasText: /Correct|Not quite/ })).toBeVisible();
+    if (i === 1) await page.screenshot({ path: `${SHOTS}/app-desktop-drill.png`, fullPage: true });
+    await page.getByRole("button", { name: i === 5 ? "See results" : "Next" }).click();
+  }
+  await expect(page.getByText("Round complete")).toBeVisible();
+  await expect(page.getByText("Saved to your drill history.")).toBeVisible();
+  await page.getByRole("link", { name: "All drills" }).last().click();
+  await expect(page.getByRole("link", { name: /Subnetting basics/ })).toContainText(/Last round \d\/5/);
+
+  await page.getByRole("link", { name: /Put it in order/ }).click();
+  await expect(page.getByText(/drafted by AI/)).toBeVisible();
+  await page.getByRole("button", { name: "Start drill" }).click();
+  await expect(page.getByRole("list").getByRole("listitem").first()).toBeVisible();
+  await page.getByRole("button", { name: "Check" }).click();
+  await expect(page.getByRole("status").filter({ hasText: /Correct|Not quite/ })).toBeVisible();
+});
+
 test("admin creates an invitation", async ({ page }) => {
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/admin/registration");
@@ -753,6 +785,7 @@ test("new design: home, study, practice set, progress and sign-in at desktop and
     ["/flashcards", "flashcards"],
     ["/practice/history", "practice-history"],
     ["/plan", "plan"],
+    ["/drills", "drills"],
     ["/glossary", "glossary"],
     ["/settings", "settings"],
     ["/settings/notifications", "notification-settings"],

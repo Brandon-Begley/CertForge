@@ -1,0 +1,5215 @@
+{
+  "$schema": "../../../docs/schemas/flashcards.schema.json",
+  "items": [
+    {
+      "id": "fc-1.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is the largest single file FAT32 can store?",
+      "back": "Just under 4 GB (4 GB minus one byte). Larger files need exFAT or NTFS.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filesystems"
+      ]
+    },
+    {
+      "id": "fc-1.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which filesystem is the usual choice for a USB drive shared between Windows and macOS?",
+      "back": "exFAT. Both systems can read and write it, and it supports files larger than 4 GB.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filesystems"
+      ]
+    },
+    {
+      "id": "fc-1.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Can macOS write to an NTFS drive out of the box?",
+      "back": "No. macOS can read NTFS natively but needs extra software to write to it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filesystems",
+        "compatibility"
+      ]
+    },
+    {
+      "id": "fc-1.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What is ReFS?",
+      "back": "Microsoft's Resilient File System, designed for data integrity and very large storage. It is not used for the Windows boot volume.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filesystems"
+      ]
+    },
+    {
+      "id": "fc-1.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which filesystem do current Apple devices use?",
+      "back": "APFS (Apple File System), used on macOS, iOS, and iPadOS. It is optimized for SSDs and supports snapshots.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filesystems",
+        "macos"
+      ]
+    },
+    {
+      "id": "fc-1.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Name two filesystems native to Linux.",
+      "back": "ext4 (the default on many distributions) and XFS (the default on Red Hat-family distributions).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filesystems",
+        "linux"
+      ]
+    },
+    {
+      "id": "fc-1.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What does end of life (EOL) mean for an operating system?",
+      "back": "The vendor stops releasing security updates and fixes. The OS still runs, but new vulnerabilities stay unpatched.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "fc-1.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "What kernel is ChromeOS built on?",
+      "back": "The Linux kernel, though ChromeOS is used and managed very differently from a typical Linux desktop.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "chromeos"
+      ]
+    },
+    {
+      "id": "fc-1.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Who controls Android update timing for a given phone?",
+      "back": "The device manufacturer, and sometimes the carrier, rather than Google alone.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mobile",
+        "android"
+      ]
+    },
+    {
+      "id": "fc-1.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.1"
+      ],
+      "front": "Which file-sharing protocol is the common choice when Windows, macOS, and Linux need the same network share?",
+      "back": "SMB, which all three operating systems support.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "compatibility"
+      ]
+    },
+    {
+      "id": "fc-1.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is PXE boot?",
+      "back": "Booting a computer over the network: the network card requests a boot image from a deployment server, so no local media is needed.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "boot"
+      ]
+    },
+    {
+      "id": "fc-1.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is multiboot?",
+      "back": "Having more than one OS installed on a computer, with a boot manager that asks which one to start.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "boot"
+      ]
+    },
+    {
+      "id": "fc-1.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Clean install vs. in-place upgrade?",
+      "back": "A clean install wipes and installs fresh, so apps and data must be restored. An in-place upgrade keeps files, settings, and most apps.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "installation"
+      ]
+    },
+    {
+      "id": "fc-1.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is a repair installation in Windows?",
+      "back": "Reinstalling Windows over itself to fix damaged system files while keeping files and apps, started by running setup from within Windows.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "installation"
+      ]
+    },
+    {
+      "id": "fc-1.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What does a manufacturer's recovery partition usually do?",
+      "back": "Restores the computer to its factory image, which removes user data and reinstalls the original bundled software.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "installation"
+      ]
+    },
+    {
+      "id": "fc-1.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "How many primary partitions can an MBR disk hold?",
+      "back": "Four, or three primary plus one extended partition containing logical drives.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "partitioning"
+      ]
+    },
+    {
+      "id": "fc-1.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "How many partitions does Windows support on a GPT disk?",
+      "back": "Up to 128.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "partitioning"
+      ]
+    },
+    {
+      "id": "fc-1.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "What is image deployment?",
+      "back": "Capturing a configured reference computer as an image and copying it to many PCs so they all get an identical build.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "installation"
+      ]
+    },
+    {
+      "id": "fc-1.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "How often does Windows 11 receive feature updates?",
+      "back": "About once a year. Each feature update version has its own support period.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "updates",
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "fc-1.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.2"
+      ],
+      "front": "Quick format vs. full format?",
+      "back": "A quick format writes a new empty filesystem; a full format also scans the volume for bad sectors and takes much longer.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "installation",
+        "storage"
+      ]
+    },
+    {
+      "id": "fc-1.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is missing from a Windows N edition?",
+      "back": "Certain built-in media technologies, such as the media player and some codecs. Install the Media Feature Pack to add them.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "editions"
+      ]
+    },
+    {
+      "id": "fc-1.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Can Windows Home join an Active Directory domain?",
+      "back": "No. Domain join requires Pro, Pro for Workstations, Enterprise, or Education.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "editions",
+        "domain"
+      ]
+    },
+    {
+      "id": "fc-1.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Can a Windows Home PC use Remote Desktop?",
+      "back": "Only as a client to connect out. Hosting incoming RDP sessions requires Pro or higher.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "editions",
+        "rdp"
+      ]
+    },
+    {
+      "id": "fc-1.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Maximum RAM for Windows 11 Pro?",
+      "back": "2 TB on 64-bit hardware.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "editions",
+        "ram"
+      ]
+    },
+    {
+      "id": "fc-1.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Maximum RAM for Windows Pro for Workstations and Enterprise?",
+      "back": "6 TB on 64-bit hardware.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "editions",
+        "ram"
+      ]
+    },
+    {
+      "id": "fc-1.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What TPM version does Windows 11 require?",
+      "back": "TPM 2.0. On many PCs it can be enabled in firmware as fTPM (AMD) or PTT (Intel).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "hardware",
+        "windows11"
+      ]
+    },
+    {
+      "id": "fc-1.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "Minimum RAM and storage for Windows 11?",
+      "back": "4 GB of RAM and 64 GB of storage.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "hardware",
+        "windows11"
+      ]
+    },
+    {
+      "id": "fc-1.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What is a domain, compared with a workgroup?",
+      "back": "A domain centrally manages users, computers, and policy through a directory (Active Directory). A workgroup is peer-to-peer, with local accounts on each PC.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "domain"
+      ]
+    },
+    {
+      "id": "fc-1.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "How do you move a PC from Windows Home to Pro without reinstalling?",
+      "back": "Perform an edition upgrade by entering a Pro product key or buying the upgrade from the Microsoft Store.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "upgrade"
+      ]
+    },
+    {
+      "id": "fc-1.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.3"
+      ],
+      "front": "What extra features does Pro for Workstations add over Pro?",
+      "back": "Support for more RAM and CPUs, ReFS, and server-grade hardware features for high-end workstations.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "editions"
+      ]
+    },
+    {
+      "id": "fc-1.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Keyboard shortcut to open Task Manager directly?",
+      "back": "Ctrl+Shift+Esc.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "task-manager"
+      ]
+    },
+    {
+      "id": "fc-1.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which four Windows logs are most commonly checked in Event Viewer?",
+      "back": "Application, Security, Setup, and System.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "event-viewer"
+      ]
+    },
+    {
+      "id": "fc-1.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What does a yellow warning icon on a device in Device Manager mean?",
+      "back": "The device has a problem, often a missing or faulty driver or a resource conflict.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "device-manager"
+      ]
+    },
+    {
+      "id": "fc-1.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What does certmgr.msc manage?",
+      "back": "The current user's certificates, such as personal certificates and trusted root certificate authorities.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mmc"
+      ]
+    },
+    {
+      "id": "fc-1.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Task Manager vs. Performance Monitor?",
+      "back": "Task Manager shows live, current activity. Performance Monitor can log detailed counters over time for later analysis.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "fc-1.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What is a clean boot using msconfig?",
+      "back": "Hiding all Microsoft services, disabling the rest, and restarting, then re-enabling services in groups to find the one causing a problem.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "msconfig"
+      ]
+    },
+    {
+      "id": "fc-1.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What does dfrgui.exe do on an SSD?",
+      "back": "Optimize Drives sends TRIM to the SSD instead of defragmenting it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "fc-1.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "Which registry hive holds settings for the whole computer?",
+      "back": "HKEY_LOCAL_MACHINE (HKLM). HKEY_CURRENT_USER (HKCU) holds the signed-in user's settings.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "registry"
+      ]
+    },
+    {
+      "id": "fc-1.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What should you do before editing a registry key?",
+      "back": "Export (back up) the key, because registry changes take effect immediately and there is no undo.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "registry"
+      ]
+    },
+    {
+      "id": "fc-1.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.4"
+      ],
+      "front": "What can Disk Cleanup (cleanmgr.exe) remove?",
+      "back": "Temporary files, Recycle Bin contents, old Windows Update files, and previous Windows installations.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "fc-1.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does ipconfig /flushdns do?",
+      "back": "Clears the PC's local DNS resolver cache so names are looked up fresh.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "network"
+      ]
+    },
+    {
+      "id": "fc-1.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does an IP address of 169.254.x.x from ipconfig indicate?",
+      "back": "The PC could not reach a DHCP server and assigned itself an APIPA address.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "network"
+      ]
+    },
+    {
+      "id": "fc-1.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does netstat -b show, and what does it require?",
+      "back": "The executable behind each connection or listening port. It requires an elevated (administrator) prompt.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "network"
+      ]
+    },
+    {
+      "id": "fc-1.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does robocopy /mir do?",
+      "back": "Mirrors a folder tree, including deleting files in the destination that no longer exist in the source.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "file-management"
+      ]
+    },
+    {
+      "id": "fc-1.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "chkdsk /f vs. chkdsk /r?",
+      "back": "/f fixes filesystem errors. /r also locates bad sectors and recovers readable data, and implies /f.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "disk"
+      ]
+    },
+    {
+      "id": "fc-1.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does the diskpart clean command do?",
+      "back": "Removes the partition table from the selected disk, effectively wiping it. Confirm the disk number with list disk first.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "disk"
+      ]
+    },
+    {
+      "id": "fc-1.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "How do you delete a folder and everything in it without a prompt?",
+      "back": "rmdir /s /q <folder> (rd works the same way).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "file-management"
+      ]
+    },
+    {
+      "id": "fc-1.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does whoami /groups show?",
+      "back": "The groups the signed-in account belongs to.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "informational"
+      ]
+    },
+    {
+      "id": "fc-1.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What does winver do?",
+      "back": "Opens a small window showing the Windows version and build number.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "informational"
+      ]
+    },
+    {
+      "id": "fc-1.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.5"
+      ],
+      "front": "What should you try if sfc /scannow cannot repair some files?",
+      "back": "Run DISM /Online /Cleanup-Image /RestoreHealth to repair the component store, then run sfc /scannow again.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "os-management"
+      ]
+    },
+    {
+      "id": "fc-1.6-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Where do you turn Windows features such as Hyper-V on or off?",
+      "back": "Programs and Features > Turn Windows features on or off. Settings also has an Optional features page (under System in current Windows 11, under Apps in earlier versions).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "control-panel"
+      ]
+    },
+    {
+      "id": "fc-1.6-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Sleep vs. hibernate?",
+      "back": "Sleep keeps the session in RAM using a little power. Hibernate saves it to hiberfil.sys on disk and powers off completely.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "power"
+      ]
+    },
+    {
+      "id": "fc-1.6-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What is fast startup?",
+      "back": "Shut down saves the Windows kernel session to disk so the next boot is faster. Restart always does a full boot.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "power"
+      ]
+    },
+    {
+      "id": "fc-1.6-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What is USB selective suspend?",
+      "back": "A power setting that cuts power to idle USB devices. Disabling it can fix devices that keep disconnecting.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "power"
+      ]
+    },
+    {
+      "id": "fc-1.6-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Which File Explorer Options tab controls hidden files and file extensions?",
+      "back": "The View tab.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "file-explorer"
+      ]
+    },
+    {
+      "id": "fc-1.6-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What does the File Explorer Options General tab control?",
+      "back": "Where File Explorer opens, whether folders open in new windows, single vs. double click, and clearing recent file history.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "file-explorer"
+      ]
+    },
+    {
+      "id": "fc-1.6-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "When does the Mail applet appear in Control Panel?",
+      "back": "When the Outlook desktop app is installed; it manages Outlook profiles and data files.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "control-panel"
+      ]
+    },
+    {
+      "id": "fc-1.6-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "What can you set in System > Advanced system settings?",
+      "back": "Performance options and virtual memory, environment variables, System Protection (restore points), and Remote settings.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "control-panel"
+      ]
+    },
+    {
+      "id": "fc-1.6-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Where is the UAC notification level changed?",
+      "back": "In User Accounts > Change User Account Control settings.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "control-panel",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-1.6-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.6"
+      ],
+      "front": "Where in Settings are app permissions for camera, microphone, and location managed?",
+      "back": "Privacy & security (Privacy in Windows 10).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "settings-app"
+      ]
+    },
+    {
+      "id": "fc-1.7-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What is a UNC path?",
+      "back": "A path to a network share in the form \\\\server\\share, used to reach shared folders and printers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "unc",
+        "file-sharing"
+      ]
+    },
+    {
+      "id": "fc-1.7-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Which command maps a persistent drive letter from the Windows command line?",
+      "back": "net use, for example net use H: \\\\fs01\\home /persistent:yes.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mapped-drives",
+        "commands"
+      ]
+    },
+    {
+      "id": "fc-1.7-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What does a trailing $ on a share name do?",
+      "back": "It hides the share from network browsing; users who know the name and have permission can still connect.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "file-sharing"
+      ]
+    },
+    {
+      "id": "fc-1.7-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What are the four core client IP settings?",
+      "back": "IP address, subnet mask, default gateway and DNS server.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ip-config"
+      ]
+    },
+    {
+      "id": "fc-1.7-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What does a 169.254.x.x address indicate?",
+      "back": "The client could not reach a DHCP server and assigned itself an APIPA (link-local) address.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "ip-config",
+        "dhcp"
+      ]
+    },
+    {
+      "id": "fc-1.7-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "How does the Private network profile differ from Public?",
+      "back": "Private is for trusted networks and allows discovery and sharing; Public hides the PC and blocks sharing.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "network-profile"
+      ]
+    },
+    {
+      "id": "fc-1.7-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What is the console for detailed Windows firewall rules?",
+      "back": "Windows Defender Firewall with Advanced Security (wf.msc), which builds rules by program, port, address and profile.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "firewall"
+      ]
+    },
+    {
+      "id": "fc-1.7-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Where are Windows proxy settings configured?",
+      "back": "Settings > Network & internet > Proxy, either automatic (detection or a setup script) or manual address and port with exceptions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "proxy"
+      ]
+    },
+    {
+      "id": "fc-1.7-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "What happens when a connection is marked metered?",
+      "back": "Windows reduces background data, deferring most updates and limiting some app and sync traffic.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "metered"
+      ]
+    },
+    {
+      "id": "fc-1.7-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.7"
+      ],
+      "front": "Which Windows editions can join an Active Directory domain?",
+      "back": "Pro, Enterprise and Education; Home editions cannot.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "domain",
+        "editions"
+      ]
+    },
+    {
+      "id": "fc-1.8-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is a .pkg file on macOS?",
+      "back": "An installer package that runs a guided installer and can place files in several system locations.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "install"
+      ]
+    },
+    {
+      "id": "fc-1.8-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is a .app on macOS?",
+      "back": "An application bundle: a folder that Finder displays as a single launchable app.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "install"
+      ]
+    },
+    {
+      "id": "fc-1.8-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "How do you remove a typical drag-installed Mac app?",
+      "back": "Quit it, drag the .app from Applications to the Trash and empty the Trash.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "uninstall"
+      ]
+    },
+    {
+      "id": "fc-1.8-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is stored in ~/Library on a Mac?",
+      "back": "The current user's preferences, caches and application support data; it is hidden in Finder by default.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "folders"
+      ]
+    },
+    {
+      "id": "fc-1.8-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What does Keychain store?",
+      "back": "Saved passwords, certificates, Wi-Fi keys and secure notes, optionally synced with iCloud Keychain.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "fc-1.8-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is Disk Utility's First Aid used for?",
+      "back": "Checking and repairing a disk or volume for errors.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "disk"
+      ]
+    },
+    {
+      "id": "fc-1.8-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is Spotlight and how do you open it?",
+      "back": "System-wide search on macOS, opened with Command+Space.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "features"
+      ]
+    },
+    {
+      "id": "fc-1.8-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What is the Dock?",
+      "back": "The macOS bar for launching, switching and pinning apps, similar to the Windows taskbar.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "features"
+      ]
+    },
+    {
+      "id": "fc-1.8-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What was System Preferences renamed to?",
+      "back": "System Settings, starting with macOS Ventura.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "settings"
+      ]
+    },
+    {
+      "id": "fc-1.8-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.8"
+      ],
+      "front": "What does Gatekeeper do?",
+      "back": "It checks that downloaded apps are signed and notarized before allowing them to open.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "fc-1.9-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "What does ls -l show?",
+      "back": "A long listing including permissions, owner, group, size and modification date.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "files"
+      ]
+    },
+    {
+      "id": "fc-1.9-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "What does chmod 640 grant?",
+      "back": "Owner read and write, group read only, others no access.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "permissions"
+      ]
+    },
+    {
+      "id": "fc-1.9-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "What does chown do?",
+      "back": "Changes the owner and optionally the group of a file, for example chown maria:sales file.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "permissions"
+      ]
+    },
+    {
+      "id": "fc-1.9-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "Which password does su ask for?",
+      "back": "The password of the account being switched to, root by default.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "admin"
+      ]
+    },
+    {
+      "id": "fc-1.9-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "Why should fsck be run on an unmounted filesystem?",
+      "back": "Repairing a filesystem that is mounted and in use can corrupt it further.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "filesystem"
+      ]
+    },
+    {
+      "id": "fc-1.9-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "What is /etc/hosts used for?",
+      "back": "Static mappings of hostnames to IP addresses, typically checked before DNS.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "config-files"
+      ]
+    },
+    {
+      "id": "fc-1.9-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "What does /etc/resolv.conf contain?",
+      "back": "The DNS nameservers and search domains the system uses.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "config-files"
+      ]
+    },
+    {
+      "id": "fc-1.9-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "How do you save and exit in nano?",
+      "back": "Ctrl+O writes the file and Ctrl+X exits.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "editors"
+      ]
+    },
+    {
+      "id": "fc-1.9-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "What is systemd?",
+      "back": "The init system on most modern distributions; it runs as PID 1 and starts and manages services.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "components"
+      ]
+    },
+    {
+      "id": "fc-1.9-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.9"
+      ],
+      "front": "What does the bootloader do?",
+      "back": "It runs after the firmware and loads the Linux kernel; GRUB is the most common one.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "components"
+      ]
+    },
+    {
+      "id": "fc-1.10-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "Where does a 32-bit app install on 64-bit Windows?",
+      "back": "C:\\Program Files (x86), and it runs through the WOW64 compatibility layer.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "fc-1.10-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "Can 32-bit drivers be used on 64-bit Windows?",
+      "back": "No. Drivers must match the operating system's architecture.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "architecture",
+        "drivers"
+      ]
+    },
+    {
+      "id": "fc-1.10-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "What is VRAM?",
+      "back": "Dedicated memory on a graphics card used to hold textures and frame data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "graphics"
+      ]
+    },
+    {
+      "id": "fc-1.10-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "How do integrated graphics get video memory?",
+      "back": "They share part of the system RAM.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "graphics"
+      ]
+    },
+    {
+      "id": "fc-1.10-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "What is a hardware token in software licensing?",
+      "back": "A physical device, often USB, that must be present for licensed software to run.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "licensing"
+      ]
+    },
+    {
+      "id": "fc-1.10-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "What is the difference between minimum and recommended requirements?",
+      "back": "Minimum means the app will run; recommended means it will run well.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "requirements"
+      ]
+    },
+    {
+      "id": "fc-1.10-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "What Windows feature can help older apps run on a newer OS?",
+      "back": "Compatibility mode, set on the program's Properties > Compatibility tab.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "compatibility"
+      ]
+    },
+    {
+      "id": "fc-1.10-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "What are common Windows downloadable installer formats?",
+      "back": ".exe and .msi installer files.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "fc-1.10-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "What does an operational impact review consider?",
+      "back": "Training, downtime or reboots, support availability and a rollback plan.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "impact"
+      ]
+    },
+    {
+      "id": "fc-1.10-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.10"
+      ],
+      "front": "Why check an app's CPU architecture support?",
+      "back": "An x86-64 build may not run natively on an ARM-based device without emulation or an ARM version.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "cpu"
+      ]
+    },
+    {
+      "id": "fc-1.11-01",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "What is identity synchronization?",
+      "back": "Copying user accounts and groups from an on-premises directory to a cloud identity service so the same credentials work in both.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "identity"
+      ]
+    },
+    {
+      "id": "fc-1.11-02",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "In a typical identity sync setup, where are user changes made?",
+      "back": "In the on-premises directory, which is the source of truth; changes flow to the cloud on the next sync.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "identity"
+      ]
+    },
+    {
+      "id": "fc-1.11-03",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "What is group-based licensing?",
+      "back": "Assigning licenses automatically to members of a group instead of one user at a time.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "licensing"
+      ]
+    },
+    {
+      "id": "fc-1.11-04",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "What should happen to a departing employee's license?",
+      "back": "Preserve the data per policy, then remove or reassign the license to avoid paying for an unused seat.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "licensing"
+      ]
+    },
+    {
+      "id": "fc-1.11-05",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "What is selective sync?",
+      "back": "A setting that chooses which cloud folders are synchronized to a particular device.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "fc-1.11-06",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "What is known folder backup?",
+      "back": "Redirecting Desktop, Documents and Pictures into cloud storage so they are protected automatically.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "fc-1.11-07",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "What does autodiscover do for email clients?",
+      "back": "Configures the client automatically from the user's email address and credentials.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "email"
+      ]
+    },
+    {
+      "id": "fc-1.11-08",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "What is co-authoring?",
+      "back": "Several people editing the same cloud document at the same time, with changes saved automatically.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "collaboration"
+      ]
+    },
+    {
+      "id": "fc-1.11-09",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "What is a shared mailbox?",
+      "back": "A mailbox that several users can access, often used for a team address such as support@.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "email"
+      ]
+    },
+    {
+      "id": "fc-1.11-10",
+      "revision": 1,
+      "objectiveIds": [
+        "1.11"
+      ],
+      "front": "Why is MFA especially important for cloud suite accounts?",
+      "back": "One identity unlocks email, files and collaboration tools, so a stolen password exposes everything.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "fc-2.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is an access control vestibule?",
+      "back": "A small entry space with two doors where only one can open at a time, forcing each person to authenticate and preventing tailgating.",
+      "tags": [
+        "physical-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is the purpose of bollards?",
+      "back": "Sturdy posts that stop vehicles from reaching a building or entrance while still letting pedestrians through.",
+      "tags": [
+        "physical-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What does a magnetometer detect at a building entrance?",
+      "back": "Metal objects such as weapons or prohibited devices carried by people walking through or being wanded.",
+      "tags": [
+        "physical-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "Why are video cameras considered mainly a detective control?",
+      "back": "They record and reveal what happened and may deter attempts, but they do not physically stop an intruder.",
+      "tags": [
+        "physical-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is a mobile digital key?",
+      "back": "A phone or smartwatch used as an access credential, usually communicating with the reader over NFC or Bluetooth.",
+      "tags": [
+        "physical-access"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is a key weakness of biometric authentication?",
+      "back": "A biometric trait cannot be changed if it is compromised, and readers can falsely accept or reject people.",
+      "tags": [
+        "biometrics"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What does the Zero Trust model assume?",
+      "back": "That no user, device or request is trusted by default, even inside the network; everything is verified continuously.",
+      "tags": [
+        "logical-security",
+        "zero-trust"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is privileged access management (PAM)?",
+      "back": "Tools and processes that tightly control administrator accounts, such as credential checkout, session recording and password rotation.",
+      "tags": [
+        "logical-security",
+        "pam"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is TOTP?",
+      "back": "Time-based one-time password: a short-lived code calculated from a shared secret and the current time, typically shown by an authenticator app or token.",
+      "tags": [
+        "mfa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.1"
+      ],
+      "front": "What is the main risk of single sign-on?",
+      "back": "One compromised account can unlock every connected application, so SSO should be paired with MFA.",
+      "tags": [
+        "sso"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which permissions apply when a user accesses a folder locally?",
+      "back": "Only NTFS permissions. Share permissions apply only to access over the network.",
+      "tags": [
+        "ntfs",
+        "permissions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What happens to NTFS permissions when a file is copied to another folder?",
+      "back": "The copy takes on the permissions of the destination folder.",
+      "tags": [
+        "ntfs",
+        "permissions"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does NTFS permission inheritance mean?",
+      "back": "New files and subfolders automatically receive the permissions of their parent folder unless inheritance is disabled.",
+      "tags": [
+        "ntfs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which is stronger in NTFS: an explicit allow or an explicit deny?",
+      "back": "An explicit deny takes precedence over allow permissions.",
+      "tags": [
+        "ntfs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is the main difference between a local account and a Microsoft account?",
+      "back": "A local account exists only on that PC; a Microsoft account signs in with an email address and can sync settings and files across devices.",
+      "tags": [
+        "accounts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is the state of the Guest account in modern Windows?",
+      "back": "It is disabled by default and should stay disabled for security.",
+      "tags": [
+        "accounts"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What does EFS encrypt?",
+      "back": "Individual files and folders on an NTFS volume, tied to the user's certificate. It is not available in Windows Home.",
+      "tags": [
+        "encryption",
+        "efs"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is BitLocker To Go used for?",
+      "back": "Encrypting removable drives such as USB flash drives, unlocked with a password or smart card.",
+      "tags": [
+        "encryption",
+        "bitlocker"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "Which command forces Group Policy to refresh immediately on a Windows computer?",
+      "back": "gpupdate /force",
+      "tags": [
+        "active-directory",
+        "group-policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.2"
+      ],
+      "front": "What is folder redirection?",
+      "back": "A Group Policy feature that stores user folders such as Documents or Desktop on a network server instead of the local disk.",
+      "tags": [
+        "active-directory",
+        "group-policy"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What encryption does WPA2 use for strong security?",
+      "back": "AES, implemented through CCMP.",
+      "tags": [
+        "wpa2",
+        "aes"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Why is TKIP no longer recommended?",
+      "back": "It was a temporary fix built on the RC4 cipher, has known weaknesses and is deprecated.",
+      "tags": [
+        "tkip"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What does SAE stand for in WPA3?",
+      "back": "Simultaneous Authentication of Equals, the handshake that replaces the WPA2 pre-shared key exchange and resists offline password guessing.",
+      "tags": [
+        "wpa3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is forward secrecy in WPA3?",
+      "back": "Learning the Wi-Fi password later does not allow decryption of traffic that was captured earlier.",
+      "tags": [
+        "wpa3"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What is the difference between WPA2-Personal and WPA2-Enterprise?",
+      "back": "Personal uses one shared passphrase for everyone; Enterprise uses 802.1X so each user authenticates individually, usually through RADIUS.",
+      "tags": [
+        "wpa2",
+        "802.1x"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "Which transport protocol does RADIUS use?",
+      "back": "UDP, commonly ports 1812 for authentication and 1813 for accounting.",
+      "tags": [
+        "radius"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "How much of a RADIUS message is encrypted?",
+      "back": "Only the password field; the rest of the message is not encrypted.",
+      "tags": [
+        "radius"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What does AAA stand for?",
+      "back": "Authentication, authorization and accounting.",
+      "tags": [
+        "aaa"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What port does Kerberos use?",
+      "back": "Port 88.",
+      "tags": [
+        "kerberos"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.3"
+      ],
+      "front": "What does a Kerberos ticket-granting ticket allow a user to do?",
+      "back": "Request service tickets for network resources without entering their password again, providing single sign-on in a domain.",
+      "tags": [
+        "kerberos"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is a boot sector virus?",
+      "back": "Malware that infects the boot code of a drive so it loads before the operating system starts.",
+      "tags": [
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is spyware?",
+      "back": "Malware that secretly collects information about the user, such as browsing habits or credentials, and sends it to the attacker.",
+      "tags": [
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is a keylogger?",
+      "back": "Software or hardware that records keystrokes to capture passwords and other typed information.",
+      "tags": [
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What is adware?",
+      "back": "Software that displays unwanted ads, pop-ups or redirects, often bundled with free programs.",
+      "tags": [
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does EDR stand for and what does it do?",
+      "back": "Endpoint detection and response: it records endpoint activity, detects suspicious behavior and lets responders isolate devices or stop processes.",
+      "tags": [
+        "edr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "How does XDR differ from EDR?",
+      "back": "XDR correlates data from endpoints plus email, network, cloud and identity sources instead of endpoints alone.",
+      "tags": [
+        "xdr"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "What does an email security gateway do?",
+      "back": "Scans mail before it reaches users, filtering spam, malicious attachments, dangerous links and spoofed senders.",
+      "tags": [
+        "prevention"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Why is anti-phishing training important?",
+      "back": "Many infections start with a user clicking a link or opening an attachment, and training teaches staff to recognize and report suspicious messages.",
+      "tags": [
+        "prevention",
+        "training"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "Why are offline scans effective against rootkits?",
+      "back": "The rootkit is not running when the drive is scanned from outside the OS, so it cannot hide itself.",
+      "tags": [
+        "rootkit",
+        "removal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.4"
+      ],
+      "front": "When is OS reinstallation the right answer for malware?",
+      "back": "When the infection is persistent, involves a rootkit or boot code, or you cannot be confident the system is clean.",
+      "tags": [
+        "removal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is vishing?",
+      "back": "Phishing carried out by voice phone call, often with a spoofed caller ID.",
+      "tags": [
+        "social-engineering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is spear phishing?",
+      "back": "A phishing attack tailored to a specific person or small group using personal details.",
+      "tags": [
+        "social-engineering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is whaling?",
+      "back": "Spear phishing aimed at senior executives such as a CEO or CFO.",
+      "tags": [
+        "social-engineering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is QR code phishing?",
+      "back": "Using a malicious QR code to send victims to a fake login page or malware download.",
+      "tags": [
+        "social-engineering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is impersonation in social engineering?",
+      "back": "Pretending to be a trusted person, such as a technician, vendor or manager, to gain access or information.",
+      "tags": [
+        "social-engineering"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is the difference between DoS and DDoS?",
+      "back": "A DoS comes from a single source; a DDoS uses many distributed systems, often a botnet, at once.",
+      "tags": [
+        "attacks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is a zero-day attack?",
+      "back": "An attack that exploits a vulnerability before the vendor has released a fix.",
+      "tags": [
+        "attacks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is spoofing?",
+      "back": "Faking an identity such as an email sender, IP address, MAC address or caller ID.",
+      "tags": [
+        "attacks"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "What is an insider threat?",
+      "back": "Risk from a current or former employee, contractor or partner who misuses legitimate access, intentionally or through carelessness.",
+      "tags": [
+        "threats"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.5"
+      ],
+      "front": "Why is BYOD considered a vulnerability?",
+      "back": "Personal devices may be unpatched, unprotected or shared, and the organization has limited control over them.",
+      "tags": [
+        "vulnerabilities",
+        "byod"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is the first step of the malware removal procedure?",
+      "back": "Investigate and verify the malware symptoms.",
+      "tags": [
+        "malware-removal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What does quarantining an infected PC mean?",
+      "back": "Disconnecting it from wired and wireless networks and shared media so the malware cannot spread.",
+      "tags": [
+        "malware-removal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What happens to existing restore points when System Restore is turned off?",
+      "back": "They are deleted, which removes copies of the malware they might contain.",
+      "tags": [
+        "malware-removal",
+        "system-restore"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "Why update anti-malware before scanning?",
+      "back": "So the scanner has the latest definitions and can detect recent malware variants.",
+      "tags": [
+        "malware-removal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is Safe Mode useful for during malware removal?",
+      "back": "It loads only essential drivers and services, often preventing malware from starting so it can be removed.",
+      "tags": [
+        "malware-removal",
+        "safe-mode"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is a preinstallation environment used for in malware removal?",
+      "back": "Booting outside the installed OS to scan the drive while malware is not running.",
+      "tags": [
+        "malware-removal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What should be done with user data before reimaging an infected PC?",
+      "back": "Back it up and scan it so the infection is not restored along with the files.",
+      "tags": [
+        "malware-removal",
+        "reimage"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What two actions make up step 8 of the procedure?",
+      "back": "Schedule regular scans and run OS and application updates.",
+      "tags": [
+        "malware-removal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "When is System Restore re-enabled?",
+      "back": "After the system is clean and updated, followed by creating a new restore point.",
+      "tags": [
+        "malware-removal",
+        "system-restore"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.6-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.6"
+      ],
+      "front": "What is the final step of the malware removal procedure?",
+      "back": "Educate the end user on how the infection happened and how to avoid it.",
+      "tags": [
+        "malware-removal"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-2.7-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "Data at rest",
+      "back": "Data stored on a drive or other media rather than moving across a network; full-volume encryption protects it if the device is stolen.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "encryption"
+      ]
+    },
+    {
+      "id": "fc-2.7-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "BitLocker vs. EFS",
+      "back": "BitLocker encrypts an entire volume; EFS encrypts individual files and folders on NTFS and is tied to the user's account.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "encryption",
+        "windows"
+      ]
+    },
+    {
+      "id": "fc-2.7-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "Most important factor in password strength",
+      "back": "Length. Each extra character multiplies the number of guesses needed, so long passphrases beat short complex strings.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "passwords"
+      ]
+    },
+    {
+      "id": "fc-2.7-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "Firmware supervisor (setup) password",
+      "back": "Required to enter BIOS/UEFI setup and change settings such as boot order, preventing boots from unauthorized media.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "firmware"
+      ]
+    },
+    {
+      "id": "fc-2.7-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "Firmware user (power-on) password",
+      "back": "Must be entered before the computer will boot at all.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "firmware"
+      ]
+    },
+    {
+      "id": "fc-2.7-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "Windows shortcut to lock the screen",
+      "back": "Windows+L locks the session immediately so nobody can use it while the user is away.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "windows",
+        "end-user"
+      ]
+    },
+    {
+      "id": "fc-2.7-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "Account lockout policy values",
+      "back": "Lockout threshold (number of failed attempts), lockout duration, and the time after which the failed-attempt counter resets.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "accounts"
+      ]
+    },
+    {
+      "id": "fc-2.7-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "When to use an account expiration date",
+      "back": "For temporary users such as contractors or interns, so the account disables itself automatically on a set date.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "accounts"
+      ]
+    },
+    {
+      "id": "fc-2.7-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "AutoRun",
+      "back": "A Windows feature that automatically ran a program named in an autorun.inf file on inserted media; disabling it and AutoPlay blocks a common malware path.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "windows",
+        "malware"
+      ]
+    },
+    {
+      "id": "fc-2.7-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.7"
+      ],
+      "front": "Tool to disable an unneeded Windows service",
+      "back": "The Services console (services.msc): stop the service and set its startup type to Disabled.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "windows",
+        "services"
+      ]
+    },
+    {
+      "id": "fc-2.8-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Weakest mobile screen lock",
+      "back": "Swipe, because it requires no secret at all.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "screen-lock"
+      ]
+    },
+    {
+      "id": "fc-2.8-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Why biometrics still need a PIN or password",
+      "back": "The device requires the knowledge factor after a restart or repeated biometric failures, and encryption is protected by it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "screen-lock",
+        "biometrics"
+      ]
+    },
+    {
+      "id": "fc-2.8-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Mobile device encryption and the screen lock",
+      "back": "Modern iOS and Android encrypt storage by default, but the protection depends on a lock-screen passcode being set.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "encryption"
+      ]
+    },
+    {
+      "id": "fc-2.8-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Configuration profile",
+      "back": "A bundle of settings, often pushed by MDM, that can enforce passcodes and configure Wi-Fi, VPN, email, certificates, and restrictions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mdm"
+      ]
+    },
+    {
+      "id": "fc-2.8-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Risk of untrusted configuration profiles",
+      "back": "They can install a rogue root certificate or VPN/proxy that lets an attacker intercept traffic.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mdm",
+        "threats"
+      ]
+    },
+    {
+      "id": "fc-2.8-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Selective wipe",
+      "back": "Removes only company-managed apps and data from a device, leaving personal data, which suits BYOD devices.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "byod",
+        "remote-wipe"
+      ]
+    },
+    {
+      "id": "fc-2.8-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Failed login attempt restriction",
+      "back": "Adds delays or erases the device after too many wrong passcodes, making brute-force guessing impractical.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "screen-lock"
+      ]
+    },
+    {
+      "id": "fc-2.8-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Remote backup application",
+      "back": "Copies device data to the cloud so a lost, replaced, or wiped device can be restored.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-2.8-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "Mobile device management (MDM)",
+      "back": "Software that enrolls devices and centrally enforces policy, deploys apps and profiles, reports compliance, and can lock or wipe devices.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "mdm"
+      ]
+    },
+    {
+      "id": "fc-2.8-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.8"
+      ],
+      "front": "BYOD vs. corporate-owned",
+      "back": "BYOD devices belong to employees, so IT control is limited; corporate-owned devices belong to the organization, which can fully manage and wipe them.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "byod"
+      ]
+    },
+    {
+      "id": "fc-2.9-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Degaussing",
+      "back": "Uses a strong magnetic field to erase magnetic media such as HDDs and tapes; it has no effect on SSDs or flash.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "physical-destruction"
+      ]
+    },
+    {
+      "id": "fc-2.9-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Why deleting a file is not sanitization",
+      "back": "Deletion only marks the space as free; the data remains until overwritten and can often be recovered.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wiping"
+      ]
+    },
+    {
+      "id": "fc-2.9-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Quick format",
+      "back": "Rebuilds the file system structures without overwriting data, so old data stays recoverable.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "formatting"
+      ]
+    },
+    {
+      "id": "fc-2.9-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Low-level formatting today",
+      "back": "True low-level formatting is done at the factory; utilities using that name now perform a full zero-fill overwrite.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "formatting"
+      ]
+    },
+    {
+      "id": "fc-2.9-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Sanitizing SSDs",
+      "back": "Use the drive's secure erase or sanitize command, or cryptographic erase, because wear leveling can leave data that OS-level overwriting misses.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wiping",
+        "ssd"
+      ]
+    },
+    {
+      "id": "fc-2.9-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Cryptographic erase",
+      "back": "Destroying the encryption key of a self-encrypting drive so the stored data can no longer be read.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wiping"
+      ]
+    },
+    {
+      "id": "fc-2.9-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Drilling vs. shredding",
+      "back": "Drilling is quick and cheap but leaves platter fragments that may hold data; shredding to small pieces is more thorough.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "physical-destruction"
+      ]
+    },
+    {
+      "id": "fc-2.9-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Certificate of destruction",
+      "back": "A vendor-issued record listing the destroyed devices, method, and date, kept as proof for audits.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "outsourcing"
+      ]
+    },
+    {
+      "id": "fc-2.9-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Chain of custody in disposal",
+      "back": "Documentation of who handled each device and when, from collection to final destruction.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "outsourcing"
+      ]
+    },
+    {
+      "id": "fc-2.9-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.9"
+      ],
+      "front": "Environmental rules for e-waste",
+      "back": "Electronics and batteries contain hazardous materials, so they must go to proper e-waste recyclers under local regulations rather than ordinary trash.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "regulatory"
+      ]
+    },
+    {
+      "id": "fc-2.10-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "First SOHO router hardening step",
+      "back": "Change the default administrator password, because default credentials for most models are published.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "router"
+      ]
+    },
+    {
+      "id": "fc-2.10-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "UPnP risk",
+      "back": "Lets internal devices and malware open inbound ports on the router automatically; disable it unless required.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "router",
+        "firewall"
+      ]
+    },
+    {
+      "id": "fc-2.10-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "Port forwarding",
+      "back": "A rule sending traffic from a specific external port to an internal IP address and port, creating an inbound exception.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "firewall"
+      ]
+    },
+    {
+      "id": "fc-2.10-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "Requirement for a reliable port forward",
+      "back": "The internal device needs a static IP address or DHCP reservation so the rule keeps pointing to it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "firewall"
+      ]
+    },
+    {
+      "id": "fc-2.10-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "Screened subnet",
+      "back": "A separate network segment for internet-facing services, isolated from the internal LAN; formerly called a DMZ.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "router"
+      ]
+    },
+    {
+      "id": "fc-2.10-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "SOHO 'DMZ host' setting",
+      "back": "Forwards all unsolicited inbound traffic to one internal device, exposing it fully rather than isolating it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "router"
+      ]
+    },
+    {
+      "id": "fc-2.10-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "Value of disabling SSID broadcast",
+      "back": "Minimal: it hides the name from casual users, but hidden networks are still found with wireless tools.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless"
+      ]
+    },
+    {
+      "id": "fc-2.10-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "Recommended SOHO wireless encryption",
+      "back": "WPA3-Personal when all devices support it; otherwise WPA2-Personal with AES. Never WEP or TKIP.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless"
+      ]
+    },
+    {
+      "id": "fc-2.10-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "Why disable WPS",
+      "back": "Its PIN-based setup method has known weaknesses that can expose the network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "wireless"
+      ]
+    },
+    {
+      "id": "fc-2.10-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.10"
+      ],
+      "front": "Why router placement matters",
+      "back": "Physical access allows a factory reset or direct connection, so keep it secured; central placement also limits signal leakage outside.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "router",
+        "physical"
+      ]
+    },
+    {
+      "id": "fc-2.11-01",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "Purpose of verifying a download's hash",
+      "back": "Confirms the file matches the vendor's published version and was not altered or corrupted; it does not prove the publisher is trustworthy.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "downloads",
+        "hashing"
+      ]
+    },
+    {
+      "id": "fc-2.11-02",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "PowerShell command to hash a file",
+      "back": "Get-FileHash <file> -Algorithm SHA256",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "hashing"
+      ]
+    },
+    {
+      "id": "fc-2.11-03",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "Trusted source for browser extensions",
+      "back": "The browser's official extension store, preferably from well-known publishers with reasonable permission requests.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "extensions"
+      ]
+    },
+    {
+      "id": "fc-2.11-04",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "Browser plug-ins today",
+      "back": "Legacy components such as Flash and Java applets are retired and unsupported by modern browsers; a site demanding one is a warning sign.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "plug-ins"
+      ]
+    },
+    {
+      "id": "fc-2.11-05",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "Three checks for a valid site certificate",
+      "back": "Issued by a trusted CA, within its validity dates and not revoked, and the name matches the site's domain.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "certificates"
+      ]
+    },
+    {
+      "id": "fc-2.11-06",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "Clearing cache vs. clearing cookies",
+      "back": "Clearing cache fixes stale or broken page content; clearing cookies also signs the user out of websites.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "settings"
+      ]
+    },
+    {
+      "id": "fc-2.11-07",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "What private browsing does not do",
+      "back": "It does not hide activity from the network, the ISP, or websites, and it does not block malware; it only avoids saving local history and cookies.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "settings",
+        "privacy"
+      ]
+    },
+    {
+      "id": "fc-2.11-08",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "Secure DNS",
+      "back": "Encrypts the browser's DNS lookups, typically with DNS over HTTPS, so they cannot be easily read or altered on the network.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "settings",
+        "dns"
+      ]
+    },
+    {
+      "id": "fc-2.11-09",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "Browser sync risk",
+      "back": "Signing in to sync on a shared computer can expose saved passwords, history, and bookmarks to other users.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "settings",
+        "sync"
+      ]
+    },
+    {
+      "id": "fc-2.11-10",
+      "revision": 1,
+      "objectiveIds": [
+        "2.11"
+      ],
+      "front": "Fix for fake virus pop-ups from a website",
+      "back": "Revoke that site's notification permission in the browser's site settings and review installed extensions.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "feature-management"
+      ]
+    },
+    {
+      "id": "fc-3.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Where does Windows commonly save small crash dump files after a blue screen?",
+      "back": "In C:\\Windows\\Minidump. These files can be analyzed to identify the driver or module that caused the stop error.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Which tool shows a day-by-day timeline of app crashes, Windows failures and software installs?",
+      "back": "Reliability Monitor. It is useful for linking instability to something that changed on a specific day.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Why is Safe Mode useful when troubleshooting a crash?",
+      "back": "It loads only essential drivers and services. If the problem disappears in Safe Mode, a third-party driver or startup item is likely the cause.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "A PC's clock resets to an old date each time it is unplugged. What is the likely fault?",
+      "back": "A dead CMOS battery on the motherboard, which keeps the real-time clock running when the PC has no power.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does a steadily growing memory use by one app over several hours suggest?",
+      "back": "A memory leak. Updating or restarting the app is the usual fix; adding RAM only delays the symptom.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What is the purpose of a service's Recovery tab in services.msc?",
+      "back": "It defines what happens when the service fails, such as restarting the service automatically.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Which WinRE tool automatically tries to fix problems that stop Windows from loading?",
+      "back": "Startup Repair. It can repair boot configuration and other common startup problems.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What firmware mismatch can cause 'No OS found' after a settings reset?",
+      "back": "Switching between UEFI and legacy (CSM) boot mode. A Windows install on a GPT disk expects UEFI, and one on an MBR disk expects legacy BIOS mode.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "Name two common causes of a slow profile load on a domain PC.",
+      "back": "A large roaming profile copied over the network at sign-in, and slow or unreachable mapped drives or logon scripts. A corrupted profile can also cause it.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.1"
+      ],
+      "front": "What does a low memory warning in Windows indicate?",
+      "back": "Physical RAM plus the page file is close to full. Find the process using the memory and make sure the page file is enabled and large enough.",
+      "tags": [
+        "windows-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What is the least disruptive first step for an app that is frozen on a phone?",
+      "back": "Force stop or close the app, then reopen it. A device restart is the next step if that fails.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "On Android, what is the difference between clearing an app's cache and clearing its data?",
+      "back": "Clearing cache removes temporary files and keeps user data. Clearing data resets the app to a just-installed state, removing its settings and local data.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What does resetting network settings on a phone remove?",
+      "back": "Saved Wi-Fi networks and passwords, Bluetooth pairings and VPN or cellular settings. It does not remove apps or personal files.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Name two common reasons a mobile app fails to install.",
+      "back": "Not enough free storage, or the app requires a newer OS version or hardware than the device has. Account issues or MDM restrictions can also block installs.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Why might a very old phone stop receiving OS updates entirely?",
+      "back": "The vendor has ended support for that model. It is a lifecycle issue, so the fix is replacing the device, not troubleshooting the update.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Which safety concern should a technician watch for when a phone randomly reboots and the back is bulging?",
+      "back": "A swollen battery. Stop charging and using the device and have the battery replaced, because it can catch fire.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "How close must a phone usually be for NFC to work?",
+      "back": "Within a few centimeters. Holding the wrong part of the phone near the reader, or a thick case, is a common cause of failures.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Which sensors allow a phone's screen to autorotate?",
+      "back": "The accelerometer and gyroscope, which detect how the device is being held.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "Where can a user see which apps are draining the battery?",
+      "back": "The battery section of the device Settings, which lists power use per app.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.2"
+      ],
+      "front": "What should be confirmed before a factory reset of a phone?",
+      "back": "That a current backup exists and, on a managed device, that the reset follows MDM or company policy.",
+      "tags": [
+        "mobile-troubleshooting"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is sideloading?",
+      "back": "Installing an app from outside the device's official app store, such as an APK file downloaded from a website. It skips store review, so it carries more risk.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does rooting (Android) or jailbreaking (iOS) do?",
+      "back": "It gives full administrative control of the OS and removes protections such as app sandboxing, which makes malware far more dangerous.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What is application spoofing?",
+      "back": "A fake app that imitates a legitimate one with a similar name, icon or publisher name, usually to steal credentials or data.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "How do you unlock Developer options on most Android phones?",
+      "back": "Tap the build number in the About phone settings several times. Turn the options off again when they are not needed.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "How can Android safe mode help remove a malicious app?",
+      "back": "It starts the phone with third-party apps disabled, confirming whether an app is the cause and making it easier to uninstall.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Why might a malicious Android app request device administrator or accessibility access?",
+      "back": "To gain extra control and make itself harder to uninstall. Revoke that access before removing the app.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What does a high number of ads, including outside apps, usually indicate on a phone?",
+      "back": "Adware, often bundled with a free or sideloaded app.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "What on an iPhone should be checked if traffic is being redirected after a user followed an install link?",
+      "back": "Configuration profiles and VPN settings. Remove any profile the user or company did not intend to install.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "Name two MDM controls that reduce mobile security issues.",
+      "back": "Blocking installation from unknown sources and detecting rooted or jailbroken devices. Others include enforcing OS updates, screen locks and encryption.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.3"
+      ],
+      "front": "When is a factory reset the right response to mobile malware?",
+      "back": "When the infection cannot be confidently removed. Restore only from a backup made before the problem began.",
+      "tags": [
+        "mobile-security"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Where is the Windows hosts file located?",
+      "back": "C:\\Windows\\System32\\drivers\\etc\\hosts. Malware can add entries to redirect well-known names to malicious IP addresses.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is rogue antivirus (scareware)?",
+      "back": "Fake security software or pop-ups that report false infections to frighten users into paying, installing malware or calling scammers.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Why disable System Restore before removing malware?",
+      "back": "Malware can hide in restore points; disabling System Restore removes them so the infection cannot be restored later.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Why scan from Safe Mode or a preinstallation environment?",
+      "back": "Some malware protects itself while Windows runs normally. Booting with fewer drivers, or outside Windows, keeps it from loading.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What is the final step of the common malware removal process?",
+      "back": "Educate the end user about how the infection happened and how to avoid it.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What do missing or renamed files with new extensions usually indicate?",
+      "back": "Ransomware encrypting the files. Isolate the system and recover from backups.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Name two causes of unwanted browser redirection.",
+      "back": "A browser hijacker extension or changed home page and search settings, and a modified hosts file or rogue DNS or proxy settings.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "Why might malware cause OS update failures?",
+      "back": "Malware often disables Windows Update or security services so it cannot be removed by patches or updated definitions.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "What commonly causes unwanted notifications from websites in the Windows notification area?",
+      "back": "The user allowed a site to send browser push notifications. Revoke the permission in the browser's site settings.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-3.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "3.4"
+      ],
+      "front": "When is wiping and reinstalling the OS preferred over repeated scans?",
+      "back": "When the system cannot be trusted to be clean, such as with rootkits or persistent infections. Back up data first and reinstall from known-good media.",
+      "tags": [
+        "pc-security",
+        "malware"
+      ],
+      "reviewStatus": "draft",
+      "origin": "ai_generated"
+    },
+    {
+      "id": "fc-4.1-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What three parts of a ticket deserve clear, concise writing?",
+      "back": "The issue description, the progress notes, and the resolution. Each should let a stranger understand what happened without asking.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Severity versus escalation level on a ticket",
+      "back": "Severity is how badly the business is affected. Escalation level is which support tier currently owns the ticket.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does Tier 1 support typically handle?",
+      "back": "Common, well-documented issues such as password resets and basic connectivity, often using scripts and knowledge base articles.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What does a CMDB track that a basic inventory does not?",
+      "back": "Configuration items and the relationships between them, such as which services depend on which servers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What is an asset tag?",
+      "back": "A unique label, often a barcode or QR code, attached to a device so it can be matched to its asset record.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Name the stages of the procurement life cycle.",
+      "back": "Identify the need and approve it, purchase, receive and tag, deploy, maintain, and retire with proper data removal and disposal.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why track warranty and licensing information on assets?",
+      "back": "To know whether failed hardware can be repaired or replaced by the vendor and whether software installs are within license limits.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "What is an SOP?",
+      "back": "A standard operating procedure: step-by-step instructions so a routine task, such as a custom software install, is done the same way every time.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Internal versus external knowledge base articles",
+      "back": "Internal articles are for technicians and may include admin details. External articles are for users or customers and avoid sensitive information.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.1-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.1"
+      ],
+      "front": "Why are accounts usually disabled rather than deleted during offboarding?",
+      "back": "Disabling removes access immediately while preserving data, mail, and audit history for transfer or retention.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "fc-4.2-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is a rollback plan?",
+      "back": "Documented steps to return a system to its state before a change, including when to decide to use it.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Why do sandbox testing before a change?",
+      "back": "It exposes compatibility problems in an isolated environment that resembles production, without affecting real users.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Standard change",
+      "back": "A routine, low-risk change with a proven procedure that is pre-approved and does not need board review each time.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Normal change",
+      "back": "A planned change that is neither standard nor emergency; it goes through the full review and approval process, often a CAB.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Emergency change",
+      "back": "An urgent change to restore service or close a critical security hole, approved through an expedited path and documented afterward.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is a change freeze?",
+      "back": "A period when non-emergency changes are not allowed, often around critical business events like fiscal year-end.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What is a maintenance window?",
+      "back": "A scheduled, communicated period, usually off-hours, set aside for approved changes and expected downtime.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What does a change advisory board (CAB) do?",
+      "back": "Reviews change requests for risk, timing, and conflicts, then approves, rejects, or asks for more information.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "Peer review versus end-user acceptance",
+      "back": "Peer review has another technician check the technical work. End-user acceptance has the actual users confirm the system meets their needs.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.2-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.2"
+      ],
+      "front": "What should a technician do if a change grows beyond its approved scope?",
+      "back": "Stop and seek approval for the additional work instead of improvising.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "change-management"
+      ]
+    },
+    {
+      "id": "fc-4.3-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Full backup",
+      "back": "Copies all selected data. Slowest to run and largest, but a restore needs only that one backup.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Incremental backup",
+      "back": "Copies data changed since the last backup of any type and clears the changed flag. Restores need the full plus every incremental since.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Differential backup",
+      "back": "Copies data changed since the last full and does not clear the archive bit, so it grows each day until the next full.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What restore set does a differential strategy need?",
+      "back": "The most recent full backup plus the most recent differential.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What is a synthetic full backup?",
+      "back": "A full backup assembled on the backup system by combining the last full with later incrementals, without re-reading the source.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "In-place (overwrite) restore",
+      "back": "Restores data to its original location, replacing whatever is currently there.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "When should you restore to an alternative location?",
+      "back": "When the current data may still be needed, when versions must be compared, or when the original system is unavailable.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Why test backups?",
+      "back": "A backup is only proven when data has actually been restored and verified. Testing also measures how long recovery takes.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "What is the 3-2-1 backup rule?",
+      "back": "Keep three copies of data, on two different media types, with one copy offsite.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.3-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.3"
+      ],
+      "front": "Onsite versus offsite backups",
+      "back": "Onsite copies restore quickly but share the site's risks. Offsite copies survive site disasters but restore more slowly.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "backup"
+      ]
+    },
+    {
+      "id": "fc-4.4-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "How does an ESD wrist strap protect components?",
+      "back": "It connects you to a ground point so static charge drains continuously instead of discharging into a component.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Where should an ESD strap be clipped?",
+      "back": "To the ESD mat's ground snap or an unpainted metal part of the computer chassis.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "When should you NOT wear an ESD strap?",
+      "back": "When working near high voltage, such as inside power supplies or monitors, because it gives current a path through your body.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Shielding versus pink antistatic bags",
+      "back": "Metallic shielding bags block external static fields. Pink bags only resist building up a charge themselves.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "How should you handle expansion cards and memory?",
+      "back": "By the edges, avoiding gold contacts and chips, on an ESD mat or with a strap connected.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "What does the third prong on a power plug do?",
+      "back": "It connects the device's metal case to earth ground so a fault trips the breaker instead of energizing the case.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Why unplug a PC that is already shut down before working inside it?",
+      "back": "The power supply can still provide standby power to the motherboard while plugged in.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "What US fire extinguisher class is for energized electrical equipment?",
+      "back": "Class C. CO2 or a dry chemical rated for class C is appropriate; never use water.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "When should a technician wear safety goggles?",
+      "back": "When using compressed air, cutting cables, removing spring clips, or handling chemicals such as leaking battery electrolyte.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.4-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.4"
+      ],
+      "front": "Why does cable management matter for safety?",
+      "back": "Loose cables cause trips and can pull equipment off desks. Routing, covers, and straps reduce the hazard and improve airflow.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "fc-4.5-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What is an SDS (formerly MSDS)?",
+      "back": "A manufacturer's document describing a product's hazards, safe handling, protective equipment, spill cleanup, first aid, and disposal.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "How should lithium-ion batteries be disposed of?",
+      "back": "Through a battery recycling program, never the regular trash, with terminals taped or bagged to prevent shorts.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "How should toner spills be cleaned?",
+      "back": "With a vacuum designed for toner and its fine particles. Use cold water on skin or clothing.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "What must happen before computers are recycled or donated?",
+      "back": "Storage media must be securely wiped or destroyed, and asset records updated to show the device was retired.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Effects of humidity that is too high",
+      "back": "Condensation and corrosion on circuits and connectors.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Why let a cold laptop warm up before powering it on?",
+      "back": "Condensation can form when cold equipment enters a warm room; powering on while wet can cause shorts.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Surge suppressor: what two ratings matter?",
+      "back": "Joule rating (energy it can absorb; higher is better) and clamping voltage (where it starts diverting; lower is better).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Standby (offline) UPS",
+      "back": "Runs equipment from utility power and switches to battery when it detects a problem. Least expensive UPS type.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Why are laser printers usually not connected to a UPS?",
+      "back": "Their fusers draw large bursts of power that can overload the UPS.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.5-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.5"
+      ],
+      "front": "Proper equipment placement",
+      "back": "Off the floor, away from direct sun, heaters, vents, and water pipes, with clear airflow around vents.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "fc-4.6-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is chain of custody?",
+      "back": "A documented record of everyone who handled a piece of evidence, when, where it was stored, and why it changed hands. It proves the evidence was not tampered with.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.6-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is a write blocker used for?",
+      "back": "It allows a drive to be read while preventing any data from being written to it, protecting the original during forensic imaging.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "incident-response",
+        "forensics"
+      ]
+    },
+    {
+      "id": "fc-4.6-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "How do investigators prove a forensic image matches the original drive?",
+      "back": "They compare hashes (such as SHA-256) of the original and the copy. Matching hashes show the copy is identical.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "incident-response",
+        "forensics"
+      ]
+    },
+    {
+      "id": "fc-4.6-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Which is more volatile: RAM contents or data on the local disk?",
+      "back": "RAM. Its contents are lost when power is removed, so it should be collected before disk data.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "incident-response"
+      ]
+    },
+    {
+      "id": "fc-4.6-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is a EULA?",
+      "back": "The end-user license agreement: the contract a user accepts that defines how software may be used and what is prohibited.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "licensing"
+      ]
+    },
+    {
+      "id": "fc-4.6-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Perpetual license vs. subscription license",
+      "back": "A perpetual license is paid once and that version can be used indefinitely; a subscription requires ongoing payments to keep using the software.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "licensing"
+      ]
+    },
+    {
+      "id": "fc-4.6-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What does a copyleft open-source license, such as the GPL, require?",
+      "back": "Derived works that are distributed must be released under the same license terms.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "licensing",
+        "open-source"
+      ]
+    },
+    {
+      "id": "fc-4.6-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is DRM?",
+      "back": "Digital rights management: technology such as activation or copy restrictions that enforces license terms on software or media.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "licensing"
+      ]
+    },
+    {
+      "id": "fc-4.6-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "Which industry standard governs the handling of credit card payment data?",
+      "back": "PCI DSS (Payment Card Industry Data Security Standard).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "regulated-data"
+      ]
+    },
+    {
+      "id": "fc-4.6-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.6"
+      ],
+      "front": "What is the purpose of a login splash screen (logon banner)?",
+      "back": "It warns users that the system is for authorized use only and that activity may be monitored, supporting policy and compliance.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.6",
+        "policy",
+        "compliance"
+      ]
+    },
+    {
+      "id": "fc-4.7-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "How should a technician choose what to wear on a job?",
+      "back": "Match the attire required by the environment, such as formal, business casual, or site-specific safety gear.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "professionalism"
+      ]
+    },
+    {
+      "id": "fc-4.7-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What is an open-ended question?",
+      "back": "A question that invites a detailed answer, such as \"What happened just before the error?\" It helps gather information.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "communication"
+      ]
+    },
+    {
+      "id": "fc-4.7-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What is a closed-ended question used for?",
+      "back": "Narrowing down or confirming details with a short or yes/no answer, such as \"Does it happen on every PC?\"",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "communication"
+      ]
+    },
+    {
+      "id": "fc-4.7-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Why restate the customer's problem back to them?",
+      "back": "It confirms you understood correctly before you start troubleshooting.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "communication"
+      ]
+    },
+    {
+      "id": "fc-4.7-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What should a technician do if running late to an appointment?",
+      "back": "Contact the customer before the appointment time, explain, and give a new arrival estimate.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "professionalism"
+      ]
+    },
+    {
+      "id": "fc-4.7-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Name three distractions to avoid when with a customer.",
+      "back": "Personal phone calls, texting or social media, and personal interruptions such as unrelated chats with coworkers.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "professionalism"
+      ]
+    },
+    {
+      "id": "fc-4.7-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "How should a technician respond to an angry customer?",
+      "back": "Stay calm, listen, acknowledge the impact, and avoid arguing, being defensive, or dismissing the issue.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "difficult-customers"
+      ]
+    },
+    {
+      "id": "fc-4.7-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What should be included when setting expectations with a customer?",
+      "back": "A realistic timeline, regular status updates, and repair or replacement options when relevant.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "expectations"
+      ]
+    },
+    {
+      "id": "fc-4.7-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "Why document services provided?",
+      "back": "Documentation records the problem, cause, and fix for future technicians and protects both the customer and the technician.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "expectations"
+      ]
+    },
+    {
+      "id": "fc-4.7-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.7"
+      ],
+      "front": "What should a technician do with confidential papers found on a customer's desk?",
+      "back": "Leave them alone or set them face down without reading them, and never copy or comment on them.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.7",
+        "privacy"
+      ]
+    },
+    {
+      "id": "fc-4.8-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "Which interpreter runs a .bat file?",
+      "back": "The Windows Command Prompt (cmd.exe).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "file-types"
+      ]
+    },
+    {
+      "id": "fc-4.8-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What is a .ps1 file?",
+      "back": "A PowerShell script, used for modern Windows administration and also runnable in cross-platform PowerShell 7.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "file-types"
+      ]
+    },
+    {
+      "id": "fc-4.8-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "Which Windows component runs .vbs files?",
+      "back": "Windows Script Host (wscript or cscript). VBScript is a legacy language that Microsoft has deprecated.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "file-types"
+      ]
+    },
+    {
+      "id": "fc-4.8-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What does the line #!/bin/bash at the top of a script do?",
+      "back": "It is a shebang that tells a Unix-like system to run the script with the Bash interpreter.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "file-types",
+        "linux"
+      ]
+    },
+    {
+      "id": "fc-4.8-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What must usually be set before a .sh script can be run directly on Linux?",
+      "back": "Execute permission, for example with chmod +x.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "linux"
+      ]
+    },
+    {
+      "id": "fc-4.8-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What is a loop in scripting?",
+      "back": "A structure that repeats a set of commands, such as running the same action for every computer in a list.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "basics"
+      ]
+    },
+    {
+      "id": "fc-4.8-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "What is a variable in a script?",
+      "back": "A named storage location for a value, such as a path or computer name, that the script can use and change.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "basics"
+      ]
+    },
+    {
+      "id": "fc-4.8-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "Which Windows and Linux tools commonly run scripts on a schedule?",
+      "back": "Task Scheduler on Windows and cron on Linux.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "automation"
+      ]
+    },
+    {
+      "id": "fc-4.8-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "Why is running a script from an internet forum risky?",
+      "back": "It may contain malware or harmful commands, and it runs with your permissions. Only run trusted, reviewed scripts.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "risks"
+      ]
+    },
+    {
+      "id": "fc-4.8-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.8"
+      ],
+      "front": "How can a script crash a browser or system?",
+      "back": "By mishandling resources, for example an infinite loop or opening objects without releasing them, which exhausts CPU or memory.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.8",
+        "risks"
+      ]
+    },
+    {
+      "id": "fc-4.9-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "What port does RDP use by default?",
+      "back": "TCP 3389 (UDP 3389 can also be used).",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "rdp",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-4.9-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "What is Network Level Authentication (NLA) in RDP?",
+      "back": "A setting that requires the user to authenticate before a full remote desktop session is created, reducing exposure.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "rdp",
+        "security"
+      ]
+    },
+    {
+      "id": "fc-4.9-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "Does a VPN by itself let you control a remote computer?",
+      "back": "No. A VPN creates an encrypted tunnel into a network; another tool such as RDP or SSH is used to control a system.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "vpn"
+      ]
+    },
+    {
+      "id": "fc-4.9-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "What default port does VNC use for its first display?",
+      "back": "TCP 5900.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "vnc",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-4.9-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "Why is SSH preferred over Telnet?",
+      "back": "SSH encrypts the session, including credentials, while Telnet sends everything in clear text.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "ssh"
+      ]
+    },
+    {
+      "id": "fc-4.9-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "What does an RMM platform provide?",
+      "back": "Agent-based remote monitoring and management: health alerts, inventory, patching, scripting, and remote control for many endpoints from one console.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "rmm"
+      ]
+    },
+    {
+      "id": "fc-4.9-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "What is SPICE used for?",
+      "back": "Remote access to virtual machine consoles (display, input, and often audio and USB redirection), commonly with KVM/QEMU hypervisors.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "spice",
+        "virtualization"
+      ]
+    },
+    {
+      "id": "fc-4.9-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "Which ports does WinRM use?",
+      "back": "TCP 5985 for HTTP and TCP 5986 for HTTPS.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "winrm",
+        "ports"
+      ]
+    },
+    {
+      "id": "fc-4.9-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "What Windows feature depends on WinRM?",
+      "back": "PowerShell remoting, such as Enter-PSSession and Invoke-Command.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "winrm"
+      ]
+    },
+    {
+      "id": "fc-4.9-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.9"
+      ],
+      "front": "Name a built-in Windows tool for screen-sharing support sessions.",
+      "back": "Quick Assist, which lets a helper view or control a user's screen after the user grants access.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.9",
+        "third-party-tools"
+      ]
+    },
+    {
+      "id": "fc-4.10-01",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "What is a hallucination in AI?",
+      "back": "Output that sounds confident and plausible but is false or invented.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "limitations"
+      ]
+    },
+    {
+      "id": "fc-4.10-02",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "Where does AI bias come from?",
+      "back": "From imbalances or skew in the data the model was trained on, which the model can reproduce in its output.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "limitations"
+      ]
+    },
+    {
+      "id": "fc-4.10-03",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "Why might an AI answer be outdated?",
+      "back": "Models are trained on data up to a cutoff date and may not know about newer versions, changes, or events.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "limitations"
+      ]
+    },
+    {
+      "id": "fc-4.10-04",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "What is a key data privacy concern with public AI tools?",
+      "back": "Prompts may be stored by the provider and, depending on the terms, used to train future models.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "private-vs-public"
+      ]
+    },
+    {
+      "id": "fc-4.10-05",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "What is an advantage of private AI over public AI?",
+      "back": "The organization keeps more control over data security, privacy, and which data sources the AI uses.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "private-vs-public"
+      ]
+    },
+    {
+      "id": "fc-4.10-06",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "Why does the data source matter for an AI assistant?",
+      "back": "Output quality depends on the data behind it; an assistant connected to approved internal data can answer company-specific questions more reliably.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "private-vs-public"
+      ]
+    },
+    {
+      "id": "fc-4.10-07",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "How does AI relate to plagiarism?",
+      "back": "Presenting AI-generated work as entirely your own can violate academic or company rules, so policies often require disclosure.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "policy"
+      ]
+    },
+    {
+      "id": "fc-4.10-08",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "What does AI application integration mean?",
+      "back": "Building AI features directly into existing tools, such as office suites, help desk systems, or operating systems.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "integration"
+      ]
+    },
+    {
+      "id": "fc-4.10-09",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "What data should never be entered into an unapproved AI tool?",
+      "back": "Credentials, regulated data such as PII, health, or payment information, and confidential business information.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "policy"
+      ]
+    },
+    {
+      "id": "fc-4.10-10",
+      "revision": 1,
+      "objectiveIds": [
+        "4.10"
+      ],
+      "front": "What should a technician do before running an AI-generated script?",
+      "back": "Review it, verify it against official documentation, and test it in a non-production environment.",
+      "reviewStatus": "draft",
+      "origin": "ai_generated",
+      "tags": [
+        "core2",
+        "obj-4.10",
+        "policy",
+        "limitations"
+      ]
+    }
+  ]
+}

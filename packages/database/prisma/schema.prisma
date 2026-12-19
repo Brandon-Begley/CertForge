@@ -233,6 +233,7 @@ model CertificationPack {
   questions     PackQuestion[]
   flashcards    PackFlashcard[]
   glossary      GlossaryTerm[]
+  labs          Lab[]
 
   @@unique([packId, examCode])
   @@map("certification_pack")
@@ -314,6 +315,7 @@ model Enrollment {
   lessonsRead    LessonProgress[]
   attempts       QuestionAttempt[]
   mockExams      MockExam[]
+  labRounds      LabRound[]
   personalCards  PersonalFlashcard[]
   cardStates     FlashcardState[]
   cardReviews    FlashcardReview[]
@@ -731,4 +733,42 @@ model GlossaryTerm {
   @@unique([packRowId, key])
   @@index([packRowId, term])
   @@map("glossary_term")
+}
+
+/// A drill from a pack's labs.json: a built-in lab type (subnetting, recall, …) plus validated params.
+model Lab {
+  id            String            @id @default(cuid())
+  packRowId     String
+  pack          CertificationPack @relation(fields: [packRowId], references: [id], onDelete: Cascade)
+  key           String
+  title         String
+  labType       String
+  objectiveKeys String[]
+  difficulty    Int
+  instructions  String?
+  params        Json
+  reviewStatus  String
+  sortOrder     Int               @default(0)
+  retiredAt     DateTime?
+  rounds        LabRound[]
+
+  @@unique([packRowId, key])
+  @@map("lab")
+}
+
+/// One finished round of a drill.
+model LabRound {
+  id           String     @id @default(cuid())
+  enrollmentId String
+  enrollment   Enrollment @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  labId        String
+  lab          Lab        @relation(fields: [labId], references: [id], onDelete: Cascade)
+  correct      Int
+  total        Int
+  seconds      Int
+  finishedAt   DateTime   @default(now())
+
+  @@index([enrollmentId, finishedAt])
+  @@index([labId])
+  @@map("lab_round")
 }

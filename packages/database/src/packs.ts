@@ -132,9 +132,57 @@ export async function installPack(db: Db, pack: ParsedPack, source: PackSourceKi
     }
     await tx.packLesson.updateMany({ where: { packRowId: row.id, key: { notIn: keptLessons }, retiredAt: null }, data: { retiredAt: new Date() } });
 
+    // First install of this pack's questions and flashcards: insert in bulk (thousands of single upserts
+    // made first-run setup slow). Later updates take the per-item path below, which handles changes.
+    const freshQuestions = pack.questions.length > 0 && (await tx.packQuestion.count({ where: { packRowId: row.id } })) === 0;
+    if (freshQuestions) {
+      const rows = await tx.packQuestion.createManyAndReturn({
+        data: pack.questions.map((q) => ({
+          packRowId: row.id,
+          key: q.id,
+          revision: q.revision,
+          type: q.type,
+          difficulty: q.difficulty,
+          reviewStatus: q.reviewStatus,
+          origin: q.origin,
+          data: q as never,
+          retiredAt: q.reviewStatus === "retired" ? new Date() : null,
+        })),
+        select: { id: true, key: true },
+      });
+      const idByKey = new Map(rows.map((r) => [r.key, r.id]));
+      const links = pack.questions.flatMap((q) =>
+        q.objectiveIds.map((k) => objectiveIdByKey.get(k)).filter((id): id is string => !!id).map((objectiveId) => ({ questionId: idByKey.get(q.id)!, objectiveId })),
+      );
+      if (links.length) await tx.questionObjective.createMany({ data: links, skipDuplicates: true });
+    }
+    const freshCards = pack.flashcards.length > 0 && (await tx.packFlashcard.count({ where: { packRowId: row.id } })) === 0;
+    if (freshCards) {
+      const rows = await tx.packFlashcard.createManyAndReturn({
+        data: pack.flashcards.map((f, i) => ({
+          packRowId: row.id,
+          key: f.id,
+          revision: f.revision,
+          front: f.front,
+          back: f.back,
+          reviewStatus: f.reviewStatus,
+          origin: f.origin,
+          tags: f.tags,
+          sortOrder: i,
+          retiredAt: f.reviewStatus === "retired" ? new Date() : null,
+        })),
+        select: { id: true, key: true },
+      });
+      const idByKey = new Map(rows.map((r) => [r.key, r.id]));
+      const links = pack.flashcards.flatMap((f) =>
+        f.objectiveIds.map((k) => objectiveIdByKey.get(k)).filter((id): id is string => !!id).map((objectiveId) => ({ flashcardId: idByKey.get(f.id)!, objectiveId })),
+      );
+      if (links.length) await tx.flashcardObjective.createMany({ data: links, skipDuplicates: true });
+    }
+
     // Questions: the full item (with its answer) is stored server-side only.
-    const keptQuestions: string[] = [];
-    for (const q of pack.questions) {
+    const keptQuestions: string[] = freshQuestions ? pack.questions.map((q) => q.id) : [];
+    for (const q of freshQuestions ? [] : pack.questions) {
       const data = {
         revision: q.revision,
         type: q.type,
@@ -153,8 +201,8 @@ export async function installPack(db: Db, pack: ParsedPack, source: PackSourceKi
     await tx.packQuestion.updateMany({ where: { packRowId: row.id, key: { notIn: keptQuestions }, retiredAt: null }, data: { retiredAt: new Date() } });
 
     // Flashcards.
-    const keptCards: string[] = [];
-    for (const [i, f] of pack.flashcards.entries()) {
+    const keptCards: string[] = freshCards ? pack.flashcards.map((f) => f.id) : [];
+    for (const [i, f] of (freshCards ? [] : pack.flashcards).entries()) {
       const data = {
         revision: f.revision,
         front: f.front,
@@ -181,6 +229,25 @@ export async function installPack(db: Db, pack: ParsedPack, source: PackSourceKi
       keptTerms.push(g.id);
     }
     await tx.glossaryTerm.updateMany({ where: { packRowId: row.id, key: { notIn: keptTerms }, retiredAt: null }, data: { retiredAt: new Date() } });
+
+    // Drills (labs). Params were validated against their lab type by the engine.
+    const keptLabs: string[] = [];
+    for (const [i, l] of pack.labs.entries()) {
+      const data = {
+        title: l.title,
+        labType: l.labType,
+        objectiveKeys: l.objectiveIds,
+        difficulty: l.difficulty,
+        instructions: l.instructions ?? null,
+        params: l.params as object,
+        reviewStatus: l.reviewStatus,
+        sortOrder: i,
+        retiredAt: l.reviewStatus === "retired" ? new Date() : null,
+      };
+      await tx.lab.upsert({ where: { packRowId_key: { packRowId: row.id, key: l.id } }, create: { packRowId: row.id, key: l.id, ...data }, update: data });
+      keptLabs.push(l.id);
+    }
+    await tx.lab.updateMany({ where: { packRowId: row.id, key: { notIn: keptLabs }, retiredAt: null }, data: { retiredAt: new Date() } });
 
     if (plan.action === "update") {
       const now = new Date();
