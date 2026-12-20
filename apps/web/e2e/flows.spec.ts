@@ -651,6 +651,8 @@ test("admin sees users, rejects a malicious pack and keeps an audit trail", asyn
 });
 
 test("admin adds a certification from the catalog; a tampered archive is refused", async ({ page }) => {
+  // Installs a pack, walks the vendor pages, runs a Cisco drill and switches back: slower than the 30 s default on CI.
+  test.setTimeout(120_000);
   await signIn(page, ADMIN.username, ADMIN.password);
   await page.goto("/certifications");
   await expect(page.getByRole("link", { name: "Add a certification" }).first()).toHaveAttribute("href", "/admin/catalog");
