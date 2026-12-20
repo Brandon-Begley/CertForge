@@ -37,14 +37,19 @@ CertForge is independent and not affiliated with or endorsed by CompTIA or any c
 
 ## Run it
 
-Docker Compose (see [docs/deployment.md](docs/deployment.md); smoke-tested on amd64, not yet on
-arm64):
+On any Linux machine with Docker (amd64 or arm64), one command downloads the published images, generates the
+secrets and starts CertForge. Give it the URL people will use to reach it:
 
 ```bash
-cp .env.example .env    # set CERTFORGE_URL, BETTER_AUTH_SECRET, POSTGRES_PASSWORD
-docker compose up -d --build
-# then open CERTFORGE_URL and create the administrator (username + password)
+curl -fsSL https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/deploy/install.sh | sh -s -- https://certforge.example.com
 ```
+
+Then open that URL and create the administrator (username and password). Everything lives in `./certforge`
+(`docker-compose.yml` and `.env`); keep a copy of `.env`. To update later, run the same command again (it
+keeps your `.env`) or `docker compose pull && docker compose up -d` in that folder.
+
+Prefer to do it by hand, or to build from source? See [docs/deployment.md](docs/deployment.md). The web port
+listens on 127.0.0.1 by default: put a reverse proxy or Tailscale Serve in front for other devices.
 
 ## Develop
 

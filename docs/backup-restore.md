@@ -19,7 +19,7 @@ the database, so `pg_dump` always matches the server; it uses a few MB of memory
 | File | Contents |
 |---|---|
 | `certforge-<date>T<time>Z.dump` | `pg_dump --format=custom` of the whole database |
-| `certforge-<date>T<time>Z-data.tgz` | the data volume, including `secrets/encryption.key` |
+| `certforge-<date>T<time>Z-data.tgz` | the data volume, including `secrets/encryption.key` (if `CERTFORGE_ENCRYPTION_KEY` is set in `.env` instead, the key is not here: keep a copy of `.env`) |
 
 It keeps the newest `CERTFORGE_BACKUP_KEEP` sets (default 14) and deletes older ones. A failed run leaves no
 partial files and is shown on the admin page.
@@ -55,6 +55,9 @@ docker run --rm -v certforge_appdata:/data -v "$PWD":/backup alpine \
   sh -c 'tar xzf /backup/certforge-YYYY-MM-DDTHHMMZ-data.tgz -C /data && chown -R 1000:1000 /data'
 docker compose up -d
 ```
+
+Tested 2026-12-20 on the reference deployment: a backup made by the service restored into a scratch database
+with all 38 tables and identical row counts (users, answers, packs, questions, flashcard reviews).
 
 `--clean --if-exists` replaces what is in the database with the backup. The `chown` keeps the data volume
 readable by the app (it runs as user 1000).

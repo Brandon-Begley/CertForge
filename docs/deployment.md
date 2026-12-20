@@ -33,6 +33,11 @@ If that isn't possible (for example it is on the internet from the start), set `
 
 ### Without building: published images
 
+**Quickest:** `curl -fsSL https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/deploy/install.sh | sh -s -- <your URL>`
+downloads `deploy/docker-compose.images.yml` as `./certforge/docker-compose.yml`, writes `.env` with new
+random secrets (only if there is no `.env` yet), pulls and starts. Read the script first if you like: it is
+short. The manual steps below do the same thing.
+
 Every commit on `main` that passes CI (type checks, unit and integration tests, the end-to-end suite and both
 Docker builds) is published as multi-arch images (linux/amd64 and linux/arm64) on GitHub's container
 registry: `ghcr.io/brandon-begley/certforge-web`, `-worker`, `-migrate` and `-backup`. Tag `edge` follows

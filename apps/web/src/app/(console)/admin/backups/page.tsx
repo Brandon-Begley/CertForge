@@ -4,6 +4,7 @@ import { Notice } from "@/components/ui/notice";
 import { EmptyState, Panel, PanelBody, PanelHeader } from "@/components/ui/panel";
 import { SubmitButton } from "@/components/ui/submit-button";
 import { backupRequested, backupsAvailable, listBackups, readBackupStatus } from "@/server/backups";
+import { env } from "@/server/env";
 import { requireRole } from "@/server/session";
 import { adminRequestBackup } from "../actions";
 
@@ -34,6 +35,13 @@ export default async function BackupsPage() {
           server. Download them to keep a copy somewhere else: a backup on the same machine doesn&apos;t survive that machine failing.
         </p>
       </div>
+
+      {env().CERTFORGE_ENCRYPTION_KEY ? (
+        <Notice title="Keep a copy of .env too">
+          This server&apos;s encryption key is set in .env (CERTFORGE_ENCRYPTION_KEY), so it isn&apos;t in these backups. Without it, saved notification
+          settings can&apos;t be decrypted after a restore. Store a copy of .env somewhere private.
+        </Notice>
+      ) : null}
 
       {!available ? (
         <Notice tone="warning" title="The backup service isn't connected">
