@@ -53,7 +53,8 @@ test("first administrator completes setup and onboarding", async ({ page }) => {
   // Email left empty: the account works with the username alone.
   await page.getByRole("button", { name: "Create administrator" }).click();
 
-  await expect(page).toHaveURL(/\/onboarding$/);
+  // Setup installs every bundled pack (nine plus the test pack) before continuing, which takes a few seconds.
+  await expect(page).toHaveURL(/\/onboarding$/, { timeout: 30_000 });
   const next = page.getByRole("button", { name: "Next" });
 
   // Step 1: certification. Both bundled packs were installed during setup.
@@ -666,17 +667,23 @@ test("admin adds a certification from the catalog; a tampered archive is refused
   // The tampered entry is still not installed.
   await expect(page.getByRole("button", { name: "Install Tampered Example CX-100" })).toBeVisible();
 
-  await page.goto("/certifications");
+  await page.goto("/certifications?vendor=example-vendor");
   await expect(page.getByText("Catalog Example Certification")).toBeVisible();
-  // Exams are shelved by vendor, and both A+ exams sit on one CompTIA A+ tile.
-  const vendors = page.getByRole("navigation", { name: "Vendors" });
-  await expect(vendors.getByRole("link", { name: /CompTIA/ })).toBeVisible();
+  await page.goto("/certifications");
+  // The page opens on one tile per vendor; a vendor's page holds its certifications, both A+ exams on one tile.
+  const vendors = page.getByRole("list", { name: "Vendors" });
   await expect(vendors.getByRole("link", { name: /Cisco/ })).toBeVisible();
+  await expect(vendors.getByRole("link", { name: /CompTIA.*Studying CompTIA Network\+/ })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/certifications-vendors.png`, fullPage: true });
+  await vendors.getByRole("link", { name: /CompTIA/ }).click();
+  await expect(page).toHaveURL(/vendor=comptia$/);
   const comptia = page.getByRole("region", { name: "CompTIA" });
   await expect(comptia.getByRole("heading", { name: "CompTIA A+", exact: true })).toBeVisible();
   await expect(comptia.getByRole("link", { name: "Core 1 220-1201" })).toBeVisible();
   await expect(comptia.getByRole("link", { name: "Core 2 220-1202" })).toBeVisible();
-  await page.screenshot({ path: `${SHOTS}/certifications-by-vendor.png`, fullPage: true });
+  await page.screenshot({ path: `${SHOTS}/certifications-comptia.png`, fullPage: true });
+  await page.getByRole("link", { name: "All vendors" }).click();
+  await page.getByRole("list", { name: "Vendors" }).getByRole("link", { name: /Cisco/ }).click();
 
   // The Cisco pack's IOS drill: switch to CCNA, run one problem, switch back.
   await page.getByRole("button", { name: /^(Study|Switch to) Cisco CCNA 200-301$/ }).click();
@@ -688,10 +695,10 @@ test("admin adds a certification from the catalog; a tampered archive is refused
   await page.getByRole("button", { name: "Check" }).click();
   await expect(page.getByRole("status").filter({ hasText: /Correct|Not quite/ })).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/app-desktop-drill-ios.png`, fullPage: true });
-  await page.goto("/certifications");
+  await page.goto("/certifications?vendor=comptia");
   await page.getByRole("button", { name: "Switch to CompTIA Network+ N10-009" }).click();
   await expect(page).toHaveURL(/\/dashboard$/);
-  await page.goto("/certifications");
+  await page.goto("/certifications?vendor=comptia");
   await expect(page.getByRole("region", { name: "CompTIA" }).getByText("Studying")).toBeVisible();
 
   await page.goto("/admin/audit");

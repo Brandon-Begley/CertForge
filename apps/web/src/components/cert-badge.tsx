@@ -1,4 +1,3 @@
-import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { vendorShortName } from "@/lib/vendor-groups";
 
@@ -86,22 +85,6 @@ export function CertBadge({ name, vendor, code, size = "md", className }: { name
       <span className={cn("leading-none", main.length > 3 ? s.long : s.main, sub && "-translate-y-0.5")}>{main}</span>
       {sub && size !== "xs" ? <span className={cn("absolute right-1 bottom-0.5 leading-none font-semibold text-white/85", s.sub)}>{sub}</span> : null}
     </span>
-  );
-}
-
-/** Large vendor banner: the vendor's colour, its name and what is installed for it. */
-export function VendorBanner({ vendor, children, className }: { vendor: string; children?: ReactNode; className?: string }) {
-  const [a, b] = vendorColors(vendor);
-  return (
-    <div className={cn("relative overflow-hidden rounded-3xl px-5 py-5 text-white shadow-sm ring-1 ring-white/10 ring-inset md:px-7 md:py-6", className)} style={{ backgroundImage: `linear-gradient(120deg, ${a}, ${b})` }}>
-      <span aria-hidden="true" className="pointer-events-none absolute -top-6 -right-2 text-[120px] leading-none font-black tracking-tighter text-white/10 select-none md:text-[150px]">
-        {initials(vendorShortName(vendor))}
-      </span>
-      <div className="relative">
-        <h2 className="text-[26px] leading-tight font-semibold tracking-tight md:text-[32px]">{vendor}</h2>
-        {children ? <div className="mt-1 text-sm text-white/85">{children}</div> : null}
-      </div>
-    </div>
   );
 }
 
