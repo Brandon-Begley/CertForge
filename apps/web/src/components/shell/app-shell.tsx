@@ -31,6 +31,8 @@ import { authClient } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
 import { groupByVendor, vendorShortName } from "@/lib/vendor-groups";
 import { CertBadge } from "@/components/cert-badge";
+import { OfflineSupport } from "@/components/offline-support";
+import { clearOfflineData } from "@/lib/offline-store";
 
 /**
  * Only features that work are listed. Planned sections are
@@ -146,6 +148,7 @@ export function AppShell({
 
   return (
     <div className="flex min-h-dvh bg-bg">
+      <OfflineSupport />
       <a href="#main" className="sr-only z-50 rounded-full bg-brand px-4 py-2 text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3">
         Skip to content
       </a>
@@ -321,6 +324,9 @@ function SignOutButton({ rail }: { rail?: boolean }) {
     <button
       type="button"
       onClick={async () => {
+        // Nothing saved for offline use stays on the device after signing out.
+        await clearOfflineData();
+        navigator.serviceWorker?.controller?.postMessage("clear-offline");
         await authClient.signOut();
         router.replace("/sign-in");
         router.refresh();

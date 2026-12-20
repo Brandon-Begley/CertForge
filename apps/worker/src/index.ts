@@ -1,7 +1,8 @@
 /**
  * CertForge background worker (ADR-0001, ADR-0004).
  *
- * Jobs: heartbeat (health shown in Administration), bundled pack sync at startup, daily maintenance,
+ * Jobs: heartbeat (health shown in Administration), bundled pack sync at startup, daily maintenance, the
+ * optional daily catalog check (new packs and updates),
  * and notifications: every five minutes the scheduler creates the reminders that are due, and each
  * delivery to a channel is its own job with retries. Jobs live in PostgreSQL via pg-boss, so they
  * survive restarts.
@@ -14,6 +15,7 @@ import { createPrismaClient, setSetting, syncBundledPacks } from "@certforge/dat
 import { config } from "dotenv";
 import { deliver } from "@certforge/notifications";
 import { PgBoss } from "pg-boss";
+import { checkCatalog } from "./catalog-check";
 import { scheduleReminders } from "./reminders";
 
 const rootEnv = resolve(import.meta.dirname, "../../../.env");
@@ -51,6 +53,7 @@ const QUEUES = {
   heartbeat: "system.heartbeat",
   maintenance: "system.maintenance",
   packSync: "packs.sync-bundled",
+  catalogCheck: "packs.catalog-check",
   notifySchedule: "notify.schedule",
   notifyDeliver: "notify.deliver",
 } as const;
@@ -89,6 +92,11 @@ async function packSync() {
   }
 }
 
+async function catalogCheck() {
+  const ids = await checkCatalog(db, process.env.CERTFORGE_CATALOG_URL, log);
+  for (const deliveryId of ids) await boss.send(QUEUES.notifyDeliver, { deliveryId }, { singletonKey: deliveryId });
+}
+
 async function main() {
   await boss.start();
   for (const name of Object.values(QUEUES)) {
@@ -97,6 +105,7 @@ async function main() {
   await boss.work(QUEUES.heartbeat, async () => heartbeat());
   await boss.work(QUEUES.maintenance, async () => maintenance());
   await boss.work(QUEUES.packSync, async () => packSync());
+  await boss.work(QUEUES.catalogCheck, async () => catalogCheck());
   await boss.work(QUEUES.notifySchedule, async () => notifySchedule());
   await boss.work<{ deliveryId: string }>(QUEUES.notifyDeliver, async (jobs) => {
     for (const job of jobs) await notifyDeliver(job.data.deliveryId);
@@ -105,6 +114,8 @@ async function main() {
   await boss.schedule(QUEUES.heartbeat, "* * * * *");
   await boss.schedule(QUEUES.maintenance, "17 3 * * *", null, { tz: "UTC" });
   await boss.schedule(QUEUES.notifySchedule, "*/5 * * * *");
+  // Does nothing unless an administrator turned on the daily catalog check.
+  await boss.schedule(QUEUES.catalogCheck, "41 4 * * *", null, { tz: "UTC" });
   // Install/update bundled packs on every start (singleton so parallel workers do not race).
   await boss.send(QUEUES.packSync, {}, { singletonKey: "startup" });
 

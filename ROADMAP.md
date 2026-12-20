@@ -85,7 +85,7 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 - ⚠️ Web Push and SMTP delivery are unit-tested with fakes and the webhook path is tested end to end
   against a local receiver; real push services and a real SMTP server have not been exercised by tests
 - ☐ Teams, Matrix; quiet hours
-- ◐ PWA: installable (manifest, icons, service worker for push); ☐ offline shell
+- ✅ PWA: installable, push, offline study pages and offline flashcard review that syncs (2026-12-19)
 
 ## Phase 5: Labs and interactive practice ✅ (device placement still open)
 
@@ -107,10 +107,12 @@ Last updated: 2026-12-18 (v0.1.0, unreleased).
 ## Phase 6: Identity and operations ☐
 
 - ✖ OIDC sign-in and 2FA: dropped by the owner (2026-12-18); username and password only
-- ☐ Data export (per-user JSON), account deletion, admin backup helper
-- ☐ Published multi-arch images
+- ✅ Data export (per-user JSON), self-service account deletion, daily backups with an admin page (2026-12-19)
+- ✅ Published multi-arch images on ghcr.io, tested by CI before publishing (2026-12-19)
 
 ## Phase 7: Community packs ☐
 
 - ✅ More certifications: A+ Core 1, A+ Core 2, Security+ (2026-12-19)
+- ✅ Remote catalog: new certifications and updates without updating the app; optional daily check and
+  automatic updates (2026-12-19)
 - ☐ Pack authoring guide and template repository; signed packs

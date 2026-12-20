@@ -260,3 +260,73 @@ export async function reviewEvidence(enrollmentId: string) {
   });
   return rows.map((r) => ({ reviewedAt: r.reviewedAt, recalled: r.rating > Rating.Again, elapsedDays: r.elapsedDays }));
 }
+
+/** How far ahead cards are saved for offline review, and the most saved at once. */
+export const OFFLINE_AHEAD_MS = 24 * 3_600_000;
+export const OFFLINE_DECK_MAX = 120;
+
+export interface OfflineCard extends Omit<ServedCard, "intervals"> {
+  /** When the card becomes due (ISO); null for a new card. */
+  dueAt: string | null;
+}
+
+/**
+ * Cards to keep on the device for offline review: everything due within the next day (oldest first), then
+ * today's remaining new cards in the same order review would introduce them. Ratings made offline are
+ * synced later with their real review times (see syncOfflineReviews).
+ */
+export async function offlineDeck(study: ActiveStudy, objectiveId: string | null, now = new Date()): Promise<OfflineCard[]> {
+  const e = study.enrollment.id;
+  const f = scopeFilters(objectiveId);
+  const stateScope = objectiveId ? { OR: [{ packCard: f.pack }, { personalCard: f.personal }] } : {};
+  const [states, stats] = await Promise.all([
+    db().flashcardState.findMany({
+      where: { enrollmentId: e, suspended: false, dueAt: { lte: new Date(now.getTime() + OFFLINE_AHEAD_MS) }, AND: [stateScope, LIVE] },
+      orderBy: { dueAt: "asc" },
+      take: OFFLINE_DECK_MAX,
+      select: {
+        dueAt: true,
+        status: true,
+        reps: true,
+        packCard: { select: { id: true, front: true, back: true, reviewStatus: true, objectives: { select: { objective: { select: { key: true, title: true } } }, take: 1 } } },
+        personalCard: { select: { id: true, front: true, back: true, objective: { select: { key: true, title: true } } } },
+      },
+    }),
+    deckStats(study, objectiveId, now),
+  ]);
+  const out: OfflineCard[] = states.map((s) => {
+    if (s.packCard) {
+      const o = s.packCard.objectives[0]?.objective;
+      return { ref: { kind: "pack", id: s.packCard.id }, front: s.packCard.front, back: s.packCard.back, objectiveKey: o?.key ?? null, objectiveTitle: o?.title ?? null, draft: s.packCard.reviewStatus !== "reviewed", personal: false, status: s.status, reps: s.reps, dueAt: s.dueAt.toISOString() };
+    }
+    const p = s.personalCard!;
+    return { ref: { kind: "personal", id: p.id }, front: p.front, back: p.back, objectiveKey: p.objective?.key ?? null, objectiveTitle: p.objective?.title ?? null, draft: false, personal: true, status: s.status, reps: s.reps, dueAt: s.dueAt.toISOString() };
+  });
+
+  const room = Math.min(stats.newLeft, OFFLINE_DECK_MAX - out.length);
+  if (room > 0) {
+    const mine = await db().personalFlashcard.findMany({
+      where: { enrollmentId: e, state: null, ...f.personal },
+      orderBy: { createdAt: "asc" },
+      take: room,
+      select: { id: true, front: true, back: true, objective: { select: { key: true, title: true } } },
+    });
+    for (const m of mine) out.push({ ref: { kind: "personal", id: m.id }, front: m.front, back: m.back, objectiveKey: m.objective?.key ?? null, objectiveTitle: m.objective?.title ?? null, draft: false, personal: true, status: "new", reps: 0, dueAt: null });
+    const left = room - mine.length;
+    if (left > 0) {
+      const started = new Set(study.domains.flatMap((d) => d.objectives).filter((o) => o.status !== "not_started").map((o) => o.id));
+      const candidates = await db().packFlashcard.findMany({
+        where: { packRowId: study.pack.id, retiredAt: null, ...f.pack, states: { none: { enrollmentId: e } } },
+        orderBy: { sortOrder: "asc" },
+        take: 500,
+        select: { id: true, front: true, back: true, reviewStatus: true, objectives: { select: { objectiveId: true, objective: { select: { key: true, title: true } } }, take: 1 } },
+      });
+      const ordered = [...candidates.filter((c) => c.objectives.some((o) => started.has(o.objectiveId))), ...candidates.filter((c) => !c.objectives.some((o) => started.has(o.objectiveId)))];
+      for (const c of ordered.slice(0, left)) {
+        const o = c.objectives[0]?.objective;
+        out.push({ ref: { kind: "pack", id: c.id }, front: c.front, back: c.back, objectiveKey: o?.key ?? null, objectiveTitle: o?.title ?? null, draft: c.reviewStatus !== "reviewed", personal: false, status: "new", reps: 0, dueAt: null });
+      }
+    }
+  }
+  return out;
+}

@@ -31,6 +31,24 @@ visitor becomes the administrator, finish setup before the instance is reachable
 If that isn't possible (for example it is on the internet from the start), set `CERTFORGE_SETUP_TOKEN` in
 `.env` (16+ characters) and the setup page will also ask for it.
 
+### Without building: published images
+
+Every commit on `main` that passes CI (type checks, unit and integration tests, the end-to-end suite and both
+Docker builds) is published as multi-arch images (linux/amd64 and linux/arm64) on GitHub's container
+registry: `ghcr.io/brandon-begley/certforge-web`, `-worker`, `-migrate` and `-backup`. Tag `edge` follows
+`main`; `sha-<commit>` pins one build; version tags (`0.2.0`, `0.2`, `latest`) appear once releases are made.
+
+```bash
+mkdir certforge && cd certforge
+curl -fsSLO https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/deploy/docker-compose.images.yml
+curl -fsSL -o .env https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/.env.example
+# fill in the three required values in .env, then:
+docker compose -f docker-compose.images.yml up -d
+```
+
+To update: `docker compose -f docker-compose.images.yml pull && docker compose -f docker-compose.images.yml up -d`.
+`CERTFORGE_IMAGE_TAG` in `.env` pins a version. Take a backup first (Admin → Backups → Back up now).
+
 What runs:
 
 | Service | Role | Exposed |
@@ -38,9 +56,10 @@ What runs:
 | `db` | PostgreSQL 18 | Internal network only; **no host port** |
 | `migrate` | Applies database migrations, then exits | No |
 | `web` | Next.js server on port 3000 | `127.0.0.1:3000` by default (`CERTFORGE_BIND`, `CERTFORGE_PORT`) |
-| `worker` | Background jobs (heartbeat, pack sync, maintenance) | No |
+| `worker` | Background jobs (heartbeat, pack sync, reminders, maintenance, optional catalog check) | No |
+| `backup` | Daily database + data backups ([backup-restore.md](backup-restore.md)) | No |
 
-Volumes: `pgdata` (database) and `appdata` (`/data`: the generated encryption key and future uploads).
+Volumes: `pgdata` (database), `appdata` (`/data`: the generated encryption key) and `backups`.
 
 ## Reverse proxy
 
@@ -90,9 +109,14 @@ server downloads the archive, checks its SHA-256 against the catalog, then valid
 upload. Nothing is fetched until an administrator opens that page, and no information about the instance
 or its users is sent.
 
+New certifications and pack updates arrive through the catalog without updating CertForge itself. On the
+same page an administrator can turn on a **daily check** (04:41 UTC; administrators get a notification when
+something new appears) and, separately, **install updates automatically** for packs already installed.
+Both are off by default. New certifications are never installed automatically, and progress is kept on
+update (objectives are matched by stable ID).
+
 - `CERTFORGE_CATALOG_URL` (empty): the CertForge project's catalog,
-  `https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/catalog/index.json`. This only works
-  once that repository is public.
+  `https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/catalog/index.json`.
 - `CERTFORGE_CATALOG_URL=off`: no catalog; uploads and bundled packs still work.
 - Your own catalog: run `pnpm packs:catalog <packsDir> <outDir>`, host `<outDir>` on any HTTPS server and
   point `CERTFORGE_CATALOG_URL` at its `index.json`. Archives must be on the same server as the index;

@@ -3,9 +3,11 @@
 #   web     – Next.js standalone server
 #   worker  – background jobs (single bundled file)
 #   migrate – one-shot `prisma migrate deploy`
+#   backup  – daily database + data-volume backups (postgres image, so pg_dump matches the server)
 # Builds for linux/amd64 and linux/arm64 (docker buildx build --platform linux/amd64,linux/arm64 ...).
 
 ARG NODE_IMAGE=node:26-trixie-slim
+ARG POSTGRES_IMAGE=postgres:18
 
 FROM ${NODE_IMAGE} AS build
 ENV NEXT_TELEMETRY_DISABLED=1 \
@@ -53,3 +55,9 @@ FROM build AS migrate
 WORKDIR /src/packages/database
 USER node
 CMD ["pnpm", "exec", "prisma", "migrate", "deploy"]
+
+# ---------------------------------------------------------------------------
+FROM ${POSTGRES_IMAGE} AS backup
+COPY --chmod=0755 deploy/backup/backup.sh /usr/local/bin/certforge-backup
+ENTRYPOINT []
+CMD ["/usr/local/bin/certforge-backup"]

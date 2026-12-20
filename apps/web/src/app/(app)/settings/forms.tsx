@@ -9,7 +9,7 @@ import { Notice } from "@/components/ui/notice";
 import { SubmitButton } from "@/components/ui/submit-button";
 import { authClient } from "@/lib/auth-client";
 import { hasRealEmail } from "@/lib/no-email";
-import { updateExamDate, updateProfile, updateStudyPrefs } from "./actions";
+import { deleteAccount, updateExamDate, updateProfile, updateStudyPrefs } from "./actions";
 
 export function ProfileForm({ name, username, email }: { name: string; username: string | null; email: string }) {
   const [state, action] = useActionState(updateProfile, null);
@@ -198,5 +198,45 @@ export function PasswordForm() {
         </Button>
       </div>
     </form>
+  );
+}
+
+export function DeleteAccountForm({ confirmText, onlyAdmin }: { confirmText: string; onlyAdmin: boolean }) {
+  const [state, action] = useActionState(deleteAccount, null);
+  const [open, setOpen] = useState(false);
+  if (onlyAdmin) {
+    return <p className="text-sm text-text-2">You're the only administrator, so this account can't be deleted. Make someone else an administrator first (Admin → Users).</p>;
+  }
+  if (!open) {
+    return (
+      <Button variant="secondary" size="sm" onClick={() => setOpen(true)}>
+        Delete my account…
+      </Button>
+    );
+  }
+  return (
+    <ActionForm action={action} className="flex flex-col gap-3">
+      <Notice tone="danger" title="This can't be undone">
+        Your account, every certification you're studying, your progress, answers, flashcards, notes and notification settings are deleted
+        permanently. Download your data first if you want to keep it.
+      </Notice>
+      <FormMessage state={state} />
+      <div className="grid gap-3 sm:grid-cols-2">
+        <Field label="Your password" htmlFor="delete-password" error={state?.errors?.password}>
+          <Input id="delete-password" name="password" type="password" autoComplete="current-password" required />
+        </Field>
+        <Field label={`Type ${confirmText} to confirm`} htmlFor="delete-confirm" error={state?.errors?.confirm}>
+          <Input id="delete-confirm" name="confirm" autoComplete="off" required />
+        </Field>
+      </div>
+      <div className="flex gap-2">
+        <SubmitButton size="sm" variant="danger">
+          Delete my account permanently
+        </SubmitButton>
+        <Button type="button" size="sm" variant="ghost" onClick={() => setOpen(false)}>
+          Cancel
+        </Button>
+      </div>
+    </ActionForm>
   );
 }

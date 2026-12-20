@@ -7,7 +7,10 @@ import { EmptyState, Panel, PanelBody, PanelHeader } from "@/components/ui/panel
 import { CatalogError, fetchCatalog } from "@/server/catalog";
 import { db } from "@/server/db";
 import { requireRole } from "@/server/session";
-import { InstallFromCatalog } from "./install-button";
+import { InstallFromCatalog, UpdateAllFromCatalog } from "./install-button";
+import { adminSaveCatalogUpdates } from "../actions";
+import { getSetting } from "@certforge/database";
+import { SubmitButton } from "@/components/ui/submit-button";
 import { CertBadge, VendorBadge } from "@/components/cert-badge";
 import { groupByVendor } from "@/lib/vendor-groups";
 
@@ -24,8 +27,13 @@ export default async function CatalogPage() {
     if (!(e instanceof CatalogError)) throw e;
     error = e.message;
   }
-  const installed = await db().certificationPack.findMany({ select: { packId: true, examCode: true, version: true } });
+  const [installed, auto, status] = await Promise.all([
+    db().certificationPack.findMany({ select: { packId: true, examCode: true, version: true } }),
+    getSetting(db(), "catalog_updates"),
+    getSetting(db(), "catalog_status"),
+  ]);
   const installedVersion = new Map(installed.map((p) => [`${p.packId}|${p.examCode}`, p.version]));
+  const updateCount = catalog ? catalog.index.packs.filter((p) => { const v = installedVersion.get(`${p.id}|${p.examCode}`); return v && compareSemver(p.version, v) > 0; }).length : 0;
 
   return (
     <div className="flex flex-col gap-4">
@@ -43,6 +51,49 @@ export default async function CatalogPage() {
         </Notice>
       ) : null}
       {!catalog && !error ? <Notice title="The catalog is turned off on this server (CERTFORGE_CATALOG_URL=off).">You can still upload a pack archive under Certification packs.</Notice> : null}
+
+      {catalog ? (
+        <Panel>
+          <PanelHeader title="Automatic checks" description="New certifications and updates can arrive without updating CertForge itself." />
+          <PanelBody>
+            <form action={adminSaveCatalogUpdates} className="flex flex-col gap-2.5">
+              <label className="flex cursor-pointer items-start gap-2.5 text-sm">
+                <input type="checkbox" name="checkDaily" defaultChecked={auto.checkDaily} className="mt-1 accent-[var(--accent)]" />
+                <span>
+                  <span className="font-medium">Check the catalog once a day</span>{" "}
+                  <span className="text-text-2">and notify administrators about new certifications and updates. Only the catalog list is downloaded; nothing about this server is sent.</span>
+                </span>
+              </label>
+              <label className="flex cursor-pointer items-start gap-2.5 text-sm">
+                <input type="checkbox" name="autoUpdate" defaultChecked={auto.autoUpdate} className="mt-1 accent-[var(--accent)]" />
+                <span>
+                  <span className="font-medium">Install updates automatically</span>{" "}
+                  <span className="text-text-2">for certifications already installed (checked and validated like a manual install; learners keep their progress). New certifications are never added automatically.</span>
+                </span>
+              </label>
+              <div className="mt-1 flex flex-wrap items-center gap-3">
+                <SubmitButton size="sm">Save</SubmitButton>
+                {status ? (
+                  <span className="text-xs text-text-3">
+                    Last checked {status.checkedAt.replace("T", " ").slice(0, 16)} UTC
+                    {status.error ? `: ${status.error}` : `: ${status.updates.length} update${status.updates.length === 1 ? "" : "s"}, ${status.newPacks.length} new${status.autoUpdated.length ? `, ${status.autoUpdated.length} updated automatically` : ""}`}
+                  </span>
+                ) : auto.checkDaily ? (
+                  <span className="text-xs text-text-3">The first check runs at 04:41 UTC.</span>
+                ) : null}
+              </div>
+            </form>
+          </PanelBody>
+        </Panel>
+      ) : null}
+
+      {catalog && updateCount > 0 ? (
+        <Notice tone="info" title={`${updateCount} installed certification${updateCount === 1 ? " has" : "s have"} an update`}>
+          <div className="mt-2">
+            <UpdateAllFromCatalog count={updateCount} />
+          </div>
+        </Notice>
+      ) : null}
 
       {catalog ? (
         <Panel>

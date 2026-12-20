@@ -5,6 +5,21 @@ versioning: [SemVer](https://semver.org/).
 
 ## Unreleased: notifications and automatic study tracking
 
+- **Backups:** a `backup` service (PostgreSQL image, a few MB of memory) saves the database and the data volume
+  daily (`CERTFORGE_BACKUP_TIME`, UTC) and keeps `CERTFORGE_BACKUP_KEEP` sets. **Admin → Backups** lists them,
+  downloads them (audited) and has **Back up now**; it warns when a backup failed or is over two days old.
+- **Your data:** Settings → Your data downloads everything stored about you as JSON (notification secrets left
+  out), and lets you delete your own account with your password (never the last administrator).
+- **Offline:** the app registers its service worker for everyone. Study pages you have opened (home, lessons,
+  glossary, flashcards, plan, progress, certifications) open without a connection; other pages show an offline
+  page. Flashcards save the next day's cards on the device, can be reviewed offline, and the ratings sync with
+  their real times when you reconnect. Signing out deletes everything saved on the device.
+- **Published images:** CI publishes multi-arch images (amd64, arm64) to `ghcr.io/brandon-begley/certforge-*`
+  after every check passes (`edge` for main, version tags for releases), with `deploy/docker-compose.images.yml`
+  to run them without building.
+- **Catalog updates:** an administrator can turn on a daily catalog check (notifies admins of new
+  certifications and updates) and automatic installation of updates for installed packs; **Update all** on the
+  catalog page. Both off by default.
 - **Five new packs (draft, AI-drafted and AI-checked, not yet reviewed by a person):** Cisco CCNA 200-301 v2.0,
   Microsoft AZ-900 and AZ-104, AWS CLF-C02 and SAA-C03, each with lessons, practice questions, flashcards, drills
   and linked free courses (in-app video for Jeremy's IT Lab, John Savill and freeCodeCamp). Check reports are in

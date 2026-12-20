@@ -1,12 +1,13 @@
 "use server";
 import { randomToken, sha256Hex } from "@certforge/core";
-import { installPack, setSetting, syncBundledPacks } from "@certforge/database";
+import { compareWithInstalled, installFromCatalog, installPack, setSetting, syncBundledPacks } from "@certforge/database";
 import { loadPack } from "@certforge/certification-engine";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import type { FormState } from "@/components/ui/form-message";
 import { audit } from "@/server/audit";
-import { CatalogError, downloadArchive, fetchCatalog } from "@/server/catalog";
+import { backupsAvailable, requestBackup } from "@/server/backups";
+import { CatalogError, fetchCatalog } from "@/server/catalog";
 import { db } from "@/server/db";
 import { env } from "@/server/env";
 import { requireRole } from "@/server/session";
@@ -182,24 +183,22 @@ export async function adminInstallFromCatalog(_: PackActionState, form: FormData
     if (!catalog) return { message: "The catalog is turned off on this server." };
     const entry = catalog.index.packs.find((p) => p.id === id && p.examCode === examCode);
     if (!entry) return { message: "That pack is no longer in the catalog." };
-    const archive = await downloadArchive(catalog.url, entry);
-    const report = loadPack({ archive });
-    if (!report.ok || !report.pack) {
-      await audit(admin.id, "packs.catalog_rejected", undefined, { id, examCode, version: entry.version, errors: report.errors.slice(0, 10) });
-      return { message: `The pack failed validation (${report.errors.length} problem${report.errors.length === 1 ? "" : "s"}), so nothing was installed.`, details: report.errors.slice(0, 10).map((e) => `${e.file}: ${e.message}`) };
+    const outcome = await installFromCatalog(db(), catalog.url, entry);
+    if (!outcome.ok && outcome.reason === "invalid") {
+      await audit(admin.id, "packs.catalog_rejected", undefined, { id, examCode, version: entry.version, errors: outcome.errors.slice(0, 10) });
+      return { message: `The pack failed validation (${outcome.errors.length} problem${outcome.errors.length === 1 ? "" : "s"}), so nothing was installed.`, details: outcome.errors.slice(0, 10).map((e) => `${e.file}: ${e.message}`) };
     }
-    const m = report.pack.manifest;
-    if (m.id !== entry.id || m.exam.code !== entry.examCode || m.version !== entry.version) {
+    if (!outcome.ok) {
       await audit(admin.id, "packs.catalog_rejected", undefined, { id, examCode, reason: "manifest does not match catalog entry" });
       return { message: "The downloaded pack is not the one the catalog describes, so it was not installed." };
     }
-    const { plan } = await installPack(db(), report.pack, "registry", report.warnings);
-    await audit(admin.id, "packs.catalog_installed", undefined, { id, examCode, version: m.version, action: plan.action, catalog: catalog.url.origin });
+    const { plan } = outcome.result;
+    await audit(admin.id, "packs.catalog_installed", undefined, { id, examCode, version: outcome.version, action: plan.action, catalog: catalog.url.origin });
     // Not the catalog page itself: re-rendering it would replace this result message with the new status.
     for (const path of ["/certifications", "/admin/packs", "/onboarding"]) revalidatePath(path);
     if (plan.action === "refused") return { message: `Not installed: ${plan.reason}.` };
     if (plan.action === "unchanged") return { ok: true, message: "Already up to date." };
-    return { ok: true, message: `${m.name} ${m.exam.code} v${m.version} ${plan.action === "install" ? "installed" : "updated"}. Learners can pick it under Certifications.` };
+    return { ok: true, message: `${outcome.name} ${examCode} v${outcome.version} ${plan.action === "install" ? "installed" : "updated"}. Learners can pick it under Certifications.` };
   } catch (e) {
     if (e instanceof CatalogError) {
       await audit(admin.id, "packs.catalog_failed", undefined, { id, examCode, error: e.message });
@@ -207,6 +206,49 @@ export async function adminInstallFromCatalog(_: PackActionState, form: FormData
     }
     throw e;
   }
+}
+
+/** Update every installed pack that has a newer version in the catalog. */
+export async function adminUpdateAllFromCatalog(_: PackActionState): Promise<PackActionState> {
+  const admin = await requireRole("admin");
+  try {
+    const catalog = await fetchCatalog();
+    if (!catalog) return { message: "The catalog is turned off on this server." };
+    const { updates } = await compareWithInstalled(db(), catalog.index);
+    if (!updates.length) return { ok: true, message: "Everything is up to date." };
+    const details: string[] = [];
+    let updated = 0;
+    for (const u of updates) {
+      const entry = catalog.index.packs.find((p) => p.id === u.id && p.examCode === u.examCode)!;
+      try {
+        const outcome = await installFromCatalog(db(), catalog.url, entry);
+        if (outcome.ok && outcome.result.plan.action === "update") {
+          updated++;
+          details.push(`${u.name} ${u.examCode}: v${u.installed} → v${outcome.version}`);
+          await audit(admin.id, "packs.catalog_installed", undefined, { id: u.id, examCode: u.examCode, version: outcome.version, action: "update", catalog: catalog.url.origin });
+        } else {
+          details.push(`${u.name} ${u.examCode}: not updated (${outcome.ok ? (outcome.result.plan.action === "refused" ? outcome.result.plan.reason : outcome.result.plan.action) : outcome.reason === "invalid" ? "failed validation" : "didn't match the catalog"})`);
+        }
+      } catch (e) {
+        if (!(e instanceof CatalogError)) throw e;
+        details.push(`${u.name} ${u.examCode}: ${e.message}`);
+      }
+    }
+    for (const path of ["/certifications", "/admin/packs", "/onboarding", "/admin/catalog"]) revalidatePath(path);
+    return { ok: updated === updates.length, message: `Updated ${updated} of ${updates.length} pack${updates.length === 1 ? "" : "s"}.`, details };
+  } catch (e) {
+    if (e instanceof CatalogError) return { message: e.message };
+    throw e;
+  }
+}
+
+export async function adminSaveCatalogUpdates(form: FormData): Promise<void> {
+  const admin = await requireRole("admin");
+  const checkDaily = form.get("checkDaily") === "on";
+  const autoUpdate = checkDaily && form.get("autoUpdate") === "on";
+  await setSetting(db(), "catalog_updates", { checkDaily, autoUpdate });
+  await audit(admin.id, "packs.catalog_settings", undefined, { checkDaily, autoUpdate });
+  revalidatePath("/admin/catalog");
 }
 
 export async function adminSetPackEnabled(form: FormData): Promise<void> {
@@ -217,4 +259,14 @@ export async function adminSetPackEnabled(form: FormData): Promise<void> {
   await db().certificationPack.update({ where: { id: parsed.data.id }, data: { enabled } });
   await audit(admin.id, enabled ? "packs.enabled" : "packs.disabled", { type: "certification_pack", id: parsed.data.id });
   revalidatePath("/admin/packs");
+}
+
+// ---------------------------------------------------------------- backups
+
+export async function adminRequestBackup() {
+  const admin = await requireRole("admin");
+  if (!(await backupsAvailable())) return;
+  await requestBackup();
+  await audit(admin.id, "backup.requested");
+  revalidatePath("/admin/backups");
 }

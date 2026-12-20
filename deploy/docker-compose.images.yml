@@ -1,0 +1,90 @@
+# CertForge from the published images (no build). Needs only this file and a .env next to it.
+#   curl -fsSLO https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/deploy/docker-compose.images.yml
+#   curl -fsSL -o .env https://raw.githubusercontent.com/Brandon-Begley/CertForge/main/.env.example   # then fill it in
+#   docker compose -f docker-compose.images.yml up -d
+#
+# CERTFORGE_IMAGE_TAG picks the version: "edge" follows the main branch (tested by CI before it is
+# published); version tags such as 0.2.0 appear when releases are made. Images: ghcr.io/brandon-begley/certforge-*
+# (linux/amd64 and linux/arm64). PostgreSQL is NOT published to the host; see docs/deployment.md.
+
+name: certforge
+
+x-app-env: &app-env
+  DATABASE_URL: postgresql://certforge:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@db:5432/certforge
+  CERTFORGE_URL: ${CERTFORGE_URL:?set CERTFORGE_URL in .env}
+  BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?set BETTER_AUTH_SECRET in .env}
+  CERTFORGE_ENCRYPTION_KEY: ${CERTFORGE_ENCRYPTION_KEY:-}
+  CERTFORGE_SETUP_TOKEN: ${CERTFORGE_SETUP_TOKEN:-}
+  CERTFORGE_TRUSTED_ORIGINS: ${CERTFORGE_TRUSTED_ORIGINS:-}
+  CERTFORGE_CLIENT_IP_HEADER: ${CERTFORGE_CLIENT_IP_HEADER:-x-forwarded-for}
+  CERTFORGE_TRUSTED_PROXIES: ${CERTFORGE_TRUSTED_PROXIES:-}
+  CERTFORGE_CATALOG_URL: ${CERTFORGE_CATALOG_URL:-}
+  CERTFORGE_BACKUP_DIR: /backups
+  LOG_LEVEL: ${LOG_LEVEL:-info}
+
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: certforge
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: certforge
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U certforge -d certforge"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    # No `ports:` on purpose – the database is reachable only on the internal network.
+
+  migrate:
+    image: ghcr.io/brandon-begley/certforge-migrate:${CERTFORGE_IMAGE_TAG:-edge}
+    restart: "no"
+    environment: *app-env
+    depends_on:
+      db: { condition: service_healthy }
+
+  web:
+    image: ghcr.io/brandon-begley/certforge-web:${CERTFORGE_IMAGE_TAG:-edge}
+    restart: unless-stopped
+    environment: *app-env
+    ports:
+      - "${CERTFORGE_BIND:-127.0.0.1}:${CERTFORGE_PORT:-3000}:3000"
+    volumes:
+      - appdata:/data
+      # Admins list and download backups here and press "Back up now" (docs/backup-restore.md).
+      - backups:/backups
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  worker:
+    image: ghcr.io/brandon-begley/certforge-worker:${CERTFORGE_IMAGE_TAG:-edge}
+    restart: unless-stopped
+    environment: *app-env
+    volumes:
+      - appdata:/data
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  # Daily backups of the database and the data volume (docs/backup-restore.md). Uses a few MB of memory.
+  backup:
+    image: ghcr.io/brandon-begley/certforge-backup:${CERTFORGE_IMAGE_TAG:-edge}
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      CERTFORGE_BACKUP_TIME: ${CERTFORGE_BACKUP_TIME:-03:30}
+      CERTFORGE_BACKUP_KEEP: ${CERTFORGE_BACKUP_KEEP:-14}
+    volumes:
+      - appdata:/appdata:ro
+      - backups:/backups
+    depends_on:
+      db: { condition: service_healthy }
+
+volumes:
+  pgdata:
+  appdata:
+  # To keep backups on another disk or a NAS mount, replace this with a bind mount, e.g.
+  #   backups: { driver: local, driver_opts: { type: none, o: bind, device: /mnt/nas/certforge } }
+  backups:

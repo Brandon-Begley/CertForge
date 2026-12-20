@@ -1,8 +1,10 @@
 # Upgrading
 
 1. Read `CHANGELOG.md` for the target version.
-2. Take a backup (`docs/backup-restore.md`).
-3. Update the code or image tag (`CERTFORGE_VERSION` in `.env`) and run `docker compose up -d --build`.
+2. Take a backup: Admin → Backups → Back up now (or see `docs/backup-restore.md`).
+3. Built from source: update the code and run `docker compose up -d --build`. Published images: set
+   `CERTFORGE_IMAGE_TAG` if you pin a version, then `docker compose -f docker-compose.images.yml pull` and
+   `... up -d`.
    The `migrate` service applies database migrations before `web` and `worker` start. If a migration
    fails, they don't start, and the error is in `docker compose logs migrate`.
 

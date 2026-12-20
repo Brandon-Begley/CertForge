@@ -29,6 +29,30 @@ export const SETTINGS = {
       .nullable(),
     default: null as null | { host: string; port: number; secure: boolean; user: string | null; passwordEnc: string | null; from: string },
   },
+  /** Remote catalog: check once a day for new packs and updates; optionally install updates to installed packs. */
+  catalog_updates: {
+    schema: z.object({ checkDaily: z.boolean(), autoUpdate: z.boolean() }),
+    default: { checkDaily: false, autoUpdate: false },
+  },
+  /** Result of the last daily catalog check (written by the worker). */
+  catalog_status: {
+    schema: z
+      .object({
+        checkedAt: z.string(),
+        error: z.string().nullable(),
+        updates: z.array(z.object({ id: z.string(), examCode: z.string(), name: z.string(), installed: z.string(), available: z.string() })),
+        newPacks: z.array(z.object({ id: z.string(), examCode: z.string(), name: z.string(), version: z.string() })),
+        autoUpdated: z.array(z.object({ name: z.string(), examCode: z.string(), version: z.string() })),
+      })
+      .nullable(),
+    default: null as null | {
+      checkedAt: string;
+      error: string | null;
+      updates: Array<{ id: string; examCode: string; name: string; installed: string; available: string }>;
+      newPacks: Array<{ id: string; examCode: string; name: string; version: string }>;
+      autoUpdated: Array<{ name: string; examCode: string; version: string }>;
+    },
+  },
   /** Web Push VAPID key pair; the private key is encrypted (ADR-0007). */
   vapid: {
     schema: z.object({ publicKey: z.string(), privateKeyEnc: z.string() }).nullable(),

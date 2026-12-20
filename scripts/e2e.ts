@@ -9,7 +9,7 @@ import EmbeddedPostgres from "embedded-postgres";
 import { execSync, spawn } from "node:child_process";
 import { randomBytes } from "node:crypto";
 import { computeFileHashes, readPackDirectory } from "@certforge/certification-engine";
-import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { tmpdir } from "node:os";
 import { extname, join, resolve } from "node:path";
@@ -64,6 +64,16 @@ const hookServer = createServer((req, res) => {
 await new Promise<void>((r) => hookServer.listen(0, "127.0.0.1", () => r()));
 const hookPort = (hookServer.address() as { port: number }).port;
 
+// A backup directory as the backup service leaves it: one backup set and its status file.
+const backupDir = join(work, "backups");
+mkdirSync(backupDir, { recursive: true });
+writeFileSync(join(backupDir, "certforge-2026-12-19T0330Z.dump"), "PGDMP e2e fake dump");
+writeFileSync(join(backupDir, "certforge-2026-12-19T0330Z-data.tgz"), "e2e fake data archive");
+writeFileSync(
+  join(backupDir, ".status.json"),
+  JSON.stringify({ lastRunAt: new Date().toISOString(), ok: true, lastSuccessAt: new Date().toISOString(), latest: "certforge-2026-12-19T0330Z", error: null, keep: 14, time: "03:30" }),
+);
+
 const env = {
   ...process.env,
   NODE_ENV: "production",
@@ -74,6 +84,8 @@ const env = {
   CERTFORGE_DATA_DIR: join(work, "data"),
   CERTFORGE_PACKS_DIR: packsDir,
   CERTFORGE_CATALOG_URL: `http://127.0.0.1:${catalogPort}/index.json`,
+  CERTFORGE_BACKUP_DIR: backupDir,
+  E2E_BACKUP_DIR: backupDir,
   E2E_BASE_URL: "http://127.0.0.1:3100",
   E2E_HOOK_URL: `http://127.0.0.1:${hookPort}`,
 };

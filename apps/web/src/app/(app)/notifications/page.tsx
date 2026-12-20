@@ -1,4 +1,4 @@
-import { Bell, CalendarClock, CheckCheck, ChartColumn, FlaskConical, Settings2 } from "lucide-react";
+import { Bell, CalendarClock, ChartColumn, CheckCheck, FlaskConical, Package, Settings2 } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
@@ -12,7 +12,7 @@ import { clearRead, markAllRead, markRead } from "./actions";
 export const metadata: Metadata = { title: "Notifications" };
 export const dynamic = "force-dynamic";
 
-const ICONS: Record<string, typeof Bell> = { daily_reminder: Bell, weekly_summary: ChartColumn, exam_countdown: CalendarClock, test: FlaskConical };
+const ICONS: Record<string, typeof Bell> = { daily_reminder: Bell, weekly_summary: ChartColumn, exam_countdown: CalendarClock, test: FlaskConical, system: Package };
 
 export default async function NotificationsPage() {
   const user = await requireUser();

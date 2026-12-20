@@ -18,6 +18,7 @@ x-app-env: &app-env
   CERTFORGE_CLIENT_IP_HEADER: ${CERTFORGE_CLIENT_IP_HEADER:-x-forwarded-for}
   CERTFORGE_TRUSTED_PROXIES: ${CERTFORGE_TRUSTED_PROXIES:-}
   CERTFORGE_CATALOG_URL: ${CERTFORGE_CATALOG_URL:-}
+  CERTFORGE_BACKUP_DIR: /backups
   LOG_LEVEL: ${LOG_LEVEL:-info}
 
 services:
@@ -54,6 +55,8 @@ services:
       - "${CERTFORGE_BIND:-127.0.0.1}:${CERTFORGE_PORT:-3000}:3000"
     volumes:
       - appdata:/data
+      # Admins list and download backups here and press "Back up now" (docs/backup-restore.md).
+      - backups:/backups
     depends_on:
       migrate: { condition: service_completed_successfully }
 
@@ -67,6 +70,24 @@ services:
     depends_on:
       migrate: { condition: service_completed_successfully }
 
+  # Daily backups of the database and the data volume (docs/backup-restore.md). Uses a few MB of memory.
+  backup:
+    build: { context: ., target: backup }
+    image: certforge-backup:${CERTFORGE_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      CERTFORGE_BACKUP_TIME: ${CERTFORGE_BACKUP_TIME:-03:30}
+      CERTFORGE_BACKUP_KEEP: ${CERTFORGE_BACKUP_KEEP:-14}
+    volumes:
+      - appdata:/appdata:ro
+      - backups:/backups
+    depends_on:
+      db: { condition: service_healthy }
+
 volumes:
   pgdata:
   appdata:
+  # To keep backups on another disk or a NAS mount, replace this with a bind mount, e.g.
+  #   backups: { driver: local, driver_opts: { type: none, o: bind, device: /mnt/nas/certforge } }
+  backups:

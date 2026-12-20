@@ -3,17 +3,22 @@ import { Button } from "@/components/ui/button";
 import { PageHeader, Panel, PanelBody, PanelHeader } from "@/components/ui/panel";
 import { getActiveStudy, getProfile } from "@/server/learner";
 import { requireUser } from "@/server/session";
-import { ExamDateForm, PasswordForm, ProfileForm, StudyPrefsForm } from "./forms";
+import { db } from "@/server/db";
+import { DeleteAccountForm, ExamDateForm, PasswordForm, ProfileForm, StudyPrefsForm } from "./forms";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Settings" };
 
 export default async function SettingsPage() {
   const user = await requireUser();
-  const [profile, study] = await Promise.all([getProfile(user.id), getActiveStudy(user.id)]);
+  const [profile, study, otherAdmins] = await Promise.all([
+    getProfile(user.id),
+    getActiveStudy(user.id),
+    user.role === "admin" ? db().user.count({ where: { role: "admin", banned: false, id: { not: user.id } } }) : Promise.resolve(1),
+  ]);
   return (
     <>
-      <PageHeader eyebrow="Settings" title="Your preferences" description="Profile, study schedule, exam date, notifications and password." />
+      <PageHeader eyebrow="Settings" title="Your preferences" description="Profile, study schedule, exam date, notifications, password and your data." />
       <div className="grid max-w-3xl grid-cols-1 gap-4">
         <Panel>
           <PanelHeader title="Profile" />
@@ -47,6 +52,27 @@ export default async function SettingsPage() {
           <PanelHeader title="Password" />
           <PanelBody>
             <PasswordForm />
+          </PanelBody>
+        </Panel>
+        <Panel id="your-data">
+          <PanelHeader title="Your data" description="Everything CertForge stores about you lives on this server only." />
+          <PanelBody className="flex flex-col gap-5">
+            <div>
+              <p className="text-sm text-text-2">
+                Download a copy of your account, progress, answers, flashcards, study log and notification settings as a JSON file. Notification
+                secrets such as webhook addresses and tokens are left out.
+              </p>
+              <Button asChild variant="secondary" size="sm" className="mt-3">
+                <a href="/api/me/export" download>
+                  Download my data
+                </a>
+              </Button>
+            </div>
+            <div className="border-t pt-5">
+              <h3 className="text-sm font-semibold">Delete account</h3>
+              <p className="mt-1 mb-3 text-sm text-text-2">Removes your account and all of your study data from this server.</p>
+              <DeleteAccountForm confirmText={user.username ?? user.email} onlyAdmin={user.role === "admin" && otherAdmins === 0} />
+            </div>
           </PanelBody>
         </Panel>
       </div>

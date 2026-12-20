@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { strToU8, zipSync } from "fflate";
 import { execFileSync } from "node:child_process";
-import { mkdirSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync } from "node:fs";
 
 /**
  * Core Phase 1 flows against a fresh instance (scripts/e2e.ts). Tests run in order and share state:
@@ -689,6 +689,7 @@ test("admin adds a certification from the catalog; a tampered archive is refused
 
   // The Cisco pack's IOS drill: switch to CCNA, run one problem, switch back.
   await page.getByRole("button", { name: /^(Study|Switch to) Cisco CCNA 200-301$/ }).click();
+  await expect(page).toHaveURL(/\/dashboard$/); // the switch has been saved
   await page.goto("/drills");
   await page.getByRole("link", { name: /Cisco command output/ }).click();
   await page.getByRole("button", { name: "Start drill" }).click();
@@ -945,4 +946,189 @@ test("sign-in page uses the new design at desktop and phone sizes", async ({ bro
     await page.screenshot({ path: `${SHOTS}/app-${viewport.width}-sign-in.png`, fullPage: true });
     await ctx.close();
   }
+});
+
+test("your data: the export is complete JSON without notification secrets; the only admin can't delete themselves", async ({ browser }) => {
+  const ctx = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "198.51.100.31" } });
+  const page = await ctx.newPage();
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/settings");
+  await expect(page.getByText("You're the only administrator, so this account can't be deleted.", { exact: false })).toBeVisible();
+  const download = page.waitForEvent("download");
+  await page.getByRole("link", { name: "Download my data" }).click();
+  const file = await download;
+  expect(file.suggestedFilename()).toMatch(/^certforge-avery-\d{4}-\d{2}-\d{2}\.json$/);
+  const raw = readFileSync((await file.path())!, "utf8");
+  const data = JSON.parse(raw);
+  expect(data.format).toBe("certforge-user-export");
+  expect(data.account.username).toBe(ADMIN.username);
+  expect(data.enrollments.some((e: { pack: { examCode: string } }) => e.pack.examCode === "N10-009")).toBe(true);
+  expect(data.enrollments.flatMap((e: { attempts: unknown[] }) => e.attempts).length).toBeGreaterThan(0);
+  // The webhook channel from the notifications test is listed by its hint, never its secret URL.
+  expect(data.notificationChannels.length).toBeGreaterThan(0);
+  expect(raw).not.toContain("0123456789abcdef-secret");
+  expect(raw).not.toContain('"secret"');
+  // Signed out, there is nothing to download.
+  const anon = await browser.newContext();
+  const res = await anon.request.get("/api/me/export");
+  expect(res.status()).toBe(401);
+  await anon.close();
+  await ctx.close();
+});
+
+test("deleting your own account needs your password and the username, then removes everything", async ({ browser }) => {
+  const DANA = { name: "Dana Delete", username: "dana", email: "dana@example.test", password: "temporary password 99" };
+  const adminCtx = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "198.51.100.32" } });
+  const admin = await adminCtx.newPage();
+  await signIn(admin, ADMIN.username, ADMIN.password);
+  await admin.goto("/admin/users");
+  await admin.getByRole("button", { name: "Create user" }).click();
+  await admin.getByLabel("Name", { exact: true }).fill(DANA.name);
+  await admin.getByLabel("Username").fill(DANA.username);
+  await admin.getByLabel("Email").fill(DANA.email);
+  await admin.getByLabel("Temporary password").fill(DANA.password);
+  await admin.getByRole("button", { name: "Create", exact: true }).click();
+  await expect(admin.getByText(`Account created for ${DANA.username}`, { exact: false })).toBeVisible();
+
+  const ctx = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "198.51.100.33" } });
+  const page = await ctx.newPage();
+  await signIn(page, DANA.username, DANA.password);
+  await expect(page).toHaveURL(/\/onboarding$/);
+  const next = page.getByRole("button", { name: "Next" });
+  await page.getByRole("radio", { name: /CompTIA Network\+/ }).check();
+  await next.click();
+  await page.getByRole("radio", { name: /New to IT/ }).check();
+  await next.click();
+  await page.locator("label", { hasText: /^None yet$/ }).click();
+  await next.click();
+  await page.getByLabel("I don't have an exam date yet").check();
+  await next.click();
+  await page.getByRole("button", { name: "Start studying" }).click();
+  await expect(page).toHaveURL(/\/dashboard$/);
+
+  await page.goto("/settings");
+  await page.getByRole("button", { name: "Delete my account…" }).click();
+  await expect(page.getByText("This can't be undone")).toBeVisible();
+  await page.getByLabel("Your password").fill("not the password at all");
+  await page.getByLabel(`Type ${DANA.username} to confirm`).fill(DANA.username);
+  await page.getByRole("button", { name: "Delete my account permanently" }).click();
+  await expect(page.getByText("That password is incorrect.")).toBeVisible();
+  await page.getByLabel("Your password").fill(DANA.password);
+  await page.getByLabel(`Type ${DANA.username} to confirm`).fill("dana-typo");
+  await page.getByRole("button", { name: "Delete my account permanently" }).click();
+  await expect(page.getByText(`Type ${DANA.username} to confirm.`, { exact: true })).toBeVisible();
+  await page.getByLabel(`Type ${DANA.username} to confirm`).fill(DANA.username);
+  await page.getByRole("button", { name: "Delete my account permanently" }).click();
+  await expect(page).toHaveURL(/\/sign-in\?deleted=1$/);
+  await expect(page.getByText("Your account and its study data were deleted.")).toBeVisible();
+  // The account is gone: signing in fails and the administrator no longer sees it.
+  await page.getByLabel("Email or username").fill(DANA.username);
+  await page.getByLabel("Password").fill(DANA.password);
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page.getByText("Those details did not match an account.")).toBeVisible();
+  await admin.goto("/admin/users");
+  await expect(admin.getByText("@dana")).toHaveCount(0);
+  await admin.goto("/admin/audit");
+  await expect(admin.getByText("account.deleted_by_owner")).toBeVisible();
+  await ctx.close();
+  await adminCtx.close();
+});
+
+test("backups: the admin page lists backups, downloads them (audited) and asks for one on demand", async ({ browser }) => {
+  const ctx = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "198.51.100.34" } });
+  const page = await ctx.newPage();
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/admin/backups");
+  await expect(page.getByRole("heading", { name: "Backups", exact: true }).first()).toBeVisible();
+  await expect(page.getByText("2026-12-19 03:30 UTC")).toBeVisible();
+  await expect(page.getByText("Daily at 03:30 UTC · keeps the newest 14")).toBeVisible();
+  const download = page.waitForEvent("download");
+  await page.getByRole("link", { name: "Database" }).click();
+  const file = await download;
+  expect(file.suggestedFilename()).toBe("certforge-2026-12-19T0330Z.dump");
+  expect(readFileSync((await file.path())!, "utf8")).toBe("PGDMP e2e fake dump");
+  // Names outside the backup pattern are refused before any path is built.
+  expect((await page.request.get("/api/admin/backups/..%2F..%2Fetc%2Fpasswd")).status()).toBe(404);
+  expect((await page.request.get("/api/admin/backups/.status.json")).status()).toBe(404);
+  await page.screenshot({ path: `${SHOTS}/admin-backups.png`, fullPage: true });
+  await page.getByRole("button", { name: "Back up now" }).click();
+  await expect(page.getByRole("button", { name: "Backup requested…" })).toBeDisabled();
+  expect(existsSync(`${process.env.E2E_BACKUP_DIR}/.run-now`)).toBe(true);
+  await page.goto("/admin/audit");
+  await expect(page.getByText("backup.downloaded")).toBeVisible();
+  await expect(page.getByText("backup.requested")).toBeVisible();
+  // Learners can't download backups.
+  const anon = await browser.newContext();
+  expect((await anon.request.get("/api/admin/backups/certforge-2026-12-19T0330Z.dump")).status()).toBe(404);
+  await anon.close();
+  await ctx.close();
+});
+
+test("catalog: automatic checks can be turned on, and updates are offered", async ({ browser }) => {
+  const ctx = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "198.51.100.35" } });
+  const page = await ctx.newPage();
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/admin/catalog");
+  const daily = page.getByRole("checkbox", { name: /Check the catalog once a day/ });
+  const auto = page.getByRole("checkbox", { name: /Install updates automatically/ });
+  await expect(daily).not.toBeChecked();
+  await daily.check();
+  await auto.check();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("The first check runs at 04:41 UTC.")).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("checkbox", { name: /Check the catalog once a day/ })).toBeChecked();
+  await expect(page.getByRole("checkbox", { name: /Install updates automatically/ })).toBeChecked();
+  await ctx.close();
+});
+
+test("offline: saved pages open without a connection, flashcards are reviewed offline and sync later, sign-out clears it all", async ({ browser }) => {
+  const ctx = await browser.newContext({ extraHTTPHeaders: { "x-forwarded-for": "198.51.100.36" } });
+  const page = await ctx.newPage();
+  await signIn(page, ADMIN.username, ADMIN.password);
+  await page.goto("/dashboard");
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  // Once the service worker controls the page, visiting pages saves them.
+  await page.reload();
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+  await page.goto("/glossary");
+  await page.goto("/flashcards");
+  await expect.poll(() => page.evaluate(() => !!localStorage.getItem("certforge:offline-deck"))).toBe(true);
+  const reviewedBefore = Number(await page.locator("dl div").filter({ hasText: "Reviewed today" }).locator("dd").textContent());
+
+  await ctx.setOffline(true);
+  await page.goto("/glossary");
+  await expect(page.getByRole("heading", { name: "Glossary", level: 1 })).toBeVisible();
+  await expect(page.getByText("You're offline. Saved pages and flashcards still work", { exact: false })).toBeVisible();
+  await page.goto("/practice");
+  await expect(page.getByRole("heading", { name: "You're offline" })).toBeVisible();
+
+  await page.goto("/flashcards");
+  await expect(page.getByText(/You're offline\. \d+ cards are saved on this device for review\./)).toBeVisible();
+  await page.getByRole("button", { name: /^Review \d+ saved cards?$/ }).click();
+  const review = page.getByRole("region", { name: "Flashcard review" });
+  await expect(review.getByText("Offline", { exact: true })).toBeVisible();
+  for (let i = 0; i < 2; i++) {
+    await review.getByRole("button", { name: "Show answer" }).click();
+    await review.getByRole("button", { name: /^Good/ }).click();
+  }
+  await review.getByRole("button", { name: "Stop" }).click();
+  await expect(page.getByText("2 ratings will sync when you're back online.", { exact: false })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/app-offline-flashcards.png`, fullPage: true });
+
+  // Back online, the open page sends the queued ratings by itself.
+  await ctx.setOffline(false);
+  await expect(page.getByText("Synced 2 reviews you made offline.")).toBeVisible();
+  await expect.poll(() => page.evaluate(() => localStorage.getItem("certforge:offline-reviews"))).toBeNull();
+  await page.reload();
+  await expect(page.locator("dl div").filter({ hasText: "Reviewed today" }).locator("dd")).toHaveText(String(reviewedBefore + 2));
+
+  // Signing out removes saved pages, the saved deck and any queued ratings from this device.
+  await page.getByRole("button", { name: "Sign out" }).first().click();
+  await expect(page).toHaveURL(/\/sign-in$/);
+  await expect.poll(() => page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith("certforge:")).length)).toBe(0);
+  await expect.poll(() => page.evaluate(async () => (await caches.keys()).filter((k) => k.startsWith("certforge-pages")).length)).toBe(0);
+  await ctx.close();
 });

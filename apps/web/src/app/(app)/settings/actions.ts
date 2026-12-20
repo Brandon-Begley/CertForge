@@ -1,5 +1,8 @@
 "use server";
 import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
+import { deleteOwnAccount } from "@/server/account-data";
+import { audit } from "@/server/audit";
 import { z } from "zod";
 import type { FormState } from "@/components/ui/form-message";
 import { db } from "@/server/db";
@@ -45,4 +48,23 @@ export async function updateExamDate(_: FormState, form: FormData): Promise<Form
   });
   revalidatePath("/", "layout");
   return { ok: true, message: parsed.data.examDate ? "Exam date saved." : "Exam date cleared. You can study without a date." };
+}
+
+export async function deleteAccount(_: FormState, form: FormData): Promise<FormState> {
+  const user = await requireUser();
+  const parsed = z
+    .object({ password: z.string().min(1, "Enter your password").max(128), confirm: z.string() })
+    .safeParse(Object.fromEntries(form));
+  if (!parsed.success) return fail(parsed.error);
+  const expected = user.username ?? user.email;
+  if (parsed.data.confirm.trim() !== expected) return { message: `Type ${expected} to confirm.`, errors: { confirm: `Type ${expected} exactly.` } };
+  const result = await deleteOwnAccount(user.id, parsed.data.password);
+  if (!result.ok) {
+    if (result.reason === "last_admin") return { message: "You're the only administrator. Make someone else an administrator first, so the server isn't left without one." };
+    if (result.reason === "no_password") return { message: "This account has no password, so it can't be confirmed. Ask an administrator to remove it." };
+    return { message: "That password is incorrect.", errors: { password: "Incorrect password." } };
+  }
+  // The person no longer exists, so the audit entry has no actor; it keeps only the old account id.
+  await audit(null, "account.deleted_by_owner", { type: "user", id: user.id });
+  redirect("/sign-in?deleted=1");
 }
